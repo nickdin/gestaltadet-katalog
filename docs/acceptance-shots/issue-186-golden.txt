@@ -1,0 +1,10 @@
+---
+id: C-123
+term: Team
+terms:
+  - term: Team
+    language: sv
+    source: catalogue
+definition: "grupp av personer som arbetar tillsammans med en gemensam uppgift, inom en organisationsenhet eller tvärs över flera"
+generic: "[[C-073 Aktör]]"
+---
