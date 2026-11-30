@@ -2,10 +2,25 @@
 
 Kommando: python3 docs/acceptance-shots/issue-186-fynd.py [rot]
 
-If wrong (ordet fynd står kvar i någon böjning, ordet har bytts mot avvikelse fast ingen princip är fastställd, eller en rad i front matter eller raden Definition är ändrad): slutkod 1 och raden FALLER med skälet, och vid en ändrad definition raden "Definitionen och front matter mot golden: skillnader" med varje rad som skiljer.
+If wrong (ett ord som börjar på bokstäverna fynd står kvar, ordet har bytts mot ett ord som börjar på avvikelse fast ingen princip är fastställd, de två meningarna är strukna så att anmärkningen saknar ordet arbetssättet eller ordet tiden eller länken till begreppet Ram, eller definitionen är ändrad): slutkod 1 och raden FALLER med skälet, och vid en ändrad definition raden "Definitionen mot golden (…): skillnader" med varje nyckel som skiljer.
 
 Read back (bas 7b489c9 i en kopia, slutkod 1): Träffar på fynd i concepts/C-123 Team.md: 2. Träffar på avvikelse i concepts/C-123 Team.md: 0. Definitionen och front matter mot golden: oförändrad. FALLER: ordet fynd står kvar
 Read back (gren issue-186-team-fynd ef19738, slutkod 0): Träffar på fynd i concepts/C-123 Team.md: 0. Träffar på avvikelse i concepts/C-123 Team.md: 0. Definitionen och front matter mot golden: oförändrad. HÅLLER: ingen träff på fynd eller avvikelse, och definitionen är oförändrad
+
+Ticket #239, 2026-11-30: provet är omskrivet på grenen fix-237-on-175-186, commit bfd0f75. Det jämför nu id, term, terms, definition och generic var för sig med golden, och raden Definition med definitionen i golden. Nyckeln authorship jämförs inte. Provet kontrollerar också att anmärkningen har orden arbetssättet och tiden och länken [[C-210 Ram]]. Utskriften säger "ord som börjar på", för provet räknar varje ord med den början och inte bara böjningar av fynd.
+
+Read back (bas 7b489c9 i en kopia med provet från bfd0f75 och slutkod 1): Träffar på ord som börjar på fynd i concepts/C-123 Team.md: 2. Träffar på ord som börjar på avvikelse i concepts/C-123 Team.md: 0. Anmärkningen har orden arbetssättet och tiden och länken [[C-210 Ram]]: 3 av 3. Definitionen mot golden (id, term, terms, definition, generic och raden **Definition:**): oförändrad. FALLER: ett ord som börjar på fynd står kvar
+Read back (gren fix-237-on-175-186 bfd0f75 och slutkod 0): Träffar på ord som börjar på fynd i concepts/C-123 Team.md: 0. Träffar på ord som börjar på avvikelse i concepts/C-123 Team.md: 0. Anmärkningen har orden arbetssättet och tiden och länken [[C-210 Ram]]: 3 av 3. Definitionen mot golden (id, term, terms, definition, generic och raden **Definition:**): oförändrad. HÅLLER: inget ord börjar på fynd eller avvikelse, anmärkningen har de två ägarna och Ram (C-210), och definitionen är oförändrad
+
+Provet kört mot kopior av concepts/C-123 Team.md från bfd0f75, var och en med en enda ändring:
+
+Read back (kopia med ett påhittat godkännande av anmärkningen under authorship och slutkod 0): Definitionen mot golden (id, term, terms, definition, generic och raden **Definition:**): oförändrad. HÅLLER: inget ord börjar på fynd eller avvikelse, anmärkningen har de två ägarna och Ram (C-210), och definitionen är oförändrad. Provet från c2ef2a3 skrev på samma kopia: rad 10: golden '---', filen 'authorship:'. golden har 10 rader, filen 15. FALLER: front matter eller definitionen är ändrad
+Read back (kopia där ordet grupp i raden definition i huvudet är bytt mot samling och slutkod 1): Definitionen mot golden (…): skillnader. - definition: golden ['definition: "grupp av personer som …"'], filen ['definition: "samling av personer som …"']. FALLER: definitionen är ändrad
+Read back (kopia där ordet grupp i raden Definition under rubriken är bytt mot samling och slutkod 1): - raden **Definition:**: golden ['**Definition:** grupp av personer som …'], filen ['**Definition:** samling av personer som …']. FALLER: definitionen är ändrad
+Read back (kopia där termen Team under terms är bytt mot Lag och slutkod 1): - terms: golden ['terms:', '  - term: Team', '    language: sv', '    source: catalogue'], filen ['terms:', '  - term: Lag', '    language: sv', '    source: catalogue']. FALLER: definitionen är ändrad
+Read back (kopia utan raden definition i huvudet och slutkod 1): - nyckeln definition saknas i filens huvud. FALLER: definitionen är ändrad. Provet från c2ef2a3 slutade på samma kopia med ett avbrott, StopIteration, utan någon rad FALLER.
+Read back (kopia där de tre meningarna från "Då äger en roll" till länken till begreppet Ram är strukna och slutkod 1): Anmärkningen har orden arbetssättet och tiden och länken [[C-210 Ram]]: 1 av 3. - anmärkningen saknar ordet tiden. - anmärkningen saknar länken [[C-210 Ram]]. FALLER: anmärkningen säger inte längre vem som äger arbetssättet och tiden, eller nämner inte Ram (C-210). Provet från c2ef2a3 höll på samma kopia.
+Read back (kopia med ordet fyndigt inlagt i anmärkningen och slutkod 1): Träffar på ord som börjar på fynd i concepts/C-123 Team.md: 1. - Ett fyndigt projekt bemannas ofta med ett eller flera team. FALLER: ett ord som börjar på fynd står kvar
 
 De två meningarna med ordet fynd som provet skrev ut på basen:
 - Då äger en roll arbetssättet och andra tiden, och det är ett fynd om ingen under ledningen håller båda (beslut 48).
