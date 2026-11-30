@@ -1,0 +1,34 @@
+Ärende #231: funktionen heter Ta fram statistik i fem begrepp, prov kört 2026-11-30 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-231-namn.py
+If wrong (en mening säger fortfarande analysfunktionen i någon böjning, Ta fram statistik saknas i en av de åtta meningarna eller står utanför Anmärkning och Exempel, frontmattern har ändrats, eller Analysenheten har bytt namn eller stavning): slutkod 1 och raden FALLER med felet utskrivet.
+
+På basen e908e1a, före ändringen (slutkod 1):
+Träffar på analysfunktion i concepts/: 8
+  concepts/C-101 har åtkomst till.md:23: analysfunktionen
+  concepts/C-162 Sammanställning.md:33: Analysfunktionen
+  concepts/C-165 Lagringsyta.md:30: analysfunktionens
+  concepts/C-165 Lagringsyta.md:40: analysfunktionen
+  concepts/C-166 Informationstillgång.md:29: analysfunktionen
+  concepts/C-166 Informationstillgång.md:39: analysfunktionen
+  concepts/C-206 Processägare.md:28: Analysfunktionen
+  concepts/C-206 Processägare.md:48: analysfunktionen
+
+Rader med Ta fram statistik i de fem filerna: 0
+
+Jämförelse med facit (frontmatter, Analysenheten och Analys):
+  concepts/C-101 har åtkomst till.md: oförändrad (10 rader frontmatter, 0 förekomster av orden)
+  concepts/C-162 Sammanställning.md: oförändrad (12 rader frontmatter, 0 förekomster av orden)
+  concepts/C-165 Lagringsyta.md: oförändrad (12 rader frontmatter, 0 förekomster av orden)
+  concepts/C-166 Informationstillgång.md: oförändrad (16 rader frontmatter, 0 förekomster av orden)
+  concepts/C-206 Processägare.md: oförändrad (13 rader frontmatter, 2 förekomster av orden)
+
+FALLER:
+- 8 träffar på analysfunktion, ska vara 0
+- concepts/C-101 har åtkomst till.md: Ta fram statistik står på 0 rader, ska vara 1
+- concepts/C-162 Sammanställning.md: Ta fram statistik står på 0 rader, ska vara 1
+- concepts/C-165 Lagringsyta.md: Ta fram statistik står på 0 rader, ska vara 2
+- concepts/C-166 Informationstillgång.md: Ta fram statistik står på 0 rader, ska vara 2
+- concepts/C-206 Processägare.md: Ta fram statistik står på 0 rader, ska vara 2
+
+Read back (bas e908e1a): slutkod 1, 8 träffar på analysfunktion, 0 rader med Ta fram statistik, facit oförändrat i alla fem filerna.

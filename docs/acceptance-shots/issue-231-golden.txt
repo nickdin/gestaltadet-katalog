@@ -1,0 +1,78 @@
+Facit för ärende #231, sparat från basen innan meningarna ändrades.
+Rader som börjar med F| är frontmatter, ordagrant.
+Rader som börjar med R|<radnummer>| nämner Analysenheten eller Analys.
+
+=== concepts/C-101 har åtkomst till.md
+F| id: C-101
+F| term: har åtkomst till
+F| terms:
+F|   - term: har åtkomst till
+F|     language: sv
+F|     source: catalogue
+F| definition: "relationstyp som anger att ett arkitekturelement kan läsa eller skriva ett annat arkitekturelement"
+F| kind: relation-type
+F| key: accesses
+F| access: true
+
+=== concepts/C-162 Sammanställning.md
+F| id: C-162
+F| term: Sammanställning
+F| terms:
+F|   - term: Sammanställning
+F|     language: sv
+F|     status: preferred
+F|     source: concept new
+F| definition: informationsobjekt som satts samman av uppgifter ur ett eller flera andra informationsobjekt för ett bestämt ändamål
+F| generic: '[[C-060 Informationsobjekt]]'
+F| associative:
+F|   - concept: '[[C-161 Uppgift]]'
+F|     label: sätter samman
+
+=== concepts/C-165 Lagringsyta.md
+F| id: C-165
+F| term: Lagringsyta
+F| terms:
+F|   - term: Lagringsyta
+F|     language: sv
+F|     status: preferred
+F|     source: concept new
+F| definition: plats där representationer av information förvaras
+F| kind: element-type
+F| associative:
+F|   - concept: '[[C-071 Applikation]]'
+F|     label: tillhandahålls av
+
+=== concepts/C-166 Informationstillgång.md
+F| id: C-166
+F| term: Informationstillgång
+F| terms:
+F|   - term: Informationstillgång
+F|     language: sv
+F|     status: preferred
+F|     source: concept new
+F| definition: resurs som bär, behandlar eller förmedlar information och som därför omfattas av informationssäkerhetsarbetet
+F| generic: '[[C-122 Resurs]]'
+F| associative:
+F|   - concept: '[[C-060 Informationsobjekt]]'
+F|     label: omfattar
+F|   - concept: '[[C-071 Applikation]]'
+F|     label: omfattar
+F|   - concept: '[[C-165 Lagringsyta]]'
+F|     label: omfattar
+
+=== concepts/C-206 Processägare.md
+F| id: C-206
+F| term: Processägare
+F| terms:
+F|   - term: Processägare
+F|     language: sv
+F|     status: preferred
+F|     source: concept new
+F| definition: 'roll som ansvarar för ett verksamhetsbeteende: hur det är ordnat och att det följer de regler och beslut som gäller för det'
+F| kind: element-type
+F| generic: '[[C-074 Roll]]'
+F| associative:
+F|   - concept: '[[C-157 Verksamhetsbeteende]]'
+F|     label: ansvarar för
+R|28| Processägaren ställer två krav på sin behandling av ett informationsobjekt: tillgänglighet och spårbarhet. Tillgängligheten har två mått: hur länge beteendet klarar sig utan objektet, och hur mycket av objektet som får gå förlorat. Spårbarheten gäller vem som gjorde vad. Hos Myndigheten för föreningsstöd behöver Pröva en ansökan objektet Förening samma dag, och chefen för Bidragsenheten anger dagen. Analysfunktionen klarar en vecka utan Förening, och chefen för Analysenheten anger veckan. Kraven är inga klasser, och informationsägaren sätter dem inte. De fästs på paret beteende och objekt och står i en förteckning utanför lagret. [[0058-nulaget-bar-inga-beslut-ur-informationshanteringens-perspektiv-klassen-fasts-pa-objektet-kraven-pa-behandlingen-och-mangden-gor-aldrig-klassen-hogre|Beslut 58]] och [[0061-kontinuitet-ar-ett-krav-pa-hela-beteendet-tillgangligheten-far-tva-matt-och-aterstallningstiden-harleds-till-resursen|61]].
+R|48| teknisk chef för processen Åtgärda en felanmälan hos bostadsbolaget; chefen för Bidragsenheten för handläggningen Pröva en ansökan hos Myndigheten för föreningsstöd; chefen för analysenheten för analysfunktionen.
