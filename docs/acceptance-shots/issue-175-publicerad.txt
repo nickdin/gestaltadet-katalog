@@ -1,0 +1,5 @@
+Prov för #175, kört av vågen 2026-11-30 efter pushen av bbfdf42: arbetsflödet Publicera katalogen slutade `completed success bbfdf42`, och sidan https://gestaltadet.se/katalog/document/docs/informationskartlaggning.md/ lästes med curl.
+
+If wrong (sidan saknas eller visar inte ritningarna): adressen svarar 404, sidan har färre än 3 bilder, en bildfil eller sidan Ritningar svarar något annat än 200, eller sidan har inga länkar till begrepp.
+
+Read back (gestaltadet.se, bbfdf42): sidan svarar 200. Den har 3 `<img`, och de tre filerna under `drawing/layout/Exempel/` svarar 200. Sidan Ritningar (`drawings/index.html`) svarar 200. Sidan har 47 olika länkar till begrepp (`file/C-…/index.html`), meningen "Under varje ritning finns en länk" och märkningen "Skriven av AI · inte granskad".
