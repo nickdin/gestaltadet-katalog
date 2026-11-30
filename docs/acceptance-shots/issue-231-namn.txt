@@ -32,3 +32,27 @@ FALLER:
 - concepts/C-206 Processägare.md: Ta fram statistik står på 0 rader, ska vara 2
 
 Read back (bas e908e1a): slutkod 1, 8 träffar på analysfunktion, 0 rader med Ta fram statistik, facit oförändrat i alla fem filerna.
+
+Efter ändringen, commit 601055b (slutkod 0):
+Träffar på analysfunktion i concepts/: 0
+
+Rader med Ta fram statistik i de fem filerna: 8
+  concepts/C-101 har åtkomst till.md:23 under ## Anmärkning: Åtgärda en felanmälan har åtkomst till pärmen på områdeskontoret, och Ta fram statistik har åtkomst till datalagret.
+  concepts/C-162 Sammanställning.md:33 under ## Anmärkning: Funktionen Ta fram statistik, som läser kärnprocessens objekt in i datalagret och sätter samman dem, har en egen processägare.
+  concepts/C-165 Lagringsyta.md:30 under ## Anmärkning: Datalagret får veckan från Ta fram statistik.
+  concepts/C-165 Lagringsyta.md:40 under ## Anmärkning: Hos Myndigheten för föreningsstöd har Ta fram statistik åtkomst till datalagret.
+  concepts/C-166 Informationstillgång.md:29 under ## Anmärkning: Hos Myndigheten för föreningsstöd behöver Pröva en ansökan objektet Förening samma dag, och Ta fram statistik klarar en vecka utan det.
+  concepts/C-166 Informationstillgång.md:39 under ## Anmärkning: Föreningsregistret ska klara dagen från Pröva en ansökan, och datalagret veckan från Ta fram statistik.
+  concepts/C-206 Processägare.md:28 under ## Anmärkning: Ta fram statistik klarar en vecka utan Förening, och chefen för Analysenheten anger veckan.
+  concepts/C-206 Processägare.md:48 under ## Exempel: chefen för analysenheten för funktionen Ta fram statistik.
+
+Jämförelse med facit (frontmatter, Analysenheten och Analys):
+  concepts/C-101 har åtkomst till.md: oförändrad (10 rader frontmatter, 0 förekomster av orden)
+  concepts/C-162 Sammanställning.md: oförändrad (12 rader frontmatter, 0 förekomster av orden)
+  concepts/C-165 Lagringsyta.md: oförändrad (12 rader frontmatter, 0 förekomster av orden)
+  concepts/C-166 Informationstillgång.md: oförändrad (16 rader frontmatter, 0 förekomster av orden)
+  concepts/C-206 Processägare.md: oförändrad (13 rader frontmatter, 2 förekomster av orden)
+
+HÅLLER: 0 träffar på analysfunktion, 8 rader med Ta fram statistik under Anmärkning eller Exempel, facit oförändrat
+
+Read back (gren 601055b): slutkod 0, 0 träffar på analysfunktion, 8 rader med Ta fram statistik, 7 under Anmärkning och 1 under Exempel, facit oförändrat i alla fem filerna.
