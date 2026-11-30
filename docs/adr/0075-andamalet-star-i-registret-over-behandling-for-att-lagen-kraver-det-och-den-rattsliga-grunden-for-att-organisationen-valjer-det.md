@@ -16,7 +16,7 @@ Underlaget är `docs/research/perspektivens-dokumentation.md` och dataskyddsför
 - Artikel 13.1 c kräver att den registrerade får veta den rättsliga grunden.
 - Ingen läst källa säger att den rättsliga grunden ska stå i registret. Underlaget läste inte Integritetsskyddsmyndighetens sida om rättslig grund.
 
-Frågan var var katalogen säger att den rättsliga grunden står. Den ställdes på fallet: Myndigheten för föreningsstöd behandlar Företrädare i Genomföra ansökningsomgången.
+Frågan gällde var katalogen säger att den rättsliga grunden står. Den ställdes på fallet: Myndigheten för föreningsstöd behandlar Företrädare i Genomföra ansökningsomgången.
 
 ## Beslut
 
