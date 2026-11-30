@@ -1,0 +1,29 @@
+#175 — sidan Informationskartläggning visar de tre ritningarna. Kört av våg 2, 2026-11-30.
+
+Rutan: "De tre diagrammen visas på sidan."
+
+Kommando: python3 docs/acceptance-shots/issue-175-ritningar.py <tom mapp>, från lagrets rot.
+Provet publicerar lagret med interlingua publish (interlingua 97bee07e) och läser document/docs/informationskartlaggning.md/index.html.
+En ritning räknas när sidan har en bild vars fil är ritningen i layout/Exempel byte för byte, med en länk till ritningssidan under bilden.
+
+If wrong (ritningen står i en punktlista eller en mening, eller under sitt gamla namn Analysfunktionen karta): programmet ritar då en länk eller en bruten länk i stället för en bild, och provet skriver "visas inte som bild" för den ritningen, en summa under 3 av 3 och slutkod 1.
+
+Read back (bas 7b489c9):
+publish: slutkod 0, publish: 1615 files written
+Bilder på sidan: 0
+Ta fram statistik karta: visas inte som bild
+Ta fram statistik karta med fynd: visas inte som bild
+Informationskartläggning steg: visas inte som bild
+Ritningar som sidan visar som bild: 0 av 3
+FALLER: sidan visar inte de tre ritningarna.
+slutkod 1
+
+Read back (gren issue-175-ritningar-pa-sidan 024011b):
+publish: slutkod 0, publish: 1615 files written
+Bilder på sidan: 3
+Ta fram statistik karta: visas som bild, med länk till ritningssidan
+Ta fram statistik karta med fynd: visas som bild, med länk till ritningssidan
+Informationskartläggning steg: visas som bild, med länk till ritningssidan
+Ritningar som sidan visar som bild: 3 av 3
+HÅLLER: sidan visar de tre ritningarna.
+slutkod 0
