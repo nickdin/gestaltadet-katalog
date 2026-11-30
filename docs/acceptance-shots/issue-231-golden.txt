@@ -1,6 +1,8 @@
 Facit för ärende #231, sparat från basen innan meningarna ändrades.
 Rader som börjar med F| är frontmatter, ordagrant.
 Rader som börjar med R|<radnummer>| nämner Analysenheten eller Analys.
+If wrong: provet issue-231-namn.py skulle skriva en skillnad i stället för oförändrad för en fil vars frontmatter eller rader med Analysenheten eller Analys ändrats.
+Read back (main 8d2d73a, 2026-11-30): provet skriver oförändrad för alla fem filerna, och 0 träffar på analysfunktion i concepts/.
 
 === concepts/C-101 har åtkomst till.md
 F| id: C-101
