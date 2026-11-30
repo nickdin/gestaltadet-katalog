@@ -8,3 +8,7 @@ terms:
 definition: "grupp av personer som arbetar tillsammans med en gemensam uppgift, inom en organisationsenhet eller tvärs över flera"
 generic: "[[C-073 Aktör]]"
 ---
+
+Golden för #186: front matter i concepts/C-123 Team.md på basen 7b489c9, sparad före ändringen. Provet issue-186-fynd.py läser bara raderna mellan de två --- ovan.
+If wrong (definitionen ändrad): provet skriver en skillnad mot denna golden och slutar FALLER, slutkod 1.
+Read back (main, efter våg 2): provet skriver "oförändrad"; utfallet står i issue-186-fynd.txt och vag2-efter-ordval.txt.
