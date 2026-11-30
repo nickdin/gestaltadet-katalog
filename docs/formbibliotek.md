@@ -21,7 +21,7 @@ Samma länkar står på sidan Katalog, under bilden av katalogen.
 
 ## Öppna biblioteket i draw.io
 
-1. Högerklicka på länken Formbibliotek för draw.io under rubriken Här ligger de två filerna på den här sidan. Välj att spara länken som en fil. Klickar du bara på länken visar webbläsaren filens innehåll.
+1. Högerklicka på länken Formbibliotek för draw.io under rubriken "Här ligger de två filerna" på den här sidan. Välj att spara länken som en fil. Klickar du bara på länken visar webbläsaren filens innehåll.
 2. Öppna en ritning i draw.io.
 3. Välj `Fil`, sedan `Öppna bibliotek från` och sedan `Enhet`. I draw.io som program på datorn väljer du `Fil` och sedan `Öppna bibliotek`.
 4. Välj filen `library-drawio.xml`.
@@ -31,7 +31,7 @@ Menyorden är draw.io:s egna när programmet visas på svenska. På engelska het
 
 ## Öppna biblioteket i Excalidraw
 
-1. Klicka på länken Formbibliotek för Excalidraw under rubriken Här ligger de två filerna på den här sidan. Webbläsaren sparar filen.
+1. Klicka på länken Formbibliotek för Excalidraw under rubriken "Här ligger de två filerna" på den här sidan. Webbläsaren sparar filen.
 2. Öppna Excalidraw och klicka på `Bibliotek`.
 3. Öppna menyn i biblioteket och välj `Öppna`.
 4. Välj filen `library-excalidraw.excalidrawlib`.

@@ -1,6 +1,6 @@
 # Ändamålet står i registret över behandling för att lagen kräver det, och den rättsliga grunden för att organisationen väljer det
 
-Beslutat av Nicklas 20 november 2026, när katalogen sade att ändamål och rättslig grund står i registret över behandling utan att skilja lagens krav från organisationens eget val.
+Beslutat av Nicklas 20 november 2026, när katalogen sade att ändamål och rättslig grund står i registret över behandling utan att skilja lagens krav från organisationens eget val. Beslutet skrevs in 30 november 2026.
 
 ## Sammanhang
 
@@ -10,14 +10,13 @@ Katalogen sade på flera ställen att ändamål och rättslig grund står i regi
 - Huvudfrågan för dataskydd i steg 4 på sidan Informationskartläggning frågade efter båda i registret.
 - Stycket om dataskyddets dokumentation på samma sida sade bara ändamålet. Sidan sade alltså två saker.
 
-Källorna kontrollerades 20 november 2026, och underlaget är `docs/research/perspektivens-dokumentation.md`:
+Underlaget är `docs/research/perspektivens-dokumentation.md` och dataskyddsförordningens text:
 
 - Artikel 30.1 a–g i dataskyddsförordningen räknar upp vad registret ska innehålla. Ändamålet står där, den rättsliga grunden inte.
 - Artikel 13.1 c kräver att den registrerade får veta den rättsliga grunden.
-- Integritetsskyddsmyndighetens sida Rättslig grund säger: "Dokumentera hur ni resonerar när ni väljer rättslig grund. Ni ska alltid informera de registrerade om vilken rättslig grund ni utgår ifrån". Sidan namnger inget dokument för det.
-- Ingen läst källa säger att den rättsliga grunden ska stå i registret.
+- Ingen läst källa säger att den rättsliga grunden ska stå i registret. Underlaget läste inte Integritetsskyddsmyndighetens sida om rättslig grund.
 
-Frågan var var katalogen säger att den rättsliga grunden står. Den ställdes på fallet: Myndigheten för föreningsstöd behandlar Företrädare i Genomföra ansökningsomgången.
+Frågan gällde var katalogen säger att den rättsliga grunden står. Den ställdes på fallet: Myndigheten för föreningsstöd behandlar Företrädare i Genomföra ansökningsomgången.
 
 ## Beslut
 
@@ -33,7 +32,7 @@ De två äldre besluten står kvar och skrivs inte om.
 - **[[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|Beslut 31]]**, punkten "Förteckningarna bor utanför lagret, lagret ger ankaret". Punkten säger att ändamål och rättslig grund står i regelverkets förteckning, och den nämner artikel 30. Det här beslutet preciserar att artikel 30 bara kräver ändamålet. Den rättsliga grunden står i registret för att organisationen väljer det.
 - **[[0055-informationskartlaggning-ar-ett-arbetssatt-en-gemensam-karta-fyra-perspektiv-verksamheten-gor-arbetet-och-varvet-slutar-nar-varje-fynd-har-ett-beslut|Beslut 55]]**, huvudfrågan för dataskydd och punkten "Kartan bär bara nivån i varje klass". Huvudfrågan frågar om varje behandling av personuppgifter har ett ändamål och en rättslig grund i registret. Frågan står kvar med samma ord. Det här beslutet preciserar varför de två står där: ändamålet för att lagen kräver det, den rättsliga grunden för att organisationen väljer det.
 
-De två besluten säger registerförteckningen. Katalogen säger registret över behandling sedan [[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|beslut 64]].
+De två besluten säger registerförteckningen, och det gör också [[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|beslut 64]]. Beslut 64 bestämde regeln för orden: ett dokument heter förteckning, lista eller register bara där lagen, föreskriften eller vägledningen själv säger så. Sidan Informationskartläggning säger registret över behandling sedan den skrevs om efter den regeln. Anmärkningarna i begreppen säger det sedan det här beslutet.
 
 ## Konsekvenser
 
