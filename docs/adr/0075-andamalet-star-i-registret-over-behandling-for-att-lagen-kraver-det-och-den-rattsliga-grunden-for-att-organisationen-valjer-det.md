@@ -1,6 +1,6 @@
 # Ändamålet står i registret över behandling för att lagen kräver det, och den rättsliga grunden för att organisationen väljer det
 
-Beslutat av Nicklas 20 november 2026, när katalogen sade att ändamål och rättslig grund står i registret över behandling utan att skilja lagens krav från organisationens eget val.
+Beslutat av Nicklas 20 november 2026, när katalogen sade att ändamål och rättslig grund står i registret över behandling utan att skilja lagens krav från organisationens eget val. Beslutet skrevs in 30 november 2026.
 
 ## Sammanhang
 
