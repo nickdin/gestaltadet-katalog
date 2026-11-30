@@ -32,7 +32,7 @@ Elementets text säger hur erbjudandet hjälper med vart och ett av behoven. Tex
 
 Erbjudandet består av ([[C-062 består av]]) sina värden ([[C-195 Värde]]), de mätbara nyttor det utlovar: ett värde per nytta, som hjälpen står en per behov.
 
-Det erbjudandet lovar är värden, inga mål. Att pengarna är på kontot inom fyra månader från ansökan är ett värde. Att hålla löftet är domänens mål för produktionen, och vad utformningen ska klara är förmågans mål ([[C-069 Verksamhetsförmåga]]). Ägaren till lösningen ([[C-055 Lösning]]) som erbjuder produkten ansvarar för erbjudandet, dess värden och värdeströmmen. [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|Beslut 66]].
+Det erbjudandet lovar är värden, inga mål. Pengar på kontot är ett värde. Löftet är värdet med en utlovad nivå: inom fyra månader från ansökan ([[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]]). Att hålla löftet är domänens mål för produktionen, och vad utformningen ska klara är förmågans mål ([[C-069 Verksamhetsförmåga]]). Ägaren till lösningen ([[C-055 Lösning]]) som erbjuder produkten ansvarar för erbjudandet, dess värden och värdeströmmen. [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|Beslut 66]].
 
 ## Motsvarigheter
 

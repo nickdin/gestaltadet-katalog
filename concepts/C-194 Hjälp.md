@@ -26,7 +26,7 @@ associative:
 
 Hjälpen säger hur erbjudandet röjer behovets hinder ([[C-192 Hinder]]) och ger dess vinst ([[C-193 Vinst]]). Den står i värdeerbjudandets ([[C-148 Värdeerbjudande]]) text, en per behov erbjudandet möter ([[C-153 möter]]): ett begrepp, ingen elementtyp. Ett behov utan hjälp är passningen synliggjord: det erbjudandet inte gör.
 
-Hjälpen bedöms efter värden ([[C-195 Värde]]), de mätbara nyttor erbjudandet består av. Hjälpen är det erbjudandet gör för behovet, värdet är den egenskap mottagaren bedömer det efter.
+Hjälpen bedöms efter värden ([[C-195 Värde]]), de mätbara nyttor erbjudandet består av. Hjälpen är det erbjudandet gör för behovet, värdet är den nytta mottagaren får och som går att mäta.
 
 ## Motsvarigheter
 

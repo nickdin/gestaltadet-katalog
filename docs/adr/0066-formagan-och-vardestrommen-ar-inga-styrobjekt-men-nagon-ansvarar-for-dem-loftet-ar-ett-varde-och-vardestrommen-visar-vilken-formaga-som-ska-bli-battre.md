@@ -1,5 +1,7 @@
 # Förmågan och värdeströmmen är inga styrobjekt men någon ansvarar för dem, löftet är ett värde, och värdeströmmen visar vilken förmåga som ska bli bättre
 
+*Löftet är värdet med en utlovad nivå. Pengar på kontot är värdet, och fyra månader från ansökan är nivån. Det står i [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]].*
+
 Beslutat av Nicklas 20 november 2026, när [[0065-ingen-ager-formagan-portfoljens-agare-satter-dess-mal-malet-sager-vad-utformningen-ska-klara-och-formagan-provas-pa-om-den-kan-fa-ett-eget-mal|beslut 65]] hade sagt att ingen äger förmågan och det skavde: någon måste ansvara för förmågan och för värdet, för delarna och för helheten.
 
 ## Sammanhang

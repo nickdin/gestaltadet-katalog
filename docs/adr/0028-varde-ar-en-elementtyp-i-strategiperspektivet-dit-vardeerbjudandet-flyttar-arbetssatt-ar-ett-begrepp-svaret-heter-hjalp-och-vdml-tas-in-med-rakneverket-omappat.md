@@ -1,5 +1,7 @@
 # Värde är en elementtyp i strategiperspektivet, dit värdeerbjudandet flyttar, arbetssätt är ett begrepp, svaret heter hjälp, och VDML tas in med räkneverket omappat
 
+*Värdet är nyttan, inte mätetalet: Besked om stödet är ett värde, och handläggningstiden är ett sätt att mäta det. Varje värde säger hur det mäts, och ett värde står mellan två steg i värdeströmmen. Det står i [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]].*
+
 *Meningen att valet av arbetssätt är det Metodstyrning (`C-051`) handlar om gäller inte längre. [[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|Beslut 41]] tog bort begreppet: den som har mandatet över styrobjektet väljer arbetssättet.*
 
 *Raden under Det som flödar att DeliverableFlow är flödar till gäller inte längre: [[0033-flodet-mellan-tva-beteenden-harleds-ur-atkomsten-flodar-till-ar-for-det-som-inte-ar-ett-element-och-de-frammande-flodena-som-bar-ett-element-ar-atkomstparet|beslut 33]] flyttade den till har åtkomst till (`C-101`).*

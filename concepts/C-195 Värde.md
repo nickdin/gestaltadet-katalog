@@ -19,9 +19,13 @@ associative:
 
 ## Anmärkning
 
-Värdet är den egenskap mottagaren bedömer hjälpen efter; hjälpen ([[C-194 Hjälp]]) är det erbjudandet gör för ett behov. Värdeerbjudandet ([[C-148 Värdeerbjudande]]) består av ([[C-062 består av]]) sina värden, ett per nytta, som hjälpen står där en per behov. Värdet är en elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]) och en del av värdeerbjudandet.
+Värdet är den nytta mottagaren får; hjälpen ([[C-194 Hjälp]]) är det erbjudandet gör för ett behov. Värdeerbjudandet ([[C-148 Värdeerbjudande]]) består av ([[C-062 består av]]) sina värden, ett per nytta, som hjälpen står där en per behov. Värdet är en elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]) och en del av värdeerbjudandet.
 
 Värdet realiseras av ([[C-094 realiseras av]]) värdeströmmen ([[C-190 Värdeström]]) eller dess steg. Så visar värdeströmskartan vilket värde varje steg tillför, i samma riktning som värdeerbjudandet realiseras av värdeströmmen. Värdet går att mäta, men måttet är inget begrepp i katalogen förrän Structured Metrics Metamodel (SMM) prövats ([[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]]).
+
+Värdet är nyttan, inte mätetalet. En förening som söker stöd hos Myndigheten för föreningsstöd får besked om stödet, och det är värdet. Tiden från ansökan till besked och andelen föreningar som förstår skälen är två sätt att mäta det. Varje värde säger i sin text hur det mäts. Ett värde utan mätetal är inte färdigt, för då kan ingen säga om steget ger nytta. Anta att någon skriver in värdet Trygghet i ansökan utan att säga hur det mäts. Det värdet är inte färdigt.
+
+Ett värde står mellan två steg i värdeströmmen. Steget som tillför värdet realiserar det, och nästa steg använder ([[C-095 använder]]) det. Steget få beslut realiserar Besked om stödet, och steget få utbetalning använder det. [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|Beslut 77]].
 
 ## Motsvarigheter
 
@@ -31,4 +35,4 @@ Motsvarar ValueDefinition, ValuePropositionComponent och ValueAdd i Value Delive
 
 ## Exempel
 
-för myndighetens beslut om stöd: handläggningstiden och begripligheten i skälen; för bostadsbolagets felanmälan: tiden tills felet är lagat.
+för myndighetens Att få stöd: besked om stödet, mätt med tiden från ansökan till besked och med andelen föreningar som förstår skälen; för bostadsbolagets felanmälan: ett lagat fel, mätt med tiden från anmälan tills felet är lagat.

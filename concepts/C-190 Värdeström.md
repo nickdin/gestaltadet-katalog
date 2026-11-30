@@ -13,6 +13,8 @@ associative:
     label: använder
   - concept: '[[C-148 Värdeerbjudande]]'
     label: realiserar
+  - concept: '[[C-195 Värde]]'
+    label: använder
 ---
 # C-190 Värdeström
 
@@ -20,7 +22,15 @@ associative:
 
 ## Anmärkning
 
-Elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]), bredvid verksamhetsförmågan och initiativet. Värdeströmmen säger vilket värde som byggs upp på vägen till ett värdeerbjudande ([[C-148 Värdeerbjudande]]), inte vem som gör vad: den är ingen process. Ett steg är också en värdeström, och helheten består av ([[C-062 består av]]) sina steg. Stegens ordning bär ingen betydelse som en process ordning gör; vårdens utredning, behandling och förebyggande kommer i den ordning fallet kräver.
+Elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]), bredvid verksamhetsförmågan och initiativet. Värdeströmmen säger vilket värde som byggs upp på vägen till ett värdeerbjudande ([[C-148 Värdeerbjudande]]), inte vem som gör vad: den är ingen process. Ett steg är också en värdeström, och helheten består av ([[C-062 består av]]) sina steg.
+
+Ordningen mellan stegen bär en betydelse, men en annan än processens. I processen säger ordningen vilket arbete som följer på vilket. I värdeströmmen säger den att ett steg förutsätter det värde ett tidigare steg har gett. Hos Myndigheten för föreningsstöd förutsätter få utbetalning att föreningen har fått besked. Den ordningen står kvar när myndigheten gör om processen Genomföra ansökningsomgången.
+
+Mellan två steg står därför ett värde ([[C-195 Värde]]). Steget få beslut realiserar värdet Besked om stödet, och steget få utbetalning använder ([[C-095 använder]]) det. Föreningen Ekbacken får avslag. Värdet är levererat även där, men få utbetalning börjar aldrig. Villkoret, vid bifall, står i beskrivningen av relationen från få utbetalning till värdet. Stegen binds inte med utlöser ([[C-098 utlöser]]), för den relationen säger processens ordning.
+
+Ett steg får sakna ordning till de andra. Anta att Att få stöd också har steget få råd. Föreningen Norrsken ringer innan den ansöker, och Ekbacken ringer efter sitt avslag för att förstå skälen. Få råd förutsätter inget av de andra stegen, och inget av dem förutsätter få råd.
+
+Ett tillstånd ([[C-182 Tillstånd]]) är tecknet på att stegets värde är levererat. Besked om stödet är levererat när ärendebeslutet är meddelat. Tecknet står i stegets text. Tillståndet hör till verksamhetsobjektet ([[C-159 Verksamhetsobjekt]]), och processen driver det. Det ritas därför inte i värdeströmmen. [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|Beslut 77]].
 
 Varje steg använder ([[C-095 använder]]) de verksamhetsförmågor ([[C-069 Verksamhetsförmåga]]) det förutsätter. Steget realiseras av ([[C-094 realiseras av]]) en verksamhetsprocess ([[C-130 Verksamhetsprocess]]) eller verksamhetsaktivitet, och värdeerbjudandet realiseras av värdeströmmen.
 
