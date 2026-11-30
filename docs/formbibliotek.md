@@ -12,14 +12,16 @@ Exempel: Myndigheten för föreningsstöd ritar Ärendesystemet. Den som ritar d
 
 ## Här ligger de två filerna
 
-Länkarna Formbibliotek för draw.io och Formbibliotek för Excalidraw står på sidan Katalog, under bilden av katalogen. Du når sidan Katalog med ordet Katalog i menyn överst på den här sidan. Ordet Katalog i startsidans meny leder i stället till katalogens förstasida, och där står inte länkarna. Filerna har de här adresserna:
+Du hämtar de två filerna med länkarna här:
 
-- draw.io: `https://gestaltadet.se/katalog/library/drawio/library-drawio.xml`
-- Excalidraw: `https://gestaltadet.se/katalog/library/excalidraw/library-excalidraw.excalidrawlib`
+- [Formbibliotek för draw.io](/library/drawio)
+- [Formbibliotek för Excalidraw](/library/excalidraw)
+
+Samma länkar står på sidan Katalog, under bilden av katalogen.
 
 ## Öppna biblioteket i draw.io
 
-1. Gå till sidan Katalog och högerklicka på länken Formbibliotek för draw.io. Välj att spara länken som en fil. Klickar du bara på länken visar webbläsaren filens innehåll.
+1. Högerklicka på länken Formbibliotek för draw.io under rubriken Här ligger de två filerna på den här sidan. Välj att spara länken som en fil. Klickar du bara på länken visar webbläsaren filens innehåll.
 2. Öppna en ritning i draw.io.
 3. Välj `Fil`, sedan `Öppna bibliotek från` och sedan `Enhet`. I draw.io som program på datorn väljer du `Fil` och sedan `Öppna bibliotek`.
 4. Välj filen `library-drawio.xml`.
@@ -29,7 +31,7 @@ Menyorden är draw.io:s egna när programmet visas på svenska. På engelska het
 
 ## Öppna biblioteket i Excalidraw
 
-1. Gå till sidan Katalog och klicka på länken Formbibliotek för Excalidraw. Webbläsaren sparar filen.
+1. Klicka på länken Formbibliotek för Excalidraw under rubriken Här ligger de två filerna på den här sidan. Webbläsaren sparar filen.
 2. Öppna Excalidraw och klicka på `Bibliotek`.
 3. Öppna menyn i biblioteket och välj `Öppna`.
 4. Välj filen `library-excalidraw.excalidrawlib`.
