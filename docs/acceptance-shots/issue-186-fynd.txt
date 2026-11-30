@@ -1,0 +1,14 @@
+Ärende #186: Team (C-123) säger vad som är fel i stället för ordet fynd. Prov kört 2026-11-30 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-186-fynd.py [rot]
+
+If wrong (ordet fynd står kvar i någon böjning, ordet har bytts mot avvikelse fast ingen princip är fastställd, eller en rad i front matter eller raden Definition är ändrad): slutkod 1 och raden FALLER med skälet, och vid en ändrad definition raden "Definitionen och front matter mot golden: skillnader" med varje rad som skiljer.
+
+Read back (bas 7b489c9 i en kopia, slutkod 1): Träffar på fynd i concepts/C-123 Team.md: 2. Träffar på avvikelse i concepts/C-123 Team.md: 0. Definitionen och front matter mot golden: oförändrad. FALLER: ordet fynd står kvar
+Read back (gren issue-186-team-fynd ef19738, slutkod 0): Träffar på fynd i concepts/C-123 Team.md: 0. Träffar på avvikelse i concepts/C-123 Team.md: 0. Definitionen och front matter mot golden: oförändrad. HÅLLER: ingen träff på fynd eller avvikelse, och definitionen är oförändrad
+
+De två meningarna med ordet fynd som provet skrev ut på basen:
+- Då äger en roll arbetssättet och andra tiden, och det är ett fynd om ingen under ledningen håller båda (beslut 48).
+- Fyndet försvinner när den som står över cheferna lånar ut en fast del av tiden till teamets ledare, som en ram (C-210 Ram).
+
+Golden: docs/acceptance-shots/issue-186-golden.txt är front matter i concepts/C-123 Team.md på basen 7b489c9, sparad före ändringen.
