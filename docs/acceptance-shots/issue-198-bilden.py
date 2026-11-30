@@ -3,7 +3,7 @@
     python3 docs/acceptance-shots/issue-198-bilden.py                     provet på ritningarna i layout/Exempel
     python3 docs/acceptance-shots/issue-198-bilden.py --ritningar MAPP    provet på de tre ritningarna i MAPP
 
-Provet läser de två kartorna över analysfunktionen och ritningen över arbetssättets steg, och mäter i bilden som
+Provet läser de två kartorna över funktionen Ta fram statistik och ritningen över arbetssättets steg, och mäter i bilden som
 sajten visar, inte i den inbäddade ritningen. Det jämför ingenting med ett tidigare läge, så det går att köra efter
 varje ändring i ritningarna. Jämförelsen med läget före ärende #185 gör docs/acceptance-shots/issue-185-pilar.py.
 
@@ -30,8 +30,8 @@ import sys
 import xml.etree.ElementTree as ET
 
 FOLDER = 'layout/Exempel'
-MAP = 'Analysfunktionen karta.drawio.svg'
-MAP_FINDINGS = 'Analysfunktionen karta med fynd.drawio.svg'
+MAP = 'Ta fram statistik karta.drawio.svg'
+MAP_FINDINGS = 'Ta fram statistik karta med fynd.drawio.svg'
 STEPS = 'Informationskartläggning steg.drawio.svg'
 # Gruppen som är rutan för steg 2 i ritningen över stegen.
 STEP_2 = 's1'

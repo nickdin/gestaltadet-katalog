@@ -4,13 +4,13 @@ Metoden börjar i en karta och slutar i beslut.
 
 Informationskartläggning är ett [[C-196 Arbetssätt|arbetssätt]] för den som vill förbättra hur en verksamhet hanterar sin information. Verksamheten kartläggs en gång. Sedan går tre perspektiv igenom samma karta: informationssäkerhet, dataskydd, och offentlighet och arkiv. Varje brist som ett perspektiv hittar blir ett fynd, och varje fynd får ett beslut. Metoden står i [[0055-informationskartlaggning-ar-ett-arbetssatt-en-gemensam-karta-fyra-perspektiv-verksamheten-gor-arbetet-och-varvet-slutar-nar-varje-fynd-har-ett-beslut|beslut 55]] och [[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|beslut 64]].
 
-Ett varv gäller ett beteende och har sju steg. Steg 1 till 3 är en [[C-107 Kartläggning|kartläggning]]. Steg 4 till 7 går igenom kartan och slutar i beslut. Sidan följer ett exempel genom alla steg: analysfunktionen hos Myndigheten för föreningsstöd, en påhittad myndighet som fördelar statsbidrag till ideella föreningar.
+Ett varv gäller ett beteende och har sju steg. Steg 1 till 3 är en [[C-107 Kartläggning|kartläggning]]. Steg 4 till 7 går igenom kartan och slutar i beslut. Sidan följer ett exempel genom alla steg: funktionen Ta fram statistik hos Myndigheten för föreningsstöd, en påhittad myndighet som fördelar statsbidrag till ideella föreningar.
 
 ## Steg 1: välj ett beteende
 
 Ett varv gäller ett [[C-157 Verksamhetsbeteende|beteende]]: en [[C-130 Verksamhetsprocess|process]], en [[C-160 Handläggning|handläggning]] eller en [[C-158 Verksamhetsfunktion|funktion]]. Välj ett beteende i taget. Kartan byggs på för varje varv. Ett objekt som flera beteenden använder kommer upp i flera varv.
 
-Exempel: Myndigheten för föreningsstöd väljer analysfunktionen. Handläggningen Pröva en ansökan är ett annat varv.
+Exempel: Myndigheten för föreningsstöd väljer funktionen Ta fram statistik. Handläggningen Pröva en ansökan är ett annat varv.
 
 ## Steg 2: intervjua dem som utför beteendet
 
@@ -33,7 +33,7 @@ Exempel: Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalage
 
 [[C-206 Processägare|Processägaren]] bekräftar kartan innan perspektiven börjar. Kartan visar det som faktiskt görs. Processägaren stryker därför inget som görs men inte borde göras. Det blir ett fynd i nästa steg.
 
-Exempel: Chefen för Analysenheten är processägare för analysfunktionen och bekräftar kartan. Excelfilen i grupprummet står kvar på kartan.
+Exempel: Chefen för Analysenheten är processägare för Ta fram statistik och bekräftar kartan. Excelfilen i grupprummet står kvar på kartan.
 
 ## Steg 4: gå igenom kartan ur tre perspektiv
 
@@ -47,17 +47,17 @@ Kontinuiteten är inget fjärde perspektiv. Kontinuitetskravet är den längsta 
 
 Informationsförsörjningen är inget perspektiv. Den är arkitekturarbete. Arkitekten läser samma karta och frågar: har varje [[C-202 Resursdata|resursdataobjekt]] en enda källa, och hämtar kopiorna därifrån? Ett nej blir en [[C-185 Bedömning|bedömning]] som går till [[C-054 Målarkitektur|målarkitekturen]]. Bedömningen följer arkitekturarbetets egen takt. [[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|Beslut 64]].
 
-Exempel: Varje perspektiv ger ett fynd i analysfunktionen, och arkitekten gör en bedömning. De står under steg 5.
+Exempel: Varje perspektiv ger ett fynd i Ta fram statistik, och arkitekten gör en bedömning. De står under steg 5.
 
 ## Steg 5: skriv varje fynd som en avvikelse eller en bedömning
 
 Ett fynd är en [[C-213 Avvikelse|avvikelse]] när organisationen har fastställt ett [[C-015 Styrmedel|styrmedel]] att pröva mot, till exempel en [[C-020 Regel|regel]]. Annars är fyndet en [[C-185 Bedömning|bedömning]], oftast en [[C-186 Risk|risk]]. En lag är en [[C-184 Påverkan|påverkan]] utifrån. Lagen blir ett styrmedel först när organisationen har härlett en egen regel ur den.
 
-Exempel: Analysfunktionen har tre fynd, ett per perspektiv.
+Exempel: Ta fram statistik har tre fynd, ett per perspektiv.
 
 - **Informationssäkerhet: en avvikelse.** En analytiker har exporterat Riskindikator per förening till en Excelfil i enhetens grupprum. Grupprummet är en lagringsyta som hela myndigheten kan öppna, och Riskindikator per förening är känslig. Myndigheten har fastställt regeln att behörigheten på en lagringsyta följer den högsta klassen där. Filen går emot regeln, och därför är fyndet en avvikelse.
-- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. Analysfunktionens ändamål i registret över behandling nämner bara Ansökan, Beslut och Utbetalning. Myndigheten har ingen egen regel om vad registret ska innehålla. Chefen för Analysenheten bedömer fyndet som en risk: en företrädare kan fråga varför uppgifterna finns i datalagret, och myndigheten har inget svar.
-- **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för ansökningstabellen i datalagret. Tabellen har ett nytt syfte i ett annat beteende: den tjänar analysfunktionen, inte prövningen. Därför är den en egen handlingstyp. Riskindikatortabellen har en rad, och den raden gäller också Excelfilen i grupprummet. Myndigheten har ingen regel om tabellerna i datalagret. Chefen för Analysenheten bedömer fyndet som en risk: ansökningstabellen kan ligga kvar när ansökningsformulären är borta.
+- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. Ändamålet för Ta fram statistik i registret över behandling nämner bara Ansökan, Beslut och Utbetalning. Myndigheten har ingen egen regel om vad registret ska innehålla. Chefen för Analysenheten bedömer fyndet som en risk: en företrädare kan fråga varför uppgifterna finns i datalagret, och myndigheten har inget svar.
+- **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för ansökningstabellen i datalagret. Tabellen har ett nytt syfte i ett annat beteende: den tjänar Ta fram statistik, inte prövningen. Därför är den en egen handlingstyp. Riskindikatortabellen har en rad, och den raden gäller också Excelfilen i grupprummet. Myndigheten har ingen regel om tabellerna i datalagret. Chefen för Analysenheten bedömer fyndet som en risk: ansökningstabellen kan ligga kvar när ansökningsformulären är borta.
 
 Arkitekten läser samma karta i arkitekturarbetet med informationsförsörjningen och ser en brist. Datalagret hämtar Förening ur Ärendesystemet och inte ur Föreningsregistret, som är källan. Antalet medlemmar skiljer sig därför ibland mellan datalagret och Föreningsregistret. Myndigheten har ingen regel om att en kopia hämtas ur källan. Den som har [[C-117 Arkitekturansvar|arkitekturansvaret]] bedömer bristen som en svaghet, eftersom skillnaden redan finns.
 
@@ -70,7 +70,7 @@ Den som har [[C-189 Mandat|mandatet]] beslutar att åtgärda fyndet eller att le
 Exempel: Myndigheten åtgärdar alla tre fynden.
 
 - **Informationssäkerhet.** Chefen för Analysenheten beslutar att Excelfilen flyttas till en lagringsyta som bara enheten kan öppna. Avvikelsen är då rättad, och regeln står kvar.
-- **Dataskydd.** Chefen för Register- och tillsynsenheten är informationsägare för Företrädare. Hen beslutar att kopian av Företrädare tas bort ur datalagret. Kopian har inget nytt syfte i analysfunktionen: ingen analys använder den. Riksarkivets föreskrift låter myndigheten gallra kopior som verksamheten inte behöver, och myndigheten skriver in gallringen i informationshanteringsplanen.
+- **Dataskydd.** Chefen för Register- och tillsynsenheten är informationsägare för Företrädare. Hen beslutar att kopian av Företrädare tas bort ur datalagret. Kopian har inget nytt syfte i Ta fram statistik: ingen analys använder den. Riksarkivets föreskrift låter myndigheten gallra kopior som verksamheten inte behöver, och myndigheten skriver in gallringen i informationshanteringsplanen.
 - **Offentlighet och arkiv.** Chefen för Analysenheten beslutar att informationshanteringsplanen får en rad för ansökningstabellen, och att myndigheten begär ett gallringsbeslut för den hos Riksarkivet. En statlig myndighet får bara gallra enligt Riksarkivets föreskrifter eller beslut. Analysenheten bevarar tabellen tills beslutet finns.
 
 Arkitektens bedömning håller inte varvet öppet. Bedömningen om källan för Förening går till målarkitekturen, och varvet slutar utan att någon har beslutat om den.
@@ -81,7 +81,7 @@ Ett beslut som kräver en ändring blir ett [[C-021 Krav|krav]] i [[C-054 Målar
 
 Gör om varvet när något ändras, och annars en gång om året. En ändring är att beteendet, applikationen eller lagringsytan ändras.
 
-Exempel: Om myndigheten byter analysplattform ändras applikationen. Då gör myndigheten om varvet för analysfunktionen.
+Exempel: Om myndigheten byter analysplattform ändras applikationen. Då gör myndigheten om varvet för Ta fram statistik.
 
 ## Vem som gör vad
 
@@ -157,7 +157,7 @@ Varje huvudfråga har följdfrågor som hjälper den som går igenom kartan. Ark
 
 Exempel: Anta att myndigheten har beslutat att grundnivån för konfidentialitet är intern. Chefen för Bidragsenheten har sagt att grundnivån räcker för informationsområdet Utbetalningsinformation. I området ligger Återkrav, som visar vilka föreningar som har fått betala tillbaka. Återkrav är känsligare än Utbetalning. Grundnivån håller alltså inte för Återkrav, och det blir ett fynd som informationsägaren beslutar om.
 
-Exempel: Analysfunktionen har åtkomst till datalagret och klarar en vecka utan Förening. Pröva en ansökan har åtkomst till Föreningsregistret och behöver Förening samma dag. Datalagret ska klara veckan, och Föreningsregistret dagen.
+Exempel: Ta fram statistik har åtkomst till datalagret och klarar en vecka utan Förening. Pröva en ansökan har åtkomst till Föreningsregistret och behöver Förening samma dag. Datalagret ska klara veckan, och Föreningsregistret dagen.
 
 Exempel: Anta att Genomföra ansökningsomgången får stå still högst en dag när pengarna ska betalas ut, och att processen saknar reservrutin, alltså en rutin som säger hur den utförs när en resurs är borta. Föreningsregistret måste då vara i bruk igen inom dagen. Det är återställningstiden, och den som går igenom kartan frågar om Föreningsregistret klarar den.
 
@@ -188,6 +188,6 @@ Exempel: Anta att Genomföra ansökningsomgången får stå still högst en dag 
 
 Ritningarna finns på sidan Ritningar, under rubriken Exempel.
 
-- **Analysfunktionen karta** visar kartan med ägarna utsatta.
-- **Analysfunktionen karta med fynd** visar samma karta med fynden numrerade.
+- **Ta fram statistik karta** visar kartan med ägarna utsatta.
+- **Ta fram statistik karta med fynd** visar samma karta med fynden numrerade.
 - **Informationskartläggning steg** visar de sju stegen. Steg 7 är pilen tillbaka till steg 1.

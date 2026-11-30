@@ -4,7 +4,7 @@ Körs från lagrets rot: python3 docs/acceptance-shots/issue-198-kopior.py MÅL
 
 MÅL är en mapp utanför lagret. Skriptet skriver två mappar i MÅL, var och en med de tre ritningarna ur layout/Exempel:
 
-- pil-genom-ruta: i Analysfunktionen karta är pilen från Analysfunktionen till Datalagret dragen rakt ned genom
+- pil-genom-ruta: i Ta fram statistik karta är pilen från Ta fram statistik till Datalagret dragen rakt ned genom
   rutorna Företrädare och Tabellerna i datalagret. De två andra ritningarna är oändrade.
 - krympt-ruta: i Informationskartläggning steg är rutan för steg 2 krympt från 174 till 120 i höjd, kring samma mitt,
   så att texten klipps. De två andra ritningarna är oändrade.
@@ -23,8 +23,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 FOLDER = Path('layout/Exempel')
-MAP = 'Analysfunktionen karta.drawio.svg'
-MAP_FINDINGS = 'Analysfunktionen karta med fynd.drawio.svg'
+MAP = 'Ta fram statistik karta.drawio.svg'
+MAP_FINDINGS = 'Ta fram statistik karta med fynd.drawio.svg'
 STEPS = 'Informationskartläggning steg.drawio.svg'
 
 # Pilen som dras om, och punkterna den går genom i kopian: rakt ned genom Företrädare och Tabellerna i datalagret.

@@ -1,0 +1,55 @@
+Ärende #224: funktionen hos Myndigheten för föreningsstöd heter Ta fram statistik i de två ritningarna, i deras filnamn, i exemplet om myndigheten och i texten om informationskartläggning.
+
+Kommando: python3 docs/acceptance-shots/issue-224-namnet.py
+
+På basen 729621e, före ändringen (slutkod 1):
+
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:84: ordet står kvar: "Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager, en lagringsyta i m"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:86: ordet står kvar: "Tillgängligheten är ett krav på behandlingen, och processägaren ställer det. Pröva en ansö"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:132: ordet står kvar: "- **Uppföljning.** Chefen för Analysenheten äger den. Utformningen är en lösning som rymme"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:175: ordet står kvar: "Analysfunktionen är kartlagd med arbetssättet Informationskartläggning. Tre perspektiv har"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:178: ordet står kvar: "- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. "
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:179: ordet står kvar: "- **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:190: ordet står kvar: "- **Dataskydd.** Chefen för Register- och tillsynsenheten är informationsägare för Företrä"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:195: ordet står kvar: "Datalagret är ordnat för fler frågor än en. Ansökningstabellen rymmer hela Ansökan, inte b"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:226: ordet står kvar: "- arbetssättet Informationskartläggning med analysfunktionen: tre fynd, ett per perspektiv"
+FEL: docs/exempel/myndigheten-for-foreningsstod.md:236: ordet står kvar: "- bedömning (C-185) och risk (C-186) med tre fynd i analysfunktionen"
+FEL: docs/informationskartlaggning.md:7: ordet står kvar: "Ett varv gäller ett beteende och har sju steg. Steg 1 till 3 är en [[C-107 Kartläggning|ka"
+FEL: docs/informationskartlaggning.md:13: ordet står kvar: "Exempel: Myndigheten för föreningsstöd väljer analysfunktionen. Handläggningen Pröva en an"
+FEL: docs/informationskartlaggning.md:36: ordet står kvar: "Exempel: Chefen för Analysenheten är processägare för analysfunktionen och bekräftar karta"
+FEL: docs/informationskartlaggning.md:50: ordet står kvar: "Exempel: Varje perspektiv ger ett fynd i analysfunktionen, och arkitekten gör en bedömning"
+FEL: docs/informationskartlaggning.md:56: ordet står kvar: "Exempel: Analysfunktionen har tre fynd, ett per perspektiv."
+FEL: docs/informationskartlaggning.md:59: ordet står kvar: "- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. "
+FEL: docs/informationskartlaggning.md:60: ordet står kvar: "- **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för"
+FEL: docs/informationskartlaggning.md:73: ordet står kvar: "- **Dataskydd.** Chefen för Register- och tillsynsenheten är informationsägare för Företrä"
+FEL: docs/informationskartlaggning.md:84: ordet står kvar: "Exempel: Om myndigheten byter analysplattform ändras applikationen. Då gör myndigheten om "
+FEL: docs/informationskartlaggning.md:160: ordet står kvar: "Exempel: Analysfunktionen har åtkomst till datalagret och klarar en vecka utan Förening. P"
+FEL: docs/informationskartlaggning.md:191: ordet står kvar: "- **Analysfunktionen karta** visar kartan med ägarna utsatta."
+FEL: docs/informationskartlaggning.md:192: ordet står kvar: "- **Analysfunktionen karta med fynd** visar samma karta med fynden numrerade."
+FEL: layout/Exempel/Analysfunktionen karta med fynd.drawio.svg: filnamnet bär det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta med fynd.drawio.svg: den inbäddade ritningen har kvar det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta med fynd.drawio.svg: ritningens namn har kvar det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta med fynd.drawio.svg: bilden har kvar det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta.drawio.svg: filnamnet bär det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta.drawio.svg: den inbäddade ritningen har kvar det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta.drawio.svg: ritningens namn har kvar det gamla namnet
+FEL: layout/Exempel/Analysfunktionen karta.drawio.svg: bilden har kvar det gamla namnet
+FEL: layout/Exempel/Ta fram statistik karta.drawio.svg: ritningen finns inte under sitt nya filnamn
+FEL: layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: ritningen finns inte under sitt nya filnamn
+FEL: docs/informationskartlaggning.md: nämner det gamla namnet på ritningen "Analysfunktionen karta"
+FEL: docs/informationskartlaggning.md: nämner det gamla namnet på ritningen "Analysfunktionen karta med fynd"
+FEL: layout/Exempel/Analysfunktionen karta med fynd.drawio.svg: nämner det gamla namnet på ritningen "Analysfunktionen karta"
+FEL: layout/Exempel/Analysfunktionen karta med fynd.drawio.svg: nämner det gamla namnet på ritningen "Analysfunktionen karta med fynd"
+FEL: layout/Exempel/Analysfunktionen karta.drawio.svg: nämner det gamla namnet på ritningen "Analysfunktionen karta"
+37 fel
+
+Efter ändringen, 2026-11-30 (slutkod 0):
+
+layout/Exempel/Ta fram statistik karta.drawio.svg: 102 rutor och texter, 41 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 119 rutor och texter, 42 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+0 fel
+
+Sökningen efter ordet, stor och liten bokstav lika, i docs/exempel/, docs/informationskartlaggning.md och layout/Exempel/:
+
+På basen 729621e: 4 filer med ordet, 2 filnamn med ordet.
+Efter ändringen: 0 filer med ordet, 0 filnamn med ordet.

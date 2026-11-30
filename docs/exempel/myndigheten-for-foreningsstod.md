@@ -81,9 +81,9 @@ Myndigheten prövade snittet med frågan vad som hör ihop mer än något annat.
 
 Chefen för Bidragsenheten är också processägare för handläggningen Pröva en ansökan och linjechef för enheten som handlägger. Det är det vanliga fallet: de tre rollerna är samma person, och delningen mellan dem syns inte.
 
-Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager, en lagringsyta i myndighetens analysplattform. Datalagret innehåller också kopior av Förening och Företrädare. Analysenheten sätter samman Utbetalningar per kommun och räknar fram Riskindikator per förening. Chefen för analysenheten är processägare för analysfunktionen och informationsägare för de två objekt den upprättar. Läsningen av Bidragsenhetens objekt sker inom det Bidragsenhetens chef beslutat. Ansökan kommer in som ett ansökningsformulär. I datalagret har Ansökan en annan form, ansökningstabellen. Riskindikator per förening har formen riskindikatortabellen.
+Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager, en lagringsyta i myndighetens analysplattform. Datalagret innehåller också kopior av Förening och Företrädare. Analysenheten sätter samman Utbetalningar per kommun och räknar fram Riskindikator per förening. Chefen för analysenheten är processägare för Ta fram statistik och informationsägare för de två objekt som funktionen upprättar. Läsningen av Bidragsenhetens objekt sker inom det Bidragsenhetens chef beslutat. Ansökan kommer in som ett ansökningsformulär. I datalagret har Ansökan en annan form, ansökningstabellen. Riskindikator per förening har formen riskindikatortabellen.
 
-Tillgängligheten är ett krav på behandlingen, och processägaren ställer det. Pröva en ansökan behöver Förening samma dag och läser objektet i Föreningsregistret. Chefen för Bidragsenheten anger dagen. Analysfunktionen klarar en vecka utan Förening och läser kopian i datalagret. Chefen för Analysenheten anger veckan. Föreningsregistret ska därför klara dagen, och datalagret veckan. Kartan visar vilken yta som får vilket krav: Pröva en ansökan har åtkomst till Föreningsregistret, och analysfunktionen har åtkomst till datalagret.
+Tillgängligheten är ett krav på behandlingen, och processägaren ställer det. Pröva en ansökan behöver Förening samma dag och läser objektet i Föreningsregistret. Chefen för Bidragsenheten anger dagen. Ta fram statistik klarar en vecka utan Förening och läser kopian i datalagret. Chefen för Analysenheten anger veckan. Föreningsregistret ska därför klara dagen, och datalagret veckan. Kartan visar vilken yta som får vilket krav: Pröva en ansökan har åtkomst till Föreningsregistret, och Ta fram statistik har åtkomst till datalagret.
 
 ## System
 
@@ -129,7 +129,7 @@ Myndigheten har fyra enheter under generaldirektören: Bidragsenheten, Register-
 
 - **Bidragsgivning.** Chefen för Bidragsenheten äger den.
 - **Registerföring och tillsyn.** Chefen för Register- och tillsynsenheten äger den. Den rymmer två av regeringens uppdrag.
-- **Uppföljning.** Chefen för Analysenheten äger den. Utformningen är en lösning som rymmer analysfunktionen, datalagret och de objekt funktionen upprättar, och chefen för Analysenheten är dess lösningsägare. Produktionen är årets rapport till regeringen, varje analys, varje beräkning av Riskindikator per förening och analytikerna som gör dem.
+- **Uppföljning.** Chefen för Analysenheten äger den. Utformningen är en lösning som rymmer Ta fram statistik, datalagret och de objekt funktionen upprättar, och chefen för Analysenheten är dess lösningsägare. Produktionen är årets rapport till regeringen, varje analys, varje beräkning av Riskindikator per förening och analytikerna som gör dem.
 - **IT** och **HR.** IT-chefen och HR-chefen äger var sin. Uppdragen är inre och kommer direkt från generaldirektören.
 
 Tillsyn är en domän inuti Registerföring och tillsyn. Chefen för enheten har lämnat tillsynen till en gruppchef med egen ram. Gruppchefen väljer själv att lägga årets pengar på fler stickprov i stället för en ny granskningsmall. Chefen för enheten omsluter både registret och tillsynen och kan väga dem mot varandra. Här skiljer sig domänerna från enheterna, och ingen avvägning blir utan ägare.
@@ -172,11 +172,11 @@ Ordningen prövas igen varje år. Den prövas också genast när något stort ä
 
 ## Informationskartläggning
 
-Analysfunktionen är kartlagd med arbetssättet Informationskartläggning. Tre perspektiv har gått igenom samma karta, och varje perspektiv har gett ett fynd. Ett fynd är en avvikelse när myndigheten har fastställt en regel att pröva mot. Annars är fyndet en bedömning. De tre fynden:
+Funktionen Ta fram statistik är kartlagd med arbetssättet Informationskartläggning. Tre perspektiv har gått igenom samma karta, och varje perspektiv har gett ett fynd. Ett fynd är en avvikelse när myndigheten har fastställt en regel att pröva mot. Annars är fyndet en bedömning. De tre fynden:
 
 - **Informationssäkerhet: en avvikelse.** En analytiker har exporterat Riskindikator per förening till en Excelfil i enhetens grupprum. Grupprummet är en lagringsyta som hela myndigheten kan öppna, och Riskindikator per förening är känslig. Myndigheten har fastställt regeln att behörigheten på en lagringsyta följer den högsta klassen där. Filen går emot regeln, och därför är fyndet en avvikelse.
-- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. Analysfunktionens ändamål i registret över behandling nämner bara Ansökan, Beslut och Utbetalning. Myndigheten har ingen egen regel om vad registret ska innehålla. Dataskyddsförordningen är en lag och alltså en påverkan utifrån, inget styrmedel som myndigheten har fastställt. Chefen för Analysenheten bedömer fyndet som en risk: en företrädare kan fråga varför uppgifterna finns i datalagret, och myndigheten har inget svar.
-- **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för ansökningstabellen i datalagret. Tabellen har ett nytt syfte i ett annat beteende: den tjänar analysfunktionen, inte prövningen. Därför är den en egen handlingstyp. Riskindikatortabellen har en rad, och den raden gäller också Excelfilen i grupprummet. Myndigheten har ingen regel om tabellerna i datalagret. Chefen för Analysenheten bedömer fyndet som en risk: ansökningstabellen kan ligga kvar när ansökningsformulären är borta.
+- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. Ändamålet för Ta fram statistik i registret över behandling nämner bara Ansökan, Beslut och Utbetalning. Myndigheten har ingen egen regel om vad registret ska innehålla. Dataskyddsförordningen är en lag och alltså en påverkan utifrån, inget styrmedel som myndigheten har fastställt. Chefen för Analysenheten bedömer fyndet som en risk: en företrädare kan fråga varför uppgifterna finns i datalagret, och myndigheten har inget svar.
+- **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för ansökningstabellen i datalagret. Tabellen har ett nytt syfte i ett annat beteende: den tjänar Ta fram statistik, inte prövningen. Därför är den en egen handlingstyp. Riskindikatortabellen har en rad, och den raden gäller också Excelfilen i grupprummet. Myndigheten har ingen regel om tabellerna i datalagret. Chefen för Analysenheten bedömer fyndet som en risk: ansökningstabellen kan ligga kvar när ansökningsformulären är borta.
 
 Arkitekten läser samma karta i arkitekturarbetet med informationsförsörjningen och ser en brist. Datalagret hämtar Förening ur Ärendesystemet och inte ur Föreningsregistret, som är källan. Antalet medlemmar skiljer sig därför ibland mellan datalagret och Föreningsregistret. Myndigheten har ingen regel om att en kopia hämtas ur källan. Den som har arkitekturansvaret bedömer bristen som en svaghet, eftersom skillnaden redan finns.
 
@@ -187,12 +187,12 @@ Den som har mandatet beslutar att åtgärda fyndet eller att leva med det. Varve
 Myndigheten åtgärdar alla tre fynden:
 
 - **Informationssäkerhet.** Chefen för Analysenheten beslutar att Excelfilen flyttas till en lagringsyta som bara enheten kan öppna. Avvikelsen är då rättad, och regeln står kvar.
-- **Dataskydd.** Chefen för Register- och tillsynsenheten är informationsägare för Företrädare. Hen beslutar att kopian av Företrädare tas bort ur datalagret. Kopian har inget nytt syfte i analysfunktionen: ingen analys använder den. Riksarkivets föreskrift låter myndigheten gallra kopior som verksamheten inte behöver, och myndigheten skriver in gallringen i informationshanteringsplanen.
+- **Dataskydd.** Chefen för Register- och tillsynsenheten är informationsägare för Företrädare. Hen beslutar att kopian av Företrädare tas bort ur datalagret. Kopian har inget nytt syfte i Ta fram statistik: ingen analys använder den. Riksarkivets föreskrift låter myndigheten gallra kopior som verksamheten inte behöver, och myndigheten skriver in gallringen i informationshanteringsplanen.
 - **Offentlighet och arkiv.** Chefen för Analysenheten beslutar att informationshanteringsplanen får en rad för ansökningstabellen, och att myndigheten begär ett gallringsbeslut för den hos Riksarkivet. En statlig myndighet får bara gallra enligt Riksarkivets föreskrifter eller beslut. Analysenheten bevarar tabellen tills beslutet finns.
 
 Bedömningen om källan för Förening går till målarkitekturen. Varvet slutar utan att någon har beslutat om den.
 
-Datalagret är ordnat för fler frågor än en. Ansökningstabellen rymmer hela Ansökan, inte bara de uppgifter som Utbetalningar per kommun behöver. Syftet är analysfunktionens uppföljning av verksamheten, och det syftet räcker för frågor som ingen har ställt än. Sådan data kallas harmoniserad data: varje objekt hålls helt, följer den definition dess ägare har gett det och går att koppla till de andra. Datalagret är inte harmoniserat förrän Förening hämtas ur Föreningsregistret.
+Datalagret är ordnat för fler frågor än en. Ansökningstabellen rymmer hela Ansökan, inte bara de uppgifter som Utbetalningar per kommun behöver. Syftet är att Ta fram statistik följer upp verksamheten, och det syftet räcker för frågor som ingen har ställt än. Sådan data kallas harmoniserad data: varje objekt hålls helt, följer den definition dess ägare har gett det och går att koppla till de andra. Datalagret är inte harmoniserat förrän Förening hämtas ur Föreningsregistret.
 
 För Företrädare räcker inte det breda syftet. Företrädare är personuppgifter, och dataskyddsförordningen kräver att uppgifterna inte är fler än ändamålet behöver. Kopian behöver ett behov i uppföljningen nu, och ingen analys använder den. Kravet på att bevara ärendena ändrar inte det. Myndigheten bevarar ärendena och deras företrädare i Ärendesystemet och Föreningsregistret, och datalagret är inget arkiv.
 
@@ -223,7 +223,7 @@ Myndigheten står för förvaltningens mekanik. Hämta härifrån exempel på:
 - produkt (C-014), verksamhetsprodukt (C-173) och vara (C-191), och resultat som saknar produkt
 - informationsobjekt (C-060), uppgift (C-161) och sammanställning (C-162)
 - lagringsyta (C-165) med datalagret, harmoniserad data och Analysenhetens grupprum
-- arbetssättet Informationskartläggning med analysfunktionen: tre fynd, ett per perspektiv, arkitektens bedömning om källan och en skillnad som inte är ett fynd
+- arbetssättet Informationskartläggning med Ta fram statistik: tre fynd, ett per perspektiv, arkitektens bedömning om källan och en skillnad som inte är ett fynd
 - informationsägare (C-167), processägare (C-206) och linjechef (C-207) i en och samma person
 - team (C-123) som utför en verksamhetsfunktion (C-158) tvärs över enheterna, med Arkitekterna: en fast ram (C-210) i verksamhetsplanen, och huvudarkitektens två uppdrag
 - lösning (C-055) med Ansökningshandläggningen och Föreningsregistret som leveransprodukt (C-174) i lös koppling (C-211)
@@ -233,7 +233,7 @@ Myndigheten står för förvaltningens mekanik. Hämta härifrån exempel på:
 - princip (C-018) som gäller alla val, med Tillräckligt före bäst, och ett val som vägs mellan den och Nära före högt
 - krav (C-021) som följer av en princip, med e-tjänsten
 - avvikelse (C-213) med det egna registret över kontaktpersoner, med ordningen i Verksamhetsstöd vid 300 anställda och med Excelfilen i grupprummet
-- bedömning (C-185) och risk (C-186) med tre fynd i analysfunktionen
+- bedömning (C-185) och risk (C-186) med tre fynd i Ta fram statistik
 - informationstillgång (C-166), applikation (C-071) och plattform (C-072)
 - målgrupp (C-145), behov (C-146), resa (C-147) och värdeerbjudande (C-148)
 

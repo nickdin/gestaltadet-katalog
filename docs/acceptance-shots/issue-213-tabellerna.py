@@ -3,7 +3,7 @@
     python3 docs/acceptance-shots/issue-213-tabellerna.py
 
 Beslut 68 säger att Analysenheten inte kopierar ansökningsformuläret. Den lagrar innehållet i en ny
-form, ansökningstabellen. De två kartorna över analysfunktionen hos Myndigheten för föreningsstöd
+form, ansökningstabellen. De två kartorna över Ta fram statistik hos Myndigheten för föreningsstöd
 kallade representationen i datalagret "Kopiorna i datalagret". Efter ärendet heter rutan
 "Tabellerna i datalagret", och rutan med arkivfyndet säger exemplets mening om ansökningstabellen.
 
@@ -26,8 +26,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 FOLDER = Path('layout/Exempel')
-MAP = FOLDER / 'Analysfunktionen karta.drawio.svg'
-MAP_WITH_FINDINGS = FOLDER / 'Analysfunktionen karta med fynd.drawio.svg'
+MAP = FOLDER / 'Ta fram statistik karta.drawio.svg'
+MAP_WITH_FINDINGS = FOLDER / 'Ta fram statistik karta med fynd.drawio.svg'
 EXAMPLE = Path('docs/exempel/myndigheten-for-foreningsstod.md')
 OLD_TEXTS = ('Kopiorna i datalagret', 'Kopior av Ansökan', 'rad för kopiorna')
 BOX_NAME = 'Tabellerna i datalagret'
