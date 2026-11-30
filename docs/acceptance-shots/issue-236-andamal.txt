@@ -1,0 +1,35 @@
+Ärende #236: vilket begrepp sidan Informationskartläggning visar vid ordet om ändamålet i tre meningar om registret över behandling. Prov kört 2026-11-30 av arbetaren fix-232-on-203-221 i våg 1.
+
+Fixtur: basen är en klon av arbetskopian i arbetarens scratchpad, utcheckad på 32495a7. Grenen är arbetskopian på df8bf05. Bara docs/informationskartlaggning.md skiljer de två i lagret.
+Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-236-andamal.py <lagret> <tom mapp>
+Provet publicerar lagret med interlingua publish och läser sidan document/docs/informationskartlaggning.md/index.html.
+
+If wrong (ordet om ändamålet visar styrningens Ändamål eller inget begrepp alls): provet skriver "FEL: ordet … visar Ändamål (C-022)" eller "FEL: sidan visar inget begrepp vid ordet om ändamålet" för den meningen och slutar med 1.
+
+Read back (bas 32495a7): slutkod 1
+meningen om lagens krav i steg 4: Lagen kräver ändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där.
+FEL: ordet ändamålet visar Ändamål (C-022)
+meningen om myndighetens regel i exemplet: Myndigheten har ingen egen regel om vad ändamålet i registret ska nämna.
+FEL: ordet ändamålet visar Ändamål (C-022)
+meningen om artikel 30 i stycket om dataskyddets dokumentation: Ändamålet står där för att artikel 30 i dataskyddsförordningen kräver det.
+FEL: ordet Ändamålet visar Ändamål (C-022)
+issue-236-andamal: 0 av 3 rätt
+
+Read back (gren df8bf05): slutkod 0
+meningen om lagens krav i steg 4: Lagen kräver behandlingsändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där.
+ordet behandlingsändamålet visar Behandlingsändamål (C-163)
+meningen om myndighetens regel i exemplet: Myndigheten har ingen egen regel om vad behandlingsändamålet i registret ska nämna.
+ordet behandlingsändamålet visar Behandlingsändamål (C-163)
+meningen om artikel 30 i stycket om dataskyddets dokumentation: Behandlingsändamålet står där för att artikel 30 i dataskyddsförordningen kräver det.
+ordet Behandlingsändamålet visar Behandlingsändamål (C-163)
+issue-236-andamal: 3 av 3 rätt
+
+Ett inlagt misstag. Fixtur: en klon av grenen där meningen i exemplet lyder "Myndigheten har ingen egen regel om vad ändamålet med behandlingen ska nämna i registret.", alltså med styrningens ord kvar och orden flyttade.
+If wrong (provet godtar en sida där en av de tre meningarna inte säger behandlingsändamålet): "issue-236-andamal: 3 av 3 rätt" och slutkod 0 på klonen.
+Read back (klon med misstaget): slutkod 1
+meningen om lagens krav i steg 4: Lagen kräver behandlingsändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där.
+ordet behandlingsändamålet visar Behandlingsändamål (C-163)
+FEL: meningen om myndighetens regel i exemplet: 0 sådana meningar på sidan
+meningen om artikel 30 i stycket om dataskyddets dokumentation: Behandlingsändamålet står där för att artikel 30 i dataskyddsförordningen kräver det.
+ordet Behandlingsändamålet visar Behandlingsändamål (C-163)
+issue-236-andamal: 2 av 3 rätt
