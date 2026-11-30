@@ -1,0 +1,5 @@
+Prov för #175, kört av vågen 2026-11-30: sidan Informationskartläggning publicerad från main 53f92c1 med `interlingua publish . <scratch>`, och sidan läst i `document/docs/informationskartlaggning.md/index.html`.
+
+If wrong (länkarna saknas eller pekar fel): sidan har en bild utan länk under, eller en länk vars ankare saknas på sidan Ritningar, och meningen "Länken under varje ritning leder till samma ritning på sidan Ritningar" stämmer då inte.
+
+Read back (main 53f92c1): 3 bilder (`<img`), och under varje bild ett stycke med en länk till `drawings/index.html#layout-Exempel-…`. Ankarna `layout-Exempel-Ta-fram-statistik-karta`, `layout-Exempel-Ta-fram-statistik-karta-med-fynd` och `layout-Exempel-Informationskartläggning-steg` finns en gång var på sidan Ritningar. De tre filerna `drawing/layout/Exempel/<namn>.drawio.svg` finns och är inte tomma.
