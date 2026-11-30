@@ -4,7 +4,7 @@ Fixtur: basen är en klon av arbetskopian i arbetarens scratchpad, utcheckad på
 Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-221-lankar.py <lagret> <tom mapp>
 Provet publicerar lagret med interlingua publish och läser sidan document/docs/formbibliotek.md/index.html.
 
-If wrong (länken skriven som bild, eller med annat mål än exakt /library/<verktyg>): provet skriver "FEL: länk i sidan: False" för den länken och slutar med 1. Står en utskriven adress kvar skriver provet "FEL: utskriven adress står kvar" och slutar med 1. Skickar en mening läsaren till sidan Katalog, med vilka ord som helst, skriver provet raden "- skickar läsaren dit:" med meningen och "FEL: … meningar skickar läsaren till sidan Katalog", och slutar med 1.
+If wrong (länken skriven som bild eller med annat mål än exakt /library/<verktyg>): provet skriver "FEL: länk i sidan: False" för den länken och slutar med 1. Står en utskriven adress kvar skriver provet "FEL: utskriven adress står kvar" och slutar med 1. Skickar en mening läsaren till sidan Katalog, med vilka ord som helst, skriver provet raden "- skickar läsaren dit:" med meningen och "FEL: … meningar skickar läsaren till sidan Katalog", och slutar med 1.
 
 Read back (bas e908e1a): exit 1
 FEL: länk i sidan: False, filen i bygget: True: <a href="../../../library/drawio/library-drawio.xml">Formbibliotek för draw.io</a>
