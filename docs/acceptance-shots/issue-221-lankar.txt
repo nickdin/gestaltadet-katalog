@@ -1,0 +1,21 @@
+#221 — Sidan Formbibliotek länkar själv till de två biblioteksfilerna. Kört av arbetaren issue-221 i våg 1, 2026-11-30.
+
+Fixtur: basen är en klon av arbetskopian i arbetarens scratchpad, utcheckad på e908e1a. Grenen är arbetskopian på ba88f4e. Bara docs/formbibliotek.md skiljer de två.
+Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-221-lankar.py . <tom mapp>
+Provet publicerar lagret med interlingua publish och läser sidan document/docs/formbibliotek.md/index.html.
+
+If wrong (länken skriven som bild, eller med annat mål än exakt /library/<verktyg>): provet skriver "FEL: länk i sidan: False" för den länken och slutar med 1. Står en utskriven adress eller uppmaningen "Gå till sidan Katalog" kvar skriver provet "FEL: … står kvar" och slutar med 1.
+
+Read back (bas e908e1a): exit 1
+FEL: länk i sidan: False, filen i bygget: True: <a href="../../../library/drawio/library-drawio.xml">Formbibliotek för draw.io</a>
+FEL: länk i sidan: False, filen i bygget: True: <a href="../../../library/excalidraw/library-excalidraw.excalidrawlib">Formbibliotek för Excalidraw</a>
+FEL: utskriven adress står kvar, 2 gånger: https://gestaltadet.se/katalog/library/
+FEL: uppmaning står kvar, 2 gånger: Gå till sidan Katalog
+issue-221-lankar: 0 av 4 rätt
+
+Read back (gren ba88f4e): exit 0
+länk finns, filen finns i bygget: <a href="../../../library/drawio/library-drawio.xml">Formbibliotek för draw.io</a>
+länk finns, filen finns i bygget: <a href="../../../library/excalidraw/library-excalidraw.excalidrawlib">Formbibliotek för Excalidraw</a>
+utskriven adress är borta: https://gestaltadet.se/katalog/library/
+uppmaning är borta: Gå till sidan Katalog
+issue-221-lankar: 4 av 4 rätt
