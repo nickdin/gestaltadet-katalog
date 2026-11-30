@@ -4,6 +4,8 @@
 
 *Var Beslut skapas är avgjort: i Bedömning av rätt till bidrag. De två delarna täcker Bidragsprövning, och ingen del saknas ([[0071-ett-informationsomrade-delas-nar-dess-formaga-delas-hemmet-ligger-da-alltid-i-en-del-och-beslutet-om-bidrag-skapas-i-bedomningen|beslut 71]]).*
 
+*Regeln att en förmåga delas först när någon vill sätta ett eget mål räcker inte ensam. Delen ska också stå kvar när bidragssorten, kundgruppen eller kanalen försvinner. Att de två kraven avgör, inte bara provet om ett eget mål, och att ordet kunnande inte används om förmågan står i [[0076-en-formaga-delas-nar-nagon-vill-satta-ett-eget-mal-for-delen-och-delen-star-kvar-nar-sorten-kundgruppen-eller-kanalen-forsvinner|beslut 76]].*
+
 Beslutat av Nicklas 21 november 2026, när [[0065-ingen-ager-formagan-portfoljens-agare-satter-dess-mal-malet-sager-vad-utformningen-ska-klara-och-formagan-provas-pa-om-den-kan-fa-ett-eget-mal|beslut 65]] hade gett förmågan ett prov som förutsatte att en förmåga kan ha delar, medan lagret saknade relationen.
 
 ## Sammanhang
