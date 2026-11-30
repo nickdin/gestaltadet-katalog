@@ -10,12 +10,11 @@ Katalogen sade på flera ställen att ändamål och rättslig grund står i regi
 - Huvudfrågan för dataskydd i steg 4 på sidan Informationskartläggning frågade efter båda i registret.
 - Stycket om dataskyddets dokumentation på samma sida sade bara ändamålet. Sidan sade alltså två saker.
 
-Källorna kontrollerades 20 november 2026, och underlaget är `docs/research/perspektivens-dokumentation.md`:
+Underlaget är `docs/research/perspektivens-dokumentation.md` och dataskyddsförordningens text:
 
 - Artikel 30.1 a–g i dataskyddsförordningen räknar upp vad registret ska innehålla. Ändamålet står där, den rättsliga grunden inte.
 - Artikel 13.1 c kräver att den registrerade får veta den rättsliga grunden.
-- Integritetsskyddsmyndighetens sida Rättslig grund säger: "Dokumentera hur ni resonerar när ni väljer rättslig grund. Ni ska alltid informera de registrerade om vilken rättslig grund ni utgår ifrån". Sidan namnger inget dokument för det.
-- Ingen läst källa säger att den rättsliga grunden ska stå i registret.
+- Ingen läst källa säger att den rättsliga grunden ska stå i registret. Underlaget läste inte Integritetsskyddsmyndighetens sida om rättslig grund.
 
 Frågan var var katalogen säger att den rättsliga grunden står. Den ställdes på fallet: Myndigheten för föreningsstöd behandlar Företrädare i Genomföra ansökningsomgången.
 
