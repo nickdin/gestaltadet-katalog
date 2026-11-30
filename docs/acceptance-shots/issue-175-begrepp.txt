@@ -11,10 +11,11 @@ If wrong (sidan använder ett begrepp utan att länka det): raden "Termer utanf�
 
 Read back (bas c2ef2a3 i en kopia, samma utskrift som på grenen, slutkod 0): Termer utanför länk vars begrepp sidan inte länkar: 0. HÅLLER: sidan länkar varje begrepp vars term står på sidan utanför en länk.
 
-Read back (gren fix-237-on-175-186 8f8fb80):
+Read back (gren fix-237-on-175-186 093581e):
 Begrepp i concepts/: 209, med 240 termer
+Kortord ur listan PAGE_WORDS: 1
 Begreppslänkar på sidan docs/informationskartlaggning.md: 32, till 30 begrepp
-Termer utanför länk vars begrepp sidan länkar: 25
+Termer utanför länk vars begrepp sidan länkar: 26
 - Styrmedel (C-015): antal utanför länk 1, antal länkar 1
 - Beslut (C-019): antal utanför länk 25, antal länkar 1
 - Regel (C-020): antal utanför länk 7, antal länkar 1
@@ -25,6 +26,7 @@ Termer utanför länk vars begrepp sidan länkar: 25
 - Representation (C-085): antal utanför länk 3, antal länkar 1
 - handling (C-085): antal utanför länk 2, antal länkar 1
 - handlingstyp (C-085): antal utanför länk 6, antal länkar 1
+- beteende (C-157): antal utanför länk 30, antal länkar 1
 - Handläggning (C-160): antal utanför länk 1, antal länkar 1
 - Behandlingsändamål (C-163): antal utanför länk 3, antal länkar 1
 - Rättslig grund (C-164): antal utanför länk 4, antal länkar 1
@@ -64,7 +66,7 @@ Termer utanför länk vars begrepp sidan inte länkar: 0
 HÅLLER: sidan länkar varje begrepp vars term står på sidan utanför en länk.
 slutkod 0
 
-Provet kört mot kopior av lagret från 8f8fb80, var och en med en enda ändring i docs/informationskartlaggning.md:
+Provet kört mot kopior av lagret från 093581e, var och en med en enda ändring i docs/informationskartlaggning.md:
 
 Read back (kopia där länken till Styrmedel (C-015) är bytt mot ordet styrmedel och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Styrmedel står på sidan utanför länk, antal 2, och sidan har ingen länk till Styrmedel (C-015). FALLER: sidan använder begrepp som den inte länkar
 Read back (kopia där länken till Mandat (C-189) är bytt mot ordet mandatet och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Mandat står på sidan utanför länk, antal 3, och sidan har ingen länk till Mandat (C-189). FALLER: sidan använder begrepp som den inte länkar
@@ -75,6 +77,10 @@ Read back (kopia med den nya meningen "Ett projekt kan göra flera varv." under 
 Read back (kopia där rubriken för steg 7 slutar på orden "i ett projekt" och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Projekt står på sidan utanför länk, antal 1, och sidan har ingen länk till Projekt (C-013). FALLER: sidan använder begrepp som den inte länkar
 Read back (kopia där länken till Styrmedel (C-015) är skriven med namnet C-015 Styrmedlet och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 0. FALLER: länken [[C-015 Styrmedlet]] leder till ett begrepp som inte finns i concepts/
 
+Read back (32 kopior där en begreppslänk i taget är bytt mot orden som läsaren ser): provet faller på 28 kopior och håller på 4. De fyra är de två länkarna till Målarkitektur (C-054) och de två till Bedömning (C-185), där begreppet har en länk kvar.
+
 Ett prov som bara känner termens grundform håller på kopian utan länken till Mandat (C-189), för sidan skriver mandatet. Det provade ärendets arbetare i en egen kopia av provet med ändelserna borttagna: 0 termer utan länk och raden HÅLLER. Provet i lagret faller på samma kopia, som raden ovan visar.
+
+Kortordet beteende i listan PAGE_WORDS är ingen term i katalogen. Sidan skriver det för Verksamhetsbeteende (C-157), och provet räknar det som en term för det begreppet. Utan kortordet höll provet på kopian där den länken var borta.
 
 De femton orden i listan EVERYDAY_WORDS är provets egen läsning av sidan. Ingen har prövat listan ord för ord. Granskningen i #238 säger att den inte hittade något begrepp som sidan använder utan länk, och listan räknar upp de ord som det påståendet förutsätter är vanliga ord.
