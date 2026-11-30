@@ -1,0 +1,7 @@
+Prov kört av vågen 2026-11-30 efter att ordvalsgrenen wording-2 ändrat sidan Informationskartläggning och anmärkningen i Team (C-123): de tre proven för #175 och #186 körda på main 2274b0d, sajten byggd med `interlingua publish . <scratch>`.
+
+If wrong (ordvalet bröt något proven läser): `issue-175-ritningar.py --byggd <scratch>` säger färre än 3 av 3, `issue-175-begrepp.py` räknar en term utanför länk, eller `issue-186-fynd.py` saknar arbetssättet, tiden eller Ram (C-210), och provet slutar FALLER med slutkod 1.
+
+Read back (main 2274b0d, issue-175-ritningar.py): Ritningar som sidan visar som bild, med länk till samma ritning: 3 av 3. HÅLLER, slutkod 0.
+Read back (main 2274b0d, issue-175-begrepp.py): Termer utanför länk vars begrepp sidan inte länkar: 0. HÅLLER.
+Read back (main 2274b0d, issue-186-fynd.py): HÅLLER: inget ord börjar på fynd eller avvikelse, anmärkningen har de två ägarna och Ram (C-210), och definitionen är oförändrad.
