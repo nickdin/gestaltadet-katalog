@@ -186,8 +186,16 @@ Exempel: Anta att Genomföra ansökningsomgången får stå still högst en dag 
 
 ## Tre ritningar visar exemplet
 
-Ritningarna finns på sidan Ritningar, under rubriken Exempel.
+Den första ritningen visar kartan med ägarna utsatta.
 
-- **Ta fram statistik karta** visar kartan med ägarna utsatta.
-- **Ta fram statistik karta med fynd** visar samma karta med fynden numrerade.
-- **Informationskartläggning steg** visar de sju stegen. Steg 7 är pilen tillbaka till steg 1.
+![Ta fram statistik karta](<../layout/Exempel/Ta fram statistik karta.drawio.svg>)
+
+Den andra ritningen visar samma karta med fynden numrerade.
+
+![Ta fram statistik karta med fynd](<../layout/Exempel/Ta fram statistik karta med fynd.drawio.svg>)
+
+Den tredje ritningen visar de sju stegen. Steg 7 är pilen tillbaka till steg 1.
+
+![Informationskartläggning steg](<../layout/Exempel/Informationskartläggning steg.drawio.svg>)
+
+Länken under varje ritning leder till samma ritning på sidan Ritningar, under rubriken Exempel. Där går filen att hämta.
