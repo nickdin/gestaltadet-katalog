@@ -1,0 +1,39 @@
+Ärende #215: ritning över förmågan Bidragsprövning, dess delar och lösningarna, prov kört 2026-11-30 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-215-ritning.py
+If wrong (ritningen saknas eller en pil saknar relation i lagret eller ett läge har andra rutor eller pilar än ärendet säger): slutkod 1 och raden FALLER.
+If wrong (det troligaste misstaget): Beräkningstjänsten ritas som att den realiserar helheten Bidragsprövning i stället för delen Beräkning av bidrag. Provet ger då slutkod 1 och en rad under FALLER som börjar - läge b: pilarna är, med pilen Beräkningstjänsten --[realiserar]--> Bidragsprövning. Provat på en kopia av grenen där bara den pilen var flyttad.
+
+På basen b1f6fb9, före ändringen (slutkod 1):
+FALLER:
+- layout/Exempel/Bidragsprövning förmåga och lösning.drawio.svg: går inte att läsa som redigerbar ritning (FileNotFoundError)
+
+På grenen issue-215-formaga-losning-ritning, commit ee7ee97 med ritningen (slutkod 0):
+Läge a: Lösningen är skuren på helheten
+Rutor: 4
+  LÖSNING: Ansökningshandläggningen, Lösning (C-055)
+  DEL: Bedömning av rätt till bidrag, Verksamhetsförmåga (C-069)
+  DEL: Beräkning av bidrag, Verksamhetsförmåga (C-069)
+  FÖRMÅGA: Bidragsprövning, Verksamhetsförmåga (C-069)
+Pilar: 3
+  Ansökningshandläggningen --[realiserar]--> Bidragsprövning   i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069), relationstyp realiseras av (C-094)
+  Bidragsprövning --[består av]--> Bedömning av rätt till bidrag   i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069), relationstyp består av (C-062)
+  Bidragsprövning --[består av]--> Beräkning av bidrag   i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069), relationstyp består av (C-062)
+Läge b: Beräkningstjänsten är utskuren som en mindre lösning
+Rutor: 5
+  LÖSNING: Ansökningshandläggningen, Lösning (C-055)
+  MINDRE LÖSNING: Beräkningstjänsten, Lösning (C-055)
+  DEL: Bedömning av rätt till bidrag, Verksamhetsförmåga (C-069)
+  DEL: Beräkning av bidrag, Verksamhetsförmåga (C-069)
+  FÖRMÅGA: Bidragsprövning, Verksamhetsförmåga (C-069)
+Pilar: 5
+  Ansökningshandläggningen --[realiserar]--> Bidragsprövning   i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069), relationstyp realiseras av (C-094)
+  Beräkningstjänsten --[ingår i]--> Ansökningshandläggningen   i lagret: Lösning (C-055) kan ingå i Lösning (C-055)
+  Beräkningstjänsten --[realiserar]--> Beräkning av bidrag   i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069), relationstyp realiseras av (C-094)
+  Bidragsprövning --[består av]--> Bedömning av rätt till bidrag   i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069), relationstyp består av (C-062)
+  Bidragsprövning --[består av]--> Beräkning av bidrag   i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069), relationstyp består av (C-062)
+HÅLLER: varje pil har en relation i lagret, och båda lägena har rutorna och pilarna ärendet säger.
+
+Read back (bas b1f6fb9): slutkod 1, FALLER, ritningen finns inte.
+Read back (gren ee7ee97): slutkod 0, HÅLLER, 9 rutor och 8 pilar i två lägen, och varje pil har sin rad i lagret.
+Read back (kopia av grenen med den felritade pilen): slutkod 1, FALLER, läge b har pilen Beräkningstjänsten --[realiserar]--> Bidragsprövning.
