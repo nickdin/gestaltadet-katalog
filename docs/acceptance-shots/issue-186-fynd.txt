@@ -2,7 +2,7 @@
 
 Kommando: python3 docs/acceptance-shots/issue-186-fynd.py [rot]
 
-If wrong (ett ord som börjar på bokstäverna fynd står kvar, ordet har bytts mot ett ord som börjar på avvikelse fast ingen princip är fastställd, de två meningarna är strukna så att anmärkningen saknar ordet arbetssättet eller ordet tiden eller länken till Ram (C-210), eller definitionen är ändrad): slutkod 1 och raden FALLER med skälet, och vid en ändrad definition raden "Definitionen mot golden (…): skillnader" med varje nyckel som skiljer.
+If wrong (ett ord som börjar på bokstäverna fynd står kvar, ordet har bytts mot ett ord som börjar på avvikelse fast ingen princip är fastställd, de två meningarna är strukna så att anmärkningen saknar ordet arbetssättet eller ordet tiden eller länken till begreppet Ram, eller definitionen är ändrad): slutkod 1 och raden FALLER med skälet, och vid en ändrad definition raden "Definitionen mot golden (…): skillnader" med varje nyckel som skiljer.
 
 Read back (bas 7b489c9 i en kopia, slutkod 1): Träffar på fynd i concepts/C-123 Team.md: 2. Träffar på avvikelse i concepts/C-123 Team.md: 0. Definitionen och front matter mot golden: oförändrad. FALLER: ordet fynd står kvar
 Read back (gren issue-186-team-fynd ef19738, slutkod 0): Träffar på fynd i concepts/C-123 Team.md: 0. Träffar på avvikelse i concepts/C-123 Team.md: 0. Definitionen och front matter mot golden: oförändrad. HÅLLER: ingen träff på fynd eller avvikelse, och definitionen är oförändrad
@@ -19,7 +19,7 @@ Read back (kopia där ordet grupp i raden definition i huvudet är bytt mot saml
 Read back (kopia där ordet grupp i raden Definition under rubriken är bytt mot samling och slutkod 1): - raden **Definition:**: golden ['**Definition:** grupp av personer som …'], filen ['**Definition:** samling av personer som …']. FALLER: definitionen är ändrad
 Read back (kopia där termen Team under terms är bytt mot Lag och slutkod 1): - terms: golden ['terms:', '  - term: Team', '    language: sv', '    source: catalogue'], filen ['terms:', '  - term: Lag', '    language: sv', '    source: catalogue']. FALLER: definitionen är ändrad
 Read back (kopia utan raden definition i huvudet och slutkod 1): - nyckeln definition saknas i filens huvud. FALLER: definitionen är ändrad. Provet från c2ef2a3 slutade på samma kopia med ett avbrott, StopIteration, utan någon rad FALLER.
-Read back (kopia där de tre meningarna från "Då äger en roll" till länken [[C-210 Ram]] är strukna och slutkod 1): Anmärkningen har orden arbetssättet och tiden och länken [[C-210 Ram]]: 1 av 3. - anmärkningen saknar ordet tiden. - anmärkningen saknar länken [[C-210 Ram]]. FALLER: anmärkningen säger inte längre vem som äger arbetssättet och tiden, eller nämner inte Ram (C-210). Provet från c2ef2a3 höll på samma kopia.
+Read back (kopia där de tre meningarna från "Då äger en roll" till länken till begreppet Ram är strukna och slutkod 1): Anmärkningen har orden arbetssättet och tiden och länken [[C-210 Ram]]: 1 av 3. - anmärkningen saknar ordet tiden. - anmärkningen saknar länken [[C-210 Ram]]. FALLER: anmärkningen säger inte längre vem som äger arbetssättet och tiden, eller nämner inte Ram (C-210). Provet från c2ef2a3 höll på samma kopia.
 Read back (kopia med ordet fyndigt inlagt i anmärkningen och slutkod 1): Träffar på ord som börjar på fynd i concepts/C-123 Team.md: 1. - Ett fyndigt projekt bemannas ofta med ett eller flera team. FALLER: ett ord som börjar på fynd står kvar
 
 De två meningarna med ordet fynd som provet skrev ut på basen:

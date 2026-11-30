@@ -9,7 +9,7 @@ Provet vaktar något som redan gällde. Det håller därför både på basen och
 
 If wrong (sidan använder ett begrepp utan att länka det): raden "Termer utanför länk vars begrepp sidan inte länkar" visar ett tal över 0, begreppet står på en egen rad med term och id, och provet slutar med raden FALLER och slutkod 1.
 
-Read back (bas c2ef2a3 i en kopia, samma utskrift som på grenen, slutkod 0): Termer utanför länk vars begrepp sidan inte länkar: 0. HÅLLER: sidan länkar varje begrepp vars term står på sidan utanför en länk.
+Read back (bas c2ef2a3 i en kopia med samma utskrift som på grenen och slutkod 0): Termer utanför länk vars begrepp sidan inte länkar: 0. HÅLLER: sidan länkar varje begrepp vars term står på sidan utanför en länk.
 
 Read back (gren fix-237-on-175-186 093581e):
 Begrepp i concepts/: 209, med 240 termer
@@ -68,14 +68,14 @@ slutkod 0
 
 Provet kört mot kopior av lagret från 093581e, var och en med en enda ändring i docs/informationskartlaggning.md:
 
-Read back (kopia där länken till Styrmedel (C-015) är bytt mot ordet styrmedel och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Styrmedel står på sidan utanför länk, antal 2, och sidan har ingen länk till Styrmedel (C-015). FALLER: sidan använder begrepp som den inte länkar
-Read back (kopia där länken till Mandat (C-189) är bytt mot ordet mandatet och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Mandat står på sidan utanför länk, antal 3, och sidan har ingen länk till Mandat (C-189). FALLER: sidan använder begrepp som den inte länkar
-Read back (kopia där länken till Verksamhetsprocess (C-130) är bytt mot ordet process och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Process står på sidan utanför länk, antal 8, och sidan har ingen länk till Process (C-070). FALLER: sidan använder begrepp som den inte länkar
-Read back (kopia där en av de två länkarna till Målarkitektur (C-054) är bytt mot ordet målarkitekturen och slutkod 0): Termer utanför länk vars begrepp sidan inte länkar: 0. HÅLLER: sidan länkar varje begrepp vars term står på sidan utanför en länk. Begreppet har en länk kvar, och provet kräver minst en.
-Read back (kopia där båda länkarna till Målarkitektur (C-054) är bytta mot ordet målarkitekturen och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Målarkitektur står på sidan utanför länk, antal 5, och sidan har ingen länk till Målarkitektur (C-054). FALLER: sidan använder begrepp som den inte länkar
+Read back (kopia där länken till Styrmedel är bytt mot ordet styrmedel och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Styrmedel står på sidan utanför länk, antal 2, och sidan har ingen länk till Styrmedel (C-015). FALLER: sidan använder begrepp som den inte länkar
+Read back (kopia där länken till Mandat är bytt mot ordet mandatet och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Mandat står på sidan utanför länk, antal 3, och sidan har ingen länk till Mandat (C-189). FALLER: sidan använder begrepp som den inte länkar
+Read back (kopia där länken till Verksamhetsprocess är bytt mot ordet process och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Process står på sidan utanför länk, antal 8, och sidan har ingen länk till Process (C-070). FALLER: sidan använder begrepp som den inte länkar. Länken som togs bort ledde till Verksamhetsprocess (C-130).
+Read back (kopia där en av de två länkarna till Målarkitektur är bytt mot ordet målarkitekturen och slutkod 0): Termer utanför länk vars begrepp sidan inte länkar: 0. HÅLLER: sidan länkar varje begrepp vars term står på sidan utanför en länk. Målarkitektur (C-054) har en länk kvar, och provet kräver minst en.
+Read back (kopia där båda länkarna till Målarkitektur är bytta mot ordet målarkitekturen och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Målarkitektur står på sidan utanför länk, antal 5, och sidan har ingen länk till Målarkitektur (C-054). FALLER: sidan använder begrepp som den inte länkar
 Read back (kopia med den nya meningen "Ett projekt kan göra flera varv." under steg 1 och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Projekt står på sidan utanför länk, antal 1, och sidan har ingen länk till Projekt (C-013). FALLER: sidan använder begrepp som den inte länkar
 Read back (kopia där rubriken för steg 7 slutar på orden "i ett projekt" och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 1. - Projekt står på sidan utanför länk, antal 1, och sidan har ingen länk till Projekt (C-013). FALLER: sidan använder begrepp som den inte länkar
-Read back (kopia där länken till Styrmedel (C-015) är skriven med namnet C-015 Styrmedlet och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 0. FALLER: länken [[C-015 Styrmedlet]] leder till ett begrepp som inte finns i concepts/
+Read back (kopia där länken till Styrmedel är skriven med namnet Styrmedlet och slutkod 1): Termer utanför länk vars begrepp sidan inte länkar: 0. FALLER: länken [[C-015 Styrmedlet]] leder till ett begrepp som inte finns i concepts/
 
 Read back (32 kopior där en begreppslänk i taget är bytt mot orden som läsaren ser): provet faller på 28 kopior och håller på 4. De fyra är de två länkarna till Målarkitektur (C-054) och de två till Bedömning (C-185), där begreppet har en länk kvar.
 
