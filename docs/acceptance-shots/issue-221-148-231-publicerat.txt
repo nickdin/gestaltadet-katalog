@@ -1,0 +1,7 @@
+Den publicerade sajten efter vågens push, 2026-11-30, main 6a7c149. Läst med curl och gh från servern.
+
+If wrong: arbetsflödet Publicera katalogen skulle sluta failure, sidan Formbibliotek skulle sakna de två länkarna till biblioteksfilerna, eller en av filerna skulle svara 404.
+
+Read back (arbetsflödet): körning 46392652804, Merge branch 'wording-1', completed success, 3m47s.
+Read back (sidan): https://gestaltadet.se/katalog/document/docs/formbibliotek.md/ svarar 200 och har href="../../../library/drawio/library-drawio.xml" och href="../../../library/excalidraw/library-excalidraw.excalidrawlib".
+Read back (filerna): https://gestaltadet.se/katalog/library/drawio/library-drawio.xml svarar 200. https://gestaltadet.se/katalog/library/excalidraw/library-excalidraw.excalidrawlib svarar 200.
