@@ -1,0 +1,46 @@
+Ärende #203: vad katalogen säger om registret över behandling, prov kört 2026-11-30 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-203-register.py
+If wrong (texten säger att den rättsliga grunden inte står i registret, eller säger fortfarande inte vad lagen kräver och vad organisationen väljer): slutkod 1 och en rad FALLER för varje sak som inte stämmer. Stryker någon den rättsliga grunden ur huvudfrågan i steg 4 svarar sak 3 "steg 4 frågar efter ändamål och rättslig grund i registret: nej", och sak 6 faller om ritningen då inte har följt med.
+
+På basen e908e1a, före ändringen (slutkod 1):
+1. Rader med ordet registerförteckning under concepts/:
+- concepts/C-016 Bärare.md:34: Registerförteckningen enligt dataskyddsförordningen bär inga regler och är ingen bärare (beslut 31).
+- concepts/C-168 Behandling.md:38: Registerförteckningen enligt dataskyddsförordningens artikel 30 upprättas ur behandlingarna.
+- concepts/C-168 Behandling.md:38: Ändamål och rättslig grund står i registerförteckningen, inte i lagret: lagret ger ankaret, paret beteende och informationsobjekt, och förteckningen säger vad som gäller för det (beslut 31, som på den punkten ersätter beslut 18).
+- concepts/C-168 Behandling.md:38: Informationshanteringsplanen och arkivredovisningen är bärare (C-016 Bärare) för de regler de fastställer; registerförteckningen är en förteckning utan regler.
+FALLER: 4 meningar under concepts/ har ordet registerförteckning
+
+2. Meningar om registret i anmärkningen i Behandling (C-168):
+- Registerförteckningen enligt dataskyddsförordningens artikel 30 upprättas ur behandlingarna.
+- Ändamål och rättslig grund står i registerförteckningen, inte i lagret: lagret ger ankaret, paret beteende och informationsobjekt, och förteckningen säger vad som gäller för det (beslut 31, som på den punkten ersätter beslut 18).
+- Informationshanteringsplanen och arkivredovisningen är bärare (C-016 Bärare) för de regler de fastställer; registerförteckningen är en förteckning utan regler.
+FALLER: artikel 30 kräver ändamålet: nej; organisationen väljer att skriva den rättsliga grunden där: nej
+
+3. Sidan Informationskartläggning.
+Steg 4: - **Dataskydd.** Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+Stycket om dataskyddets dokumentation: - Registret över behandling säger ändamålet med varje behandling. Det pekar på behandlingen i kartan. Kravet står i artikel 30 i dataskyddsförordningen.
+FALLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: nej; stycket säger vad artikel 30 kräver och vad organisationen väljer: nej
+
+4. Meningar som nämner artikel 13.1 c, i begreppen och på sidorna under docs/:
+- inga
+FALLER: 0 meningar nämner artikel 13.1 c
+
+5. Beslut 75:
+- 0 filer heter docs/adr/0075-*.md
+FALLER: beslut 75 finns inte som en fil
+
+6. Ritningen Informationskartläggning steg:
+- rutans ord efter sidan: Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+HÅLLER: orden står i det inbäddade diagrammet: ja; orden står i bilden: ja
+
+7. Exemplet Myndigheten för föreningsstöd, i exemplets fil och på sidan:
+- docs/exempel/myndigheten-for-foreningsstod.md: meningen om regeln lyder: Myndigheten har ingen egen regel om vad registret ska innehålla.
+- docs/exempel/myndigheten-for-foreningsstod.md: fyndet om ändamålet står 1 gång ordagrant
+- docs/informationskartlaggning.md: meningen om regeln lyder: Myndigheten har ingen egen regel om vad registret ska innehålla.
+- docs/informationskartlaggning.md: fyndet om ändamålet står 1 gång ordagrant
+FALLER: exemplet säger att myndigheten saknar regel om vad registret ska innehålla, eller fyndet är ändrat
+
+FALLER: 6 av 7 saker faller
+
+Read back (bas e908e1a): slutkod 1 och 6 av 7 saker faller. Sak 6 håller: ritningen har huvudfrågans ord.
