@@ -22,7 +22,7 @@ associative:
 
 ## Anmärkning
 
-Elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]), bredvid verksamhetsförmågan och initiativet. Värdeströmmen säger vilket värde som byggs upp på vägen till ett värdeerbjudande ([[C-148 Värdeerbjudande]]), inte vem som gör vad: den är ingen process. Ett steg är också en värdeström, och helheten består av ([[C-062 består av]]) sina steg.
+Elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]), bredvid verksamhetsförmågan och initiativet. Värdeströmmen säger vilket värde som byggs upp på vägen till ett värdeerbjudande ([[C-148 Värdeerbjudande]]), inte vem som gör vad: den är ingen process. Ett steg är också en värdeström, och helheten består av ([[C-062 består av]]) sina steg. Det som ibland kallas värdesteg är ett sådant steg. Katalogen säger steg, och värdesteg är ingen term här.
 
 Ordningen mellan stegen bär en betydelse, men en annan än processens. I processen säger ordningen vilket arbete som följer på vilket. I värdeströmmen säger den att ett steg förutsätter det värde ett tidigare steg har gett. Hos Myndigheten för föreningsstöd förutsätter få utbetalning att föreningen har fått besked. Den ordningen står kvar när myndigheten gör om processen Genomföra ansökningsomgången.
 

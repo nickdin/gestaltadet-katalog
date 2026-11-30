@@ -6,6 +6,10 @@ terms:
     language: sv
     status: preferred
     source: concept new
+  - term: värdeobjekt
+    language: sv
+    source: concept change
+    status: deprecated
 definition: nytta som det en produkt levererar ger sin mottagare och som går att mäta
 kind: element-type
 partitive: '[[C-148 Värdeerbjudande]]'
@@ -26,6 +30,8 @@ Värdet realiseras av ([[C-094 realiseras av]]) värdeströmmen ([[C-190 Värdes
 Värdet är nyttan, inte mätetalet. En förening som söker stöd hos Myndigheten för föreningsstöd får besked om stödet, och det är värdet. Tiden från ansökan till besked och andelen föreningar som förstår skälen är två sätt att mäta det. Varje värde säger i sin text hur det mäts. Ett värde utan mätetal är inte färdigt, för då kan ingen säga om steget ger nytta. Anta att någon skriver in värdet Trygghet i ansökan utan att säga hur det mäts. Det värdet är inte färdigt.
 
 Ett värde står mellan två steg i värdeströmmen. Steget som tillför värdet realiserar det, och nästa steg använder ([[C-095 använder]]) det. Steget få beslut realiserar Besked om stödet, och steget få utbetalning använder det. [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|Beslut 77]].
+
+Värdeobjekt är ett avrått ord för värdet. Ordet används ibland för det ett steg levererar. Katalogen säger värde, för ett objekt är i katalogen något som har tillstånd, som verksamhetsobjektet ([[C-159 Verksamhetsobjekt]]). Besked om stödet är värdet. Ärendebeslutet är verksamhetsobjektet, och att det är meddelat är tecknet på att värdet är levererat. [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|Beslut 77]].
 
 ## Motsvarigheter
 
