@@ -30,6 +30,10 @@ Så räknar provet:
   Ett ord som inte står i listan fäller provet. Listan är provets egen läsning av sidan den 30 november 2026.
   Den som anser att sidan använder ett av orden som begrepp tar bort ordet ur listan och länkar begreppet på sidan.
 
+- Listan PAGE_WORDS räknar upp de kortord som sidan använder för ett begrepp och som inte är en term i katalogen.
+  Sidan skriver beteende för Verksamhetsbeteende (C-157). Provet räknar kortordet som en term för begreppet.
+  Utan listan skulle provet hålla när länken till Verksamhetsbeteende (C-157) tas bort.
+
 Provet faller också när en begreppslänk på sidan leder till ett begrepp som inte finns i concepts/,
 och när ett ord i EVERYDAY_WORDS inte längre är en term för det begrepp som listan anger.
 """
@@ -58,6 +62,11 @@ EVERYDAY_WORDS = {
     'svar': 'C-194',              # "myndigheten har inget svar"
     'chef': 'C-207',              # "Chefen för Analysenheten": en roll i exemplet
     'ansvar': 'C-209',            # "lägger ansvaret för dem på den personuppgiftsansvarige": lagens ord
+}
+
+# Kortord som sidan använder för ett begrepp och som inte är en term i katalogen: begreppets id, och kortorden.
+PAGE_WORDS = {
+    'C-157': ['beteende'],  # "Ett varv gäller ett beteende": sidan länkar ordet till Verksamhetsbeteende (C-157)
 }
 
 ENDING = r'(?:n|en|et|t|ar|er|or|r|na|arna|erna|orna|ena|a)?s?'
@@ -115,13 +124,19 @@ def name(concepts, concept_id):
 def main():
     root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HERE.parents[1]
     concepts = read_concepts(root / 'concepts')
+    catalogue_terms = sum(len(terms) for _, terms in concepts.values())
+    for concept_id, words in PAGE_WORDS.items():
+        if concept_id not in concepts:
+            raise SystemExit(f'FALLER: {concept_id} i PAGE_WORDS finns inte i concepts/')
+        concepts[concept_id][1].extend(word for word in words if word not in concepts[concept_id][1])
     page = (root / PAGE).read_text(encoding='utf-8')
     failures = []
 
     links = CONCEPT_LINK.findall(page)
     linked = Counter(concept_id for concept_id, _, _ in links)
     text = ANY_LINK.sub('\n', page)
-    print(f'Begrepp i concepts/: {len(concepts)}, med {sum(len(terms) for _, terms in concepts.values())} termer')
+    print(f'Begrepp i concepts/: {len(concepts)}, med {catalogue_terms} termer')
+    print(f'Kortord ur listan PAGE_WORDS: {sum(len(words) for words in PAGE_WORDS.values())}')
     print(f'Begreppslänkar på sidan {PAGE}: {len(links)}, till {len(linked)} begrepp')
 
     for concept_id, rest, _ in links:
