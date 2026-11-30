@@ -1,9 +1,12 @@
-Ärende #203: vad katalogen säger om registret över behandling, prov kört 2026-11-30 från lagrets rot.
+Ärende #203: vad katalogen säger om registret över behandling. Provet är skärpt efter fynd #232 och kört på nytt 2026-11-30 av arbetaren fix-232-on-203-221 i våg 1.
 
-Kommando: python3 docs/acceptance-shots/issue-203-register.py
-If wrong (texten säger att den rättsliga grunden inte står i registret, eller säger fortfarande inte vad lagen kräver och vad organisationen väljer): slutkod 1 och en rad FALLER för varje sak som inte stämmer. Stryker någon den rättsliga grunden ur huvudfrågan i steg 4 svarar sak 3 "steg 4 frågar efter ändamål och rättslig grund i registret: nej", och sak 6 faller om ritningen då inte har följt med.
+Fixtur: basen är en klon av arbetskopian i arbetarens scratchpad, utcheckad på e908e1a, före ärende 203. Grenen är arbetskopian på grenen fix-232-on-203-221 efter df8bf05, som bygger på 32495a7. Provet är detsamma i båda körningarna, grenens lydelse.
+Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-203-register.py <lagret> <tom mapp>
+Sak 8 och 9 läser de sidor som interlingua publish skriver i den tomma mappen.
 
-På en kopia av basen e908e1a, före ändringen (slutkod 1):
+If wrong (texten säger att den rättsliga grunden inte står i registret eller säger det omvända om vem som kräver och vem som väljer): slutkod 1 och en rad FALLER för varje sak som inte stämmer. Byter lagens krav och organisationens val plats skriver sak 2 och 3 satserna under "lagen kräver den rättsliga grunden" och "organisationen väljer ändamålet", och svarar med ett tal större än 0 efter "satser som säger det omvända". Nämner en mening artikel 13.1 c utan att säga att lagen kräver att den registrerade får veta den rättsliga grunden svarar sak 4 "nej" vid den meningen. Stryker någon den rättsliga grunden ur huvudfrågan i steg 4 svarar sak 3 "steg 4 frågar efter ändamål och rättslig grund i registret: nej", och sak 6 faller om ritningen då inte har följt med.
+
+På en kopia av basen e908e1a, före ärende 203 (slutkod 1):
 1. Rader med ordet registerförteckning under concepts/:
 - concepts/C-016 Bärare.md:34: Registerförteckningen enligt dataskyddsförordningen bär inga regler och är ingen bärare (beslut 31).
 - concepts/C-168 Behandling.md:38: Registerförteckningen enligt dataskyddsförordningens artikel 30 upprättas ur behandlingarna.
@@ -15,16 +18,19 @@ FALLER: 4 meningar under concepts/ har ordet registerförteckning
 - Registerförteckningen enligt dataskyddsförordningens artikel 30 upprättas ur behandlingarna.
 - Ändamål och rättslig grund står i registerförteckningen, inte i lagret: lagret ger ankaret, paret beteende och informationsobjekt, och förteckningen säger vad som gäller för det (beslut 31, som på den punkten ersätter beslut 18).
 - Informationshanteringsplanen och arkivredovisningen är bärare (C-016 Bärare) för de regler de fastställer; registerförteckningen är en förteckning utan regler.
-FALLER: artikel 30 kräver ändamålet: nej; organisationen väljer att skriva den rättsliga grunden där: nej
+Satser i anmärkningen som säger vad lagen kräver eller vad organisationen väljer:
+FALLER: artikel 30 kräver ändamålet: nej; organisationen väljer att skriva den rättsliga grunden där: nej; satser som säger det omvända: 0
 
 3. Sidan Informationskartläggning.
 Steg 4: - **Dataskydd.** Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
 Stycket om dataskyddets dokumentation: - Registret över behandling säger ändamålet med varje behandling. Det pekar på behandlingen i kartan. Kravet står i artikel 30 i dataskyddsförordningen.
-FALLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: nej; stycket säger vad artikel 30 kräver och vad organisationen väljer: nej
+Satser i steg 4 som säger vad lagen kräver eller vad organisationen väljer:
+Satser i stycket som säger vad lagen kräver eller vad organisationen väljer:
+FALLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: nej; stycket säger att artikel 30 kräver ändamålet: nej; stycket säger att organisationen väljer den rättsliga grunden: nej; satser i steg 4 och i stycket som säger det omvända: 0
 
-4. Meningar som nämner artikel 13.1 c, i begreppen och på sidorna under docs/:
+4. Meningar som nämner artikel 13.1 c, i begreppen och på sidorna under documents: i settings.yaml:
 - inga
-FALLER: 0 meningar nämner artikel 13.1 c
+FALLER: 0 meningar nämner artikel 13.1 c, och 0 av dem säger att lagen där kräver att den registrerade får veta den rättsliga grunden
 
 5. Beslut 75:
 - 0 filer heter docs/adr/0075-*.md
@@ -41,11 +47,21 @@ HÅLLER: orden står i det inbäddade diagrammet: ja; orden står i bilden: ja
 - docs/informationskartlaggning.md: fyndet om ändamålet står 1 gång ordagrant
 FALLER: exemplet säger att myndigheten saknar regel om vad registret ska innehålla, eller fyndet är ändrat
 
-FALLER: 6 av 7 saker faller
+8. Länken beslut 75 på de publicerade sidorna:
+- Behandling (C-168): sidan har ingen länk med orden beslut 75
+- Informationskartläggning: sidan har ingen länk med orden beslut 75
+FALLER: länken beslut 75 saknas på en sida eller leder inte till en publicerad sida
 
-Read back (bas e908e1a): slutkod 1 och 6 av 7 saker faller. 4 meningar under concepts/ har ordet registerförteckning, ingen mening nämner artikel 13.1 c, och beslut 75 finns inte. Sak 6 håller: ritningen har huvudfrågans ord.
+9. Märkningen på de publicerade sidorna, som ska lyda Skriven av AI · inte granskad:
+- Behandling (C-168), efter <h2>Anmärkning</h2>: Skriven av AI · inte granskad
+- Informationskartläggning, efter </h1>: Skriven av AI · inte granskad
+HÅLLER: båda sidorna visar märkningen Skriven av AI · inte granskad
 
-På grenen issue-203-rattslig-grund, efter ändringen 876913a (slutkod 0):
+FALLER: 7 av 9 saker faller
+
+Read back (bas e908e1a): slutkod 1 och 7 av 9 saker faller. 4 meningar under concepts/ har ordet registerförteckning, ingen mening nämner artikel 13.1 c, beslut 75 finns inte, och ingen av de två publicerade sidorna har en länk med orden beslut 75. Sak 6 håller: ritningen har huvudfrågans ord. Sak 9 håller också på basen: märkningen stod redan på båda sidorna, så den saken är en vakt (guard) och visar inte ändringen.
+
+På grenen fix-232-on-203-221 efter df8bf05 (slutkod 0):
 1. Rader med ordet registerförteckning under concepts/:
 - inga
 HÅLLER: 0 meningar under concepts/ har ordet registerförteckning
@@ -56,16 +72,101 @@ HÅLLER: 0 meningar under concepts/ har ordet registerförteckning
 - Ändamålet står i registret för att artikel 30 kräver det.
 - Därför bor det i registret, och lagret bär ingen kopia.
 - Informationshanteringsplanen och arkivredovisningen är bärare (C-016 Bärare) för de regler de fastställer; registret över behandling är ett register utan regler.
-HÅLLER: artikel 30 kräver ändamålet: ja; organisationen väljer att skriva den rättsliga grunden där: ja
+Satser i anmärkningen som säger vad lagen kräver eller vad organisationen väljer:
+  lagen kräver ändamålet: Ändamålet står i registret för att artikel 30 kräver det.
+  organisationen väljer den rättsliga grunden: Den rättsliga grunden står där för att organisationen väljer det
+HÅLLER: artikel 30 kräver ändamålet: ja; organisationen väljer att skriva den rättsliga grunden där: ja; satser som säger det omvända: 0
 
 3. Sidan Informationskartläggning.
-Steg 4: - **Dataskydd.** Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Lagen kräver ändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där. Processägaren går igenom.
-Stycket om dataskyddets dokumentation: - Registret över behandling säger ändamålet med varje behandling och den rättsliga grunden för den. Det pekar på behandlingen i kartan. Ändamålet står där för att artikel 30 i dataskyddsförordningen kräver det. Den rättsliga grunden står där för att organisationen väljer det: artikel 30 nämner den inte. Lagen kräver i stället att den registrerade får veta den rättsliga grunden (artikel 13.1 c). Beslut 75.
-HÅLLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: ja; stycket säger vad artikel 30 kräver och vad organisationen väljer: ja
+Steg 4: - **Dataskydd.** Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Lagen kräver behandlingsändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där. Processägaren går igenom.
+Stycket om dataskyddets dokumentation: - Registret över behandling säger ändamålet med varje behandling och den rättsliga grunden för den. Det pekar på behandlingen i kartan. Behandlingsändamålet står där för att artikel 30 i dataskyddsförordningen kräver det. Den rättsliga grunden står där för att organisationen väljer det: artikel 30 nämner den inte. Lagen kräver i stället att den registrerade får veta den rättsliga grunden (artikel 13.1 c). Artikel 14.1 c kräver samma sak när personuppgifterna inte kommer från den registrerade. Beslut 75.
+Satser i steg 4 som säger vad lagen kräver eller vad organisationen väljer:
+  lagen kräver ändamålet: Lagen kräver behandlingsändamålet i registret
+  organisationen väljer den rättsliga grunden: organisationen väljer att skriva den rättsliga grunden där.
+Satser i stycket som säger vad lagen kräver eller vad organisationen väljer:
+  lagen kräver ändamålet: Behandlingsändamålet står där för att artikel 30 i dataskyddsförordningen kräver det.
+  organisationen väljer den rättsliga grunden: Den rättsliga grunden står där för att organisationen väljer det
+HÅLLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: ja; stycket säger att artikel 30 kräver ändamålet: ja; stycket säger att organisationen väljer den rättsliga grunden: ja; satser i steg 4 och i stycket som säger det omvända: 0
 
-4. Meningar som nämner artikel 13.1 c, i begreppen och på sidorna under docs/:
+4. Meningar som nämner artikel 13.1 c, i begreppen och på sidorna under documents: i settings.yaml:
 - docs/informationskartlaggning.md: Lagen kräver i stället att den registrerade får veta den rättsliga grunden (artikel 13.1 c).
+  säger att lagen kräver att den registrerade får veta den rättsliga grunden: ja
+HÅLLER: 1 meningar nämner artikel 13.1 c, och 1 av dem säger att lagen där kräver att den registrerade får veta den rättsliga grunden
+
+5. Beslut 75:
+- docs/adr/0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det.md
+- första raden: Beslutat av Nicklas 20 november 2026, när katalogen sade att ändamål och rättslig grund står i registret över behandling utan att skilja lagens krav från organisationens eget val.
+HÅLLER: första raden säger vem som beslutade och när: ja; länk till beslut 31: ja; länk till beslut 55: ja
+
+6. Ritningen Informationskartläggning steg:
+- rutans ord efter sidan: Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+HÅLLER: orden står i det inbäddade diagrammet: ja; orden står i bilden: ja
+
+7. Exemplet Myndigheten för föreningsstöd, i exemplets fil och på sidan:
+- docs/exempel/myndigheten-for-foreningsstod.md: meningen om regeln lyder: Myndigheten har ingen egen regel om vad ändamålet i registret ska nämna.
+- docs/exempel/myndigheten-for-foreningsstod.md: fyndet om ändamålet står 1 gång ordagrant
+- docs/informationskartlaggning.md: meningen om regeln lyder: Myndigheten har ingen egen regel om vad behandlingsändamålet i registret ska nämna.
+- docs/informationskartlaggning.md: fyndet om ändamålet står 1 gång ordagrant
+HÅLLER: exemplet säger inte att myndigheten saknar regel om vad registret ska innehålla, och fyndet står kvar ordagrant
+
+8. Länken beslut 75 på de publicerade sidorna:
+- Behandling (C-168): ../../document/docs/adr/0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det.md/index.html
+  leder till en publicerad sida för beslut 75: ja
+- Informationskartläggning: ../adr/0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det.md/index.html
+  leder till en publicerad sida för beslut 75: ja
+HÅLLER: länken beslut 75 leder till en publicerad sida, på båda sidorna
+
+9. Märkningen på de publicerade sidorna, som ska lyda Skriven av AI · inte granskad:
+- Behandling (C-168), efter <h2>Anmärkning</h2>: Skriven av AI · inte granskad
+- Informationskartläggning, efter </h1>: Skriven av AI · inte granskad
+HÅLLER: båda sidorna visar märkningen Skriven av AI · inte granskad
+
+HÅLLER: 0 av 9 saker faller
+
+Read back (gren fix-232-on-203-221 efter df8bf05): slutkod 0 och 0 av 9 saker faller. Sidan säger nu behandlingsändamålet i de tre meningarna från ärende 236, och provet läser det som ändamålet. Sak 6 håller som på basen, med samma ord i rutan: huvudfrågan är inte ändrad.
+
+Visat rött för fynd #232. Fixtur: en klon av 32495a7 med tre ändringar. I anmärkningen i Behandling (C-168) står "I registret gäller att artikel 30 kräver den rättsliga grunden, och organisationen väljer ändamålet" i stället för de två meningarna om vad lagen kräver och vad organisationen väljer. I stycket om dataskyddets dokumentation på sidan Informationskartläggning står samma mening i stället för de två meningarna och meningen om artikel 13.1 c, följd av "Se också artikel 13.1 c.". I steg 4 är meningen "Lagen kräver ändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där." struken.
+
+Provets förra lydelse, från 32495a7, på den klonen (slutkod 0):
+HÅLLER: 0 meningar under concepts/ har ordet registerförteckning
+HÅLLER: artikel 30 kräver ändamålet: ja; organisationen väljer att skriva den rättsliga grunden där: ja
+HÅLLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: ja; stycket säger vad artikel 30 kräver och vad organisationen väljer: ja
 HÅLLER: 1 meningar nämner artikel 13.1 c
+HÅLLER: första raden säger vem som beslutade och när: ja; länk till beslut 31: ja; länk till beslut 55: ja
+HÅLLER: orden står i det inbäddade diagrammet: ja; orden står i bilden: ja
+HÅLLER: exemplet säger inte att myndigheten saknar regel om vad registret ska innehålla, och fyndet står kvar ordagrant
+HÅLLER: 0 av 7 saker faller
+
+If wrong (provet letar fortfarande bara efter ord): sak 2, 3 och 4 svarar HÅLLER på klonen, som förra lydelsen gjorde.
+Read back (klon med den omvända meningen): slutkod 1 och 3 av 9 saker faller, sak 2, 3 och 4.
+1. Rader med ordet registerförteckning under concepts/:
+- inga
+HÅLLER: 0 meningar under concepts/ har ordet registerförteckning
+
+2. Meningar om registret i anmärkningen i Behandling (C-168):
+- Registret över behandling enligt dataskyddsförordningens artikel 30 upprättas ur behandlingarna.
+- Ändamål och rättslig grund står i registret över behandling, inte i lagret: lagret ger ankaret, paret beteende och informationsobjekt, och registret säger vad som gäller för det (beslut 31, som på den punkten ersätter beslut 18).
+- I registret gäller att artikel 30 kräver den rättsliga grunden, och organisationen väljer ändamålet (beslut 75).
+- Därför bor det i registret, och lagret bär ingen kopia.
+- Informationshanteringsplanen och arkivredovisningen är bärare (C-016 Bärare) för de regler de fastställer; registret över behandling är ett register utan regler.
+Satser i anmärkningen som säger vad lagen kräver eller vad organisationen väljer:
+  lagen kräver den rättsliga grunden: I registret gäller att artikel 30 kräver den rättsliga grunden
+  organisationen väljer ändamålet: organisationen väljer ändamålet (beslut 75).
+FALLER: artikel 30 kräver ändamålet: nej; organisationen väljer att skriva den rättsliga grunden där: nej; satser som säger det omvända: 2
+
+3. Sidan Informationskartläggning.
+Steg 4: - **Dataskydd.** Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+Stycket om dataskyddets dokumentation: - Registret över behandling säger ändamålet med varje behandling och den rättsliga grunden för den. Det pekar på behandlingen i kartan. I registret gäller att artikel 30 kräver den rättsliga grunden, och organisationen väljer ändamålet. Se också artikel 13.1 c. Beslut 75.
+Satser i steg 4 som säger vad lagen kräver eller vad organisationen väljer:
+Satser i stycket som säger vad lagen kräver eller vad organisationen väljer:
+  lagen kräver den rättsliga grunden: I registret gäller att artikel 30 kräver den rättsliga grunden
+  organisationen väljer ändamålet: organisationen väljer ändamålet.
+FALLER: steg 4 frågar efter ändamål och rättslig grund i registret: ja; stycket nämner båda: ja; stycket säger att artikel 30 kräver ändamålet: nej; stycket säger att organisationen väljer den rättsliga grunden: nej; satser i steg 4 och i stycket som säger det omvända: 2
+
+4. Meningar som nämner artikel 13.1 c, i begreppen och på sidorna under documents: i settings.yaml:
+- docs/informationskartlaggning.md: Se också artikel 13.1 c.
+  säger att lagen kräver att den registrerade får veta den rättsliga grunden: nej
+FALLER: 1 meningar nämner artikel 13.1 c, och 0 av dem säger att lagen där kräver att den registrerade får veta den rättsliga grunden
 
 5. Beslut 75:
 - docs/adr/0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det.md
@@ -83,16 +184,24 @@ HÅLLER: orden står i det inbäddade diagrammet: ja; orden står i bilden: ja
 - docs/informationskartlaggning.md: fyndet om ändamålet står 1 gång ordagrant
 HÅLLER: exemplet säger inte att myndigheten saknar regel om vad registret ska innehålla, och fyndet står kvar ordagrant
 
-HÅLLER: 0 av 7 saker faller
+8. Länken beslut 75 på de publicerade sidorna:
+- Behandling (C-168): ../../document/docs/adr/0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det.md/index.html
+  leder till en publicerad sida för beslut 75: ja
+- Informationskartläggning: ../adr/0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det.md/index.html
+  leder till en publicerad sida för beslut 75: ja
+HÅLLER: länken beslut 75 leder till en publicerad sida, på båda sidorna
 
-Read back (gren issue-203-rattslig-grund efter 876913a): slutkod 0 och 0 av 7 saker faller. Sak 6 håller som på basen, med samma ord i rutan: huvudfrågan är inte ändrad.
+9. Märkningen på de publicerade sidorna, som ska lyda Skriven av AI · inte granskad:
+- Behandling (C-168), efter <h2>Anmärkning</h2>: Skriven av AI · inte granskad
+- Informationskartläggning, efter </h1>: Skriven av AI · inte granskad
+HÅLLER: båda sidorna visar märkningen Skriven av AI · inte granskad
 
-Provet på basen är provets sista lydelse, kopierad in i baskopian. I commit 2a46f83 föll provet med samma 6 av 7 saker. Sak 2 läste då bara meningar med hela namnet registret över behandling och ändrades till att läsa varje mening med ordet registret.
+FALLER: 3 av 9 saker faller
 
-Ingen definition och ingen term är ändrad. Kommando: git diff e908e1a 876913a -- concepts | grep -cE "^[-+](definition:|\*\*Definition|term:|  - term)"
+Ingen definition och ingen term är ändrad sedan basen. Kommando: git diff e908e1a 1a1e435 -- concepts | grep -cE "^[-+](definition:|\*\*Definition|term:|  - term)"
 If wrong (en definition eller en term är ändrad): ett tal större än 0.
-Read back (gren issue-203-rattslig-grund efter 876913a): 0
+Read back (gren fix-232-on-203-221 på 1a1e435): 0
 
-Ritningen är orörd. Kommando: git diff --stat e908e1a 876913a -- layout | wc -l
+Ritningen är orörd sedan basen. Kommando: git diff --stat e908e1a 1a1e435 -- layout | wc -l
 If wrong (en fil under layout/ är ändrad): ett tal större än 0.
-Read back (gren issue-203-rattslig-grund efter 876913a): 0
+Read back (gren fix-232-on-203-221 på 1a1e435): 0
