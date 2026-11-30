@@ -95,7 +95,8 @@ def old_word_in_concepts() -> bool:
 def remark_in_behandling() -> bool:
     print("2. Meningar om registret i anmärkningen i Behandling (C-168):")
     remark = sentences(section(REMARK.read_text(encoding="utf-8"), "## Anmärkning"))
-    about = [s for s in remark if "registret över behandling" in s.lower() or OLD_WORD.search(s)]
+    # A sentence may say "registret" alone once the paragraph has named the register in full.
+    about = [s for s in remark if re.search(r"\bregistret\b", s.lower()) or OLD_WORD.search(s)]
     print("\n".join(f"- {s}" for s in about) if about else "- inga")
     law = any("artikel 30" in s and "kräver" in s and "ändamålet" in s.lower() for s in about)
     choice = any("rättsliga grunden" in s and "väljer" in s for s in remark)
