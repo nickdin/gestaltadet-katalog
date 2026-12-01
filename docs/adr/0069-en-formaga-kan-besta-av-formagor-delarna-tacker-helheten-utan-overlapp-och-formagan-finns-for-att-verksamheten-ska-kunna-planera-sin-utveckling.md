@@ -6,6 +6,8 @@
 
 *Regeln att en förmåga delas först när någon vill sätta ett eget mål räcker inte ensam. Delen ska också stå kvar när bidragssorten, kundgruppen eller kanalen försvinner. Att de två kraven avgör, inte bara provet om ett eget mål, och att ordet kunnande inte används om förmågan står i [[0076-en-formaga-delas-nar-nagon-vill-satta-ett-eget-mal-for-delen-och-delen-star-kvar-nar-sorten-kundgruppen-eller-kanalen-forsvinner|beslut 76]].*
 
+*Artikeln om förmågan och dess grannar har fått sina svar. De fyra sorternas förändring är sätt att läsa en gapanalys, och tabellen över förmåga och produkt är en vy ([[0079-en-formaga-star-kvar-nar-arbetet-kops-av-en-leverantor-kravet-sitter-pa-losningen-och-malet-pa-formagan|beslut 79]]).*
+
 Beslutat av Nicklas 21 november 2026, när [[0065-ingen-ager-formagan-portfoljens-agare-satter-dess-mal-malet-sager-vad-utformningen-ska-klara-och-formagan-provas-pa-om-den-kan-fa-ett-eget-mal|beslut 65]] hade gett förmågan ett prov som förutsatte att en förmåga kan ha delar, medan lagret saknade relationen.
 
 ## Sammanhang
