@@ -37,6 +37,8 @@ Två handläggningar väljer sina steg efter hand och kan sluta i att hyresgäst
 
 Boendet i en hyrd lägenhet är bolagets produkt mot hyresgästen. Den lagade kranen är resultatet av Åtgärda en felanmälan och hör till den produkten, för hyresgästen tar emot det och det är till för hen. Uppsägningen av en hyresgäst som inte betalat är också ett resultat, men den hör inte till någon produkt. Bolaget skyddar sina egna intäkter, och ingen mottagare har nytta av den. Årsredovisningen till styrelsen är en produkt som går uppåt, till den som styr bolaget.
 
+Boendet består av två produkter. Hyresförhållandet erbjuds av lösningen Hyra, och uthyrningschefen svarar för vad det lovar. Felavhjälpningen erbjuds av lösningen Felanmälan, och teknisk chef svarar för vad den lovar. Hyresgästen anmäler själv felet i appen, och fem arbetsdagar är Felanmälans eget löfte. Teknisk chef svarar därför direkt mot hyresgästen och inte inför uthyrningschefen. För Boendet som helhet ansvarar vd, den närmaste som håller båda lösningarna. Beslut 78.
+
 Beslutslogiken: kötid och uthyrningspolicyns villkor avgör vem som får en lägenhet. Villkoren gäller inkomst i förhållande till hyra och betalningsanmärkningar. Hyran för en lägenhet sätts ur läge, storlek, standard och byggår, enligt den förhandlade hyressättningsmodellen.
 
 ## Informationsobjekt
@@ -128,6 +130,10 @@ Vd väger underhållsbudgeten mot investeringsportföljen för hela bolaget. Det
 
 Målgruppen är de som bor i Brinkstad och behöver en hyresbostad: unga som flyttar hemifrån, familjer som växer, äldre som vill lämna huset, nyanlända. Deras behov är ett hem som fungerar och en hyresvärd som svarar när något gått sönder. Resan är att flytta: att behöva en bostad, söka, få, flytta in, bo, flytta vidare. Bolaget är en av flera parter i den, med elbolaget, flyttfirman, kommunen och arbetsgivaren. Värdeerbjudandet är en bostad man får på kötid, inte kontakter, och ett fel som är lagat inom veckan.
 
+Värdeerbjudandet bygger på Boendet i en hyrd lägenhet. Värdeströmmen heter Att hyra en bostad och har stegen söka, få erbjudande, teckna avtal, flytta in och bo. De fyra första ligger i Hyra. Steget bo tillför värdet Lagat fel och ligger också i Felanmälan. Vd ansvarar för erbjudandet och för hela värdeströmmen, eftersom ingen av de två ägarna svarar inför den andra.
+
+Den ordningen väger lätt. Kranen droppar hos en hyresgäst i Åbrinken, och teknisk chef svarar. En annan hyresgäst flyttar in, och spisen fungerar inte. Uthyrningschefen har lovat en lägenhet som är klar att flytta in i och svarar. Till vd går bara det som rör båda delarna. Anta att hyresgästerna vill ha fel lagade inom tre dagar, och att uthyrningschefen samma år vill korta tiden från ledig lägenhet till inflyttning. Pengarna räcker till det ena, och vd väger. Sådana lägen är få, och att leva med ordningen är ett rimligt styrbeslut.
+
 ## I katalogen
 
 Bolaget står för det fysiska, kunden och tekniken. Hämta härifrån exempel på:
@@ -151,9 +157,11 @@ Bolaget står för det fysiska, kunden och tekniken. Hämta härifrån exempel p
 - tät koppling (C-211) genom fastighetssystemets delade release
 - handläggning (C-160) med Avhysa vid obetald hyra
 - produkt (C-014) som går uppåt med årsredovisningen till styrelsen, och resultat som saknar produkt med uppsägningen
+- produkt (C-014) som består av produkter ur två lösningar, med Boendet i en hyrd lägenhet
 - specialiserar (C-063) och sammanställning (C-162) med Utsatt roll och Förteckning över utsatta roller
 - initiativ (C-012) med stambytet
 - verksamhetsobjekt (C-159) och tillstånd (C-182) med lägenheten som ledig, erbjuden och uthyrd
 - målgrupp (C-145), behov (C-146), resa (C-147) och värdeerbjudande (C-148) med hyresgästen
+- värdeström (C-190) med Att hyra en bostad, och ansvaret för ett värdeerbjudande som bygger på produkter ur två lösningar
 
 Förvaltningens mekanik, ärendet och beslutet i det hämtas från myndigheten.

@@ -2,6 +2,8 @@
 
 *Löftet är värdet med en utlovad nivå. Pengar på kontot är värdet, och fyra månader från ansökan är nivån. Det står i [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]].*
 
+*Vem som ansvarar när ett värdeerbjudande bygger på produkter ur flera lösningar är avgjort. Svarar den ena ägaren inför den andra ansvarar den som erbjuder produkten. Annars ansvarar den närmaste som håller alla lösningarna. Det står i [[0078-en-produkt-kan-besta-av-produkter-och-den-narmaste-som-haller-alla-losningarna-ansvarar-for-ett-vardeerbjudande-som-bygger-pa-produkter-ur-flera-losningar|beslut 78]].*
+
 Beslutat av Nicklas 20 november 2026, när [[0065-ingen-ager-formagan-portfoljens-agare-satter-dess-mal-malet-sager-vad-utformningen-ska-klara-och-formagan-provas-pa-om-den-kan-fa-ett-eget-mal|beslut 65]] hade sagt att ingen äger förmågan och det skavde: någon måste ansvara för förmågan och för värdet, för delarna och för helheten.
 
 ## Sammanhang

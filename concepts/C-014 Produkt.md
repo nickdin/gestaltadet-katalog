@@ -17,6 +17,8 @@ associative:
     label: levereras till
   - concept: '[[C-159 Verksamhetsobjekt]]'
     label: aggregerar
+  - concept: '[[C-014 Produkt]]'
+    label: kan bestå av
 partitive: '[[C-011 Portfölj]]'
 ---
 # C-014 Produkt
@@ -36,6 +38,10 @@ Produkten är varaktig, resultatet finns per körning. Produkten Verksamhetsbidr
 Produkten hör till lösningens gräns. Inte varje resultat som lämnar en lösning hör till en produkt. Provet har två led. Vem tar emot objektet över lösningens gräns? Är det till för just den mottagaren? Ett beslut om återkrav tas emot av föreningen men är inte till för den, och hör därför inte till någon produkt. Riktningen avgör aldrig: en produkt kan gå ut till en kund, in till en annan lösning eller upp till den som styr, som årsredovisningen till styrelsen. Den kan inte gå till den egna lösningen. [[0045-resultatet-ar-verksamhetsobjektet-ett-beteende-lamnar-ifran-sig-produkten-ar-erbjudandet-vid-losningens-grans-och-ett-resultat-kan-sakna-produkt|Beslut 45]].
 
 En produkt erbjuds av exakt en lösning. Det andra lösningar bidrar med kommer till den lösningen som leveransprodukter ([[C-174 Leveransprodukt]]). Verksamhetsbidraget lovar en prövning, ett beslut och en utbetalning. Lösningen Ansökningshandläggningen erbjuder bidraget, och dess ägare svarar för vad bidraget lovar och för att utformningen kan hålla det, även om en annan lösning betalar ut. Den lösningens ägare svarar i sin tur inför Ansökningshandläggningens ägare, mot krav och överenskommelse. Så finns det en som svarar på var sida om varje gräns. Två lösningar med var sin produkt kan använda samma utbetalning. [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|Beslut 46]].
+
+En produkt kan bestå av ([[C-062 består av]]) produkter. Regeln om exakt en lösning gäller då varje del, inte helheten. Boendet i en hyrd lägenhet hos Brinkstadsbostäder består av Hyresförhållandet, som lösningen Hyra erbjuder, och Felavhjälpningen, som lösningen Felanmälan erbjuder. Uthyrningschefen svarar för den ena delen och teknisk chef för den andra, var och en direkt mot hyresgästen. Ingen av dem svarar inför den andra. För helheten ansvarar den närmaste som håller alla delarnas lösningar, här vd. Delen är en produkt som alla andra, och katalogen har inget eget begrepp för den.
+
+Ett prov med två led skiljer delen från leveransprodukten ([[C-174 Leveransprodukt]]). Vänder sig mottagaren direkt till lösningen? Har lösningen ett eget löfte till mottagaren? En hyresgäst i Åbrinken anmäler själv den droppande kranen i appen, och fem arbetsdagar är Felanmälans eget löfte. Felavhjälpningen är en del av Boendet. Anta att utbetalningen hos Myndigheten för föreningsstöd ligger i en egen lösning hos ekonomichefen. Föreningen Ekbacken ber aldrig ekonomichefen om något. Pengarna följer av beslutet, och löftet om fyra månader är Bidragsenhetens. Utbetalningen är en leveransprodukt, och ekonomichefen svarar inför chefen för Bidragsenheten. Att en produkt blandar varor och tjänster ger inga delar: Verksamhetsbidraget blandar en prövning och en utbetalning och är en produkt ur en lösning. [[0078-en-produkt-kan-besta-av-produkter-och-den-narmaste-som-haller-alla-losningarna-ansvarar-for-ett-vardeerbjudande-som-bygger-pa-produkter-ur-flera-losningar|Beslut 78]].
 
 En förmågekarta får rita produkten från den förmåga ([[C-069 Verksamhetsförmåga]]) som lämnar den, innan lösningen är känd. Pilen är en genväg genom beteendet. Funktionen Ta fram statistik realiserar Analys och tar fram Riskindikator per förening. Kartan visar då att Analys lämnar Riskindikator per förening och att Tillsyn använder den. Lagret får ingen relation mellan förmågan och produkten, och produkten erbjuds fortfarande av exakt en lösning. [[0073-en-enhet-utfor-arbete-i-en-formaga-genom-ett-beteende-och-far-ingen-egen-relation-kartan-visar-genvagen-och-den-som-anvander-en-produkt-utfor-inte-formagan|Beslut 73]].
 

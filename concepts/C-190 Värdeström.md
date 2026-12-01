@@ -36,6 +36,8 @@ Varje steg använder ([[C-095 använder]]) de verksamhetsförmågor ([[C-069 Ver
 
 Värdeströmmen är inget styrobjekt ([[C-003 Styrobjekt]]), men någon ansvarar för den ([[C-209 Ansvar]]). Det är ägaren till lösningen ([[C-055 Lösning]]) som erbjuder produkten bakom värdeerbjudandet. Ägaren ansvarar för värdeerbjudandet, dess värden ([[C-195 Värde]]) och hela värdeströmmen. Den som äger en lösning med ett steg svarar inför den ägaren, mot krav ([[C-021 Krav]]) och överenskommelse ([[C-084 Överenskommelse]]). Chefen för Bidragsenheten ansvarar för Att få stöd. Anta att utbetalningen ligger i en egen lösning hos ekonomichefen. En förening som har väntat sex veckor på pengarna vänder sig ändå till chefen för Bidragsenheten, och ekonomichefen svarar inför hen. Kan de två inte enas avgör den närmaste som håller båda, här generaldirektören. Ansvaret följer av vilken lösning som erbjuder produkten, och ingen ritar det i lagret.
 
+Bygger värdeerbjudandet på produkter ur flera lösningar, och ingen av ägarna svarar inför den andra, ansvarar den närmaste som håller alla lösningarna för värdeströmmen. Att hyra en bostad hos Brinkstadsbostäder har stegen söka, få erbjudande, teckna avtal, flytta in och bo. De fyra första ligger i lösningen Hyra, som uthyrningschefen äger. Steget bo tillför värdet Lagat fel och ligger också i lösningen Felanmälan, som teknisk chef äger. Teknisk chef svarar inte inför uthyrningschefen, och vd ansvarar för hela värdeströmmen. [[0078-en-produkt-kan-besta-av-produkter-och-den-narmaste-som-haller-alla-losningarna-ansvarar-for-ett-vardeerbjudande-som-bygger-pa-produkter-ur-flera-losningar|Beslut 78]].
+
 Värdeströmmen visar var det skaver, och förmågan vad som ska åtgärdas. Anta att Att få stöd tar fem månader mot utlovade fyra, och att steget få utbetalning står för sex veckor. Steget använder förmågan Utbetalning och återkrav. Den som ansvarar för förmågan ser då vilket mål som ska höjas. [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|Beslut 66]].
 
 ## Motsvarigheter
@@ -46,4 +48,4 @@ Value Delivery Modeling Language (VDML) har ingen egen klass för värdeströmme
 
 ## Exempel
 
-ett bostadsbolags Att få en bostad: söka, få erbjudande, teckna avtal, flytta in; en myndighets Att få stöd: ansöka, få beslut, få utbetalning.
+ett bostadsbolags Att hyra en bostad: söka, få erbjudande, teckna avtal, flytta in, bo; en myndighets Att få stöd: ansöka, få beslut, få utbetalning.
