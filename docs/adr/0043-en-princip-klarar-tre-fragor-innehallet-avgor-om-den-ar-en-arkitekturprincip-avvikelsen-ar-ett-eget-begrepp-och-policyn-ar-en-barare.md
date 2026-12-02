@@ -8,7 +8,7 @@ Beslutat av Nicklas 12 november 2026, när katalogen sade var en princip står o
 
 [[0037-arkitekturen-finns-alltid-bararen-bar-bedomningar-hallningen-ar-intern-paverkan-regeln-lamnar-inget-bedomningsutrymme-och-principen-star-i-en-barare-som-den-med-mandat-faststaller|Beslut 37]] satte att en princip står i en bärare som den med mandat fastställer. Det sköt en fråga till #70: vad en bra princip är, vilka sorter som finns och var gränsen går mot mål, krav, regel och styrbeslut. Det sköt också ett exempel dit. Bostadsbolagets styrelse fastställde "en princip om att varje hyresgäst ska kunna göra sin felanmälan själv i appen", och ingen hade prövat om meningen var en princip.
 
-Underlaget var anteckningar om principer. Den bärande var ett prov i tre frågor, som katalogen bara hade som ritningen Beslutsschemat. En äldre anteckning sade emot katalogen på två punkter: den hade policy som egen nivå mellan princip och regel, och den sade att en arkitekturprincip för verksamheten är samma sak som en verksamhetsprincip.
+Underlaget var egna anteckningar om principer. Den bärande var ett prov i tre frågor, som katalogen bara hade som ritningen Beslutsschemat. En äldre anteckning sade emot katalogen på två punkter: den hade policy som egen nivå mellan princip och regel, och den sade att en arkitekturprincip för verksamheten är samma sak som en verksamhetsprincip.
 
 Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna.
 

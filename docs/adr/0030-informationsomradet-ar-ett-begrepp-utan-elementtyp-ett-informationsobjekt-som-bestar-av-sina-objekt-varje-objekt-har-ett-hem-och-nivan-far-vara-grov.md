@@ -32,7 +32,7 @@ Grillningen gick fem rundor (2 + 7 + 5 + 6 + 2 frågor). Tre tillägg ändrade u
 - **Delning i stället för tillägg**, det grova objektet byts ut mot de fina och ägaren skrivs på var och en. Då finns ingen grupp i lagret, och ägandet måste skrivas om vid varje förfining. Avvisat.
 - **Aggregerar (`C-100`) och två hem**, rekommendationen i andra rundan, med regeln att ett objekt i två områden måste ha egen ägare. Kursmaterialets regel, ett hem där förekomsterna skapas och beroenden från de andra, är skarpare och gör regeln onödig. Relationen blev består av. Ersatt.
 - **Relation från förmågan till informationen.** Förmågan är passiv; lösningen gör och använder, och definitionen av Lösning rymmer redan informationen. Avvisat; härledning i stället.
-- **Ritningen som gaffel i renderingen**, som tillägg till interlingua #904. Förslaget drogs tillbaka: siffror räcker i lagret och i det programmet ritar, och det är importen som ska förstå gaffeln. Ersatt.
+- **Ritningen som gaffel i renderingen**, som tillägg till interlingua #904. Det omprövades: siffror räcker i lagret och i det programmet ritar, och det är importen som ska förstå gaffeln. Ersatt.
 - **Förklarande exempel som egna avsnitt i `docs/exempel/`.** Exemplen skulle finnas i grillningen, som verktyg för att nå svaren, inte som text i katalogen. Avvisat; begreppet har sina exempel under sin rubrik som de andra.
 
 ## Konsekvenser

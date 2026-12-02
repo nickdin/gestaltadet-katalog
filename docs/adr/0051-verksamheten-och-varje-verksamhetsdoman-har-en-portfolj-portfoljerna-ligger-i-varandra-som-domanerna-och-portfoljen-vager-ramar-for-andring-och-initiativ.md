@@ -6,7 +6,7 @@ Beslutat av Nicklas 13 november 2026, när [[0050-ett-beslut-fattas-av-den-som-h
 
 [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]] sade att en domän har högst en portfölj, och att portföljen hör till verksamheten eller till den domän som har fått en delportfölj. [[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|Beslut 50]] sade att portföljen för hela verksamheten väger domänernas ramar för ändring, och att domänens ägare sätter varje lösnings ram.
 
-Följden blev denna. En domän äger både utformning och produktion. Dess ägare har en ram för ändring och fördelar den. Den vägningen är en portfölj, vare sig organisationen kallar den så eller inte. En delportfölj är då bara en portfölj inuti en annan.
+Det leder till följande. En domän äger både utformning och produktion. Dess ägare har en ram för ändring och fördelar den. Den vägningen är en portfölj, vare sig organisationen kallar den så eller inte. En delportfölj är då bara en portfölj inuti en annan.
 
 Definitionen av Portfölj (`C-011`) sade fortfarande "initiativ och produkter", och ärendet #159 väntade på en ny lydelse.
 

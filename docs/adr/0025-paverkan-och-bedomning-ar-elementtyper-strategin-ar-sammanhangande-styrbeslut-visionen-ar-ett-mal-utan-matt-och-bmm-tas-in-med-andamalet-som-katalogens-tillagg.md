@@ -27,7 +27,7 @@ Grillningen gick tre rundor (7 + 7 + 4 frågor). Parallellt var det avgjort att 
 ## Övervägda alternativ
 
 - **BMM:s Goal som Ändamål, Objective som Mål**, dagens läsning. Det faller på två saker: ArchiMates Goal, samma sak, var redan Mål, och ledningen väljer ett Goal medan ändamålet är givet. Avvisat.
-- **Vision som text i bäraren, inget begrepp**, första förslaget. Katalogen ska rymma verksamheter där vision, goal och objective är det vanliga sättet att styra, och ge dem plats. Avvisat. **Vision som ändamål**: visionen väljs och byts, ändamålet inte. Avvisat.
+- **Vision som text i bäraren, inget begrepp**, första förslaget. Katalogen ska rymma verksamheter där vision, goal och objective är det vanliga sättet att styra, och de ska få plats. Avvisat. **Vision som ändamål**: visionen väljs och byts, ändamålet inte. Avvisat.
 - **Mission till Uppdrag, tveksam**, eftersom BMM låter organisationen själv fastställa sin mission. Skillnaden är vem som fastställer, inte vad det är. Katalogen gör den skillnaden i anmärkningen i stället för med tvivel. Avvisat.
 - **Course of Action till Styrbeslut och Initiativ, tveksamma**, första förslaget. BMM säger själv att Course of Action inte är arbetet. Initiativet är ArchiMates Work Package, inte dess Course of Action. Avvisat. **Taktik som begrepp**: BMM säger att gränsen är flytande och varje organisations egen. Ett begrepp skulle be läsaren sortera varje styrbeslut i två fack. Anmärkning i stället.
 - **Business Policy till Princip och Arkitekturprincip**, som ArchiMates Principle-rad. BMM talar om verksamheten. Arkitekturprincipen är principen vars styrobjekt är arkitekturen, och den nås som sort. Avvisat.
