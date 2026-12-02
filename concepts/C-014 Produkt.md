@@ -49,6 +49,8 @@ En förmågekarta får rita produkten från den förmåga ([[C-069 Verksamhetsf�
 
 Löftet har två sidor. Lösningsägaren svarar för vad som utlovas och för att utformningen kan hålla det. Linjechefen ([[C-207 Linjechef]]) svarar för varje enskild leverans och för det enskilda resultatet ([[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|beslut 50]]). Har en förening fått bifall men inga pengar avgör orsaken vem som svarar: handläggaren som glömde att skicka utbetalningen, eller handläggningen som saknar ett steg som fångar felet. [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]].
 
+En produkt namnges med ett substantiv i obestämd form: Rekrytering, Riskindikator per förening. Produkten är ett erbjudande till många mottagare, och den obestämda formen säger det. Produkten namnges efter det mottagaren får. Förmågan ([[C-069 Verksamhetsförmåga]]) namnges efter det verksamheten kan. Lösningen ([[C-055 Lösning]]) namnges i bestämd form och heter aldrig som en produkt den erbjuder.
+
 ## Motsvarigheter
 
 Motsvarar ArchiMates Product.
