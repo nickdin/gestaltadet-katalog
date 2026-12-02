@@ -2,6 +2,8 @@
 
 Beslutat av Nicklas 25 november 2026, när en förmågekarta skulle visa vilka enheter som arbetar i varje förmåga innan lösningarna var kända, och lagret bara kopplade förmågan till lösningen.
 
+*Provet för när en förmåga har två lösningar är skrivet ut. En lösning sträcker sig så långt som den är utformad för att användas, och ändamålet som prövas är lösningens, inte leveransens ([[0080-tva-alternativ-fore-ett-val-ar-tva-beskrivningar-av-samma-losning-och-en-losning-stracker-sig-sa-langt-som-den-ar-utformad-for-att-anvandas|beslut 80]]).*
+
 ## Sammanhang
 
 En förmågekarta görs ofta innan lösningarna är kända. Verksamheten vill se vilka organisationsenheter (`C-121`) som arbetar i varje verksamhetsförmåga (`C-069`). I lagret realiserar bara lösningen (`C-055`) förmågan. Anmärkningen till förmågan sade ändå att flera organisationsenheter kan realisera samma förmåga, vilket lagret inte kunde skriva (#218).

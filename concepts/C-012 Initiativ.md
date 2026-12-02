@@ -36,6 +36,8 @@ Fyra vanliga ord sorteras efter vad som kommer ut. Vidmakthållande är att hål
 
 Gränsen mellan förvaltning och portfölj går inte mellan vidareutveckling och nyutveckling. Den går där lösningens ram tar slut. Lösningen avgör sorten, inte tekniken. Byts en uttjänt applikation mot en ny på annan teknik är det vidareutveckling, för lösningen har samma ändamål och samma användare efteråt. Det är inte vidmakthållande, för bytet har ett slut. I portföljen vägs ett sådant initiativ på en risk ([[C-186 Risk]]) som undviks, inte på ett effektmål ([[C-170 Effektmål]]). [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|Beslut 46]].
 
+Initiativet bär inga alternativ. Två utformningar som vägs mot varandra före ett val är förslag till målläge för lösningen ([[C-054 Målarkitektur]]), och initiativet startar när valet är gjort. Automatisk beräkning blev ett initiativ först när generaldirektören hade valt den framför en ny mall. Ett försök som ska avgöra valet är däremot ett initiativ av sorten innovation. [[0080-tva-alternativ-fore-ett-val-ar-tva-beskrivningar-av-samma-losning-och-en-losning-stracker-sig-sa-langt-som-den-ar-utformad-for-att-anvandas|Beslut 80]].
+
 ## Motsvarigheter
 
 Motsvarar ArchiMates Work Package, som ligger i implementations- och migrationslagret utanför den kärna mappningstabellerna täcker; initiativet står därför under `unmapped-concepts` där. [[0010-initiativ-ar-en-elementtyp-i-strategiperspektivet|Beslut 10]].

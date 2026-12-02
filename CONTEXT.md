@@ -86,6 +86,9 @@ _Undvik_: *mission* (uppdragsmodellens ord, *mission model canvas*), ändamål (
 
 ### Tiden
 
+**Alternativ**:
+Ett förslag till målläge som ännu inte är valt. Det är en arkitekturbeskrivning (C-035) som inte beskriver någon arkitektur, och katalogen har inget eget begrepp för det. Det valda alternativet blir målarkitekturen (C-054) (beslut 80).
+
 **Ersättning**:
 Hur en målarkitektur säger att en sak blir en annan sak: ett nytt element som *ersätter* det gamla, genom en relation av typen ersätter (C-104), det gamla borttaget.
 
