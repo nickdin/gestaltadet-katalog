@@ -2,6 +2,8 @@
 
 Beslutat av Nicklas 1 december 2026, när artikeln om förmågan och dess grannar skulle skrivas och fem saker i en vägledning om förmågor saknade hem i katalogen.
 
+*Frågan om en produkt kan ha flera värdeströmmar är avgjord. En produkt har flera värdeströmmar bara genom att bära flera värdeerbjudanden, och ett erbjudande riktas bara till dem organisationen finns till för ([[0081-en-produkt-har-flera-vardestrommar-bara-genom-flera-vardeerbjudanden-erbjudandet-riktas-till-dem-organisationen-finns-till-for-och-aterkravet-har-ingen-vardestrom|beslut 81]]).*
+
 ## Sammanhang
 
 Verksamhetsförmåga (`C-069`) har fått sina regler i flera beslut. [[0065-ingen-ager-formagan-portfoljens-agare-satter-dess-mal-malet-sager-vad-utformningen-ska-klara-och-formagan-provas-pa-om-den-kan-fa-ett-eget-mal|Beslut 65]] gav provet om ett eget mål, [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|beslut 66]] ansvaret, [[0069-en-formaga-kan-besta-av-formagor-delarna-tacker-helheten-utan-overlapp-och-formagan-finns-for-att-verksamheten-ska-kunna-planera-sin-utveckling|beslut 69]] delarna och [[0076-en-formaga-delas-nar-nagon-vill-satta-ett-eget-mal-for-delen-och-delen-star-kvar-nar-sorten-kundgruppen-eller-kanalen-forsvinner|beslut 76]] de två kraven för att dela en förmåga.

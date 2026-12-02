@@ -38,6 +38,12 @@ Värdeströmmen är inget styrobjekt ([[C-003 Styrobjekt]]), men någon ansvarar
 
 Bygger värdeerbjudandet på produkter ur flera lösningar, och ingen av ägarna svarar inför den andra, ansvarar den närmaste som håller alla lösningarna för värdeströmmen. Att hyra en bostad hos Brinkstadsbostäder har stegen söka, få erbjudande, teckna avtal, flytta in och bo. De fyra första ligger i lösningen Hyra, som uthyrningschefen äger. Steget bo tillför värdet Lagat fel och ligger också i lösningen Felanmälan, som teknisk chef äger. Teknisk chef svarar inte inför uthyrningschefen, och vd ansvarar för hela värdeströmmen. [[0078-en-produkt-kan-besta-av-produkter-och-den-narmaste-som-haller-alla-losningarna-ansvarar-for-ett-vardeerbjudande-som-bygger-pa-produkter-ur-flera-losningar|Beslut 78]].
 
+Ett värdeerbjudande har exakt en värdeström, och allt som bygger upp erbjudandets värde är steg i den. Föreningen Ekbacken får avslag och begär omprövning. Föreningen Norrsken bildar två lokalavdelningar till under året och begär att beslutet ändras. Ingen av dem möter ett nytt löfte. Att få stöd har därför också stegen få omprövning och få ändring, som båda använder värdet Besked om stödet. De är två steg, för värdena mäts olika. Skaver omprövningen har myndigheten fattat fel beslut. Skaver ändringen är myndigheten trög när föreningen förändras.
+
+En produkt ([[C-014 Produkt]]) har flera värdeströmmar bara genom att bära flera erbjudanden. Brinkstadsbostäder erbjuder Boendet i en hyrd lägenhet också till hushåll som kommunen anvisar. Det erbjudandet har en egen värdeström, Att få en anvisad bostad, som börjar med steget bli anvisad. Två värdeströmmar delar inga steg. Steget bo finns en gång i varje, för det tillför värde till ett visst löfte. Det gemensamma är processerna som realiserar stegen, och förmågorna.
+
+Allt arbete ligger inte i en värdeström. Ett erbjudande riktas bara till dem organisationen finns till för, och utan erbjudande finns ingen värdeström. Handläggningen Pröva ett återkrav realiserar inget steg, för ingen erbjuds ett återkrav. Rapporten till regeringen och leveransprodukten Ärendesystemet har inte heller någon värdeström. Förmågorna täcker allt verksamheten ska kunna, och värdeströmmarna bara det som målgrupperna har blivit lovade. [[0081-en-produkt-har-flera-vardestrommar-bara-genom-flera-vardeerbjudanden-erbjudandet-riktas-till-dem-organisationen-finns-till-for-och-aterkravet-har-ingen-vardestrom|Beslut 81]].
+
 Värdeströmmen visar var det skaver, och förmågan vad som ska åtgärdas. Anta att Att få stöd tar fem månader mot utlovade fyra, och att steget få utbetalning står för sex veckor. Steget använder förmågan Utbetalning och återkrav. Den som ansvarar för förmågan ser då vilket mål som ska höjas. [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|Beslut 66]].
 
 ## Motsvarigheter
@@ -48,4 +54,4 @@ Value Delivery Modeling Language (VDML) har ingen egen klass för värdeströmme
 
 ## Exempel
 
-ett bostadsbolags Att hyra en bostad: söka, få erbjudande, teckna avtal, flytta in, bo; en myndighets Att få stöd: ansöka, få beslut, få utbetalning.
+ett bostadsbolags Att hyra en bostad: söka, få erbjudande, teckna avtal, flytta in, bo; en myndighets Att få stöd: ansöka, få beslut, få utbetalning, få omprövning, få ändring.

@@ -132,6 +132,8 @@ Målgruppen är de som bor i Brinkstad och behöver en hyresbostad: unga som fly
 
 Värdeerbjudandet bygger på Boendet i en hyrd lägenhet. Värdeströmmen heter Att hyra en bostad och har stegen söka, få erbjudande, teckna avtal, flytta in och bo. De fyra första ligger i Hyra. Steget bo tillför värdet Lagat fel och ligger också i Felanmälan. Vd ansvarar för erbjudandet och för hela värdeströmmen, eftersom ingen av de två ägarna svarar inför den andra.
 
+Bolaget har ett andra erbjudande på samma produkt. Uppdraget Ta ansvar säger att bolaget ska erbjuda bostäder till hushåll som kommunen anvisar. Ett anvisat hushåll går förbi kön och lovas en bostad inom två månader från anvisningen, och ett fel lagat inom veckan. Det erbjudandet har en egen värdeström, Att få en anvisad bostad, med stegen bli anvisad, få erbjudande, teckna avtal, flytta in och bo. De två värdeströmmarna delar inga steg. Steget bo finns en gång i varje, och processerna Hyra ut en lägenhet och Åtgärda en felanmälan realiserar stegen i båda. Beslut 81.
+
 Den ordningen väger lätt. Kranen droppar hos en hyresgäst i Åbrinken, och teknisk chef svarar. En annan hyresgäst flyttar in, och spisen fungerar inte. Uthyrningschefen har lovat en lägenhet som är klar att flytta in i och svarar. Till vd går bara det som rör båda delarna. Anta att hyresgästerna vill ha fel lagade inom tre dagar, och att uthyrningschefen samma år vill korta tiden från ledig lägenhet till inflyttning. Pengarna räcker till det ena, och vd väger. Sådana lägen är få, och att leva med ordningen är ett rimligt styrbeslut.
 
 ## I katalogen

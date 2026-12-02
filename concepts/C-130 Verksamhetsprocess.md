@@ -21,6 +21,8 @@ En process är ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]): den har 
 
 Resultatet är det verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]) processen lämnar ifrån sig. Den som tar emot det finns utanför processen själv. Resultat är inget eget begrepp och får ingen egen relation: det läses ur att processen skriver objektet ([[C-101 har åtkomst till]]). Ett resultat kan höra till en produkt ([[C-014 Produkt]]) eller sakna produkt. [[0045-resultatet-ar-verksamhetsobjektet-ett-beteende-lamnar-ifran-sig-produkten-ar-erbjudandet-vid-losningens-grans-och-ett-resultat-kan-sakna-produkt|Beslut 45]].
 
+En process kan realisera ([[C-094 realiseras av]]) ett steg i en värdeström ([[C-190 Värdeström]]), men den behöver inte göra det. Hos Myndigheten för föreningsstöd realiserar handläggningen Pröva ett återkrav inget steg, för ingen erbjuds ett återkrav. [[0081-en-produkt-har-flera-vardestrommar-bara-genom-flera-vardeerbjudanden-erbjudandet-riktas-till-dem-organisationen-finns-till-for-och-aterkravet-har-ingen-vardestrom|Beslut 81]].
+
 Arkivredovisningens klassificeringsstruktur läses ur verksamhetsbeteendena, inte bara ur processerna. Det står i Verksamhetsbeteende ([[C-157 Verksamhetsbeteende]], [[0067-arkivet-har-tva-enheter-handlingsslaget-lases-ur-verksamhetsbeteendet-och-handlingstypen-ar-representationen-redovisad-under-aktiviteten-dar-handlingen-kommer-in-eller-upprattas|beslut 67]]).
 
 ## Motsvarigheter
