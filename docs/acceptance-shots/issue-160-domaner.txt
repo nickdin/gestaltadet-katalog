@@ -1,0 +1,157 @@
+Ärende #160: ritningarna Styrobjekt begreppsmodell och Styrning flöde efter att Utvecklingsdomän (C-009) och Produktionsdomän (C-010) har utgått, prov kört 2026-12-02 från katalogens rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-160-domaner.py
+If wrong (en ruta visar ett utgånget begrepp, en pil saknar relation i lagret, en relation saknar pil, en ruta saknar pil, romben sitter vid Portfölj, antalet vid Portfölj är inte 1, raden i rutan Utvecklingsstyrning är en annan, en annan cell är ändrad, eller bilden visar något annat än den inbäddade ritningen): slutkod 1, en rad FEL per avvikelse och raden FALLER.
+
+På basen, före ritningarnas ändring: lagret på commit med Portfölj (C-011) ingår i Verksamhet (C-007), ritningarna som på 979f7a8 (slutkod 1):
+    1. Rutorna i Styrobjekt begreppsmodell mot lagret
+      rutor: C-007, C-008, C-009, C-010, C-011, C-012, C-013, C-014
+      FEL: rutan C-009 visar ett begrepp som har utgått (retired-ids.yaml)
+      FEL: rutan C-010 visar ett begrepp som har utgått (retired-ids.yaml)
+    2. Pilarna mot lagrets relationer
+      lagret: C-008 -> C-007, associative ingår i: concepts/C-008 Verksamhetsdomän.md:14
+      lagret: C-008 -> C-008, associative kan ingå i: concepts/C-008 Verksamhetsdomän.md:16
+      lagret: C-011 -> C-008, partitive: concepts/C-011 Portfölj.md:11
+      lagret: C-011 -> C-007, associative ingår i: concepts/C-011 Portfölj.md:15
+      lagret: C-012 -> C-011, partitive: concepts/C-012 Initiativ.md:11
+      lagret: C-013 -> C-012, generic: concepts/C-013 Projekt.md:10
+      lagret: C-014 -> C-014, associative kan bestå av: concepts/C-014 Produkt.md:21
+      pil 68: C-008 - C-007, 1..* / INGÅR I
+      pil 69: C-009 - C-008, ÄR EN TYP AV
+      FEL: pilen 69 mellan C-009 och C-008 har ingen relation i lagret
+      pil 70: C-010 - C-008, ÄR EN TYP AV
+      FEL: pilen 70 mellan C-010 och C-008 har ingen relation i lagret
+      pil 71: C-009 - C-011, 0..* / BESTÅR AV
+      FEL: pilen 71 mellan C-009 och C-011 har ingen relation i lagret
+      pil 72: C-011 - C-012, 0..* / AGGREGERAR
+      pil 73: C-011 - C-014, 0..* / BESTÅR AV
+      FEL: pilen 73 mellan C-011 och C-014 har ingen relation i lagret
+      pil 74: C-013 - C-012, ÄR EN TYP AV
+      pil e-dom-dom: C-008 - C-008, KAN INGÅ I
+      FEL: relationen C-011 -> C-008 (partitive) i lagret har ingen pil
+      FEL: relationen C-011 -> C-007 (associative ingår i) i lagret har ingen pil
+      FEL: relationen C-014 -> C-014 (associative kan bestå av) i lagret har ingen pil
+    3. De två pilarna till Portfölj (C-011)
+      FEL: pilar mellan C-008 och C-011: 0, ska vara 1
+      FEL: pilar mellan C-007 och C-011: 0, ska vara 1
+    4. Rutan Utvecklingsstyrning (C-043) i Styrning flöde
+      raden i rutan: ['styrobjekt: utvecklingsdomänen']
+      FEL: raden i rutan Utvecklingsstyrning är ['styrobjekt: utvecklingsdomänen'], ska vara "styrobjekt: verksamhetsdomänen, sedd från utformningen"
+      lagret: definition: objektbaserad styrning där styrobjektet är en verksamhetsdomän, sedd från hur dess lösningar utformas och ändras
+      FEL: layout/Styrning/Styrobjekt begreppsmodell.drawio.svg: ordet utvecklingsdomän står kvar i cell 34
+      FEL: layout/Styrning/Styrning flöde.drawio.svg: ordet utvecklingsdomän står kvar i cell 33
+      FEL: layout/Styrning/Styrobjekt begreppsmodell.drawio.svg: ordet produktionsdomän står kvar i cell 37
+    5. Resten av ritningarna mot basen
+      FEL: cell 7 skulle vara borta men finns kvar
+      FEL: cell 8 skulle vara borta men finns kvar
+      FEL: cell 34 skulle vara borta men finns kvar
+      FEL: cell 56 skulle vara borta men finns kvar
+      FEL: cell 7-id skulle vara borta men finns kvar
+      FEL: cell 7-def skulle vara borta men finns kvar
+      FEL: cell 9 skulle vara borta men finns kvar
+      FEL: cell 10 skulle vara borta men finns kvar
+      FEL: cell 37 skulle vara borta men finns kvar
+      FEL: cell 57 skulle vara borta men finns kvar
+      FEL: cell 9-id skulle vara borta men finns kvar
+      FEL: cell 9-def skulle vara borta men finns kvar
+      FEL: cell 15 skulle vara borta men finns kvar
+      FEL: cell 16 skulle vara borta men finns kvar
+      FEL: cell 44 skulle vara borta men finns kvar
+      FEL: cell 60 skulle vara borta men finns kvar
+      FEL: cell 15-id skulle vara borta men finns kvar
+      FEL: cell 15-def skulle vara borta men finns kvar
+      FEL: cell 69 skulle vara borta men finns kvar
+      FEL: cell 20 skulle vara borta men finns kvar
+      FEL: cell 70 skulle vara borta men finns kvar
+      FEL: cell 21 skulle vara borta men finns kvar
+      FEL: cell 71 skulle vara ändrad men är som på basen
+      FEL: cell 27 skulle vara ändrad men är som på basen
+      FEL: cell 73 skulle vara borta men finns kvar
+      FEL: cell 29 skulle vara borta men finns kvar
+      FEL: cell 24 skulle vara borta men finns kvar
+      FEL: cell n-e-verk-port skulle vara ny men saknas
+      FEL: cell n-e-verk-port-1 skulle vara ny men saknas
+      FEL: cell e-verk-port skulle vara ny men saknas
+      celler på basen 979f7a8: 83, celler nu: 83, orörda: 56
+      FEL: cell 5 skulle vara ändrad men är som på basen
+      FEL: cell 6 skulle vara ändrad men är som på basen
+      FEL: cell 33 skulle vara ändrad men är som på basen
+      celler på basen 979f7a8: 70, celler nu: 70, orörda: 67
+    6. Bilden mot den inbäddade ritningen
+      layout/Styrning/Styrobjekt begreppsmodell.drawio.svg: bilden är lika med en ny export, 599399 tecken
+      layout/Styrning/Styrning flöde.drawio.svg: bilden är lika med en ny export, 339294 tecken
+    FALLER: 48 fel.
+Read back (bas): slutkod 1 och FALLER med 48 fel. Rutorna C-009 och C-010 finns kvar, fyra pilar saknar relation i lagret, de två pilarna till Portfölj (C-011) saknas, och raden i Styrning flöde säger utvecklingsdomänen.
+
+På grenen, efter ändringen (slutkod 0):
+    1. Rutorna i Styrobjekt begreppsmodell mot lagret
+      rutor: C-007, C-008, C-011, C-012, C-013
+    2. Pilarna mot lagrets relationer
+      lagret: C-008 -> C-007, associative ingår i: concepts/C-008 Verksamhetsdomän.md:14
+      lagret: C-008 -> C-008, associative kan ingå i: concepts/C-008 Verksamhetsdomän.md:16
+      lagret: C-011 -> C-008, partitive: concepts/C-011 Portfölj.md:11
+      lagret: C-011 -> C-007, associative ingår i: concepts/C-011 Portfölj.md:15
+      lagret: C-012 -> C-011, partitive: concepts/C-012 Initiativ.md:11
+      lagret: C-013 -> C-012, generic: concepts/C-013 Projekt.md:10
+      pil 68: C-008 - C-007, 1..* / INGÅR I
+      pil 71: C-008 - C-011, 1 / BESTÅR AV
+      pil e-verk-port: C-007 - C-011, 1 / BESTÅR AV
+      pil 72: C-011 - C-012, 0..* / AGGREGERAR
+      pil 74: C-013 - C-012, ÄR EN TYP AV
+      pil e-dom-dom: C-008 - C-008, KAN INGÅ I
+    3. De två pilarna till Portfölj (C-011)
+      pil 71: startArrow=diamondThin vid C-008, endArrow=none vid C-011, startFill=1, endFill=None
+      pil 71: antal vid C-011: ['1'], text: ['BESTÅR AV']
+      pil e-verk-port: startArrow=diamondThin vid C-007, endArrow=none vid C-011, startFill=1, endFill=None
+      pil e-verk-port: antal vid C-011: ['1'], text: ['BESTÅR AV']
+    4. Rutan Utvecklingsstyrning (C-043) i Styrning flöde
+      raden i rutan: ['styrobjekt: verksamhetsdomänen, sedd från utformningen']
+      lagret: definition: objektbaserad styrning där styrobjektet är en verksamhetsdomän, sedd från hur dess lösningar utformas och ändras
+    5. Resten av ritningarna mot basen
+      celler på basen 979f7a8: 83, celler nu: 61, orörda: 56
+      celler på basen 979f7a8: 70, celler nu: 70, orörda: 67
+    6. Bilden mot den inbäddade ritningen
+      layout/Styrning/Styrobjekt begreppsmodell.drawio.svg: bilden är lika med en ny export, 395999 tecken
+      layout/Styrning/Styrning flöde.drawio.svg: bilden är lika med en ny export, 347888 tecken
+    HÅLLER: alla sex frågorna.
+Read back (gren): slutkod 0 och HÅLLER. Fem rutor, sex pilar, och varje pil har en relation i lagret. Båda pilarna till Portfölj (C-011) har fylld romb vid helheten och antalet 1. 56 respektive 67 celler är orörda mot basen.
+
+Kommando 2: python3 docs/acceptance-shots/issue-160-kopior.py MAPP
+Skriptet gör fem felritade kopior av grenen och kör provet på var och en.
+If wrong (provet håller på en felritad kopia): slutkod 0 och raden HÅLLER under kopians namn.
+
+    k1: slutkod 1
+      FEL: pilen e-verk-port: romben sitter vid ['C-011'], ska sitta bara vid helheten C-007
+      FEL: pilen e-verk-port: romben vid C-007 är inte fylld, och ofylld romb betyder aggregerar
+      FALLER: 2 fel.
+    k2: slutkod 1
+      FEL: pilen 71: antalet vid C-011 är ['0..*'], ska vara 1
+      FEL: cell 27 skulle vara ändrad men är som på basen
+      FALLER: 2 fel.
+    k3: slutkod 1
+      FEL: relationen C-014 -> C-014 (associative kan bestå av) i lagret har ingen pil
+      FEL: rutan C-014 har ingen pil
+      FEL: cell 15 skulle vara borta men finns kvar
+      FEL: cell 16 skulle vara borta men finns kvar
+      FEL: cell 44 skulle vara borta men finns kvar
+      FEL: cell 60 skulle vara borta men finns kvar
+      FEL: cell 15-id skulle vara borta men finns kvar
+      FEL: cell 15-def skulle vara borta men finns kvar
+      FALLER: 8 fel.
+    k4: slutkod 1
+      FEL: raden i rutan Utvecklingsstyrning är ['styrobjekt: verksamhetsdomänen, sedd från produktionen'], ska vara "styrobjekt: verksamhetsdomänen, sedd från utformningen"
+      FALLER: 1 fel.
+    k5: slutkod 1
+      FEL: layout/Styrning/Styrobjekt begreppsmodell.drawio.svg: bilden skiljer sig från en ny export av den inbäddade ritningen
+      FALLER: 1 fel.
+Read back (kopior): provet faller på alla fem.
+k1, romben vid Portfölj (C-011) i stället för vid Verksamhet (C-007): faller på fråga 3.
+k2, antalet 0..* vid Portfölj på pilen från Verksamhetsdomän (C-008): faller på fråga 3 och 5.
+k3, rutan Produkt (C-014) kvar utan pil: faller på fråga 2 och 5.
+k4, raden "sedd från produktionen" i rutan Utvecklingsstyrning: faller på fråga 4.
+k5, rätt inbäddad ritning men basens bild: faller på fråga 6.
+
+Kommando 3: ~/Devbox/interlingua/.venv/bin/interlingua check .
+    check: 209 files, no violations
+
+Så gjordes ändringen: den inbäddade ritningen togs ur filens content-attribut och skrevs om, och draw.io exporterade bilden på nytt med --embed-diagram och --svg-theme light. Sedan sattes bildens bakgrund i huvudet till #f5f5f5. Samma export av de oändrade ritningarna gav filer som är lika med basens byte för byte.
