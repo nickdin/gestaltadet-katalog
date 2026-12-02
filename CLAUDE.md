@@ -30,8 +30,8 @@ Varje text på gestaltadet.se har ett av fyra lägen (ADR 0039): skriven av Nick
 - Ny text från Claude är alltid "skriven av AI, inte granskad".
 - Så länge `settings.yaml` inte namnger någon ägare (`owner`) är märkningen avstängd, och interlingua visar inget läge; en ny text utan märkning är då inget fel.
 - Varje ordändring av Claude i en godkänd text tar bort godkännandet, även ett kommatecken. Säg det innan du ändrar i en godkänd text. Två ändringar tar inte bort det: att texten flyttas eller får en ändrad länk, och ett exakt byte av ett ord mot ett annat som Nicklas beställt.
-- Läsaren möter ordet beslut, inte ADR: "beslut 25". Ett nytt besluts första rad säger för läsaren vem som beslutade, när och varför.
-- Ingen text på sajten talar om Nicklas i tredje person. Vem som skrivit en text visas av märkningen, och en sida hänvisar till beslutet utan namn: "beslut 55". I ett beslut i `docs/adr/` är första raden, om vem som beslutade, den enda som nämner honom; resten skrivs utan namn, "avvisat" och inte "avvisat av Nicklas" (Nicklas, 2026-12-02). De äldre beslut som bryter mot det skrivs om i #255.
+- Besluten i `docs/adr/` är arbetsanteckningar och publiceras inte på gestaltadet.se (beslut 82). Ingen text på sajten hänvisar till ett beslut; beslutet nämner i stället begreppets id. Ordet är beslut, inte ADR. Ett nytt besluts första rad säger vem som beslutade, när och varför.
+- Ingen text på sajten talar om Nicklas i tredje person. Vem som skrivit en text visas av märkningen. I ett beslut i `docs/adr/` är första raden, om vem som beslutade, den enda som nämner honom; resten skrivs utan namn, "avvisat" och inte "avvisat av Nicklas" (Nicklas, 2026-12-02). De äldre beslut som bryter mot det skrivs om i #255.
 
 ## Grillningar
 

@@ -2,6 +2,8 @@
 
 Beslutat av Nicklas 11 november 2026, när han ville att läsaren på gestaltadet.se alltid ska kunna se om en text är hans egen eller skriven av AI.
 
+*Besluten ligger inte längre kvar på sajten. De är arbetsanteckningar och publiceras inte på gestaltadet.se, och ingen text på sajten hänvisar till ett beslut ([[0082-besluten-ar-arbetsanteckningar-och-publiceras-inte-pa-gestaltadet-se-och-ingen-text-pa-sajten-hanvisar-till-ett-beslut|beslut 82]]). Resten av beslutet gäller.*
+
 ## Sammanhang
 
 Nästan all text på sajten är skriven av AI. Katalogens ägare bestämmer innehållet i grillningar, och Claude skriver orden. Sajten sade inget om det. Historiken visade till och med ägarens namn ensamt på beskrivningar som Claude skrivit. En läsare kunde alltså inte skilja en text som ägaren står för ord för ord från en text som ägaren aldrig läst.
