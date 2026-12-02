@@ -74,7 +74,7 @@ Det mesta bor i ett **fastighetssystem**, en standardprodukt som leverantören d
 
 Felanmälan är en lösning: processen Åtgärda en felanmälan, bovärdarna, informationsobjekten Felanmälan och Arbetsorder och modulen Teknisk förvaltning tillsammans. Teknisk chef är dess lösningsägare, håller årsramen och svarar för att utformningen klarar målet att en felanmälan är åtgärdad inom fem arbetsdagar. Leverantören som driftar systemet är inte dess ägare.
 
-Felanmälan hör hemma hos teknisk chef, men bovärdarna arbetar på tre områdeskontor som ligger bredvid den tekniska avdelningen, inte under den. Det är en intern påverkan: så är bolaget ordnat. Teknisk chef beslutar om processen och systemet, men inte om hur många bovärdar som arbetar. Varje kontorschef beslutar om sina bovärdar, men inte om processen. Teknisk chef beslutar alltså utan att hålla hela ramen, fast den som beslutar ska ha både mandat och ram. Styrelsen har satt målet fem arbetsdagar, och ingen under vd håller båda halvorna. Ingen under vd äger en domän som rymmer både lösningen och bovärdarna, så ingen under vd svarar för målet. Tar åtgärderna åtta dagar kan teknisk chef peka på bemanningen och kontorscheferna på processen, och båda kan ha rätt. Bara vd kan väga fler bovärdar mot en ändrad process. Det är inte ett effektivt sätt att styra. Ansvaret för målet är ofullständigt hos båda, och centraliseringen har ingen valt: den följer av snittet. Styrelsen har inte fastställt någon princip för hur ansvaret delas in, så ordningen avviker inte från något styrmedel. Den som har arkitekturansvaret bedömer den som en svaghet: målet fem arbetsdagar saknar en ägare under vd.
+Felanmälan hör hemma hos teknisk chef, men bovärdarna arbetar på tre områdeskontor som ligger bredvid den tekniska avdelningen, inte under den. Det är en intern påverkan: så är bolaget ordnat. Teknisk chef beslutar om processen och systemet, men inte om hur många bovärdar som arbetar. Varje kontorschef beslutar om sina bovärdar, men inte om processen. Teknisk chef beslutar alltså utan att hålla hela ramen, fast den som beslutar ska ha både mandat och ram. Styrelsen har satt målet fem arbetsdagar, och ingen under vd håller båda halvorna. Ingen under vd äger en domän som rymmer både lösningen och bovärdarna, så ingen under vd svarar för målet. Tar åtgärderna åtta dagar kan teknisk chef peka på bemanningen och kontorscheferna på processen, och båda kan ha rätt. Bara vd kan väga fler bovärdar mot en ändrad process. Det är inte ett effektivt sätt att styra. Ansvaret för målet är ofullständigt hos båda, och centraliseringen har ingen valt: den följer av snittet. Styrelsen har inte fastställt någon princip för hur ansvaret delas in, så ordningen avviker inte från något styrmedel. IT-chefen, som bär arkitekturansvaret åt vd, bedömer den som en svaghet: målet fem arbetsdagar saknar en ägare under vd.
 
 Delningen ger också något. Teknisk chef håller en process för alla tre kontoren. Hyresgästen i Åbrinken får därför samma besked och samma tid som hyresgästen i ett annat område. Pengarna för att ändra utformningen är också skyddade. En vinter med många vattenläckor vill en kontorschef ha fler bovärdar, men hen kan inte ta pengarna som teknisk chef har för en ny version av appen.
 
@@ -86,7 +86,7 @@ Fyra vägar finns ur svagheten, och varje väg har ett pris:
 
 - Bovärdarna läggs under teknisk chef. Kontorschefen förlorar då sin personal, och närheten till området blir svagare.
 - Felanmälan skärs i tre lösningar, en per kontor. Hyresgästerna får då olika processer, och bolaget betalar tre utformningar.
-- En förvaltningschef sätts över tekniken och kontoren. Bolaget får då en nivå till, och förvaltningschefen måste själv kunna möta avvägningarna.
+- En ägare sätts över tekniken och kontoren. Är det en ny förvaltningschef får bolaget en nivå till. Är det teknisk chef får kontoren en nivå till upp till vd. Ägaren måste själv kunna möta avvägningarna.
 - Vd fastställer en regel: har ett kontor fler än fyrtio öppna felanmälningar får kontorschefen beställa en entreprenör inom attesträtten. Vinterns avvägningar stannar då på kontoret. Delningen står kvar. Den stora frågan, fler bovärdar eller en ändrad process, går fortfarande till vd, men den kommer sällan.
 
 Fyra frågor avgör hur tungt en delning väger. Hur många olika lägen kräver en avvägning? Hur långt är det från den som ser läget till den som väger? Hur länge dröjer svaret? Når det bovärden ser den som äger utformningen? Felanmälan väger tungt. Lägena är många och olika: en läcka, en hiss som står, skadedjur, och tre kontor med olika hus. Vd står långt från lägenheten, och svaret kommer när läget redan är ett annat. Besikta en lägenhet vid utflyttning väger lätt. Uthyrningschefen äger den processen och bovärdarna besiktar, men lägena är få och lika varandra. Att leva med den delningen är ett rimligt styrbeslut.
@@ -111,6 +111,30 @@ Vid sidan av det finns två system till. **Ekonomisystemet** används för bokf�
 Svagheten i Felanmälan syns i indelningen. Kranen droppar hos en hyresgäst i Åbrinken. Kundcenter tar emot anmälan, och kundcenter ligger i Uthyrning. Bovärden på områdeskontoret lagar kranen. Processen äger teknisk chef. Tar det åtta dagar finns fyra chefer att fråga: teknisk chef, uthyrningschefen, chefen för kundcenter och kontorschefen. Bara vd håller alla fyra.
 
 Attesträtten är däremot ingen svaghet. Kontorschefen godkänner underhållskostnader upp till 100 000 kronor utan att fråga teknisk chef. Det är beslutanderätt inom en ram som styrelsen redan har satt, och ingen avvägning blir liggande.
+
+## Flytten
+
+Bolaget väljer att ta sig ur svagheten i Felanmälan. Avsnitten ovan beskriver nuläget, och det här avsnittet beskriver vägen till målläget.
+
+IT-chefen bär arkitekturansvaret för hela bolaget åt vd. Bolaget har ingen anställd arkitekt. Arkitekturansvaret är ett ansvar som någon bär och ingen egen tjänst. Inför affärsplanen räknar IT-chefen de avvägningar om Felanmälan som gick till vd under året. De var elva, och de väntade i snitt tre veckor. IT-chefen skriver bedömningen: ordningen är en svaghet, eftersom målet fem arbetsdagar saknar en ägare under vd.
+
+Vd fattar styrbeslutet på bedömningen: de tre områdeskontoren blir domäner inuti Teknik. Vd beslutar, eftersom vd är den närmaste som håller både tekniken och kontoren. Styrelsen har delegerat den löpande förvaltningen till vd. Den får veta beslutet men fattar det inte. Vägen är den tredje av de fyra, en ägare över båda halvorna, och ägaren är teknisk chef.
+
+IT-chefen tar fram målarkitekturen, och vd fastställer den. Den beskriver bolaget som helhet, sett ur styrningen, och inte lösningen Felanmälan. Lösningen är nämligen densamma efter flytten. Det som ändras är bolagets indelning: fem domäner ligger direkt under vd i stället för åtta. Varje kontor är fortfarande en domän med egen kontorschef, egna bovärdar och egen ram, men domänen ligger inuti Teknik.
+
+Gapanalysen jämför nuläget med målarkitekturen och säger tre saker:
+
+- Det här upphör: de tre områdeskontoren är inte längre domäner direkt under vd, och kontorscheferna lyder inte längre under vd.
+- Det här tillkommer: de tre områdeskontoren är domäner inuti Teknik, och teknisk chef sätter kontorens ramar och ansvarar för målet fem arbetsdagar.
+- Det här är oförändrat: lösningen Felanmälan, bovärdarna på sina kontor, kontorschefen som linjechef, attesträtten upp till 100 000 kronor och kundcenter.
+
+Tar en åtgärd åtta dagar efter flytten svarar teknisk chef. Hen väger själv fler bovärdar mot en ändrad process, och frågan går inte till vd.
+
+Flytten har ett pris. I nuläget kan ingen ta pengarna för en ny version av appen till fler bovärdar en vinter med många vattenläckor. Efter flytten kan teknisk chef det. Skyddet för morgondagen ligger då hos teknisk chef själv, och vd följer varje kvartal upp balansen mellan bovärdarna och appen. Teknisk chef får också mer att hålla ihop: underhåll, nyproduktion och tre kontor. Kontorscheferna kommer ett steg längre från vd.
+
+En delning står kvar. Kundcenter ligger i Uthyrning och tar emot de felanmälningar som inte kommer i appen. Kundcenter utför alltså ett steg i Felanmälan men lyder under uthyrningschefen. Den delningen väger lätt. Steget är ett enda och lika varje gång: ta emot och registrera. De flesta hyresgäster anmäler dessutom i appen, som principen Självbetjäning före personlig service säger. Ingen avvägning om kundcenter gick till vd under året. Vd beslutar därför att kundcenter stannar i Uthyrning. Det är ett styrbeslut med sitt skäl, och vd prövar det igen om ett år.
+
+Arbetet som genomför flytten är initiativet Områdeskontoren till Teknik. Vd startar det och utser teknisk chef till ägare. Initiativet ger attestordningen en ny text, lägger kontorens budgetar under Teknik och ger kontorscheferna teknisk chef som chef. Det slutar vid årsskiftet, och flytten görs i ett steg utan något läge emellan. Initiativet står i bolagets portfölj, den som bolaget kallar investeringsportföljen, bredvid stambytena. Det står där eftersom det ändrar domäner som fyra chefer äger. Initiativet kostar knappt några pengar. Det tävlar i stället om teknisk chefs tid.
 
 ## Livskraft
 
@@ -161,7 +185,11 @@ Bolaget står för det fysiska, kunden och tekniken. Hämta härifrån exempel p
 - produkt (C-014) som går uppåt med årsredovisningen till styrelsen, och resultat som saknar produkt med uppsägningen
 - produkt (C-014) som består av produkter ur två lösningar, med Boendet i en hyrd lägenhet
 - specialiserar (C-063) och sammanställning (C-162) med Utsatt roll och Förteckning över utsatta roller
-- initiativ (C-012) med stambytet
+- initiativ (C-012) med stambytet, och med Områdeskontoren till Teknik som ändrar styrningen och inte husen
+- portfölj (C-011) med bolagets portfölj, där ett initiativ som knappt kostar pengar står bredvid stambytena
+- arkitekturansvar (C-117) som IT-chefen bär åt vd, utan att bolaget har en arkitekt
+- målarkitektur (C-054) och gapanalys (C-105) med flytten av områdeskontoren in i Teknik
+- styrbeslut (C-019) på en bedömning, med flytten och med kundcenter som stannar i Uthyrning
 - verksamhetsobjekt (C-159) och tillstånd (C-182) med lägenheten som ledig, erbjuden och uthyrd
 - målgrupp (C-145), behov (C-146), resa (C-147) och värdeerbjudande (C-148) med hyresgästen
 - värdeström (C-190) med Att hyra en bostad, och ansvaret för ett värdeerbjudande som bygger på produkter ur två lösningar
