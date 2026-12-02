@@ -19,7 +19,6 @@ associative:
     label: aggregerar
   - concept: '[[C-014 Produkt]]'
     label: kan bestå av
-partitive: '[[C-011 Portfölj]]'
 ---
 # C-014 Produkt
 
