@@ -8,7 +8,7 @@ Katalogen hade inget ord för informationens slag. Informationsmodelleringens pr
 
 Två beslut satte ramen. [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|Beslut 18]] avvisade två elementtyper för samma slags sak, så fyra typer under Informationsobjekt (`C-060`) var uteslutna. Mönstret som finns är begreppet utan elementtyp, som Sammanställning (`C-162`) och Informationsområde (`C-198`). Men de två syns i lagret genom en relation, och slaget har ingen relation som visar det. Det skulle bli det första begreppet under `C-060` som lagret inte kan läsa utan ett fält. Ett element bär i dag `id`, `type`, `level`, `sources`, `description` och `candidate`. Förebilden för ett fält som pekar på begrepp är styrningselementets `aspects`: en lista länkar till begrepp av slaget `aspect`, som `check` kontrollerar.
 
-Grillningen gick två rundor (5 + 6 frågor), och Nicklas tog rekommendationen i varje fråga. Exemplen som avgjorde gränsfallen: Hyresavtal, som har livscykel men ligger kvar och är det hyresfordringarna märks med; Betalning, som inträffar men förs genom lägen; Mätvärde, som ingen handlägger.
+Grillningen gick två rundor (5 + 6 frågor), och varje fråga avgjordes enligt rekommendationen. Exemplen som avgjorde gränsfallen: Hyresavtal, som har livscykel men ligger kvar och är det hyresfordringarna märks med; Betalning, som inträffar men förs genom lägen; Mätvärde, som ingen handlägger.
 
 ## Beslut
 

@@ -6,7 +6,7 @@ Beslutat av Nicklas 9 november 2026, när ritningarna på sajten jämfördes med
 
 ## Sammanhang
 
-Regeln i #73 är att lagret vinner: en pil utan stöd i lagret står kvar tills Nicklas värderat den, och sedan får antingen lagret relationen eller ritningen mister pilen. Pilarna var av fyra slag. Relationer som anmärkningarna och besluten redan sade, på båda sidor, utan att någon frontmatter bar dem. Relationer som lagret har på ett överordnat begrepp, så att pilen går från det ärvande begreppet när det överordnade inte är med i ritningen. Förkortningar av en väg som lagret går i två steg. Och påståenden som besluten sedan pilen ritades har avvisat eller gjort smalare.
+Regeln i #73 är att lagret vinner: en pil utan stöd i lagret står kvar tills katalogens ägare värderat den, och sedan får antingen lagret relationen eller ritningen mister pilen. Pilarna var av fyra slag. Relationer som anmärkningarna och besluten redan sade, på båda sidor, utan att någon frontmatter bar dem. Relationer som lagret har på ett överordnat begrepp, så att pilen går från det ärvande begreppet när det överordnade inte är med i ritningen. Förkortningar av en väg som lagret går i två steg. Och påståenden som besluten sedan pilen ritades har avvisat eller gjort smalare.
 
 ## Beslut
 
@@ -31,7 +31,7 @@ Regeln i #73 är att lagret vinner: en pil utan stöd i lagret står kvar tills 
 - **Verksamhetsförändring prövas mot effektmålet via bedömningen.** Lagret har redan formen det prövade → det det prövas mot. Avvisat.
 - **Relationen använder från Verksamhetsdomän till Lösning**, 0..* åt båda håll. Mekanismen är leveransprodukten. Avvisat.
 - **Pilen Princip → Referensarkitektur i ritningen**, om markeringen stod kvar. Markeringen är en spärr, och verksamhetens princip fastställs av sin bärare. Avvisat.
-- **Schemat Styrobjektet som saknas ritas om som exempelorganisationens nuläge.** Exempelorganisationerna har portfölj och lösningsägare med ram och mål; ett nuläge att rita finns inte. Avvisat; vill Nicklas ha berättelsen blir det ett nytt schema ur Objektstyrning (`C-048`) och [[0036-losningen-skars-dar-kopplingen-ar-los-ansvar-ram-och-koppling-ar-begrepp-utan-elementtyp-ramen-foljer-mandatet-och-den-som-svarar-for-en-sak-beslutar-om-den|beslut 36]].
+- **Schemat Styrobjektet som saknas ritas om som exempelorganisationens nuläge.** Exempelorganisationerna har portfölj och lösningsägare med ram och mål; ett nuläge att rita finns inte. Avvisat; behövs berättelsen blir det ett nytt schema ur Objektstyrning (`C-048`) och [[0036-losningen-skars-dar-kopplingen-ar-los-ansvar-ram-och-koppling-ar-begrepp-utan-elementtyp-ramen-foljer-mandatet-och-den-som-svarar-for-en-sak-beslutar-om-den|beslut 36]].
 
 ## Konsekvenser
 

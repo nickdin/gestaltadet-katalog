@@ -18,7 +18,7 @@ Katalogen sade att informationsägaren (`C-167`) sätter klassen på information
 
 Ett underlag prövade frågorna mot lagar, föreskrifter, metoder och granskningar: `docs/research/informationsklassning-var-klassen-sitter.md`. Fyra fynd vägde tyngst. Kontinuitetsmetoderna sätter avbrottstiden på aktiviteten, inte på informationen. De bindande svenska reglerna har tre aspekter, och spårbarhet står bara i ett allmänt råd. Säkerhetspolisen skiljer en samling av många likadana uppgifter från en samling som ger en ny uppgift. Och ingen läst källa höjer två objekt för att kopplingen mellan dem är känslig.
 
-Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna. Nicklas ändrade utfallet på en punkt. När delfrågorna var besvarade frågade han om arkitekturen över huvud taget ska bära klassningen. Arkitekturen ska vara ett stöd för informationssäkerhet, dataskydd, offentlighet och informationsförsörjning, men inte lösningen. Den frågan blev beslutets första punkt.
+Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna. Utfallet ändrades på en punkt. När delfrågorna var besvarade kom frågan om arkitekturen över huvud taget ska bära klassningen. Arkitekturen ska vara ett stöd för informationssäkerhet, dataskydd, offentlighet och informationsförsörjning, men inte lösningen. Den frågan blev beslutets första punkt.
 
 ## Beslut
 

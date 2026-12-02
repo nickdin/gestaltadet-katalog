@@ -57,7 +57,7 @@ Frågorna avgjordes på fallet Analys hos Myndigheten för föreningsstöd.
 - **Ett eget lager per exempelorganisation.** Exemplen hade då legat för sig. Ett element pekar bara på begrepp i sitt eget lager, så varje lager hade behövt en kopia av begreppen. En ändrad definition hade fått göras på flera ställen. Avvisat.
 - **En stor beskrivning per organisation.** Den hade visat allt på en gång. En läsare orkar öppna en liten beskrivning, och verkligt arbete görs en fråga i taget. Avvisat.
 - **Berättelsen flyttar in i beskrivningarna, och `docs/exempel/` blir bara en ingång.** Då hade allt om ett fall stått på ett ställe. Begreppens anmärkningar lutar sig mot texten, och den är läsbar som den är. Avvisat nu.
-- **Katalogens ägare står som ägare till beskrivningarna.** Det är sant om texten, men exemplet hade inte visat hur ägande ser ut i bruk. Vem som har skrivit en text visas på annat sätt ([[0039-varje-text-pa-sajten-sager-vem-som-skrivit-den-och-om-nicklas-godkant-den|beslut 39]]). Avvisat.
+- **Katalogens ägare står som ägare till beskrivningarna.** Det är sant om texten, men exemplet hade inte visat hur ägande ser ut i bruk. Vem som har skrivit en text visas på annat sätt ([[0039-varje-text-pa-sajten-sager-vem-som-skrivit-den-och-om-agaren-godkant-den|beslut 39]]). Avvisat.
 - **Två element, där Ta fram statistik är en del av Analysfunktionen.** Inget i texterna skiljer de två åt. Avvisat.
 - **Elementen skrivs in för hand och ritningen ritas om.** Det hade gett samma element. Katalogen hade då inte visat hur en ritning läses in. Avvisat för den första beskrivningen.
 

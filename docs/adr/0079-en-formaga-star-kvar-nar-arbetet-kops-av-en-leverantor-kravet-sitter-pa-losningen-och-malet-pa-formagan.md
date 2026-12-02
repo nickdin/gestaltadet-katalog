@@ -70,7 +70,7 @@ Frågorna avgjordes på fall hos Myndigheten för föreningsstöd och Brinkstads
 - **Frågan om en mening prövar om förmågan står kvar.** Det var rekommendationen i första rundan, gjord innan vägledningens text var läst. Testet gäller en mening i en beskrivning, inte förmågan. Rättat.
 - **De fyra sorterna blir begrepp.** Gapanalysen säger redan vad som tillkommer och upphör. Avvisat.
 - **Ändrad omfattning är nya målgrupper eller ärendeslag,** som vägledningen säger. [[0076-en-formaga-delas-nar-nagon-vill-satta-ett-eget-mal-for-delen-och-delen-star-kvar-nar-sorten-kundgruppen-eller-kanalen-forsvinner|Beslut 76]] säger att förmågan inte följer bidragssort, kundgrupp eller kanal. Avvisat.
-- **Tabellen läses ur värdeströmmen.** Det var rekommendationen i första rundan. Den blandade strategiperspektivet med verksamhetsperspektivet, och produkten ska kunna sägas komma ur förmågan. Avvisat av Nicklas.
+- **Tabellen läses ur värdeströmmen.** Det var rekommendationen i första rundan. Den blandade strategiperspektivet med verksamhetsperspektivet, och produkten ska kunna sägas komma ur förmågan. Avvisat.
 - **Frågan om köpt arbete avgörs på störningsjouren hos Brinkstadsbostäder.** Fallet var fel beskrivet: störningsjouren rycker ut vid störningar och lagar inga fel. Frågan avgjordes om på Reparation.
 
 ## Konsekvenser

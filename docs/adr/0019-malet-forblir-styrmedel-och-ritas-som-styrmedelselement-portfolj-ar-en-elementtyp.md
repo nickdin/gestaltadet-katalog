@@ -10,7 +10,7 @@ Frågan väcktes i ett samtal om portföljstyrning: hur ska det gå att rita hur
 
 Premissen stämde inte längre. Interlingua har styrmedelselement: ett element vars typ är ett styrmedel. Det har ingen detaljeringsgrad, beslutas av de antagna beskrivningar som listar det, och visas i varje vy vars perspektiv det namnger i `perspectives`. Lagret hade redan sådana, av typen bärare: organisationens verksamhetsplan, med sina huvudmål och förväntade resultat i sin text. Inget mål var skrivet.
 
-Nicklas egen informationsmodell för effektuppföljning skiljer verksamhetsmål, effektmål och produktmål. Kedjan är: initiativ realiserar produktmål, produktmål bidrar till effektmål, effektmål bidrar till verksamhetsmål. Runt effektmålet står mått, mättillfälle, utfall, prognos och effektkategori. Hans nylägesskiss byter produktmål mot leverabel och lägger till verksamhetsförmåga och verksamhetsförändring mellan leverabeln och målet. ArchiMates Goal är verksamhetsmålet, dess Outcome effektmålet.
+Underlaget var en informationsmodell för effektuppföljning som skiljer verksamhetsmål, effektmål och produktmål. Kedjan är: initiativ realiserar produktmål, produktmål bidrar till effektmål, effektmål bidrar till verksamhetsmål. Runt effektmålet står mått, mättillfälle, utfall, prognos och effektkategori. Modellens nylägesskiss byter produktmål mot leverabel och lägger till verksamhetsförmåga och verksamhetsförändring mellan leverabeln och målet. ArchiMates Goal är verksamhetsmålet, dess Outcome effektmålet.
 
 Delportföljen fanns som informationsobjekt, i informationsperspektivet. En vy håller ett perspektivs element, så initiativen i sin delportfölj kunde inte bli en vy.
 

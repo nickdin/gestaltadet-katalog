@@ -10,7 +10,7 @@ Katalogen hade delarna men inget svar. Team (`C-123`) var "en virtuell organisat
 
 Ordet tvärfunktionellt ansvar fanns inte i katalogen. Tre regler rörde det: den som svarar för en sak beslutar om den ([[0036-losningen-skars-dar-kopplingen-ar-los-ansvar-ram-och-koppling-ar-begrepp-utan-elementtyp-ramen-foljer-mandatet-och-den-som-svarar-for-en-sak-beslutar-om-den|beslut 36]]), ett ofullständigt ansvar flyttar beslut uppåt ([[0049-livskraft-ar-mattstocken-for-styrningen-samordning-granskning-komplexitet-och-centralisering-ar-nya-begrepp-kopplingen-rader-ocksa-mellan-ansvar-och-lagarna-far-en-egen-sida|beslut 49]]), och den som har en aspekts mandat beslutar aldrig i ett enskilt fall ([[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|beslut 50]]).
 
-Grillningen gick tre rundor (4 + 4 + 3 frågor) i ärendet #176. Nicklas prövade frågan om ansvaret på en huvudarkitekt som är anställd hos en chef och leder arkitekter i andra enheter.
+Grillningen gick tre rundor (4 + 4 + 3 frågor) i ärendet #176. Frågan om ansvaret prövades på en huvudarkitekt som är anställd hos en chef och leder arkitekter i andra enheter.
 
 ## Beslut
 
@@ -46,6 +46,6 @@ Grillningen gick tre rundor (4 + 4 + 3 frågor) i ärendet #176. Nicklas prövad
 
 - Team (`C-123`), Linjechef (`C-207`) och Ansvar (`C-209`) får tillägg i anmärkningen. Ingen definition är ändrad.
 - `docs/exempel/myndigheten-for-foreningsstod.md` får teamet Arkitekterna med fast ram: en huvudarkitekt hos IT-chefen och två arkitekter i två andra enheter, 40 procent var i verksamhetsplanen. Det är exemplets virtuella funktion som inte är ett fynd. Fyndet av samma slag finns hos Brinkstadsbostäder, i bovärdarna.
-- Huvudarkitekten, som ofta kallas chefsarkitekt, är lösningsägare för Arkitekturstödet i exemplet. Nicklas avgjorde det efter grillningen.
+- Huvudarkitekten, som ofta kallas chefsarkitekt, är lösningsägare för Arkitekturstödet i exemplet. Det avgjordes efter grillningen.
 - Controllern står bara i det här beslutet, inte i exemplet.
 - Ärendet #176 stängs. Ärendena #11, #65 och #154 rör samma begrepp och står kvar.

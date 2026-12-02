@@ -16,7 +16,7 @@ Katalogen hade två sorters verksamhetsdomän. Utvecklingsdomän (`C-009`) var e
 
 Registerlösningen hos Myndigheten för föreningsstöd bröt regeln. Den lämnar leveransprodukten Föreningsregistret, men handläggare registrerar nya företrädare i den varje dag, och regeringen har gett uppdraget Registerföring.
 
-Grillningen gick tolv rundor. Den prövade tre gränser och förkastade alla tre, innan Nicklas frågade om utveckling och produktion alls är två sorters domän.
+Grillningen gick tolv rundor. Den prövade tre gränser och förkastade alla tre, innan frågan kom upp om utveckling och produktion alls är två sorters domän.
 
 ## Beslut
 
@@ -41,8 +41,8 @@ Grillningen gick tolv rundor. Den prövade tre gränser och förkastade alla tre
 ## Övervägda alternativ
 
 - **Produktslaget avgör var lösningen hör hemma.** Regeln i [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|beslut 46]]. Registerlösningen lämnar en leveransprodukt och är ändå löpande produktion under ett uppdrag från regeringen. Avvisat.
-- **Två sorters domän, där utvecklingsdomänen tillhandahåller alla lösningar.** Rekommendationen i andra till sjätte rundan. Chefen för Bidragsenheten hade då verkat i två domäner, och varje enhet hade delats mitt itu utan nytta i något fall. Ersatt när Nicklas frågade om det är två sätt att se samma domän.
-- **Arbete som fullgör ett uppdrag är produktion, och arbete som håller en lösning igång hör till utvecklingen.** Rekommendationen i sjunde rundan. Nicklas prövade den på HR. HR har ett uppdrag från generaldirektören, och det har IT också, så regeln skilde inte en rekrytering från ett supportärende. Avvisat.
+- **Två sorters domän, där utvecklingsdomänen tillhandahåller alla lösningar.** Rekommendationen i andra till sjätte rundan. Chefen för Bidragsenheten hade då verkat i två domäner, och varje enhet hade delats mitt itu utan nytta i något fall. Ersatt när frågan kom upp om det är två sätt att se samma domän.
+- **Arbete som fullgör ett uppdrag är produktion, och arbete som håller en lösning igång hör till utvecklingen.** Rekommendationen i sjunde rundan. Den prövades på HR. HR har ett uppdrag från generaldirektören, och det har IT också, så regeln skilde inte en rekrytering från ett supportärende. Avvisat.
 - **Drift och support som en del av lösningens ram**, så att portföljen kan väga support mot initiativ som i [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|beslut 46]]. Då hade IT behandlats på ett annat sätt än HR. Avvisat.
 - **Verksamhetsprodukt bara för det som fullgör uppdraget utifrån.** Rekommendationen i nionde rundan. Ordet hade blivit nästan samma sak som Extern produkt (`C-119`), och en domän med inre uppdrag hade inte kunnat ha produkter som fullgör det. Återtagen.
 - **Två begrepp för uppdrag, ett yttre och ett inre.** Skillnaden syns redan i vem som fastställer uppdraget. Avvisat.

@@ -8,7 +8,7 @@ Beslutat av Nicklas i oktober 2026, när en avdelnings processkarta ritades och 
 
 ## Sammanhang
 
-På kartan gick det inte att se vad som var en process med början och slut och vad som var ett löpande ansvar. Processerna hade fått de namn cheferna använde i samtalen: blandat substantiv (Bidragsgivning, Registerföring, Dataskyddsbedömning) och verbfraser (Ta fram årsredovisningen, Granska en redovisning). Nicklas bad om en regel ur någon standard.
+På kartan gick det inte att se vad som var en process med början och slut och vad som var ett löpande ansvar. Processerna hade fått de namn cheferna använde i samtalen: blandat substantiv (Bidragsgivning, Registerföring, Dataskyddsbedömning) och verbfraser (Ta fram årsredovisningen, Granska en redovisning). Utgångspunkten var att hitta en regel ur någon standard.
 
 ## Övervägda alternativ
 

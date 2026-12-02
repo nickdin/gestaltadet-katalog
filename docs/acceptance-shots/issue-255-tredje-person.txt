@@ -1,0 +1,18 @@
+Ticket #255: bara raden "Beslutat av Nicklas" i docs/adr/ nämner Nicklas.
+
+Provet räknar rader som nämner Nicklas, förutom den första raden "Beslutat av Nicklas" i varje beslut:
+
+  awk 'FNR==1{seen=0} /Nicklas/ { if(!seen && /^Beslutat av Nicklas/){seen=1; next} n++ } END{print n+0}' docs/adr/*.md
+
+Basen (9363d4c, utdragen med git archive till en egen mapp): 136
+Resultatet (arbetskopian efter ändringen): 0
+
+Ärendet räknade 135 på basen. Provet räknar 136 på samma bas. Skillnaden är en rad, och ingen rad som provet räknar är en rad som får stå kvar.
+
+Provet föll så här på en felaktig kopia: en kopia av resultatet där raden "Hyra erbjuder Boendet, och teknisk chef svarar inför uthyrningschefen" i beslut 78 åter slutar "Avvisat av Nicklas." gav 1. Provet faller alltså på ett kvarlämnat "Avvisat av Nicklas".
+
+Kontroll av raden som får stå kvar: grep -c '^Beslutat av Nicklas' docs/adr/*.md ger 1 för alla 73 filer, på basen och på resultatet.
+
+Länkar till beslut 39: grep -rn 'om-nicklas-godkant-den' . (utanför .git) ger 0 träffar. Filen heter nu 0039-varje-text-pa-sajten-sager-vem-som-skrivit-den-och-om-agaren-godkant-den.md, och beslut 74 länkar dit.
+
+~/Devbox/interlingua/.venv/bin/interlingua check . : 209 files, no violations

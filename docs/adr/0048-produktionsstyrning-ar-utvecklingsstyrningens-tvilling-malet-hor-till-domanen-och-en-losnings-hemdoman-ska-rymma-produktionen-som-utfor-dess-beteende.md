@@ -6,9 +6,9 @@ Beslutat av Nicklas 13 november 2026, när [[0047-en-sorts-verksamhetsdoman-med-
 
 ## Sammanhang
 
-[[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]] säger att varje verksamhetsdomän (`C-008`) har en utformning och en produktion. Utvecklingsstyrning (`C-043`) styr domänen sedd från utformningen. Styrningen av produktionen hade inget begrepp: bemanningen, fördelningen av arbetet, produktionens ram och målen för produktionen. Nicklas beställde ärendet #157 eftersom ordet är vanligt och viktigt.
+[[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]] säger att varje verksamhetsdomän (`C-008`) har en utformning och en produktion. Utvecklingsstyrning (`C-043`) styr domänen sedd från utformningen. Styrningen av produktionen hade inget begrepp: bemanningen, fördelningen av arbetet, produktionens ram och målen för produktionen. Ärendet #157 beställdes eftersom ordet är vanligt och viktigt.
 
-Grillningen gick fem rundor. Nicklas drev tre saker som ändrade utfallet. Det första: att lägga ett ärende på en handläggare är inte självklart styrning, och katalogen ska inte behöva definiera ledning för att säga vad det är. Det andra: portföljen, initiativen och lösningarna finns bara för att ge effekt i produktionen, så ett mål för produktionen måste kunna nås både genom bemanningen och genom utformningen. Det tredje: när organisationen lägger en domäns utformning på ett ställe och dess produktion på ett annat är det ett fynd, inte en ordning bland andra. Ingen av de två kan då bära ansvaret för resultatet.
+Grillningen gick fem rundor. Tre saker ändrade utfallet. Det första: att lägga ett ärende på en handläggare är inte självklart styrning, och katalogen ska inte behöva definiera ledning för att säga vad det är. Det andra: portföljen, initiativen och lösningarna finns bara för att ge effekt i produktionen, så ett mål för produktionen måste kunna nås både genom bemanningen och genom utformningen. Det tredje: när organisationen lägger en domäns utformning på ett ställe och dess produktion på ett annat är det ett fynd, inte en ordning bland andra. Ingen av de två kan då bära ansvaret för resultatet.
 
 ## Beslut
 
@@ -30,12 +30,12 @@ Grillningen gick fem rundor. Nicklas drev tre saker som ändrade utfallet. Det f
 ## Övervägda alternativ
 
 - **Generaldirektörens beslut om personalbudgeten är bara verksamhetsstyrning (`C-042`).** Då hade produktionsstyrningen börjat först hos enhetschefen. Initiativstyrning (`C-045`) räknar redan den som sätter ramen till styrningen. Avvisat.
-- **Fördelningen av ett enskilt ärende är arbetsledning**, rekommendationen i första rundan. Nicklas: då måste katalogen definiera ledning mot styrning. Ersatt av att fördelningen är ett steg i handläggningen.
+- **Fördelningen av ett enskilt ärende är arbetsledning**, rekommendationen i första rundan. Invändningen: då måste katalogen definiera ledning mot styrning. Ersatt av att fördelningen är ett steg i handläggningen.
 - **Linjestyrning eller driftstyrning som term.** Linjestyrning betyder i vanligt tal all styrning genom cheferna, också av utformningen. Drift är i katalogen bara en del av produktionen. Avvisat för Produktionsstyrning, fast ordet ligger nära Produktstyrning (`C-047`).
-- **Produktionsmålen hör till produktionsstyrningen**, rekommendationen i andra rundan. Nicklas: både bemanningen och utformningen ska ses över för att nå ett mål för produktionen. Ersatt av att målet hör till domänen.
+- **Produktionsmålen hör till produktionsstyrningen**, rekommendationen i andra rundan. Invändningen: både bemanningen och utformningen ska ses över för att nå ett mål för produktionen. Ersatt av att målet hör till domänen.
 - **Ett eget begrepp för helheten, domänstyrning.** De två synsätten räcker tills någon behöver ordet. Avvisat nu.
-- **Katalogen beskriver den delade ordningen utan att värdera den**, rekommendationen i tredje rundan. Nicklas: det är just fyndet. Avvisat.
-- **Snittet mellan utformning och produktion görs till en leverans med krav**, en tredje väg ur fyndet i fjärde rundan. Nicklas: båda halvorna behövs för att nå domänens mål. Exemplet som skulle visa vägen flyttade i själva verket processen till den som har produktionen. Avvisat.
+- **Katalogen beskriver den delade ordningen utan att värdera den**, rekommendationen i tredje rundan. Invändningen: det är just fyndet. Avvisat.
+- **Snittet mellan utformning och produktion görs till en leverans med krav**, en tredje väg ur fyndet i fjärde rundan. Invändningen: båda halvorna behövs för att nå domänens mål. Exemplet som skulle visa vägen flyttade i själva verket processen till den som har produktionen. Avvisat.
 - **Exemplet Brinkstadsbostäder står orört som ett outtalat fynd.** Läsaren hade inte sett det. Avvisat: fyndet skrivs ut.
 - **Katalogens syfte, en livskraftig styrning, och cybernetikens lagar skrivs in här.** De prövas mot hela katalogen i #40. Uppskjutet dit.
 

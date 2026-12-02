@@ -14,7 +14,7 @@ Beslutat av Nicklas 2 november 2026, när ett upplägg för informationshanterin
 
 Ett upplägg för informationshantering ska svara åt fyra regelverk ur samma karta: informationssäkerhet, dataskydd, offentlighet och sekretess med diarieföring, och arkiv. Katalogen hade dataskyddets och informationssäkerhetens begrepp: Behandling (`C-168`), Behandlingsändamål (`C-163`), Rättslig grund (`C-164`), Informationstillgång (`C-166`) och Informationsägare (`C-167`). Men ingen begreppsfil nämnde allmän handling, gallring, bevarande, arkiv eller handlingstyp. Sekretess nämndes i förbigående i Uppgift (`C-161`) och Informationstillgång (`C-166`), och diariet bara i exempel.
 
-Redan innan grillningen hade Nicklas avgjort i ärendet att handling och handlingstyp inte blir begrepp. Tryckfrihetsförordningens handling, "framställning i skrift eller bild samt upptagning", är en form, och Representation (`C-085`) är "konkret form som ett informationsobjekt tar". Katalogen ritar typer: elementet Ansökningsblankett är handlingstypen, och den enskilda ansökan är förekomsten. Den potentiella handlingen i tryckfrihetsförordningen 2 kap. 6 § är en sammanställning (`C-162`) utan representation ännu.
+Redan innan grillningen var det avgjort i ärendet att handling och handlingstyp inte blir begrepp. Tryckfrihetsförordningens handling, "framställning i skrift eller bild samt upptagning", är en form, och Representation (`C-085`) är "konkret form som ett informationsobjekt tar". Katalogen ritar typer: elementet Ansökningsblankett är handlingstypen, och den enskilda ansökan är förekomsten. Den potentiella handlingen i tryckfrihetsförordningen 2 kap. 6 § är en sammanställning (`C-162`) utan representation ännu.
 
 De fyra områdena och var kravet hänger, med representationen på plats:
 
@@ -27,7 +27,7 @@ De fyra områdena och var kravet hänger, med representationen på plats:
 
 Återkommande i alla fyra är format och läsbarhet, märkning, äkthet, kopior, och händelserna inkommen, upprättad och gallrad. Gränsen går så: sekretessen sitter på uppgiften, ändamål och rättslig grund på behandlingen, behörighet och säkerhetskopia på lagringsytan, och klassen på objektet. Representationen får konsekvensen: märkningen av klassen, kopian som behandling, formatet som tillgänglighet.
 
-Grillningen gick fem rundor (9 + 2 + 5 + 2 + 1 frågor). Två svar från Nicklas ändrade utfallet. Det första: bevarande och gallring ska inte blandas in i arkitekturbeskrivningen utan höra till en egen förteckning med samma styrobjekt. Det öppnade [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]]:s mening om att ändamål och rättslig grund står i beteendets beskrivning. Det andra: begreppen ska ändå finnas i katalogen, så att förteckningen och lagret talar samma språk. Det gav Gallring som begrepp.
+Grillningen gick fem rundor (9 + 2 + 5 + 2 + 1 frågor). Två svar ändrade utfallet. Det första: bevarande och gallring ska inte blandas in i arkitekturbeskrivningen utan höra till en egen förteckning med samma styrobjekt. Det öppnade [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]]:s mening om att ändamål och rättslig grund står i beteendets beskrivning. Det andra: begreppen ska ändå finnas i katalogen, så att förteckningen och lagret talar samma språk. Det gav Gallring som begrepp.
 
 ## Beslut
 
@@ -48,8 +48,8 @@ Grillningen gick fem rundor (9 + 2 + 5 + 2 + 1 frågor). Två svar från Nicklas
 ## Övervägda alternativ
 
 - **Allmän handling som text i `C-085` utan begrepp.** Ordet används dagligen på varje myndighet, och katalogen ska svara när ordet används ([[0030-informationsomradet-ar-ett-begrepp-utan-elementtyp-ett-informationsobjekt-som-bestar-av-sina-objekt-varje-objekt-har-ett-hem-och-nivan-far-vara-grov|beslut 30]]). Avvisat.
-- **Allmän handling och handlingstyp som egna begrepp bredvid representationen.** Ärendets första bild. Nicklas avgjorde i ärendet att handlingen är formen och handlingstypen typen. Ett begrepp till hade varit samma sak sedd från lagen. Avvisat.
-- **Bevarande och gallring som text i representationens eller beteendets beskrivning**, efter mönstret i [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]] för ändamål och rättslig grund. Det var rekommendationen i första rundan. Nicklas: juridiken hör till en egen förteckning med samma styrobjekt. Ersatt av beslutet om förteckningarna.
+- **Allmän handling och handlingstyp som egna begrepp bredvid representationen.** Ärendets första bild. I ärendet var det avgjort att handlingen är formen och handlingstypen typen. Ett begrepp till hade varit samma sak sedd från lagen. Avvisat.
+- **Bevarande och gallring som text i representationens eller beteendets beskrivning**, efter mönstret i [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]] för ändamål och rättslig grund. Det var rekommendationen i första rundan. Invändningen: juridiken hör till en egen förteckning med samma styrobjekt. Ersatt av beslutet om förteckningarna.
 - **Pekare i lagret till förteckningen**, "gallras enligt informationshanteringsplanen". En kopia som ruttnar. Avvisat.
 - **Gallringsfrist som regel (`C-020`) med representationen som styrobjekt.** Styrobjekt (`C-003`) är verksamheten, en domän, en portfölj, inte en blankett. Fristen är det planen fastställer. Avvisat.
 - **Registrering som begrepp.** Ordet är vanligt, men registreringen har inget värde per anker som förteckningen håller. Den är ett steg som alltid görs. Avvisat.

@@ -10,7 +10,7 @@ Katalogen hade bara det första av två led i ansvaret för information. Ett upp
 
 Tre fakta vägde. Det första: katalogen ritar typer, inte förekomster ([[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|beslut 31]]). Ägarskap i lagret kan därför bara sättas på typen, och ansvaret för förekomsterna måste läsas ur det beteende som skapar dem. Det andra: ingen relationstyp i lagret bar informationsägarens "ansvarar för" mot objektet, fast [[0030-informationsomradet-ar-ett-begrepp-utan-elementtyp-ett-informationsobjekt-som-bestar-av-sina-objekt-varje-objekt-har-ett-hem-och-nivan-far-vara-grov|beslut 30]] härleder ägaren nedåt och [[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|beslut 31]] räknar med förteckningar "med ägare". tilldelas (`C-096`) var definierad som "utför eller ansvarar för ett annat arkitekturelements beteende", ArchiMates Assignment, och den relationen får inte gå från en roll till ett passivt objekt. Det tredje: Mandat (`C-189`) var redan "befogenhet att fastställa styrning för ett styrobjekt", och Arkitekturansvar (`C-117`) var redan ägarskapet över ett arkitekturobjekts vyer och principer.
 
-Grillningen gick sju rundor (8 + 4 + 3 + 3 + 3 + 3 + 2 frågor). Nicklas drev fyra saker som ändrade utfallet. Ansvaret för strukturen och ansvaret för de faktiska förekomsterna är olika saker, för både information och beteende. Linjechefen ska bjudas in, eftersom det är där förekomsterna hanteras. pm3:s delade ägarskap, en objektägare från verksamheten och en från IT, har aldrig fungerat och ska inte vara katalogens modell. Och strukturen får inte bli ett kaninhål där allt får en ägare.
+Grillningen gick sju rundor (8 + 4 + 3 + 3 + 3 + 3 + 2 frågor). Fyra saker ändrade utfallet. Ansvaret för strukturen och ansvaret för de faktiska förekomsterna är olika saker, för både information och beteende. Linjechefen ska bjudas in, eftersom det är där förekomsterna hanteras. pm3:s delade ägarskap, en objektägare från verksamheten och en från IT, har aldrig fungerat och ska inte vara katalogens modell. Och strukturen får inte bli ett kaninhål där allt får en ägare.
 
 ## Beslut
 
@@ -31,11 +31,11 @@ Grillningen gick sju rundor (8 + 4 + 3 + 3 + 3 + 3 + 2 frågor). Nicklas drev fy
 - **Ingen typ: Roll och Mandat räcker, ägarskapet i beteendets text.** Upplägget behöver något att peka på, och [[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|beslut 31]] väntade. Avvisat.
 - **Beteendeägare eller verksamhetsägare som term.** Det första säger ingen. Det andra krockar med Verksamhet (`C-007`) som styrobjekt. Avvisat för Processägare.
 - **tilldelas för ägandet, med typen som skiljer ägare från utförare**, rekommendationen i första rundan och ArchiMates eget sätt. Avvisat när tre saker visade sig: informationsägarens ansvar mot objektet kan inte skrivas så; två roller tilldelade samma beteende betyder då två saker; härledningen och förteckningarna behöver en relation att fråga på. Ersatt av `C-208`.
-- **Riktigheten som processägarens**, rekommendationen i andra rundan. Nicklas: då har beteendets förekomster en annan ansvarig än objektets, fast det är samma personal som hanterar båda. Ersatt av tredelningen med linjen.
+- **Riktigheten som processägarens**, rekommendationen i andra rundan. Invändningen: då har beteendets förekomster en annan ansvarig än objektets, fast det är samma personal som hanterar båda. Ersatt av tredelningen med linjen.
 - **Processägaren äger bara designen, enheten förekomsterna, och därmed informationen de skriver.** Det är tredelningen. Skillnaden mot beslutet är bara att linjechefen fick ett begrepp.
-- **Linjechef utan begrepp**, enheten som pekare. Nicklas: ordet är vanligt. Begrepp utan elementtyp.
+- **Linjechef utan begrepp**, enheten som pekare. Invändningen: ordet är vanligt. Begrepp utan elementtyp.
 - **Objektansvarig som begrepp, en gemensam typ Ägare med undertyper, Förmågeägare, Lösningsägare som begrepp, Systemägare som begrepp.** Styrobjekt ägs genom mandat, som katalogen redan har. Förmågan är vad domänen ska kunna, och domänens ledning svarar för den. En familj Ägare har inget eget innehåll. Systemägare betyder applikationen. Alla avvisade.
-- **Delat ägarskap av lösningen enligt pm3.** Nicklas: har aldrig fungerat. Avvisat.
+- **Delat ägarskap av lösningen enligt pm3.** Invändningen: har aldrig fungerat. Avvisat.
 - **Allt om informationsägarskap grillat för sig först.** Delningen typ mot förekomst behövdes för att stänga #24. Resten blev ett eget ärende.
 
 ## Konsekvenser

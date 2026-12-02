@@ -47,9 +47,9 @@ Frågorna avgjordes på fall hos Myndigheten för föreningsstöd: Beräkning av
 
 - **Alternativen står i Initiativ (`C-012`),** som ärendet frågade. Initiativet genomför ett vägval som redan är gjort. Avvisat.
 - **Två målarkitekturer för samma lösning,** som ärendet frågade. En målarkitektur uttrycker de bestämda valen, och före valet är inget bestämt. Avvisat.
-- **Frågan gäller bara alternativ före ett val.** Det var rekommendationen i första rundan. Frågan gäller också lösningar som finns bredvid varandra. Rättat av Nicklas.
-- **Provet är om enheten följer det gemensamma sättet.** Det var rekommendationen i andra rundan. Det avgörande är vilka lösningen är utformad för. Avvisat av Nicklas.
-- **Två lösningar jämförs på siffran de lämnar.** Exemplet ställde 310 öppna ansökningar mot 290. Siffran är leveransen, inte lösningen. Avvisat av Nicklas.
+- **Frågan gäller bara alternativ före ett val.** Det var rekommendationen i första rundan. Frågan gäller också lösningar som finns bredvid varandra. Rättat.
+- **Provet är om enheten följer det gemensamma sättet.** Det var rekommendationen i andra rundan. Det avgörande är vilka lösningen är utformad för. Avvisat.
+- **Två lösningar jämförs på siffran de lämnar.** Exemplet ställde 310 öppna ansökningar mot 290. Siffran är leveransen, inte lösningen. Avvisat.
 - **Kalkylbladet har ett eget ändamål för att siffran går till en annan mottagare.** Det var rekommendationen i tredje rundan. Det är leveransens ändamål. Rättat.
 - **Ett nytt begrepp Alternativ.** Arkitekturbeskrivningen rymmer det redan, och ordet står i ordlistan. Avvisat.
 - **Gapanalysen vidgas till två arkitekturobjekt.** Den säger vad som tillkommer och upphör i ett objekt över tid eller mellan förslag. Två lösningar bredvid varandra är en annan jämförelse. Avvisat.

@@ -4,7 +4,7 @@ Beslutat av Nicklas 19 oktober 2026, när det som kom ut ur processerna på en a
 
 ## Sammanhang
 
-Nicklas ville skilja produkten från verksamhetsobjektet. Produkten är erbjudandet mottagaren får; verksamhetsobjektet är flödesobjektet en process hanterar, vare sig det blir en produkt eller inte. En avdelnings processkarta ritade det som kommer ut ur en process som produkt, men många rutor var dokument och underlag: prognoser, rapporter, riktlinjer, beslut. Katalogen hade sömmen öppen: `C-060 Informationsobjekt` var mappat till både ArchiMates Business Object och Data Object, båda märkta tveksamma.
+Produkten behövde skiljas från verksamhetsobjektet. Produkten är erbjudandet mottagaren får; verksamhetsobjektet är flödesobjektet en process hanterar, vare sig det blir en produkt eller inte. En avdelnings processkarta ritade det som kommer ut ur en process som produkt, men många rutor var dokument och underlag: prognoser, rapporter, riktlinjer, beslut. Katalogen hade sömmen öppen: `C-060 Informationsobjekt` var mappat till både ArchiMates Business Object och Data Object, båda märkta tveksamma.
 
 ## Beslut
 

@@ -10,7 +10,7 @@ Unified Modeling Language (UML) 2.5.1, OMG, lästes i de kapitel katalogen möte
 
 Katalogen hade det mesta: informationsobjektet med sina uppgifter, verksamhetsobjektet med sina tillstånd, tjänsterna, rollen och aktören, applikationen med sitt gränssnitt, teknikelementen från ArchiMate-tabellen, processerna och aktiviteterna från BPMN-tabellen, och relationstyperna. Ett ord saknades: det för de värden en uppgift får anta. [[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|Beslut 24]] hade lagt dem som text i uppgiften, och statusuppgiftens värden var tillstånden.
 
-Grillningen gick två rundor (12 + 4 frågor). Nicklas gjorde två tillägg som ändrade utfallet. Han vill inte ha tveksamma rader: varje rad som pekar på två begrepp får i stället en regel som säger vilket när. Och uppräkningen är ett eget begrepp, Värdemängd, med samma skäl som Arbetssätt i [[0028-varde-ar-en-elementtyp-i-strategiperspektivet-dit-vardeerbjudandet-flyttar-arbetssatt-ar-ett-begrepp-svaret-heter-hjalp-och-vdml-tas-in-med-rakneverket-omappat|beslut 28]]: ett begrepp är ofta lika viktigt utan att någon ritning behöver det.
+Grillningen gick två rundor (12 + 4 frågor). Två tillägg ändrade utfallet. Tveksamma rader ska inte finnas: varje rad som pekar på två begrepp får i stället en regel som säger vilket när. Och uppräkningen är ett eget begrepp, Värdemängd, med samma skäl som Arbetssätt i [[0028-varde-ar-en-elementtyp-i-strategiperspektivet-dit-vardeerbjudandet-flyttar-arbetssatt-ar-ett-begrepp-svaret-heter-hjalp-och-vdml-tas-in-med-rakneverket-omappat|beslut 28]]: ett begrepp är ofta lika viktigt utan att någon ritning behöver det.
 
 ## Beslut
 
@@ -30,9 +30,9 @@ Grillningen gick två rundor (12 + 4 frågor). Nicklas gjorde två tillägg som 
 
 ## Övervägda alternativ
 
-- **Class som Informationsobjekt, tveksam**, med kommentaren att klassen vars tillståndsmaskin ritas är verksamhetsobjektet, eller **båda id på raden** som BusinessItem i VDML-tabellen. Nicklas: han gillar inte när det är tveksamt. Linjen drogs skarp: klassdiagrammets klass är alltid informationsobjektet, och verksamhetsobjektet får egna rader där UML faktiskt ritar det. Avvisat.
+- **Class som Informationsobjekt, tveksam**, med kommentaren att klassen vars tillståndsmaskin ritas är verksamhetsobjektet, eller **båda id på raden** som BusinessItem i VDML-tabellen. Invändningen: tveksamma rader ska inte finnas. Linjen drogs skarp: klassdiagrammets klass är alltid informationsobjektet, och verksamhetsobjektet får egna rader där UML faktiskt ritar det. Avvisat.
 - **Tveksamma rader för UseCase, Node, ObjectNode, simbanan, Dependency, InformationItem, Collaboration och Constraint**, första förslaget, med samma markering som i de äldre tabellerna. Ersatt av regler i kommentarerna. StructuredActivityNode gick från "process, tveksam" till omappad av samma skäl.
-- **Enumeration omappad**, med värdena som text i uppgiften enligt [[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]] och tillstånden som undantag. Nicklas: ett nytt begrepp utan typ. Värdemängd togs in.
+- **Enumeration omappad**, med värdena som text i uppgiften enligt [[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]] och tillstånden som undantag. Invändningen: ett nytt begrepp utan typ. Värdemängd togs in.
 - **Värdeförråd som huvudterm.** Värdemängd valdes, med värdeförråd och kodverk som alternativa termer. Avvisat.
 - **Actor som Aktör (`C-073`)**, för att ordet lockar. UML:s egen definition säger roll, och katalogen skiljer rollen från den som spelar den. Avvisat, och raden fick en kommentar om varför.
 - **Interface som Applikationstjänst (`C-128`)**, eftersom UML:s Interface är vad som utlovas snarare än var. Läsaren som tänker i ArchiMate väntar sig gränssnittet, och tjänsterna står i gränssnittets text. Avvisat.

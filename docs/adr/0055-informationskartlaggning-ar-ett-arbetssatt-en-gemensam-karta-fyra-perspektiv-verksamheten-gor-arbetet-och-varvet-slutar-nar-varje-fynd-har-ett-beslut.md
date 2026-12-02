@@ -12,7 +12,7 @@ Beslutat av Nicklas 17 november 2026, när han ritade ett beteende, dess informa
 
 Katalogen hade begreppen men ingen metod. Den sade vad ett informationsobjekt (`C-060`), en representation (`C-085`), en lagringsyta (`C-165`) och en behandling (`C-168`) är. Den sade också att registerförteckningen och informationshanteringsplanen upprättas ur kartan ([[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|beslut 31]]). Ingen text sade i vilken ordning arbetet görs, vem som gör det och när det är klart.
 
-Nicklas ville ha en metod för den som ska förbättra en verksamhets informationshantering ur flera perspektiv samtidigt: säkerhet, dataskydd, offentlighet och fler. Tanken var att verksamheten kartläggs en gång, med arkitekturens begrepp, och att varje perspektiv sedan arbetar på samma karta.
+Behovet var en metod för den som ska förbättra en verksamhets informationshantering ur flera perspektiv samtidigt: säkerhet, dataskydd, offentlighet och fler. Tanken var att verksamheten kartläggs en gång, med arkitekturens begrepp, och att varje perspektiv sedan arbetar på samma karta.
 
 [[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|Beslut 41]] hade redan sagt att en metod är ett arbetssätt (`C-196`). Grillningen gällde därför inte vad metoden är för slags sak. Den gällde stegen, rollerna och gränsen mellan kartan och det som varje regelverk för egna förteckningar över.
 
@@ -47,12 +47,12 @@ Nicklas ville ha en metod för den som ska förbättra en verksamhets informatio
 
 ## Övervägda alternativ
 
-- **Metoden som Nicklas eget arbetsverktyg, utanför katalogen.** Den hade då inte kunnat läsas och prövas av andra. Avvisat.
+- **Metoden som ett eget arbetsverktyg utanför katalogen.** Den hade då inte kunnat läsas och prövas av andra. Avvisat.
 - **Börja i lagringsytan.** Det hittar det som ingen använder, men ger varken behandlingarna eller handlingstyperna, som läses ur beteendet. Svepet över lagringsytorna står kvar som ett andra steg. Avvisat som början.
 - **Kartlägga ner till varje informationsobjekt innan något perspektiv börjar.** Det tar lång tid innan verksamheten får något tillbaka, och Informationsområde (`C-198`) tillåter redan en grov början. Avvisat.
 - **Verksamheten följer metoden utan arkitekt.** Då håller ingen kartan gemensam mellan varven. Avvisat.
 - **En fast ordning mellan perspektiven, med säkerheten först.** Inget perspektiv behöver ett annats resultat, bara kartan. Avvisat.
-- **Specialisten gör genomgången i sitt perspektiv.** Rekommendationen i grillningen. Nicklas avvisade den: dataskyddsombudet gör sällan arbetet, och det är inte ombudets uppdrag. Verksamheten måste göra det själv.
+- **Specialisten gör genomgången i sitt perspektiv.** Rekommendationen i grillningen. Den avvisades: dataskyddsombudet gör sällan arbetet, och det är inte ombudets uppdrag. Verksamheten måste göra det själv.
 - **Också nivån i klassen flyttar ut ur kartan.** Kartan kan då inte visa vilken nivå en lagringsyta måste klara. [[0030-informationsomradet-ar-ett-begrepp-utan-elementtyp-ett-informationsobjekt-som-bestar-av-sina-objekt-varje-objekt-har-ett-hem-och-nivan-far-vara-grov|Beslut 30]] och [[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|31]] hade behövt ändras. Avvisat.
 - **Ett varv för en hel enhet eller hela verksamheten.** Resultatet dröjer. Kostnaden för det valda är att gemensamma objekt, som Föreningsregistret, kommer upp i flera varv. Avvisat.
 - **Metoden slutar med en lista över fynd.** En lista som ingen beslutar om ändrar inget. Avvisat.

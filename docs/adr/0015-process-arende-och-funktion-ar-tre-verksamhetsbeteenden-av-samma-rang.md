@@ -4,7 +4,7 @@ Beslutat av Nicklas 19 oktober 2026, när han frågade om process, ärende och f
 
 ## Sammanhang
 
-Nicklas frågade om funktion, ärende (i CMMN:s mening) och process är tre företeelser av samma rang, som alla kan realisera en förmåga. [[0012-processer-namnges-med-verb-i-infinitiv-och-objekt|Beslut 12]] hade sagt att ett löpande ansvar, det som inte går att namnge med verb och objekt, är en verksamhetsförmåga (`C-069`). `C-077 Funktion` hade sagt att verksamheten har förmågor, inte funktioner. Nicklas ifrågasatte det: en förmåga är vad verksamheten kan, en möjlighet, medan registerhållningen och tillsynen pågår. Samtidigt är Registerhållning och Tillsyn rimliga förmågor, realiserade av processer, ärenden och funktioner.
+Frågan var om funktion, ärende (i CMMN:s mening) och process är tre företeelser av samma rang, som alla kan realisera en förmåga. [[0012-processer-namnges-med-verb-i-infinitiv-och-objekt|Beslut 12]] hade sagt att ett löpande ansvar, det som inte går att namnge med verb och objekt, är en verksamhetsförmåga (`C-069`). `C-077 Funktion` hade sagt att verksamheten har förmågor, inte funktioner. Mot det stod att en förmåga är vad verksamheten kan, en möjlighet, medan registerhållningen och tillsynen pågår. Samtidigt är Registerhållning och Tillsyn rimliga förmågor, realiserade av processer, ärenden och funktioner.
 
 ## Beslut
 

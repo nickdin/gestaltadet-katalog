@@ -19,7 +19,7 @@ Kartläggningen av en avdelnings verksamhetsinformation gav katalogen åtta begr
 ## Övervägda alternativ
 
 - **Behålla de tre som typer.** Varje ritning måste då välja mellan två boxar för samma slags sak, informationsobjekt eller sammanställning. Fältet får en box ingen ritar, och behandlingen dubblerar beteendet i verksamhetsperspektivet. Avvisat.
-- **Behandling som typ i informationsperspektivet med vidgad definition.** Perspektivets ägare äger behandlingarna, men beteendet finns redan i verksamhetsperspektivet. En informationsägare ska läsa andra perspektiv, inte ha allt i sitt eget. Avvisat av Nicklas.
+- **Behandling som typ i informationsperspektivet med vidgad definition.** Perspektivets ägare äger behandlingarna, men beteendet finns redan i verksamhetsperspektivet. En informationsägare ska läsa andra perspektiv, inte ha allt i sitt eget. Avvisat.
 - **Behandling som verksamhetsbeteende bredvid process, handläggning och funktion.** Den drunknar bland processerna, och den är ingen fjärde sorts beteende utan en synvinkel på de tre. Avvisat.
 - **Entitet som andraterm eller föredragen term.** Fällan är att kollegan hör "en rad". Avvisat; entitetstyp är tillåten i stället.
 - **Två typer, entitet för det informationen handlar om och informationsobjekt för mängderna.** Samma gränsdragningsproblem som sammanställningen gav. Skillnaden är detaljeringsgrad, och den har lagret redan. Avvisat.

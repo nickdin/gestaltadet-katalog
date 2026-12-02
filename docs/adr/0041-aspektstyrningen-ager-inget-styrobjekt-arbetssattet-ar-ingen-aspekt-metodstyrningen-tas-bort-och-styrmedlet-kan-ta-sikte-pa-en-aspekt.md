@@ -8,7 +8,7 @@ Beslutat av Nicklas 12 november 2026, när två fynd om Metodstyrning (`C-051`) 
 
 Granskningen i #43 hade två fynd om Metodstyrning (`C-051`). Det första, F19: definitionen gjorde den till en aspektbaserad styrning med aspekten arbetssätt och metod, men den aspekten finns inte bland de fyra som Aspekt (`C-004`) räknar upp. Det andra, F20: [[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]] avgränsade metodstyrningen till hur arkitekturen arbetas fram, medan [[0028-varde-ar-en-elementtyp-i-strategiperspektivet-dit-vardeerbjudandet-flyttar-arbetssatt-ar-ett-begrepp-svaret-heter-hjalp-och-vdml-tas-in-med-rakneverket-omappat|beslut 28]] och Arbetssätt (`C-196`) lät den gälla valet av arbetssätt i allmänhet.
 
-[[0037-arkitekturen-finns-alltid-bararen-bar-bedomningar-hallningen-ar-intern-paverkan-regeln-lamnar-inget-bedomningsutrymme-och-principen-star-i-en-barare-som-den-med-mandat-faststaller|Beslut 37]] sköt fynden hit. Nicklas ville först pröva styrlogiken i ett stycke: Styrning (`C-002`), Styrobjekt (`C-003`), Aspekt (`C-004`), Objektbaserad styrning (`C-005`) och Aspektbaserad styrning (`C-006`). Han frågade också om metod är något annat än beteende och arbetssätt.
+[[0037-arkitekturen-finns-alltid-bararen-bar-bedomningar-hallningen-ar-intern-paverkan-regeln-lamnar-inget-bedomningsutrymme-och-principen-star-i-en-barare-som-den-med-mandat-faststaller|Beslut 37]] sköt fynden hit. Först skulle styrlogiken prövas i ett stycke: Styrning (`C-002`), Styrobjekt (`C-003`), Aspekt (`C-004`), Objektbaserad styrning (`C-005`) och Aspektbaserad styrning (`C-006`). Frågan var också om metod är något annat än beteende och arbetssätt.
 
 Katalogen sade inte heller varifrån en aspektbaserad styrning har sin befogenhet. Mandat (`C-189`) gäller ett styrobjekt, och ett styrobjekt har en ägare, aldrig två ([[0035-processagaren-ar-en-roll-linjechefen-ett-begrepp-agandet-skrivs-med-ansvarar-for-typerna-ags-och-forekomsterna-svarar-linjen-for-och-styrobjekten-ags-genom-mandat|beslut 35]]).
 
@@ -29,7 +29,7 @@ Katalogen sade inte heller varifrån en aspektbaserad styrning har sin befogenhe
 - **Arbetssätt som femte aspekt**, så att Metodstyrnings definition blir sann. Arbetssättet är en egenskap hos beteendet och inte hos allt som styrs. Avvisat.
 - **En namngiven styrning per aspekt**, med två nya begrepp för säkerheten och juridiken. Två begrepp utan användning kostar mer än luckan. Avvisat.
 - **Arbetssätt som en sort av referensarkitektur.** Scrum finns innan någon antagit det, och en referensarkitektur är antagen. Avvisat.
-- **Metodstyrning kvar som begrepp eller som hänvisning i Arbetssätt (`C-196`).** Nicklas vill inte ha ordet med som begrepp. Avvisat.
+- **Metodstyrning kvar som begrepp eller som hänvisning i Arbetssätt (`C-196`).** Ordet ska inte vara med som begrepp. Avvisat.
 - **En relation till Aspekt per sort av styrmedel.** [[0037-arkitekturen-finns-alltid-bararen-bar-bedomningar-hallningen-ar-intern-paverkan-regeln-lamnar-inget-bedomningsutrymme-och-principen-star-i-en-barare-som-den-med-mandat-faststaller|Beslut 37]] avvisade den för arkitekturprincipen. En relation på familjen säger samma sak en gång. Avvisat.
 
 ## Konsekvenser

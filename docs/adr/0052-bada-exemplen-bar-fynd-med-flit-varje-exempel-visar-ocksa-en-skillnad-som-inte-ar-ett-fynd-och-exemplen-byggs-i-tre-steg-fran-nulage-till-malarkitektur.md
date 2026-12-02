@@ -4,11 +4,11 @@ Beslutat av Nicklas 15 november 2026, när exempelorganisationerna skulle ritas 
 
 ## Sammanhang
 
-Ritningarna i `layout/` visar bara katalogens begrepp. Ingen ritning visar ett exempel. Nicklas beställde ärendet #161 i grillningen för #157: ritningar och arkitekturbeskrivningar av exempelorganisationerna är en mycket viktig pusselbit för läsarna.
+Ritningarna i `layout/` visar bara katalogens begrepp. Ingen ritning visar ett exempel. Ärendet #161 beställdes i grillningen för #157, eftersom ritningar och arkitekturbeskrivningar av exempelorganisationerna är en mycket viktig pusselbit för läsarna.
 
 Exemplen hade ett enda fynd. Hos Brinkstadsbostäder äger teknisk chef lösningen Felanmälan, och bovärdarna arbetar på tre områdeskontor bredvid. Myndigheten för föreningsstöd var motbilden, där allt stämmer.
 
-Grillningens första runda frågade vilka domäner exemplen har. Nicklas vände på frågan: exemplen ska visa fynden för en läsare, så domänerna och organisationen ska inte stämma överens överallt. Först bestäms vilka fynd läsaren ska se. Sedan byggs indelningen så att fynden uppstår.
+Grillningens första runda frågade vilka domäner exemplen har. Frågan vändes: exemplen ska visa fynden för en läsare, så domänerna och organisationen ska inte stämma överens överallt. Först bestäms vilka fynd läsaren ska se. Sedan byggs indelningen så att fynden uppstår.
 
 ## Beslut
 

@@ -8,7 +8,7 @@ Beslutat av Nicklas 1 december 2026, när [[0066-formagan-och-vardestrommen-ar-i
 
 Frågan avgjordes på Brinkstadsbostäder. Bolaget lovar den som söker bostad en bostad på kötid och ett fel lagat inom veckan. Uthyrningschefen äger lösningen Hyra, och teknisk chef äger lösningen Felanmälan.
 
-Grillningen började i att exemplet bara hade en produkt, Boendet i en hyrd lägenhet. Rekommendationen var att Hyra erbjuder den och att teknisk chef svarar inför uthyrningschefen, som ekonomichefen svarar inför chefen för Bidragsenheten i [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|beslut 66]]. Nicklas avvisade det: en produkt kan bestå av produkter, och teknisk chef svarar själv mot hyresgästen för sin del.
+Grillningen började i att exemplet bara hade en produkt, Boendet i en hyrd lägenhet. Rekommendationen var att Hyra erbjuder den och att teknisk chef svarar inför uthyrningschefen, som ekonomichefen svarar inför chefen för Bidragsenheten i [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|beslut 66]]. Det avvisades: en produkt kan bestå av produkter, och teknisk chef svarar själv mot hyresgästen för sin del.
 
 ## Beslut
 
@@ -49,13 +49,13 @@ Grillningen började i att exemplet bara hade en produkt, Boendet i en hyrd läg
 
 ## Övervägda alternativ
 
-- **Hyra erbjuder Boendet, och teknisk chef svarar inför uthyrningschefen.** Det var rekommendationen i första rundan. Hyresgästen vänder sig själv till Felanmälan, och den lösningen har ett eget löfte. Avvisat av Nicklas.
+- **Hyra erbjuder Boendet, och teknisk chef svarar inför uthyrningschefen.** Det var rekommendationen i första rundan. Hyresgästen vänder sig själv till Felanmälan, och den lösningen har ett eget löfte. Avvisat.
 - **En av ägarna ansvarar alltid för helheten.** Utan krav och överenskommelse kan ingen av dem svara för den andras del. Finns de är bidraget en leveransprodukt, och [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|beslut 66]] gäller redan. Avvisat.
 - **Två erbjudanden, ett per lösning.** Hyresgästen hade mött två löften som följer bolagets indelning och inte behovet. Avvisat.
 - **Ett eget begrepp för delen.** Delen är en produkt, och består av bär resten. Avvisat.
 - **En lösning pekas ut för den sammansatta produkten.** Pekas Hyra ut beslutar uthyrningschefen också om felen. Avvisat.
-- **Ordningen väger tungt hos Brinkstadsbostäder, eftersom felen är många och olika.** Det var rekommendationen i andra rundan. Felen når aldrig vd, för teknisk chef svarar för dem. Avvisat av Nicklas.
-- **Spisen som inte fungerar vid inflyttningen går till vd.** Det var rekommendationen i tredje rundan. Uthyrningschefen har lovat en lägenhet som är klar att flytta in i och svarar själv. Avvisat av Nicklas.
+- **Ordningen väger tungt hos Brinkstadsbostäder, eftersom felen är många och olika.** Det var rekommendationen i andra rundan. Felen når aldrig vd, för teknisk chef svarar för dem. Avvisat.
+- **Spisen som inte fungerar vid inflyttningen går till vd.** Det var rekommendationen i tredje rundan. Uthyrningschefen har lovat en lägenhet som är klar att flytta in i och svarar själv. Avvisat.
 
 ## Konsekvenser
 
@@ -63,7 +63,7 @@ Grillningen började i att exemplet bara hade en produkt, Boendet i en hyrd läg
 - Produkt (`C-014`), Värdeerbjudande (`C-148`) och Värdeström (`C-190`) har fått text om detta. Exemplet i Värdeström heter nu Att hyra en bostad och har steget bo.
 - `docs/exempel/brinkstadsbostader.md` har fått Boendets två delar, värdeströmmen, spisen och vd:s vägning.
 - [[0066-formagan-och-vardestrommen-ar-inga-styrobjekt-men-nagon-ansvarar-for-dem-loftet-ar-ett-varde-och-vardestrommen-visar-vilken-formaga-som-ska-bli-battre|Beslut 66]] har fått en not om att frågan är avgjord. [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|Beslut 46]] står oförändrat: en produkt utan delar erbjuds fortfarande av exakt en lösning.
-- Fallet där vd väger tre dagar mot kortare tid till inflyttning är skrivet efter grillningen och inte prövat av Nicklas.
+- Fallet där vd väger tre dagar mot kortare tid till inflyttning är skrivet efter grillningen och inte prövat i någon grillning.
 - Den svaghet exemplet redan har, att bovärdarna arbetar på områdeskontoren, är en annan sak och står kvar som den är.
 - Ingen produkt och ingen värdeström hos Brinkstadsbostäder finns i lagret än.
 - Artikeln om förmågan och dess grannar (#207) har fått sin förutsättning.

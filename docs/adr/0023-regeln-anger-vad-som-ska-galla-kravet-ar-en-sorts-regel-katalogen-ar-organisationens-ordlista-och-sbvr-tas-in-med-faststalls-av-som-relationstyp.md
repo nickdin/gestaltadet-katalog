@@ -8,7 +8,7 @@ Beslutat av Nicklas 30 oktober 2026, när katalogen ställdes mot Semantics of B
 
 SBVR 1.5 (Semantics of Business Vocabulary and Business Rules, OMG) lästes i texten. SBVR är ingen ritnotation. Den standardiserar två saker: en ordlista med begrepp, deras beteckningar och definitioner, på ISO 1087:s grund, och en regelbok med verksamhetsregler skrivna som meningar. Ordlistan möter katalogen själv: begreppen, termerna, definitionerna och de generiska och partitiva relationerna, det interlingua redan speglar i SKOS och ISO 25964 (interlinguas beslut 13). Regelboken möter styrmedlen.
 
-SBVR:s regel förpliktar eller förbjuder ett sakläge och vidtar ingen åtgärd. Handlingen för att nå läget står utanför regeln. Regel (`C-020`) sade handlingen, "vad som ska göras eller inte göras", eftersom Krav (`C-021`) tagit objektet: "regelns objektriktade motsvarighet". SBVR delar inte så. Nicklas kände skavet i uppdelningen innan han kunde säga vad det var.
+SBVR:s regel förpliktar eller förbjuder ett sakläge och vidtar ingen åtgärd. Handlingen för att nå läget står utanför regeln. Regel (`C-020`) sade handlingen, "vad som ska göras eller inte göras", eftersom Krav (`C-021`) tagit objektet: "regelns objektriktade motsvarighet". SBVR delar inte så. Uppdelningen skavde innan någon kunde säga varför.
 
 SBVR:s andra regelsort är definitionsregeln: det som alltid gäller av nödvändighet, "varje hyra har exakt en bilgrupp". Den ändrar aldrig begreppet utan säger vad som följer av det. Regelns anmärkning sköt redan sådant till definitionerna och beslutslogiken. SBVR:s råd, advice, bekräftar att en frihet finns. Det skrivs ner för att minnas att en regelfråga avgjordes med "ingen regel".
 
@@ -31,13 +31,13 @@ Ramen från [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-
 
 ## Övervägda alternativ
 
-- **Behålla Regelns definition om handlingen** och lägga SBVR:s läge i anmärkningen. Nicklas föredrog SBVR:s definition när skillnaden blev synlig. Avvisat.
+- **Behålla Regelns definition om handlingen** och lägga SBVR:s läge i anmärkningen. När skillnaden blev synlig föredrogs SBVR:s definition. Avvisat.
 - **Krav pensioneras och blir tillåten term på Regel**, eller **Krav och Regel som syskon under Styrmedel som i dag.** Det första tappar ordet arkitekter använder och ArchiMates Requirement-rad. Det andra behåller två rader för ett SBVR-begrepp och tvingar varje mening att sorteras i handling eller objekt, vilket SBVR säger är samma sak. Avvisade.
-- **Multipliciteten som informationsmodellens inre, ritad i modelleringsverktyget**, som beslutstabellen i [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]]. Avvisat av Nicklas: [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]] tog in processens inre som relationer, begreppsmodellerna har multiplicitet redan, och lagret ska bära det ritningarna visar.
+- **Multipliciteten som informationsmodellens inre, ritad i modelleringsverktyget**, som beslutstabellen i [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]]. Avvisat: [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]] tog in processens inre som relationer, begreppsmodellerna har multiplicitet redan, och lagret ska bära det ritningarna visar.
 - **Nytt styrmedel Definitionsregel.** Det som alltid gäller är inget någon prövas mot; det hör till begreppet. Avvisat.
 - **Katalogen bara arkitekturens begrepp, verksamhetens ord i elementets beskrivning**, eller **hela verksamhetens ordlista på en gång.** Det första lämnar informationsobjektets anmärkning utan täckning. Det andra är inte arkitekturens uppgift. Katalogen växer med de begrepp arkitekturen behöver. Avvisade.
 - **Katalogen pekar på en termbank med `mappings`.** Ingen finns; interlingua är termbanken. Faller.
-- **Rådet som Bedömningsutrymme (`C-028`).** Nicklas tvivlade med rätta: bedömningsutrymmet är utrymmet i en regel som finns, rådet säger att ingen finns. Avvisat.
+- **Rådet som Bedömningsutrymme (`C-028`).** Tvivlet var befogat: bedömningsutrymmet är utrymmet i en regel som finns, rådet säger att ingen finns. Avvisat.
 - **Relationen fastställs av bara till Aktör.** Ofta fattar en roll beslutet, chefen för en organisationsenhet, eller en namngiven person med delegation. Målet vidgades till aktör, roll och forum. **Beslutas av som föredragen term.** Fastställa är förvaltningens ord och täcker både att skapa och att anta. Tillåten term i stället.
 - **Mandatet som relation nu, "har mandat över" från aktör till styrobjekt.** BMM har begreppen för det och är nästa delfråga. Avvisat för nu.
 - **Nya fält i interlingua för nödvändighet, källa och identifiering**, eller **ingenting, prosan räcker.** Fält innan man vet vilka som bär är för tidigt. Prosa utan etikett gör nödvändigheten osynlig. Konventionen först. Avvisade.

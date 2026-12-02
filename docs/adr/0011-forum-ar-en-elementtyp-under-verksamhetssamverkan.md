@@ -4,7 +4,7 @@ Beslutat av Nicklas i oktober 2026, när en avdelnings beslutskarta visade ett d
 
 ## Sammanhang
 
-Katalogen hade inget eget ord för ett forum, fast beslutskartan över hur avdelningen beslutar ritade ett dussin sådana. Avdelningens beslutsforum, föredragningarna, ledningsgrupperna, pulsmötena och råden, var typade som verksamhetssamverkan (C-141), ArchiMates Business Collaboration. Beskrivningen hade en öppen fråga om aktör (C-073) var det rätta i stället. Nicklas frågade om det alls behövs ett element för ett forum: ett forum är i alla fall ingen egen aktör.
+Katalogen hade inget eget ord för ett forum, fast beslutskartan över hur avdelningen beslutar ritade ett dussin sådana. Avdelningens beslutsforum, föredragningarna, ledningsgrupperna, pulsmötena och råden, var typade som verksamhetssamverkan (C-141), ArchiMates Business Collaboration. Beskrivningen hade en öppen fråga om aktör (C-073) var det rätta i stället. Frågan blev om det alls behövs ett element för ett forum, eftersom ett forum i alla fall inte är en egen aktör.
 
 ## Övervägda alternativ
 

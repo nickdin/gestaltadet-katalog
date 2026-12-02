@@ -8,7 +8,7 @@ Beslutat av Nicklas 30 oktober 2026, när katalogen började ställas mot standa
 
 Specifikationerna lästes i texten (BPMN 2.0.2, CMMN 1.1, DMN 1.7 Beta1). BPMN: en aktivitet är arbete som utförs inom en process, atomär (Task) eller sammansatt (Sub-Process). En ad hoc-delprocess har steg utan fast ordning. CMMN: ett ärende är ett förfarande kring ett subjekt för att nå ett utfall. Uppgiften är en atomär arbetsenhet, etappen är ett planfragment och milstolpen är ett nåbart mål utan eget arbete. DMN: Decision bestämmer ett utfall ur indata med beslutslogik. Business Knowledge Model är en funktion som kapslar in verksamhetskunskap, Input Data är information beslutet använder och Knowledge Source är en auktoritet bakom beslutet.
 
-Nicklas ram för hela genomgången av OMG:s specifikationer: lagret beskriver beståndsdelarna i beteendet, inte bara pekar ut beteendet. Interlingua är ett begreppssystem som slår ihop klokskapen ur ArchiMate, BPMN, CMMN, DMN och de övriga notationerna och begreppsmodellerna till en sammanhängande bild av en verksamhet. Var och en av källorna har sina luckor. Lagret fyller luckorna efter hand som de upptäcks, och mappningstabeller skrivs på rätt ställe redan när en notation tas in. ArchiMate är en av källorna, inte måttet.
+Ramen för hela genomgången av OMG:s specifikationer: lagret beskriver beståndsdelarna i beteendet, inte bara pekar ut beteendet. Interlingua är ett begreppssystem som slår ihop klokskapen ur ArchiMate, BPMN, CMMN, DMN och de övriga notationerna och begreppsmodellerna till en sammanhängande bild av en verksamhet. Var och en av källorna har sina luckor. Lagret fyller luckorna efter hand som de upptäcks, och mappningstabeller skrivs på rätt ställe redan när en notation tas in. ArchiMate är en av källorna, inte måttet.
 
 ## Beslut
 
@@ -23,16 +23,16 @@ Nicklas ram för hela genomgången av OMG:s specifikationer: lagret beskriver be
 
 ## Övervägda alternativ
 
-- **Behålla [[0017-handlaggning-ar-en-elementtyp-under-verksamhetsbeteende|beslut 17]]: aktivitet bara i process, handläggningens steg som text.** Skillnaden kom ur verktygets gräns, inte ur verksamheten. CMMN:s uppgift är samma byggsten som BPMN:s. Avvisat av Nicklas.
-- **Aktivitet som ett begrepp med helhet i text, länken kvar på Process eller struken.** Säger sanningen men kan inte ritas. Nicklas vill kunna modellera aktivitetsflödet i en process, och då måste aktiviteten vara en typ i lagret. Avvisat.
+- **Behålla [[0017-handlaggning-ar-en-elementtyp-under-verksamhetsbeteende|beslut 17]]: aktivitet bara i process, handläggningens steg som text.** Skillnaden kom ur verktygets gräns, inte ur verksamheten. CMMN:s uppgift är samma byggsten som BPMN:s. Avvisat.
+- **Aktivitet som ett begrepp med helhet i text, länken kvar på Process eller struken.** Säger sanningen men kan inte ritas. Aktivitetsflödet i en process ska kunna modelleras, och då måste aktiviteten vara en typ i lagret. Avvisat.
 - **Ändra interlingua så att helhetslänken får peka på flera begrepp.** Behövs inte när typerna följer perspektiven: varje typ får sin egen helhet. Avvisat för nu.
 - **Vägskälet som egen elementtyp per perspektiv** med sorterna uteslutande, parallell och inkluderande. En ruta som bara betyder "här delar sig pilen". Avgörandet självt får i stället en plats i beslutslogiken. Avvisat. **Vägskälet som text i relationen** utan element. Tappar var avgörandet sker. Avvisat.
 - **Uppgiftssorterna som typer.** Elva typer till som säger det relationerna redan säger. Avvisat.
 - **Etappen som eget begrepp.** Lagret nästlar redan med "rymmer" ([[0015-process-arende-och-funktion-ar-tre-verksamhetsbeteenden-av-samma-rang|beslut 15]]). Avvisat, med villkoret att anmärkningarna förklarar nästlingen.
 - **Tillstånd som elementtyp nu**, eller **bara händelsen utan begreppet**. ArchiMate har ingen tillståndstyp, och BPMN sätter tillståndet på dataobjektet. Typen bör vänta på den spec som äger frågan, men ordet behöver ett hem dit SDMN-genomgången kan peka. Avvisat åt båda hållen.
-- **Beslutslogik som begrepp utan elementtyp**, eller **inget nytt begrepp alls**. Logiken ska återanvändas på flera ställen i arkitekturen, och då måste den vara ett element som kan knytas. Avvisat av Nicklas.
+- **Beslutslogik som begrepp utan elementtyp**, eller **inget nytt begrepp alls**. Logiken ska återanvändas på flera ställen i arkitekturen, och då måste den vara ett element som kan knytas. Avvisat.
 - **Inriktningsbeslut** eller **Vägval** för `C-019`. Det första betyder ofta något bredare än en enskild fråga, det andra saknar ordet beslut. Avvisat.
-- **Motsvarigheterna som tabell i beslutet, filer i `mapping/` först när något exporterar dit.** Avvisat av Nicklas: tabellerna skrivs på rätt ställe redan nu, och interlinguas poäng är att ta in notationerna, inte att hålla ArchiMate som mått.
+- **Motsvarigheterna som tabell i beslutet, filer i `mapping/` först när något exporterar dit.** Avvisat: tabellerna skrivs på rätt ställe redan nu, och interlinguas poäng är att ta in notationerna, inte att hålla ArchiMate som mått.
 
 ## Konsekvenser
 

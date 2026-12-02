@@ -4,7 +4,7 @@ Beslutat av Nicklas 12 oktober 2026, när den första avdelningen beskrevs och d
 
 ## Sammanhang
 
-Katalogen hade Initiativ (C-012) och Projekt (C-013) som begrepp utan `kind`: styrobjekt som portföljstyrningen och initiativstyrningen känner till, men inget som kan skrivas som element. När avdelningen beskrevs kunde de pågående insatserna därför bara stå som text i beskrivningen: en ny e-tjänst, ett systembyte, en upphandling. Kartan visade aldrig vad som pågår, och ingen relation kunde ritas mellan ett initiativ och det det ändrar. Samtidigt vill Nicklas kunna visa spårbarheten uppdrag, förmåga, initiativ och realisering i en och samma bild.
+Katalogen hade Initiativ (C-012) och Projekt (C-013) som begrepp utan `kind`: styrobjekt som portföljstyrningen och initiativstyrningen känner till, men inget som kan skrivas som element. När avdelningen beskrevs kunde de pågående insatserna därför bara stå som text i beskrivningen: en ny e-tjänst, ett systembyte, en upphandling. Kartan visade aldrig vad som pågår, och ingen relation kunde ritas mellan ett initiativ och det det ändrar. Samtidigt ska en och samma bild kunna visa spårbarheten uppdrag, förmåga, initiativ och realisering.
 
 ## Övervägda alternativ
 

@@ -4,7 +4,7 @@ Beslutat av Nicklas 13 november 2026, när en genomgång av [[0041-aspektstyrnin
 
 ## Sammanhang
 
-[[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|Beslut 41]] till 49 fattades på två dagar. Flera av dem flyttade ansvar mellan lösningens ägare, linjechefen och domänens ägare. Nicklas bad om en genomgång av om besluten sade emot varandra.
+[[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|Beslut 41]] till 49 fattades på två dagar. Flera av dem flyttade ansvar mellan lösningens ägare, linjechefen och domänens ägare. Ärendet var en genomgång av om besluten sade emot varandra.
 
 Genomgången fann sex motsägelser:
 
@@ -15,7 +15,7 @@ Genomgången fann sex motsägelser:
 5. Forum (`C-156`) och Delegation (`C-214`) lät ett forum besluta. Initiativ (`C-012`) och Objektstyrning (`C-048`) sade att ett forum inte beslutar.
 6. Supporten för Föreningsregistret låg hos IT, och [[0048-produktionsstyrning-ar-utvecklingsstyrningens-tvilling-malet-hor-till-domanen-och-en-losnings-hemdoman-ska-rymma-produktionen-som-utfor-dess-beteende|beslut 48]] kallar det ett fynd när en lösnings produktion ligger i en annan domän.
 
-Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna. Nicklas ändrade utfallet på två punkter. Han avvisade förslaget att ett forum får besluta i en fråga som en regel har lagt där. Och han gav skälet till att aspekten kan fastställa regler utan egen ram: en aspekt levererar inget utfall.
+Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna. Utfallet ändrades på två punkter. Förslaget att ett forum får besluta i en fråga som en regel har lagt där avvisades. Och skälet till att aspekten kan fastställa regler utan egen ram är att en aspekt inte levererar något utfall.
 
 ## Beslut
 
@@ -39,7 +39,7 @@ Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två ex
 
 ## Övervägda alternativ
 
-- **Ett forum beslutar i en avgränsad fråga som en regel har lagt där.** Rekommendationen i andra rundan, och det [[0043-en-princip-klarar-tre-fragor-innehallet-avgor-om-den-ar-en-arkitekturprincip-avvikelsen-ar-ett-eget-begrepp-och-policyn-ar-en-barare|beslut 43]] sade. Nicklas: ett råd om arkitekturen är alltid ett råd, och den som beslutar är ägaren eller ägaren ovanför. Avvisat.
+- **Ett forum beslutar i en avgränsad fråga som en regel har lagt där.** Rekommendationen i andra rundan, och det [[0043-en-princip-klarar-tre-fragor-innehallet-avgor-om-den-ar-en-arkitekturprincip-avvikelsen-ar-ett-eget-begrepp-och-policyn-ar-en-barare|beslut 43]] sade. Invändningen: ett råd om arkitekturen är alltid ett råd, och den som beslutar är ägaren eller ägaren ovanför. Avvisat.
 - **Aspekten föreslår regeln, och ägaren av det omslutande fastställer den.** Då hade [[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|beslut 41]] inte stått kvar, och generaldirektören hade fått fastställa varje ekonomiregel själv. Avvisat.
 - **Aspekten avgör undantag från sina egna regler.** Ekonomichefen hade då beslutat om Bidragsenhetens bemanning utan att stå för målet om fyra månader. Avvisat.
 - **Regeln om ram och mandat som spärr**, så att katalogen inte kan beskriva ett beslut som bryter mot den. Katalogen ska kunna visa hur en organisation faktiskt ser ut och förklara hindret. Avvisat.

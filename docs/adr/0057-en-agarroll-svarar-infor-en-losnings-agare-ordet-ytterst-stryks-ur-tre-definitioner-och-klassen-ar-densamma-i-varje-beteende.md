@@ -12,7 +12,7 @@ Beslutat av Nicklas 17 november 2026, när [[0050-ett-beslut-fattas-av-den-som-h
 
 Ärendet gällde bara Processägare. Samma ord stod i de två andra definitionerna, och grillningen tog med dem.
 
-Grillningen gick fyra rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna. Nicklas ändrade utfallet på en punkt. Rekommendationen i första rundan var att Informationsägare skulle stå kvar orörd, eftersom ett informationsobjekt används av flera lösningar. Nicklas frågade om informationsägaren verkligen kan sätta regler för en annan lösnings ägare, och om klassen kan skilja sig mellan beteenden. De två frågorna avgjordes för sig, och svaret blev att informationsägaren också svarar inför en lösnings ägare.
+Grillningen gick fyra rundor och avgjorde varje fråga på ett fall ur de två exempelorganisationerna. Utfallet ändrades på en punkt. Rekommendationen i första rundan var att Informationsägare skulle stå kvar orörd, eftersom ett informationsobjekt används av flera lösningar. Frågan var då om informationsägaren verkligen kan sätta regler för en annan lösnings ägare, och om klassen kan skilja sig mellan beteenden. De två frågorna avgjordes för sig, och svaret blev att informationsägaren också svarar inför en lösnings ägare.
 
 ## Beslut
 

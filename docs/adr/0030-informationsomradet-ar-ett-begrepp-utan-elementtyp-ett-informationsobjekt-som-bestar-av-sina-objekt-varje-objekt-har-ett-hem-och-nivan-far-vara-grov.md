@@ -10,7 +10,7 @@ Ovanför Informationsobjekt (`C-060`) fanns inget i katalogen. Ett upplägg för
 
 Katalogen hade redan avvisat detaljeringsgrad som skäl för en typ. När Uppgift, Sammanställning och Behandling avgjordes föll "två typer, entitet för det informationen handlar om och informationsobjekt för mängderna" på att skillnaden är detaljeringsgrad, som lagret redan har ([[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]]). ArchiMates Grouping är ingen typ i katalogen ([[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|beslut 19]]). Lösning (`C-055`) definieras redan som en kombination av aktörer, processer, information och teknik, så informationen är en del av lösningen.
 
-Grillningen gick fem rundor (2 + 7 + 5 + 6 + 2 frågor). Nicklas gjorde tre tillägg som ändrade utfallet. Ordet är så vanligt att katalogen ska svara när det används, så gruppen blir ett begrepp fast ingen typ. Klassning är bara ett av många skäl att modellera information, så skärregeln är ett golv och inte det enda som ger nivån. Och kursmaterialet om informationsarkitektur i hans anteckningar hör till underlaget; det gav regeln om ett hem per objekt och vände relationen från aggregerar till består av.
+Grillningen gick fem rundor (2 + 7 + 5 + 6 + 2 frågor). Tre tillägg ändrade utfallet. Ordet är så vanligt att katalogen ska svara när det används, så gruppen blir ett begrepp fast ingen typ. Klassning är bara ett av många skäl att modellera information, så skärregeln är ett golv och inte det enda som ger nivån. Och kursmaterialet om informationsarkitektur i anteckningarna hör till underlaget; det gav regeln om ett hem per objekt och vände relationen från aggregerar till består av.
 
 ## Beslut
 
@@ -26,14 +26,14 @@ Grillningen gick fem rundor (2 + 7 + 5 + 6 + 2 frågor). Nicklas gjorde tre till
 
 ## Övervägda alternativ
 
-- **Ingen ny nivå alls**, bara en anmärkning i `C-060` om att nivån får vara grov, och ägarens mängd läst ur "ansvarar för". Rekommendationen i första rundan. Nicklas: ordet är vanligt, arkitekter ritar ramarna, och katalogen ska svara när ordet används. Ersatt av begreppet utan typ.
+- **Ingen ny nivå alls**, bara en anmärkning i `C-060` om att nivån får vara grov, och ägarens mängd läst ur "ansvarar för". Rekommendationen i första rundan. Invändningen: ordet är vanligt, arkitekter ritar ramarna, och katalogen ska svara när ordet används. Ersatt av begreppet utan typ.
 - **Elementtyp.** Detaljeringsgrad som skäl för en typ avvisades i [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]], och Grouping är ingen typ ([[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|beslut 19]]). Avvisat.
 - **Domänens informationssida**, området som det informationsperspektivet visar för en verksamhetsdomän (`C-008`). Ägaren är en enhetschef och domänen har eget uppdrag; gränserna behöver inte sammanfalla. Avvisat.
 - **Delning i stället för tillägg**, det grova objektet byts ut mot de fina och ägaren skrivs på var och en. Då finns ingen grupp i lagret, och ägandet måste skrivas om vid varje förfining. Avvisat.
 - **Aggregerar (`C-100`) och två hem**, rekommendationen i andra rundan, med regeln att ett objekt i två områden måste ha egen ägare. Kursmaterialets regel, ett hem där förekomsterna skapas och beroenden från de andra, är skarpare och gör regeln onödig. Relationen blev består av. Ersatt.
 - **Relation från förmågan till informationen.** Förmågan är passiv; lösningen gör och använder, och definitionen av Lösning rymmer redan informationen. Avvisat; härledning i stället.
-- **Ritningen som gaffel i renderingen**, som tillägg till interlingua #904. Nicklas ångrade sig: siffror räcker i lagret och i det programmet ritar, och det är importen som ska förstå gaffeln. Ersatt.
-- **Förklarande exempel som egna avsnitt i `docs/exempel/`.** Nicklas ville ha exemplen i grillningen, som verktyg för att nå svaren, inte som text i katalogen. Avvisat; begreppet har sina exempel under sin rubrik som de andra.
+- **Ritningen som gaffel i renderingen**, som tillägg till interlingua #904. Förslaget drogs tillbaka: siffror räcker i lagret och i det programmet ritar, och det är importen som ska förstå gaffeln. Ersatt.
+- **Förklarande exempel som egna avsnitt i `docs/exempel/`.** Exemplen skulle finnas i grillningen, som verktyg för att nå svaren, inte som text i katalogen. Avvisat; begreppet har sina exempel under sin rubrik som de andra.
 
 ## Konsekvenser
 
