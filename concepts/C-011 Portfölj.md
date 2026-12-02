@@ -11,6 +11,8 @@ partitive: '[[C-008 Verksamhetsdomän]]'
 associative:
   - concept: '[[C-210 Ram]]'
     label: väger
+  - concept: '[[C-007 Verksamhet]]'
+    label: ingår i
 ---
 # C-011 Portfölj
 
