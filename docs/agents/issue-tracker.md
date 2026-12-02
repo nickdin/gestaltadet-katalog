@@ -13,7 +13,7 @@ Issues and specs for this repo live as GitHub issues at **`nickdin/gestaltadet-k
 - **List issues**: `gh issue list --state open --json number,title,body,labels,comments --jq '[.[] | {number, title, body, labels: [.labels[].name], comments: [.comments[].body]}]'` with appropriate `--label` and `--state` filters.
 - **Comment on an issue**: `gh issue comment <number> --body "..."`
 - **Apply / remove labels**: `gh issue edit <number> --add-label "..."` / `--remove-label "..."`
-- **Close**: `gh issue close <number> --comment "..."`
+- **Close**: post the explanation with `gh issue comment <number> --body "..."`, then `gh issue close <number>`. On an already-closed issue, `gh issue close --comment` drops the comment and still exits 0.
 
 **Pace bulk issue creation at about 15 s per call.** GitHub has a secondary content-creation limit that `gh api rate_limit` does not report: it read 5000 of 5000 remaining while every call failed, and took 12 minutes to clear. Measured on `vault-recorder` 2026-08-27 (failed on the 28th unpaced) and `daemon-monitor` 2026-08-31 (25 in a row at 15 s, no failures).
 
