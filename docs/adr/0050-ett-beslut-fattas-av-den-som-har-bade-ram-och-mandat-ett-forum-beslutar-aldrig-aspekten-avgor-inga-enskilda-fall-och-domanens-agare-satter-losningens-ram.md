@@ -39,7 +39,7 @@ Grillningen gick fem rundor och avgjorde varje fråga på ett fall ur de två ex
 
 ## Övervägda alternativ
 
-- **Ett forum beslutar i en avgränsad fråga som en regel har lagt där.** Rekommendationen i andra rundan, och det [[0043-en-princip-klarar-tre-fragor-innehallet-avgor-om-den-ar-en-arkitekturprincip-avvikelsen-ar-ett-eget-begrepp-och-policyn-ar-en-barare|beslut 43]] sade. Invändningen: ett råd om arkitekturen är alltid ett råd, och den som beslutar är ägaren eller ägaren ovanför. Avvisat.
+- **Ett forum beslutar i en avgränsad fråga som en regel har lagt där.** Rekommendationen i andra rundan, och det [[0043-en-princip-klarar-tre-fragor-innehallet-avgor-om-den-ar-en-arkitekturprincip-avvikelsen-ar-ett-eget-begrepp-och-policyn-ar-en-barare|beslut 43]] sade. Invändningen var att ett råd om arkitekturen alltid är ett råd, och att den som beslutar är ägaren eller ägaren ovanför. Avvisat.
 - **Aspekten föreslår regeln, och ägaren av det omslutande fastställer den.** Då hade [[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|beslut 41]] inte stått kvar, och generaldirektören hade fått fastställa varje ekonomiregel själv. Avvisat.
 - **Aspekten avgör undantag från sina egna regler.** Ekonomichefen hade då beslutat om Bidragsenhetens bemanning utan att stå för målet om fyra månader. Avvisat.
 - **Regeln om ram och mandat som spärr**, så att katalogen inte kan beskriva ett beslut som bryter mot den. Katalogen ska kunna visa hur en organisation faktiskt ser ut och förklara hindret. Avvisat.

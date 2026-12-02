@@ -34,8 +34,8 @@ Arkitekturs öppna val var det som bar mest. Den gällande definitionen sade *av
 - **Regeln kan lämna bedömningsutrymme**, som förvaltningslagens regler gör med "om särskilda skäl föreligger". Katalogens skillnad mellan princip och regel är var valet ligger; omdömet i prövningen är en annan sak och har redan sin mening i Regel. Avvisat.
 - **Arkitekturprincipen får en relation till Aspekt.** En relation per styrmedelstyp till aspekten är en större fråga än fyndet, och Aspekt (`C-004`) säger redan att ett styrmedel tar sikte på en aspekt. Avvisat.
 - **Styrelsens princip i exemplet är fel**, eftersom principer fastställs i referensarkitekturer. Det var texten som var för smal. Avvisat; om meningen är en princip, ett mål eller ett krav prövas i #70.
-- **Metodstyrning (`C-051`) avgjord här**: om den är aspektbaserad (F19) och vad den omfattar (F20). Invändningen: det går inte utan hela styrlogiken, styrning, styrobjekt, aspekt och relationerna mellan dem, och metod är kanske en sammanblandning av beteende och arbetssätt. Skjutet till #71.
-- **En eller flera metamodeller per perspektiv (F26).** Invändningen: Metamodell (`C-039`) sväljer för mycket; katalogen är själv metamodellen, och notationen är något annat. Skjutet till #72.
+- **Metodstyrning (`C-051`) avgjord här**: om den är aspektbaserad (F19) och vad den omfattar (F20). Invändningen var att det inte går utan hela styrlogiken, styrning, styrobjekt, aspekt och relationerna mellan dem, och att metod kanske är en sammanblandning av beteende och arbetssätt. Skjutet till #71.
+- **En eller flera metamodeller per perspektiv (F26).** Invändningen var att Metamodell (`C-039`) sväljer för mycket, att katalogen själv är metamodellen och att notationen är något annat. Skjutet till #72.
 
 ## Konsekvenser
 

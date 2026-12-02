@@ -8,7 +8,7 @@ Beslutat av Nicklas 30 oktober 2026, när katalogen ställdes mot Semantics of B
 
 SBVR 1.5 (Semantics of Business Vocabulary and Business Rules, OMG) lästes i texten. SBVR är ingen ritnotation. Den standardiserar två saker: en ordlista med begrepp, deras beteckningar och definitioner, på ISO 1087:s grund, och en regelbok med verksamhetsregler skrivna som meningar. Ordlistan möter katalogen själv: begreppen, termerna, definitionerna och de generiska och partitiva relationerna, det interlingua redan speglar i SKOS och ISO 25964 (interlinguas beslut 13). Regelboken möter styrmedlen.
 
-SBVR:s regel förpliktar eller förbjuder ett sakläge och vidtar ingen åtgärd. Handlingen för att nå läget står utanför regeln. Regel (`C-020`) sade handlingen, "vad som ska göras eller inte göras", eftersom Krav (`C-021`) tagit objektet: "regelns objektriktade motsvarighet". SBVR delar inte så. Uppdelningen skavde innan någon kunde säga varför.
+SBVR:s regel förpliktar eller förbjuder ett sakläge och vidtar ingen åtgärd. Handlingen för att nå läget står utanför regeln. Regel (`C-020`) sade handlingen, "vad som ska göras eller inte göras", eftersom Krav (`C-021`) tagit objektet: "regelns objektriktade motsvarighet". SBVR delar inte så. Skavet i uppdelningen märktes i grillningen innan det gick att säga vad det var.
 
 SBVR:s andra regelsort är definitionsregeln: det som alltid gäller av nödvändighet, "varje hyra har exakt en bilgrupp". Den ändrar aldrig begreppet utan säger vad som följer av det. Regelns anmärkning sköt redan sådant till definitionerna och beslutslogiken. SBVR:s råd, advice, bekräftar att en frihet finns. Det skrivs ner för att minnas att en regelfråga avgjordes med "ingen regel".
 

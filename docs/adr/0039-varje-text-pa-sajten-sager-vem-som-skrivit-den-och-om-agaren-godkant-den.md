@@ -4,7 +4,7 @@ Beslutat av Nicklas 11 november 2026, när han ville att läsaren på gestaltade
 
 ## Sammanhang
 
-Nästan all text på sajten är skriven av AI. Ägaren bestämmer innehållet i grillningar, och Claude skriver orden. Sajten sade inget om det. Historiken visade till och med ägarens namn ensamt på beskrivningar som Claude skrivit. En läsare kunde alltså inte skilja en text som ägaren står för ord för ord från en text som ägaren aldrig läst.
+Nästan all text på sajten är skriven av AI. Katalogens ägare bestämmer innehållet i grillningar, och Claude skriver orden. Sajten sade inget om det. Historiken visade till och med ägarens namn ensamt på beskrivningar som Claude skrivit. En läsare kunde alltså inte skilja en text som ägaren står för ord för ord från en text som ägaren aldrig läst.
 
 ## Beslut
 

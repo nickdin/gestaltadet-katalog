@@ -31,11 +31,11 @@ Grillningen gick sju rundor (8 + 4 + 3 + 3 + 3 + 3 + 2 frågor). Fyra saker änd
 - **Ingen typ: Roll och Mandat räcker, ägarskapet i beteendets text.** Upplägget behöver något att peka på, och [[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|beslut 31]] väntade. Avvisat.
 - **Beteendeägare eller verksamhetsägare som term.** Det första säger ingen. Det andra krockar med Verksamhet (`C-007`) som styrobjekt. Avvisat för Processägare.
 - **tilldelas för ägandet, med typen som skiljer ägare från utförare**, rekommendationen i första rundan och ArchiMates eget sätt. Avvisat när tre saker visade sig: informationsägarens ansvar mot objektet kan inte skrivas så; två roller tilldelade samma beteende betyder då två saker; härledningen och förteckningarna behöver en relation att fråga på. Ersatt av `C-208`.
-- **Riktigheten som processägarens**, rekommendationen i andra rundan. Invändningen: då har beteendets förekomster en annan ansvarig än objektets, fast det är samma personal som hanterar båda. Ersatt av tredelningen med linjen.
+- **Riktigheten som processägarens**, rekommendationen i andra rundan. Invändningen var att beteendets förekomster då får en annan ansvarig än objektets, fast samma personal hanterar båda. Ersatt av tredelningen med linjen.
 - **Processägaren äger bara designen, enheten förekomsterna, och därmed informationen de skriver.** Det är tredelningen. Skillnaden mot beslutet är bara att linjechefen fick ett begrepp.
-- **Linjechef utan begrepp**, enheten som pekare. Invändningen: ordet är vanligt. Begrepp utan elementtyp.
+- **Linjechef utan begrepp**, enheten som pekare. Invändningen var att ordet är vanligt. Utfallet blev ett begrepp utan elementtyp.
 - **Objektansvarig som begrepp, en gemensam typ Ägare med undertyper, Förmågeägare, Lösningsägare som begrepp, Systemägare som begrepp.** Styrobjekt ägs genom mandat, som katalogen redan har. Förmågan är vad domänen ska kunna, och domänens ledning svarar för den. En familj Ägare har inget eget innehåll. Systemägare betyder applikationen. Alla avvisade.
-- **Delat ägarskap av lösningen enligt pm3.** Invändningen: har aldrig fungerat. Avvisat.
+- **Delat ägarskap av lösningen enligt pm3.** Invändningen var att det aldrig har fungerat. Avvisat.
 - **Allt om informationsägarskap grillat för sig först.** Delningen typ mot förekomst behövdes för att stänga #24. Resten blev ett eget ärende.
 
 ## Konsekvenser

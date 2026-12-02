@@ -7,12 +7,12 @@ Provet räknar rader som nämner Nicklas, förutom den första raden "Beslutat a
 Basen (9363d4c, utdragen med git archive till en egen mapp): 136
 Resultatet (arbetskopian efter ändringen): 0
 
-Ärendet räknade 135 på basen. Provet räknar 136 på samma bas. Skillnaden är en rad, och ingen rad som provet räknar är en rad som får stå kvar.
+Ärendet räknade 135 på basen. Provet räknar 136, och räknar 136 också på de två senaste commits som rörde beslut (0f26ff0 och 9363d4c). Vilken rad som skiljer går inte att peka ut ur ärendets text; varje rad som provet räknar nämner Nicklas utanför raden "Beslutat av Nicklas" och har skrivits om.
 
 Provet föll så här på en felaktig kopia: en kopia av resultatet där raden "Hyra erbjuder Boendet, och teknisk chef svarar inför uthyrningschefen" i beslut 78 åter slutar "Avvisat av Nicklas." gav 1. Provet faller alltså på ett kvarlämnat "Avvisat av Nicklas".
 
 Kontroll av raden som får stå kvar: grep -c '^Beslutat av Nicklas' docs/adr/*.md ger 1 för alla 73 filer, på basen och på resultatet.
 
-Länkar till beslut 39: grep -rn 'om-nicklas-godkant-den' . (utanför .git) ger 0 träffar. Filen heter nu 0039-varje-text-pa-sajten-sager-vem-som-skrivit-den-och-om-agaren-godkant-den.md, och beslut 74 länkar dit.
+Länkar till beslut 39: en sökning i hela arbetskopian (utanför .git) efter det gamla filnamnets slut, "om" + "-nicklas-godkant-den", ger 0 träffar, och sökningen efter den gamla rubrikens slut, "Nicklas" + " godkänt", ger 0 träffar. Filen heter nu 0039-varje-text-pa-sajten-sager-vem-som-skrivit-den-och-om-agaren-godkant-den.md, och beslut 74 länkar dit.
 
 ~/Devbox/interlingua/.venv/bin/interlingua check . : 209 files, no violations

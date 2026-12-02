@@ -37,12 +37,12 @@ Grillningen gick sex rundor (9 + 5 + 3 + 2 + 2 + 1 frågor). Fyra tillägg ändr
 
 ## Övervägda alternativ
 
-- **Värde som begrepp utan typ**, första förslaget, med värdet i stegets text. Invändningen: värdeströmskartan är en av de vanligaste ritningarna och visar värdet vid varje steg. Utan ruta kan den inte ritas. Avvisat.
-- **Värde i verksamhetsperspektivet**, vars definition sade "vilket värde den ger sin omgivning", och värdeerbjudandet kvar där. Invändningen: affärsmodellen är strategi med värdeerbjudandet som kärna. Flytten gjordes och definitionerna skrevs om. Affärsmodell som eget begrepp öppnades inte.
+- **Värde som begrepp utan typ**, första förslaget, med värdet i stegets text. Invändningen var att värdeströmskartan är en av de vanligaste ritningarna och visar värdet vid varje steg. Utan ruta kan den inte ritas. Avvisat.
+- **Värde i verksamhetsperspektivet**, vars definition sade "vilket värde den ger sin omgivning", och värdeerbjudandet kvar där. Invändningen var att affärsmodellen är strategi med värdeerbjudandet som kärna. Flytten gjordes och definitionerna skrevs om. Affärsmodell som eget begrepp öppnades inte.
 - **Mått nu, i förbifarten.** Ett måttbegrepp rör fem begrepp och förtjänar den specifikation som handlar om mått. Avvisat. Eget ärende med SMM.
 - **Behovssvar** som term i stället för Svar, därefter **Utfästelse**, **Löfte**, **Insats**, **Tillgodoseende** och **Gensvar**. Målet var ett bättre par än behov och behovssvar. Hjälp följer av relationen möter. Löfte avvisades för att värdeerbjudandet redan är det som utlovas, Insats för att det säger vad verksamheten gör snarare än hur behovet möts.
 - **Kunduppgift som term för Behov**, Strategyzers ord. Hinder, Vinst och Hjälp valdes på egna meriter, och Behov sitter i relationer och definitioner. Ordet blev alternativ term i stället. Linjen drogs om, men inget byttes.
-- **Praxis omappad**, första förslaget, med arbetssättet som etikett i beteendets text. **Disciplin läst brett** som alternativ. Invändningen: ett begrepp är ofta lika viktigt utan ritning, och Disciplin är fältet, inte arbetssättet. Arbetssätt togs in.
+- **Praxis omappad**, första förslaget, med arbetssättet som etikett i beteendets text. **Disciplin läst brett** som alternativ. Invändningen var att ett begrepp ofta är lika viktigt utan ritning, och att Disciplin är fältet, inte arbetssättet. Arbetssätt togs in.
 - **Delegeringen som realiseras av (`C-094`)**, aktiviteten förverkligad av beteendet. Det hade infört en relation mellan steg och process som katalogen inte har någon annanstans, och det stred mot BPMN-tabellen. Avvisat.
 - **Ett lagerbegrepp** för Store och Pool. Ingen ritning i metoden använder lagret, och det som lagras har sin ruta. Avvisat.
 - **Strategyzers tabell i detta beslut.** Två källor i ett beslut. Avvisat. Eget ärende.

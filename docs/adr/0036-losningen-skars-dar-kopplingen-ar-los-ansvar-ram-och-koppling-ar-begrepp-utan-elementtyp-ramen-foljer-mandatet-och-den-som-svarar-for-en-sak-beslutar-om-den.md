@@ -6,7 +6,7 @@ Beslutat av Nicklas 4 november 2026, efter ett samtal om vad effektiv styrning �
 
 ## Sammanhang
 
-Samtalet började i frågan vad effektiv styrning är och om objektstyrning (`C-048`), pm3:s förvaltningsobjekt, är ett effektivt sätt att styra. Erfarenheten är att objektet sällan sammanfaller med en lösning som har en ägare, och därför fungerar det sällan. Med katalogens ord brister objektstyrningen på tre sätt. Målet landar på objektet i stället för på förmågan, fast [[0020-forvaltningsobjektet-ar-en-losning-som-realiserar-en-formaga-verksamhetsprodukt-och-leveransprodukt-under-produkt|beslut 20]] sätter målet på förmågan och ramen på lösningen. Mandatet är delat mellan en objektägare från verksamheten och en från IT, fast styrning (`C-002`) förutsätter mandat. Och återkopplingen är ett år lång.
+Samtalet började i frågan vad effektiv styrning är och om objektstyrning (`C-048`), pm3:s förvaltningsobjekt, är ett effektivt sätt att styra. Erfarenheten hos katalogens ägare är att objektet sällan sammanfaller med en lösning som har en ägare, och därför fungerar det sällan. Med katalogens ord brister objektstyrningen på tre sätt. Målet landar på objektet i stället för på förmågan, fast [[0020-forvaltningsobjektet-ar-en-losning-som-realiserar-en-formaga-verksamhetsprodukt-och-leveransprodukt-under-produkt|beslut 20]] sätter målet på förmågan och ramen på lösningen. Mandatet är delat mellan en objektägare från verksamheten och en från IT, fast styrning (`C-002`) förutsätter mandat. Och återkopplingen är ett år lång.
 
 Det delade mandatet visade sig vara kärnan. pm3 delar ägandet längs komponentaxeln: verksamheten äger beteende och information, IT äger tekniken, och objektet ritas som ett överlapp mellan dem. Då äger var och en sina komponenter, och det enda som gör dem till en lösning, att de hänger ihop, äger ingen. Katalogen sade redan att det som bara kan beskrivas ur ett perspektiv är en vy och ingen lösning (`C-055`). Ansvar som skärs på komponent utan lösningsansvar är ägarskap över vyer.
 
@@ -28,10 +28,10 @@ Fyra saker formade utfallet: att en förmåga kan realiseras av två lösningar 
 ## Övervägda alternativ
 
 - **Proven som katalogens egna arkitekturprinciper i en referensarkitektur.** C-040 säger att en princip beslutas genom en antagen referensarkitektur, och katalogen är ingen sådan. Avvisat; exempelorganisationerna antar provet i stället, så att läsaren ser hur man gör. Kan omprövas om fler principer samlas.
-- **Samförändring som fynd bara om lösningen.** Invändningen: en förmåga kan ha två lösningar som ändras var för sig; tvingad samförändring kan betyda att förmågekartan är för fin lika väl som att lösningarna är en. Ersatt av ett fynd åt båda hållen.
+- **Samförändring som fynd bara om lösningen.** Invändningen var att en förmåga kan ha två lösningar som ändras var för sig, och att tvingad samförändring kan betyda att förmågekartan är för fin lika väl som att lösningarna är en. Ersatt av ett fynd åt båda hållen.
 - **Slå ihop två lösningar som en plattform tvingar att ändras tillsammans.** De har olika ändamål och användare. Avvisat; fyndet riktas mot plattformens gränssnitt och skrivs som krav eller bedömning.
-- **Koppling som text i C-055.** Rekommendationen i andra rundan. Invändningen: begrepp utan elementtyp, så att det kan stå i begreppsmodellen. Ersatt.
-- **Ansvar som mening i Mandat.** Rekommendationen i första rundan, med regeln mot kaninhålet som skäl. Invändningen: ordet är för vanligt och för svårorienterat, och utan begrepp kan sambanden inte ritas. Ersatt av begreppet.
+- **Koppling som text i C-055.** Rekommendationen i andra rundan. Motförslaget var ett begrepp utan elementtyp, så att det kan stå i begreppsmodellen. Ersatt.
+- **Ansvar som mening i Mandat.** Rekommendationen i första rundan, med regeln mot kaninhålet som skäl. Invändningen var att ordet är för vanligt och för svårorienterat, och att sambanden inte kan ritas utan begrepp. Ersatt av begreppet.
 - **Avvikelse som begrepp.** Innehållet i en bedömning, inget eget. Avvisat.
 - **Ram som styrbeslut.** Styrbeslutet är ett vägval i en enskild fråga; ramen gäller för en period och anger binärt vad som får förbrukas. Regel valdes.
 - **Ramen som relation i lagret.** Pengaflödet är ekonomistyrning och ritas inte ([[0020-forvaltningsobjektet-ar-en-losning-som-realiserar-en-formaga-verksamhetsprodukt-och-leveransprodukt-under-produkt|beslut 20]]). Relationen finns i begreppsmodellen, inte som relationstyp.

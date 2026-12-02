@@ -47,7 +47,7 @@ Behovet var en metod för den som ska förbättra en verksamhets informationshan
 
 ## Övervägda alternativ
 
-- **Metoden som ett eget arbetsverktyg utanför katalogen.** Den hade då inte kunnat läsas och prövas av andra. Avvisat.
+- **Metoden som ett arbetsverktyg för katalogens ägare, utanför katalogen.** Den hade då inte kunnat läsas och prövas av andra. Avvisat.
 - **Börja i lagringsytan.** Det hittar det som ingen använder, men ger varken behandlingarna eller handlingstyperna, som läses ur beteendet. Svepet över lagringsytorna står kvar som ett andra steg. Avvisat som början.
 - **Kartlägga ner till varje informationsobjekt innan något perspektiv börjar.** Det tar lång tid innan verksamheten får något tillbaka, och Informationsområde (`C-198`) tillåter redan en grov början. Avvisat.
 - **Verksamheten följer metoden utan arkitekt.** Då håller ingen kartan gemensam mellan varven. Avvisat.

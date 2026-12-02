@@ -30,12 +30,12 @@ Grillningen gick fem rundor. Tre saker ändrade utfallet. Det första: att lägg
 ## Övervägda alternativ
 
 - **Generaldirektörens beslut om personalbudgeten är bara verksamhetsstyrning (`C-042`).** Då hade produktionsstyrningen börjat först hos enhetschefen. Initiativstyrning (`C-045`) räknar redan den som sätter ramen till styrningen. Avvisat.
-- **Fördelningen av ett enskilt ärende är arbetsledning**, rekommendationen i första rundan. Invändningen: då måste katalogen definiera ledning mot styrning. Ersatt av att fördelningen är ett steg i handläggningen.
+- **Fördelningen av ett enskilt ärende är arbetsledning**, rekommendationen i första rundan. Invändningen var att katalogen då måste definiera ledning mot styrning. Ersatt av att fördelningen är ett steg i handläggningen.
 - **Linjestyrning eller driftstyrning som term.** Linjestyrning betyder i vanligt tal all styrning genom cheferna, också av utformningen. Drift är i katalogen bara en del av produktionen. Avvisat för Produktionsstyrning, fast ordet ligger nära Produktstyrning (`C-047`).
-- **Produktionsmålen hör till produktionsstyrningen**, rekommendationen i andra rundan. Invändningen: både bemanningen och utformningen ska ses över för att nå ett mål för produktionen. Ersatt av att målet hör till domänen.
+- **Produktionsmålen hör till produktionsstyrningen**, rekommendationen i andra rundan. Invändningen var att både bemanningen och utformningen ska ses över för att nå ett mål för produktionen. Ersatt av att målet hör till domänen.
 - **Ett eget begrepp för helheten, domänstyrning.** De två synsätten räcker tills någon behöver ordet. Avvisat nu.
-- **Katalogen beskriver den delade ordningen utan att värdera den**, rekommendationen i tredje rundan. Invändningen: det är just fyndet. Avvisat.
-- **Snittet mellan utformning och produktion görs till en leverans med krav**, en tredje väg ur fyndet i fjärde rundan. Invändningen: båda halvorna behövs för att nå domänens mål. Exemplet som skulle visa vägen flyttade i själva verket processen till den som har produktionen. Avvisat.
+- **Katalogen beskriver den delade ordningen utan att värdera den**, rekommendationen i tredje rundan. Invändningen var att det är just fyndet. Avvisat.
+- **Snittet mellan utformning och produktion görs till en leverans med krav**, en tredje väg ur fyndet i fjärde rundan. Invändningen var att båda halvorna behövs för att nå domänens mål. Exemplet som skulle visa vägen flyttade i själva verket processen till den som har produktionen. Avvisat.
 - **Exemplet Brinkstadsbostäder står orört som ett outtalat fynd.** Läsaren hade inte sett det. Avvisat: fyndet skrivs ut.
 - **Katalogens syfte, en livskraftig styrning, och cybernetikens lagar skrivs in här.** De prövas mot hela katalogen i #40. Uppskjutet dit.
 

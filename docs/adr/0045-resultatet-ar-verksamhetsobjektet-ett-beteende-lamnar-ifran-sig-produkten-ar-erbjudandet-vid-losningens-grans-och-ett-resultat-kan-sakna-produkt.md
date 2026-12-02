@@ -40,7 +40,7 @@ Grillningen gick fyra rundor och avgjorde varje fråga på ett fall ur de två e
 - **Provet "den det är till för", i ett led.** Det gick att tänja: återkravet är till för staten, som får pengarna tillbaka. Ersatt av provet i två led, som först frågar vem som tar emot objektet.
 - **Tillsynen som verksamhetsprodukt mot regeringen.** Regeringen får inget överlämnat av en enskild granskning. Det regeringen får är årsredovisningens uppgifter om tillsynen. Avvisat.
 - **En produkt kan inte gå uppåt.** Då hade rapporten till regeringen och prognosrapporten i [[0016-verksamhetsobjekt-ar-en-elementtyp|beslut 16]] inte varit produkter. Avvisat.
-- **Ärendebeslutet som vara.** Vara (`C-191`) hade exemplet ett utfärdat intyg, och ett beslut liknar ett intyg. Invändningen: en vara blir mottagarens att förfoga över, och en kopia av ett resultat är inte samma sak. Avvisat, och exemplet med intyget är borttaget.
+- **Ärendebeslutet som vara.** Vara (`C-191`) hade exemplet ett utfärdat intyg, och ett beslut liknar ett intyg. Invändningen var att en vara blir mottagarens att förfoga över, och att en kopia av ett resultat inte är samma sak. Avvisat, och exemplet med intyget är borttaget.
 - **En egen relation för resultatet.** Den hade sagt samma sak som åtkomsten. Avvisat.
 
 ## Konsekvenser

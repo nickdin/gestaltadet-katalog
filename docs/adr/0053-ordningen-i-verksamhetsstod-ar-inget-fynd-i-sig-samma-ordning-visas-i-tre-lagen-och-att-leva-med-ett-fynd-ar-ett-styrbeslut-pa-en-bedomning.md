@@ -8,7 +8,7 @@ Beslutat av Nicklas 16 november 2026, när steg tre i exemplen skulle visa ett f
 
 Det gick inte ihop med provet för Livskraft (`C-216`). Provet säger att varje nej är ett fynd. Fråga 6 frågar om den som beslutar hinner möta komplexiteten, och exemplet sade att generaldirektören hinner. Inget i provet blev alltså ett nej. [[0052-bada-exemplen-bar-fynd-med-flit-varje-exempel-visar-ocksa-en-skillnad-som-inte-ar-ett-fynd-och-exemplen-byggs-i-tre-steg-fran-nulage-till-malarkitektur|Beslut 52]] lämnade den saken öppen till steg tre, ärendet #168.
 
-I grillningen kom frågan vem som bestämmer att generaldirektören hinner. Det kan också vara rimligt att generaldirektören väger IT mot HR. Ibland klarar den som beslutar det, ibland måste hen klara det och ibland klarar hen det inte. Det beror på omgivningen. I ett bolag på tio personer finns ingen annan chef än vd, och då måste vd klara det. Allt handlar om balansen.
+I grillningen kom frågan vem som bestämmer att generaldirektören hinner. Det sades också att det kan vara rimligt att generaldirektören väger IT mot HR. Ibland klarar den som beslutar det, ibland måste hen klara det och ibland klarar hen det inte. Det beror på omgivningen. I ett bolag på tio personer finns ingen annan chef än vd, och då måste vd klara det. Allt handlar om balansen.
 
 ## Beslut
 

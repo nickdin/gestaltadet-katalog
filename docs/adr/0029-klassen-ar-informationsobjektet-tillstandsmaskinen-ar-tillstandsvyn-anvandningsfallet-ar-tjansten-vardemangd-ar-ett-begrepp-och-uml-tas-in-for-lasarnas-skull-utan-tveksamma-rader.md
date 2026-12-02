@@ -30,9 +30,9 @@ Grillningen gick två rundor (12 + 4 frågor). Två tillägg ändrade utfallet. 
 
 ## Övervägda alternativ
 
-- **Class som Informationsobjekt, tveksam**, med kommentaren att klassen vars tillståndsmaskin ritas är verksamhetsobjektet, eller **båda id på raden** som BusinessItem i VDML-tabellen. Invändningen: tveksamma rader ska inte finnas. Linjen drogs skarp: klassdiagrammets klass är alltid informationsobjektet, och verksamhetsobjektet får egna rader där UML faktiskt ritar det. Avvisat.
+- **Class som Informationsobjekt, tveksam**, med kommentaren att klassen vars tillståndsmaskin ritas är verksamhetsobjektet, eller **båda id på raden** som BusinessItem i VDML-tabellen. Invändningen var att tveksamma rader inte ska finnas. Linjen drogs skarp: klassdiagrammets klass är alltid informationsobjektet, och verksamhetsobjektet får egna rader där UML faktiskt ritar det. Avvisat.
 - **Tveksamma rader för UseCase, Node, ObjectNode, simbanan, Dependency, InformationItem, Collaboration och Constraint**, första förslaget, med samma markering som i de äldre tabellerna. Ersatt av regler i kommentarerna. StructuredActivityNode gick från "process, tveksam" till omappad av samma skäl.
-- **Enumeration omappad**, med värdena som text i uppgiften enligt [[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]] och tillstånden som undantag. Invändningen: ett nytt begrepp utan typ. Värdemängd togs in.
+- **Enumeration omappad**, med värdena som text i uppgiften enligt [[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]] och tillstånden som undantag. Motförslaget var ett nytt begrepp utan typ. Värdemängd togs in.
 - **Värdeförråd som huvudterm.** Värdemängd valdes, med värdeförråd och kodverk som alternativa termer. Avvisat.
 - **Actor som Aktör (`C-073`)**, för att ordet lockar. UML:s egen definition säger roll, och katalogen skiljer rollen från den som spelar den. Avvisat, och raden fick en kommentar om varför.
 - **Interface som Applikationstjänst (`C-128`)**, eftersom UML:s Interface är vad som utlovas snarare än var. Läsaren som tänker i ArchiMate väntar sig gränssnittet, och tjänsterna står i gränssnittets text. Avvisat.

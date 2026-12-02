@@ -26,7 +26,7 @@ Grillningen gick fem rundor (2 + 7 + 5 + 6 + 2 frågor). Tre tillägg ändrade u
 
 ## Övervägda alternativ
 
-- **Ingen ny nivå alls**, bara en anmärkning i `C-060` om att nivån får vara grov, och ägarens mängd läst ur "ansvarar för". Rekommendationen i första rundan. Invändningen: ordet är vanligt, arkitekter ritar ramarna, och katalogen ska svara när ordet används. Ersatt av begreppet utan typ.
+- **Ingen ny nivå alls**, bara en anmärkning i `C-060` om att nivån får vara grov, och ägarens mängd läst ur "ansvarar för". Rekommendationen i första rundan. Invändningen var att ordet är vanligt, att arkitekter ritar ramarna och att katalogen ska svara när ordet används. Ersatt av begreppet utan typ.
 - **Elementtyp.** Detaljeringsgrad som skäl för en typ avvisades i [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]], och Grouping är ingen typ ([[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|beslut 19]]). Avvisat.
 - **Domänens informationssida**, området som det informationsperspektivet visar för en verksamhetsdomän (`C-008`). Ägaren är en enhetschef och domänen har eget uppdrag; gränserna behöver inte sammanfalla. Avvisat.
 - **Delning i stället för tillägg**, det grova objektet byts ut mot de fina och ägaren skrivs på var och en. Då finns ingen grupp i lagret, och ägandet måste skrivas om vid varje förfining. Avvisat.
