@@ -12,6 +12,8 @@ associative:
     label: råder mellan
   - concept: '[[C-003 Styrobjekt]]'
     label: råder mellan
+  - concept: '[[C-069 Verksamhetsförmåga]]'
+    label: råder mellan
 ---
 # C-211 Koppling
 
