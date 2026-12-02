@@ -31,11 +31,15 @@ Varje text på gestaltadet.se har ett av fyra lägen (ADR 0039): skriven av Nick
 - Så länge `settings.yaml` inte namnger någon ägare (`owner`) är märkningen avstängd, och interlingua visar inget läge; en ny text utan märkning är då inget fel.
 - Varje ordändring av Claude i en godkänd text tar bort godkännandet, även ett kommatecken. Säg det innan du ändrar i en godkänd text. Två ändringar tar inte bort det: att texten flyttas eller får en ändrad länk, och ett exakt byte av ett ord mot ett annat som Nicklas beställt.
 - Läsaren möter ordet beslut, inte ADR: "beslut 25". Ett nytt besluts första rad säger för läsaren vem som beslutade, när och varför.
-- Ingen text på sajten talar om Nicklas i tredje person. Vem som skrivit en text visas av märkningen, och en sida hänvisar till beslutet utan namn: "beslut 55". Besluten i `docs/adr/` behåller sin första rad om vem som beslutade.
+- Ingen text på sajten talar om Nicklas i tredje person. Vem som skrivit en text visas av märkningen, och en sida hänvisar till beslutet utan namn: "beslut 55". I ett beslut i `docs/adr/` är första raden, om vem som beslutade, den enda som nämner honom; resten skrivs utan namn, "avvisat" och inte "avvisat av Nicklas" (Nicklas, 2026-12-02). De äldre beslut som bryter mot det skrivs om i #255.
 
 ## Grillningar
 
 Varje fråga i en grillning bär ett konkret exempel i själva dialogen, hämtat ur de två exempelorganisationerna. Nicklas avgör frågan på fallet, inte på principen. Exemplen skrivs in i filerna först när svaret är givet.
+
+Varje fråga står för sig själv. Den säger exakt vilken sorts sak den gäller, informationsobjektet, representationen eller förekomsten, lösningen eller leveransen, och vad som ändras till vad. En fråga som bara går att förstå med en annan frågas text är inte färdig; Nicklas bad om en tydligare fråga i sju sessioner mellan 2026-11-12 och 2026-11-20.
+
+Det en fråga påstår om en lag, en föreskrift eller en standard läses i källan innan frågan ställs, aldrig ur minnet. Två sådana påståenden var fel i sak i november 2026, och en omläsning av en föreskrift hittade en skyldighet som frågan hade missat.
 
 ## Ritningar
 
@@ -63,7 +67,7 @@ Interlinguas skrivande kommandon vägrar köra när arbetskopian har ändringar 
 
 Git, remote `nickdin/gestaltadet-katalog`. Commit och push utan att fråga; `main` är enda grenen tills Nicklas säger annat.
 
-Varje push till `main` publicerar. Arbetsflödet `Publicera katalogen` (`.github/workflows/publicera.yml`) bygger då om gestaltadet.se, och bygget tar flera minuter. Kontrollera det efter push med `gh run list --workflow publicera.yml -L 1`, och säg i svaret om sajten är uppdaterad.
+Varje push till `main` publicerar. Arbetsflödet `Publicera katalogen` (`.github/workflows/publicera.yml`) bygger då om gestaltadet.se, och bygget tar flera minuter. Kontrollera det efter push med `gh run list --workflow publicera.yml -L 1`, och säg i svaret om sajten är uppdaterad. Sajten publicerar bara det `settings.yaml` räknar upp under `documents` och `drawings`; `docs/exempel/` och `docs/research/` når den inte, så en ändring där gör inte sajten uppdaterad.
 
 ## Agent skills
 

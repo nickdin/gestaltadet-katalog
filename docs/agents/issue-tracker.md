@@ -26,6 +26,8 @@ Two relationships that must exist as **real links**, not as sentences in a body.
 
 Native dependency links are also why no `blocked` label exists here: a link keeps itself true when the blocker closes, and a label does not.
 
+**A ticket that waits on a ticket in another repo is blocked by it, never parked.** A catalogue ticket waiting on the program gets the same dependency link, with the blocker's database id read from its own repo (`gh api repos/nickdin/interlingua/issues/<n> --jq .id`). Nicklas, 2026-11-30: "i don't want you to park it, i want you to block it behind the ticket in the progrma". That the link accepts a blocker from another repo is GitHub's documented behaviour and was not re-run when this line was written; if the call refuses, use the prose fallback below and say so.
+
 Where sub-issues or dependencies are unavailable, fall back to a task list in the parent body and a `Blocked by: #<n>, #<n>` line at the top of the child, and say in the ticket that the link is prose.
 
 ## Pull requests as a triage surface
