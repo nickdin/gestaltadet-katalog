@@ -49,6 +49,8 @@ Ett nej är också en avvikelse ([[C-213 Avvikelse]]) när organisationen har fa
 
 Flera av hindren har samma grund. Två saker som måste vägas mot varandra hålls av olika ägare. Då avgör den närmaste ägare som håller båda, och besluten samlas högre upp. Ansvar ([[C-209 Ansvar]]) förklarar det.
 
+Samma grund gäller ett mål ([[C-017 Mål]]). En ägare ska kunna nå målet inom sin ram ([[C-210 Ram]]). Är två lösningar tätt kopplade ([[C-211 Koppling]]) hänger målet på två ägare, och verksamheten ändrar sig långsammare. Därför prövas lösningens snitt när en förmåga delas, se Verksamhetsförmåga ([[C-069 Verksamhetsförmåga]]).
+
 Balansen ska finnas på varje nivå. Högsta ledningen väger i dag mot i morgon för hela verksamheten, och det är rätt plats. Hindret är när ledningen är den enda som kan väga, också i det lilla. Det lilla är avvägningar inuti en domän. Mellan två domäner väger alltid ägaren ovanför. Det blir ett hinder först när avvägningarna är fler än hen hinner. [[0053-ordningen-i-verksamhetsstod-ar-inget-fynd-i-sig-samma-ordning-visas-i-tre-lagen-och-att-leva-med-ett-fynd-ar-ett-styrbeslut-pa-en-bedomning|Beslut 53]].
 
 Begreppet bygger på Stafford Beers modell för livskraftiga system, Viable System Model, ur Brain of the Firm (1972). Beer numrerar de fem sakerna System 1 till 5. Katalogen använder egna ord, och ordlistan säger vilket nummer som är vad. Sidan Lagar katalogen bygger på nämner lagarna bakom. [[0049-livskraft-ar-mattstocken-for-styrningen-samordning-granskning-komplexitet-och-centralisering-ar-nya-begrepp-kopplingen-rader-ocksa-mellan-ansvar-och-lagarna-far-en-egen-sida|Beslut 49]].

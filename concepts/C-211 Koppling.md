@@ -27,8 +27,10 @@ Kopplingen är måttet på ett snitt. Gränsen mellan två lösningar ([[C-055 L
 
 Kopplingen råder också mellan styrobjekt ([[C-003 Styrobjekt]]) och mellan det två ägare håller. Regeln är densamma: ett snitt mellan två ansvar ([[C-209 Ansvar]]) ska gå där kopplingen är lös. Tätast är kopplingen mellan en lösnings beteende och produktionen som utför det, se Verksamhetsdomän ([[C-008 Verksamhetsdomän]]). Ett löst snitt är också en dämpare av komplexiteten ([[C-219 Komplexitet]]). [[0049-livskraft-ar-mattstocken-for-styrningen-samordning-granskning-komplexitet-och-centralisering-ar-nya-begrepp-kopplingen-rader-ocksa-mellan-ansvar-och-lagarna-far-en-egen-sida|Beslut 49]].
 
+Kopplingen råder också mellan två förmågor ([[C-069 Verksamhetsförmåga]]). Där mäts den i målen. Kopplingen är lös när målet för den ena förmågan kan ändras utan att målet för den andra måste ändras. Provet står i Verksamhetsförmåga. En tät koppling i arbetet, i ett system eller i bemanningen, säger däremot ingenting om förmågan. Den hör till lösningen. Så länge en lösning bär två förmågor finns inget snitt, och en tät koppling inuti lösningen är ingen brist. Den som delar en förmåga prövar ändå alltid om lösningen ska skäras. Först när ägaren skär är den täta kopplingen en av de två sorterna ovan.
+
 Ordet är Charles Perrows, ur Normal Accidents (1984), där tät koppling tillsammans med sammansatta samspel är det som gör olyckor oundvikliga.
 
 ## Exempel
 
-Fastighetssystemets moduler delar grunddata och release: tät koppling mellan Felanmälan och Hyra. Ansökningshandläggningen använder Föreningsregistret som leveransprodukt: lös koppling. Processen Åtgärda en felanmälan och bovärdarnas ärenden: tät koppling mellan det teknisk chef och kontorscheferna håller.
+Fastighetssystemets moduler delar grunddata och release: tät koppling mellan Felanmälan och Hyra. Ansökningshandläggningen använder Föreningsregistret som leveransprodukt: lös koppling. Processen Åtgärda en felanmälan och bovärdarnas ärenden: tät koppling mellan det teknisk chef och kontorscheferna håller. Målet för Beräkning av bidrag skärps utan att målet för Bedömning av rätt till bidrag ändras: lös koppling mellan två förmågor.
