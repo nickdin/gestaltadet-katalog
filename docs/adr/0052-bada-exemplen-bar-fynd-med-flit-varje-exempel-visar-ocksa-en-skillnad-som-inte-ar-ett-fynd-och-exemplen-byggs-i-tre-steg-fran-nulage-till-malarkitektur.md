@@ -1,5 +1,7 @@
 # Båda exemplen bär fynd med flit, varje exempel visar också en skillnad som inte är ett fynd, och exemplen byggs i tre steg från nuläge till målarkitektur
 
+*Frågan om en process får gå genom flera lösningar är avgjord. En process ligger i exakt en lösning, och ett steg kan beställa det en annan lösning lämnar. Det står i [[0088-en-process-ligger-i-exakt-en-losning-och-ett-steg-kan-bestalla-det-en-annan-losning-lamnar-betalningshanteringen-realiserar-utbetalning-och-aterkrav|beslut 88]].*
+
 Beslutat av Nicklas 15 november 2026, när exempelorganisationerna skulle ritas och frågan kom upp om ritningarna visar läsaren några fynd.
 
 ## Sammanhang
