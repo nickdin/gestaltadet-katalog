@@ -6,7 +6,16 @@ terms:
     language: sv
     status: preferred
     source: concept new
+  - term: yrkesroll
+    language: sv
+    source: concept change
+    status: admitted
+  - term: position
+    language: sv
+    source: concept change
+    status: admitted
 definition: det en person är anställd som i en organisation
+generic: '[[C-073 Aktör]]'
 ---
 # C-222 Befattning
 
