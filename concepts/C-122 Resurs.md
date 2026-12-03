@@ -15,6 +15,8 @@ definition: "tillgång som verksamheten förfogar över och behöver för att ut
 
 Resursen hör till produktionen. En lösnings utformning pekar ut roller, system och lokaler. I produktionen fylls de av resurser: en person, ett fungerande system, ett rum. Resurserna ingår inte i lösningen ([[C-055 Lösning]]). En resurs som en annan domän lämnar kommer genom en leveransprodukt ([[C-174 Leveransprodukt]]). [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]].
 
+En person är både resurs och aktör ([[C-073 Aktör]]). Det är två sätt att se samma person: resurs när katalogen säger vad produktionen har att bemanna med, aktör när den säger vem som agerar. HR hos Myndigheten för föreningsstöd anställer en ny handläggare åt Bidragsenheten. Enheten förfogar över handläggaren som resurs, och handläggaren agerar som aktör.
+
 ## Motsvarigheter
 
 Motsvarar Asset, Fixed Asset och Resource i Business Motivation Model: det verksamheten förfogar över och som ett vägval tar i anspråk ([[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]]).

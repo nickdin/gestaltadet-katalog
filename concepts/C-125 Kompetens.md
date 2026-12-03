@@ -18,3 +18,7 @@ associative:
 ## Anmärkning
 
 En resurs ([[C-122 Resurs]]). Disciplinen är fältet; kompetensen är det någon har av det.
+
+Kravet sitter i utformningen och innehavet i produktionen. En roll ([[C-074 Roll]]) kräver kompetensen: rollen Handläggare i Pröva en ansökan kräver att man kan bidragsförordningen. Den som fyller rollen har kompetensen, eller har den inte än. Det är samma mönster som när utformningen pekar ut en roll och produktionen fyller den med en person.
+
+Bara rollen kräver kompetens. Kravprofilen för en befattning ([[C-222 Befattning]]) är summan av det som rollerna den fyller kräver.

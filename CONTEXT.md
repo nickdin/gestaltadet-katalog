@@ -29,7 +29,7 @@ En disciplin vars område är arkitekturens kunskap och praxis: informationsarki
 _Undvik_: disciplin (det vida ordet), perspektiv, team, roll
 
 **Roll (C-074)**:
-Det en aktör uppträder som inom organisationen, med det ansvar som hör till: informationsarkitekt, enterprisearkitekt. Aktören är en person, ett team eller en organisationsenhet. En roll kräver kompetens, och kompetensen hämtas ofta ur en disciplin.
+Det en aktör uppträder som inom organisationen, med det ansvar som hör till: processägare, linjechef, den som beslutar i en handläggning. Aktören är en person, ett team eller en organisationsenhet. Det en person är anställd som är en befattning (C-222), som fyller rollen. En roll kräver kompetens, och kompetensen hämtas ofta ur en disciplin.
 _Undvik_: disciplin (området, inte organisationens eget)
 
 **Team (C-123)**:

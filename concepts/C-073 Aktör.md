@@ -17,7 +17,11 @@ associative:
 
 ## Anmärkning
 
-En aktör kan vara den som fastställer styrning ([[C-183 fastställs av]]): en namngiven person med delegation, en organisationsenhet.
+En aktör kan vara den som fastställer styrning ([[C-183 fastställs av]]): en organisation, en organisationsenhet eller ett kollegium som beslutar genom omröstning, till exempel en styrelse. En befattning ([[C-222 Befattning]]) fastställer genom en roll ([[C-074 Roll]]) som den fyller.
+
+Aktören har tre slag i lagret: organisationsenheten ([[C-121 Organisationsenhet]]), teamet ([[C-123 Team]]) och befattningen. Befattningen är katalogens sätt att visa personer, för lagret ritar inga enskilda personer.
+
+En person är både aktör och resurs ([[C-122 Resurs]]). Det är två sätt att se samma person. Hen är aktör när katalogen säger vem som agerar, och resurs när katalogen säger vad produktionen har att bemanna med.
 
 ## Motsvarigheter
 
@@ -31,4 +35,4 @@ Motsvarar Actor och Person i Value Delivery Modeling Language (VDML). En automat
 
 ## Exempel
 
-en person, ett team, en organisationsenhet, en extern part.
+en person, en befattning, ett team, en organisationsenhet, en extern part.
