@@ -6,7 +6,7 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen
+definition: befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen
 associative:
   - concept: '[[C-020 Regel]]'
     label: ges som
@@ -19,7 +19,7 @@ associative:
 ---
 # C-189 Mandat
 
-**Definition:** befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen
+**Definition:** befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen
 
 ## Anmärkning
 
