@@ -28,7 +28,7 @@ Bedömningen är någons vid en tidpunkt. Den står i en bärare ([[C-016 Bärar
 
 Bedömningen av utfallet mot målet ([[C-017 Mål]]) sluter styrningens krets: den leder till styrbeslut ([[C-019 Styrbeslut]]), och genom den prövas ansvaret ([[C-209 Ansvar]]) för styrobjektet. [[0036-losningen-skars-dar-kopplingen-ar-los-ansvar-ram-och-koppling-ar-begrepp-utan-elementtyp-ramen-foljer-mandatet-och-den-som-svarar-for-en-sak-beslutar-om-den|Beslut 36]].
 
-Bedömningen av utfallet når ägaren på två vägar. Uppföljningen går genom linjen: den som svarar för förekomsterna rapporterar. Granskningen ([[C-218 Granskning]]) prövar förekomsterna direkt, förbi linjen. [[0049-livskraft-ar-mattstocken-for-styrningen-samordning-granskning-komplexitet-och-centralisering-ar-nya-begrepp-kopplingen-rader-ocksa-mellan-ansvar-och-lagarna-far-en-egen-sida|Beslut 49]].
+Bedömningen av utfallet når ägaren på två vägar. Uppföljningen går genom linjen: den som svarar för förekomsterna rapporterar. Granskningen ([[C-218 Granskning]]) prövar förekomsterna direkt, förbi linjen. Det ägaren bedömer med är ett bedömningsunderlag ([[C-221 Bedömningsunderlag]]) när en lösning lämnar det: månadsrapporten till generaldirektören om ansökningar äldre än tre månader, eller granskarens rapport. Lagret har ingen relation mellan underlaget och bedömningen. [[0049-livskraft-ar-mattstocken-for-styrningen-samordning-granskning-komplexitet-och-centralisering-ar-nya-begrepp-kopplingen-rader-ocksa-mellan-ansvar-och-lagarna-far-en-egen-sida|Beslut 49]].
 
 ## Motsvarigheter
 

@@ -189,7 +189,11 @@ Beers två sätt att möta komplexiteten. En dämpare minskar antalet lägen som
 Den andra änden av skalan i Centralisering (C-220). Inget eget begrepp.
 
 **Uppföljning**:
-Bedömningen av utfallet som går genom linjen: den som svarar för förekomsterna rapporterar. Inget eget begrepp. Förklaras i Granskning (C-218).
+Bedömningen av utfallet som går genom linjen: den som svarar för förekomsterna rapporterar. Inget eget begrepp. Förklaras i Granskning (C-218). Rapporten som ägaren bedömer med är ett bedömningsunderlag (C-221).
+
+**Bedömningsunderlag**:
+Produkt som mottagaren använder för att göra en bedömning, Bedömningsunderlag (C-221). Det tredje slaget av produkt, bredvid verksamhetsprodukten och leveransprodukten. Mottagarens användning avgör slaget, aldrig riktningen eller innehållet (beslut 86).
+_Undvik_: styrprodukt (det man styr med är styrmedlen), kunskapsprodukt (säger innehållet, inte användningen), underlagsprodukt
 
 **Balans**:
 Två avvägningar, inget eget begrepp. I dag mot i morgon: produktionens ram mot ramen för ändring. Domänens frihet mot helhetens sammanhållning: graden i Centralisering (C-220).

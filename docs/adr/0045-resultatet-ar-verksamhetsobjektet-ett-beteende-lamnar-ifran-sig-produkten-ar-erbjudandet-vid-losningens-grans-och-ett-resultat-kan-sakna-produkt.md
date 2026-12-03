@@ -1,5 +1,7 @@
 # Resultatet är verksamhetsobjektet ett beteende lämnar ifrån sig, produkten är erbjudandet vid lösningens gräns, och ett resultat kan sakna produkt
 
+*Brinkstadsbostäders årsredovisning går till ägaren på årsstämman, inte till styrelsen. Det som går till styrelsen är vd:s kvartalsrapport. Båda är bedömningsunderlag, liksom rapporten till regeringen ([[0086-produkt-har-ett-tredje-slag-bedomningsunderlag-verksamhetsprodukten-gar-till-dem-organisationen-finns-till-for-och-en-intern-produkt-ar-leveransprodukt-eller-bedomningsunderlag|beslut 86]]).*
+
 *Punkten att lösningens ägare svarar för resultatet är ändrad. Lösningsägaren svarar för att utformningen ger rätt resultat, och linjechefen svarar för det enskilda resultatet ([[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|beslut 50]]).*
 
 Beslutat av Nicklas 12 november 2026, när katalogen sade att en process har ett eget resultat utan att säga vad ett resultat är.

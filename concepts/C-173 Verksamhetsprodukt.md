@@ -15,10 +15,14 @@ generic: '[[C-014 Produkt]]'
 
 ## Anmärkning
 
-Verksamhetsprodukten är det verksamhetsuppföljningen följer: det verksamheten, en domän eller linjen, levererar löpande för att fullgöra sitt uppdrag ([[C-149 Uppdrag]]). Det som skiljer den från leveransprodukten ([[C-174 Leveransprodukt]]) är vad den är för mottagaren, inte vem som levererar: den fullgör ett uppdrag. Mottagaren kan finnas inom eller utanför organisationen, så en verksamhetsprodukt är intern eller extern på samma gång ([[C-118 Intern produkt]], [[C-119 Extern produkt]]).
+Verksamhetsprodukten är det organisationen finns till för att leverera. Myndigheten för föreningsstöd finns till för föreningarna, och Verksamhetsbidraget är dess verksamhetsprodukt. Brinkstadsbostäder finns till för hyresgästerna, och Boendet i en hyrd lägenhet är bolagets. Verksamhetsprodukten fullgör organisationens uppdrag ([[C-149 Uppdrag]]) mot mottagaren, och den är det verksamhetsuppföljningen följer.
+
+Mottagaren avgör om en produkt är en verksamhetsprodukt. Rapporten om föreningslivets utveckling fullgör också ett uppdrag, men myndigheten finns inte till för regeringen. Regeringen gör en bedömning med rapporten, och den är ett bedömningsunderlag ([[C-221 Bedömningsunderlag]]). Det som lämnas inom organisationen är aldrig en verksamhetsprodukt. Mottagaren producerar med det, och då är det en leveransprodukt ([[C-174 Leveransprodukt]]), eller bedömer med det.
+
+Bara verksamhetsprodukten bär ett värdeerbjudande ([[C-148 Värdeerbjudande]]), eftersom ett värdeerbjudande riktas till dem organisationen finns till för.
 
 En process eller en handläggning tar fram verksamhetsprodukten, i den lösning ([[C-055 Lösning]]) verksamheten har för den förmåga produkten kräver. Den lösningen använder andra förmågors leveransprodukter som komponenter. Registreras som produkt ([[C-014 Produkt]]). [[0020-forvaltningsobjektet-ar-en-losning-som-realiserar-en-formaga-verksamhetsprodukt-och-leveransprodukt-under-produkt|Beslut 20]]; axeln [[0021-formageprodukt-ar-produkten-sedd-fran-losningen-formagetjanst-ar-verksamhetstjansten-i-den-produkterna-skiljs-pa-vad-de-ar-for-mottagaren|beslut 21]].
 
 ## Exempel
 
-verksamhetsbidraget, med prövningen, beslutet och utbetalningen; rapporten till regeringen om föreningslivets utveckling; årsredovisningen till styrelsen; boendet i en hyrd lägenhet.
+verksamhetsbidraget, med prövningen, beslutet och utbetalningen; boendet i en hyrd lägenhet.

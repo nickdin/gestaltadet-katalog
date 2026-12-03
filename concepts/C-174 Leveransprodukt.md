@@ -18,7 +18,7 @@ generic: '[[C-014 Produkt]]'
 
 ## Anmärkning
 
-Det som skiljer leveransprodukten från verksamhetsprodukten ([[C-173 Verksamhetsprodukt]]) är vad den är för mottagaren. Mottagaren använder leveransprodukten för att själv kunna producera. Verksamhetsprodukten fullgör ett uppdrag mot mottagaren. Båda erbjuds av en lösning. Leveransprodukten är alltid en intern produkt ([[C-118 Intern produkt]]).
+Det som skiljer leveransprodukten från verksamhetsprodukten ([[C-173 Verksamhetsprodukt]]) är vad den är för mottagaren. Mottagaren använder leveransprodukten för att själv kunna producera. Verksamhetsprodukten fullgör ett uppdrag mot mottagaren. Använder mottagaren produkten för att göra en bedömning ([[C-185 Bedömning]]) av ett styrobjekt är den ett bedömningsunderlag ([[C-221 Bedömningsunderlag]]). Alla tre erbjuds av en lösning. Leveransprodukten är alltid en intern produkt ([[C-118 Intern produkt]]).
 
 En lösnings utformning pekar ut vad produktionen behöver: en roll, ett system, en lokal, en uppgift. I produktionen fylls varje del av en resurs ([[C-122 Resurs]]). Resursen kommer genom en leveransprodukt när en annan domän lämnar den. HR lämnar rekryteringen, och medarbetaren är resursen. IT lämnar Ärendesystemet med drift och support, och det fungerande systemet är resursen. Produkten är erbjudandet, aldrig människan eller rummet. Alla resurser kommer inte som leveransprodukter: ansökan kommer från föreningen, och handläggarens erfarenhet är enhetens egen. [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]].
 
