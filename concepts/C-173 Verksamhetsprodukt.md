@@ -6,12 +6,12 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: produkt som verksamheten levererar till sin mottagare för att fullgöra sitt uppdrag
+definition: produkt som en organisation levererar till dem den finns till för, för att fullgöra sitt uppdrag
 generic: '[[C-014 Produkt]]'
 ---
 # C-173 Verksamhetsprodukt
 
-**Definition:** produkt som verksamheten levererar till sin mottagare för att fullgöra sitt uppdrag
+**Definition:** produkt som en organisation levererar till dem den finns till för, för att fullgöra sitt uppdrag
 
 ## Anmärkning
 
