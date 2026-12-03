@@ -7,6 +7,7 @@ terms:
     status: preferred
     source: concept new
 definition: produkt som mottagaren använder för att göra en bedömning
+generic: '[[C-014 Produkt]]'
 ---
 # C-221 Bedömningsunderlag
 
