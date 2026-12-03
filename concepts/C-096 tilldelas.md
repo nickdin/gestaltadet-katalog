@@ -5,13 +5,13 @@ terms:
   - term: tilldelas
     language: sv
     source: catalogue
-definition: relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende
+definition: relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende eller att en aktör fyller en roll
 kind: relation-type
 key: assigned_to
 ---
 # C-096 tilldelas
 
-**Definition:** relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende
+**Definition:** relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende eller att en aktör fyller en roll
 
 ## Anmärkning
 
