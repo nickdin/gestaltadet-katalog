@@ -16,6 +16,9 @@ terms:
     status: admitted
 definition: det en person är anställd som i en organisation
 generic: '[[C-073 Aktör]]'
+associative:
+  - concept: '[[C-074 Roll]]'
+    label: fyller
 ---
 # C-222 Befattning
 
