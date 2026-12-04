@@ -16,6 +16,8 @@ associative:
     label: skapar
   - concept: '[[C-128 Applikationstjänst]]'
     label: använder
+  - concept: '[[C-071 Applikation]]'
+    label: använder
 ---
 # C-157 Verksamhetsbeteende
 
