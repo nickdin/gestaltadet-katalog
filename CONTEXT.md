@@ -37,7 +37,7 @@ En grupp människor som arbetar med en gemensam uppgift, inom en organisationsen
 _Undvik_: organisationsenhet (den formella linjen, med egen ledning), disciplin, perspektiv
 
 **Arkitekturansvar (C-117)**:
-Ett teams ansvar för ett eller flera perspektiv hos ett eller flera arkitekturobjekt: "Team Information bär information för domänen Bidragsgivning". Den som bär det äger de vyerna och de principer som gäller för dem.
+Ansvaret för att arkitekturbeskrivningarna av ett eller flera arkitekturobjekt tas fram ur ett eller flera perspektiv och är riktiga och sammanhängande. En roll bär det, och ett team eller en befattning fyller rollen: "Team Information fyller rollen som bär informationsperspektivet för domänen Bidragsgivning". Den som bär det tar fram vyerna och förslagen till målarkitektur och bereder principerna. Den som fastställer äger.
 _Undvik_: arkitekturdomän (en domän har ett eget uppdrag; arkitekturarbete är en funktion i någon annans tjänst), *architecture domain* (TOGAF:s ord för ett perspektiv), ägarskap
 
 **Enterprisearkitektur**:
