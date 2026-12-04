@@ -1,5 +1,7 @@
 # Ett informationsobjekts hem är informationsområdet, och beteendet där förekomsterna skapas har inget eget ord
 
+*Skälet att lagret inte skiljer på att skapa och att skriva gäller inte längre. Beteendet skapar (`C-223`) objektet ([[0097-beteendet-skapar-objektet-med-en-egen-relationstyp-och-atkomsten-foljer-av-den|beslut 97]]). Beslutet står kvar: beteendet där förekomsterna skapas har inget eget ord.*
+
 Beslutat av Nicklas 4 december 2026, när katalogen kallade två olika saker för ett informationsobjekts hem.
 
 ## Sammanhang
