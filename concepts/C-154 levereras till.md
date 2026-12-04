@@ -15,4 +15,4 @@ key: delivered_to
 
 ## Anmärkning
 
-Relationen går från produkten till mottagaren, som alltid är en aktör och aldrig en målgrupp. Vad som levereras och på vilka villkor står i en överenskommelse ([[C-084 Överenskommelse]]).
+Relationen går från produkten till mottagaren, som alltid är en aktör och aldrig en målgrupp. Finns en överenskommelse ([[C-084 Överenskommelse]]) med mottagaren står det där vad som levereras och på vilka villkor.

@@ -1,0 +1,14 @@
+Prov för #272, kört 2026-12-04 med docs/acceptance-shots/issue-272-definitionen.sh.
+
+På basen (ecb4f23):
+FALLER: fältet definition lyder: varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare och som utvecklas, vidmakthålls och avvecklas som en sammanhållen enhet
+FALLER: raden Definition lyder: varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare och som utvecklas, vidmakthålls och avvecklas som en sammanhållen enhet
+slutkod 1
+
+På grenen:
+GÅR IGENOM: båda raderna lyder: varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare
+slutkod 0
+
+På en felaktig kopia av grenen, där fältet definition är ändrat men raden Definition under rubriken har kvar slutledet:
+FALLER: raden Definition lyder: varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare och som utvecklas, vidmakthålls och avvecklas som en sammanhållen enhet
+slutkod 1

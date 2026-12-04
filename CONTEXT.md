@@ -97,7 +97,7 @@ Hur en målarkitektur säger att en sak blir en annan sak: ett nytt element som 
 Fyra vanliga ord som inte är begrepp i katalogen. De förklaras tillsammans i Initiativ (C-012), där gränserna mellan dem står (beslut 46).
 
 **Vidmakthållande**:
-Att hålla en lösning och dess produkter i det skick de har: drift, support och rättningar. Det har inget slut och är inget initiativ. Drift och support är produktion. Rättningar av lösningen ändrar utformningen, och lösningens ram betalar dem (beslut 47).
+Att hålla en lösning i det skick den har: drift, support och rättningar. Produkterna består så länge lösningen erbjuder dem (beslut 94). Det har inget slut och är inget initiativ. Drift och support är produktion. Rättningar av lösningen ändrar utformningen, och lösningens ram betalar dem (beslut 47).
 
 **Vidareutveckling**:
 Ett initiativ som ändrar en lösning som finns. Byte av uttjänt teknik hör hit, för lösningen är densamma efteråt.
