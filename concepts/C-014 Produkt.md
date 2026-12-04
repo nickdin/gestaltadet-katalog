@@ -19,6 +19,8 @@ associative:
     label: aggregerar
   - concept: '[[C-014 Produkt]]'
     label: kan bestå av
+  - concept: '[[C-055 Lösning]]'
+    label: erbjuds av
 ---
 # C-014 Produkt
 
