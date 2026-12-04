@@ -1,0 +1,60 @@
+Ärende #273: begreppsmodell över Produkt (C-014) och dess grannar, prov kört 2026-12-04 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-273-ritning.py
+If wrong (ritningen saknas, en pil saknar relation i lagret, eller ritningen har andra rutor eller pilar än ärendet säger): slutkod 1 och raden FALLER.
+If wrong (det troligaste misstaget): Värdeström (C-190) ritas som att den realiserar Produkt (C-014) i stället för Värdeerbjudande (C-148). Då skulle ritningen ge produkten en egen relation till värdeströmmen, som beslut 81 säger att den inte har. Provat på en kopia av grenen där bara den pilens mål var flyttat. Provet gav slutkod 1 med raderna:
+- pilen Värdeström (C-190) --[association: realiserar]--> Produkt (C-014) har ingen relation i lagret
+- pilarna skiljer sig från ärendet: saknas [('association', 'C-190', 'realiserar', 'C-148')], extra [('association', 'C-190', 'realiserar', 'C-014')]
+
+På basen dc752bb, före ändringen (slutkod 1):
+FALLER:
+- layout/Arkitektur/Produkt begreppsmodell.drawio.svg: går inte att läsa som redigerbar ritning (FileNotFoundError)
+
+Med ritningen (slutkod 0):
+Rutor: 17
+  Produkt (C-014)
+  Lösning (C-055)
+  Verksamhetsförmåga (C-069)
+  Aktör (C-073)
+  Överenskommelse (C-084)
+  Intern produkt (C-118)
+  Extern produkt (C-119)
+  Målgrupp (C-145)
+  Behov (C-146)
+  Värdeerbjudande (C-148)
+  Verksamhetsobjekt (C-159)
+  Verksamhetsprodukt (C-173)
+  Leveransprodukt (C-174)
+  Värdeström (C-190)
+  Vara (C-191)
+  Värde (C-195)
+  Bedömningsunderlag (C-221)
+Pilar: 23
+  Bedömningsunderlag (C-221) --[är en typ av: ]--> Produkt (C-014)   i lagret: Bedömningsunderlag (C-221) generic: Produkt (C-014)
+  Extern produkt (C-119) --[är en typ av: ]--> Produkt (C-014)   i lagret: Extern produkt (C-119) generic: Produkt (C-014)
+  Intern produkt (C-118) --[är en typ av: ]--> Produkt (C-014)   i lagret: Intern produkt (C-118) generic: Produkt (C-014)
+  Leveransprodukt (C-174) --[är en typ av: ]--> Produkt (C-014)   i lagret: Leveransprodukt (C-174) generic: Produkt (C-014)
+  Lösning (C-055) --[association: realiserar]--> Verksamhetsförmåga (C-069)   i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069)
+  Målgrupp (C-145) --[association: har]--> Behov (C-146)   i lagret: Målgrupp (C-145) har Behov (C-146)
+  Produkt (C-014) --[association: erbjuds av]--> Lösning (C-055)   i lagret: Produkt (C-014) erbjuds av Lösning (C-055)
+  Produkt (C-014) --[association: kan bestå av]--> Produkt (C-014)   i lagret: Produkt (C-014) kan bestå av Produkt (C-014)
+  Produkt (C-014) --[association: levereras till]--> Aktör (C-073)   i lagret: Produkt (C-014) levereras till Aktör (C-073)
+  Produkt (C-014) --[association: regleras av]--> Överenskommelse (C-084)   i lagret: Produkt (C-014) regleras av Överenskommelse (C-084)
+  Produkt (C-014) --[har: aggregerar]--> Verksamhetsobjekt (C-159)   i lagret: Produkt (C-014) aggregerar Verksamhetsobjekt (C-159)
+  Vara (C-191) --[association: ingår i]--> Produkt (C-014)   i lagret: Vara (C-191) ingår i Produkt (C-014)
+  Vara (C-191) --[är en typ av: ]--> Verksamhetsobjekt (C-159)   i lagret: Vara (C-191) generic: Verksamhetsobjekt (C-159)
+  Verksamhetsprodukt (C-173) --[är en typ av: ]--> Produkt (C-014)   i lagret: Verksamhetsprodukt (C-173) generic: Produkt (C-014)
+  Värde (C-195) --[association: realiseras av]--> Värdeström (C-190)   i lagret: Värde (C-195) realiseras av Värdeström (C-190)
+  Värdeerbjudande (C-148) --[association: bygger på]--> Produkt (C-014)   i lagret: Värdeerbjudande (C-148) bygger på Produkt (C-014)
+  Värdeerbjudande (C-148) --[association: möter]--> Behov (C-146)   i lagret: Värdeerbjudande (C-148) möter Behov (C-146)
+  Värdeerbjudande (C-148) --[association: riktas till]--> Aktör (C-073)   i lagret: Värdeerbjudande (C-148) riktas till Aktör (C-073)
+  Värdeerbjudande (C-148) --[association: riktas till]--> Målgrupp (C-145)   i lagret: Värdeerbjudande (C-148) riktas till Målgrupp (C-145)
+  Värdeerbjudande (C-148) --[består av: består av]--> Värde (C-195)   i lagret: Värde (C-195) partitive: Värdeerbjudande (C-148)
+  Värdeström (C-190) --[association: använder]--> Verksamhetsförmåga (C-069)   i lagret: Värdeström (C-190) använder Verksamhetsförmåga (C-069)
+  Värdeström (C-190) --[association: realiserar]--> Värdeerbjudande (C-148)   i lagret: Värdeström (C-190) realiserar Värdeerbjudande (C-148)
+  Överenskommelse (C-084) --[association: ingås med]--> Aktör (C-073)   i lagret: Överenskommelse (C-084) ingås med Aktör (C-073)
+HÅLLER: varje pil har en relation i lagret, och ritningen har de rutor och pilar ärendet säger.
+
+Read back (bas dc752bb): slutkod 1, FALLER, ritningen finns inte.
+Read back (med ritningen): slutkod 0, HÅLLER, 17 rutor och 23 pilar, och varje pil har sin rad i lagret.
+Read back (kopia med den felritade pilen): slutkod 1, FALLER, pilen Värdeström (C-190) realiserar Produkt (C-014) har ingen relation i lagret.
