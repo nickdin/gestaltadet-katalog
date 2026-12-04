@@ -16,7 +16,7 @@ access: true
 
 ## Anmärkning
 
-Relationen går från det beteendeelement som har åtkomsten till det element det läser eller skriver.
+Relationen går från det beteendeelement som har åtkomsten till det element det läser eller skriver. Ett beteende som skapar ([[C-223 skapar]]) ett objekt skriver också i det. Den åtkomsten följer av skapandet och ritas inte dessutom.
 
 Från ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]) får målet vara ett verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]), ett informationsobjekt ([[C-060 Informationsobjekt]]), en representation ([[C-085 Representation]], [[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|beslut 31]]) eller en lagringsyta ([[C-165 Lagringsyta]], [[0062-beteendet-far-ha-atkomst-direkt-till-lagringsytan-och-kartan-visar-da-vilka-beteenden-som-nar-varje-yta|beslut 62]]). Åtkomsten följer realiseras av ([[C-094 realiseras av]]) ett steg: den som har åtkomst till ett verksamhetsobjekt har också åtkomst till informationsobjekten som realiserar det. Den åtkomsten ritas inte; ritas den ändå är den överflödig. Åtkomst direkt till ett informationsobjekt ritas där den inte följer av verksamhetsobjektet: ett uppslag i ett register, ett utlämnande, en sammanställning. Åtkomsten följer däremot inte aggregerar ([[C-100 aggregerar]]). Åtkomst till Företrädare ger ingen åtkomst till Personnummer, som Företrädare aggregerar, så en ritad åtkomst till Personnummer är inte överflödig. Om åtkomsten till ett objekt också når dess representationer är inte avgjort. [[0034-beteendet-nar-informationsobjektet-genom-verksamhetsobjektet-och-direkt-atkomsten-foljer-realiseras-av-men-inte-aggregerar|Beslut 34]].
 
