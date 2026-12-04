@@ -13,6 +13,8 @@ associative:
     label: åstadkommer
   - concept: '[[C-069 Verksamhetsförmåga]]'
     label: utvecklar
+  - concept: '[[C-017 Mål]]'
+    label: prövas mot
 ---
 # C-012 Initiativ
 
