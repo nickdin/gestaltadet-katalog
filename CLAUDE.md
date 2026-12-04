@@ -41,6 +41,10 @@ Varje fråga står för sig själv. Den säger exakt vilken sorts sak den gälle
 
 Det en fråga påstår om en lag, en föreskrift eller en standard läses i källan innan frågan ställs, aldrig ur minnet. Två sådana påståenden var fel i sak i november 2026, och en omläsning av en föreskrift hittade en skyldighet som frågan hade missat.
 
+## Källor
+
+En källa som hämtas hem för katalogen sparas i `docs/kallor/` och får en rad i `docs/kallor/README.md`. Läs källans villkor först. En källa som inte får delas, eller vars villkor inte säger något om delning, läggs i `docs/kallor/ej-delbara/`. Git hoppar över den mappen, så filen når varken GitHub eller gestaltadet.se. Av en sådan källa skrivs inga längre citat in i katalogen.
+
 ## Ritningar
 
 En pil i en ritning i `layout/` som saknar relation i lagret tas inte bort. Lämna pilen och lägg ett `question`-ärende; Nicklas värderar om lagret eller ritningen har rätt.
