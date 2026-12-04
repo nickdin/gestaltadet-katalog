@@ -36,6 +36,7 @@ BOXES = {
     'C-145': 'Målgrupp', 'C-146': 'Behov', 'C-195': 'Värde', 'C-190': 'Värdeström',
     'C-173': 'Verksamhetsprodukt', 'C-174': 'Leveransprodukt', 'C-221': 'Bedömningsunderlag',
     'C-118': 'Intern produkt', 'C-119': 'Extern produkt',
+    'C-127': 'Verksamhetstjänst',  # tillagd i ärende #274
 }
 
 # Pilarna ärendet räknar upp: (slag, från, text, till). För 'har' och 'består av' är från helheten och till delen;
@@ -48,7 +49,7 @@ ARROWS = {
     ('association', 'C-084', 'ingås med', 'C-073'),
     ('har', 'C-014', 'aggregerar', 'C-159'),
     ('är en typ av', 'C-191', '', 'C-159'),
-    ('association', 'C-191', 'ingår i', 'C-014'),
+    ('har', 'C-014', 'aggregerar', 'C-127'),  # ärende #274; pilen Vara ingår i Produkt togs bort där
     ('association', 'C-014', 'kan bestå av', 'C-014'),
     ('association', 'C-148', 'bygger på', 'C-014'),
     ('association', 'C-148', 'riktas till', 'C-145'),
