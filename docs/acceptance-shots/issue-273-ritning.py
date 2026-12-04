@@ -14,8 +14,10 @@ Provet faller (slutkod 1) om
 - ritningen saknas, eller dess mapp inte står under drawings: i settings.yaml,
 - en ruta bär ett id och en term som inte hör ihop i concepts/,
 - en pil har en lös ände eller saknar sin relation i lagret,
+- en pil utan pilspets saknar triangeln för läsriktningen, eller triangeln pekar bort från rutan pilen går till,
 - ritningen har andra rutor eller andra pilar än ärendet säger, tabellerna BOXES och ARROWS,
-- teckenförklaringen saknar ett av de fyra slagen,
+- teckenförklaringen saknar ett av de fyra slagen, eller en rads exempelpil ritar ett annat slag än raden säger,
+- en ruta eller en pil är ritad två gånger,
 - ingen cell har texten C-014, som publiceringen läser för att länka ritningen från begreppets sida.
 """
 import glob
@@ -64,8 +66,9 @@ ARROWS = {
     ('är en typ av', 'C-119', '', 'C-014'),
 }
 
-LEGEND = ['Är en typ av', 'Består av - delen följer helheten', 'Har - delen är självständig',
-          'Association - läses åt triangelns håll']
+# Teckenförklaringens rader -> slaget som rutans symbol ska rita.
+LEGEND = {'Är en typ av': 'är en typ av', 'Består av - delen följer helheten': 'består av',
+          'Har - delen är självständig': 'har', 'Association - läses åt triangelns håll': 'association'}
 
 failures = []
 
@@ -105,19 +108,55 @@ def kind_of(style):
 
 def store_line(kind, source, label, target):
     """Raden i lagret som pilen är en förekomst av, eller None när lagret inte har den."""
-    name = f'{term_of(source)} ({source})', f'{term_of(target)} ({target})'
+    source_name, target_name = f'{term_of(source)} ({source})', f'{term_of(target)} ({target})'
     if kind == 'är en typ av':
         if re.search(r'^generic: ' + link(target) + r'$', front_matter(source) or '', re.M):
-            return f'{name[0]} generic: {name[1]}'
+            return f'{source_name} generic: {target_name}'
         return None
     if kind == 'består av':
         if re.search(r'^partitive: ' + link(source) + r'$', front_matter(target) or '', re.M):
-            return f'{name[1]} partitive: {name[0]}'
+            return f'{target_name} partitive: {source_name}'
         return None
     pattern = r'- concept: ' + link(target) + r'\n\s+label: ' + re.escape(label) + r'\n'
     if re.search(pattern, front_matter(source) or ''):
-        return f'{name[0]} {label} {name[1]}'
+        return f'{source_name} {label} {target_name}'
     return None
+
+
+def reading_fault(triangles, source, target):
+    """Vad som är fel med triangeln som visar läsriktningen, eller None.
+
+    En pil utan pilspets läses åt triangelns håll. Triangeln ska därför peka från från-rutan mot till-rutan:
+    ▶ när till-rutan ligger till höger, ◀ till vänster, ▼ nedanför och ▲ ovanför. Varje pil i ritningen går
+    hela vägen åt samma håll, så rutornas mittpunkter räcker för att avgöra det. En pil från en ruta till samma
+    ruta har ingen riktning att pröva, men ska ändå ha en triangel.
+    """
+    if len(triangles) != 1:
+        return f'texten har {len(triangles)} trianglar för läsriktningen, inte en'
+    if source == target:
+        return None
+    dx, dy = target[0] - source[0], target[1] - source[1]
+    agrees = {'▶': dx > 0, '◀': dx < 0, '▼': dy > 0, '▲': dy < 0}[triangles[0]]
+    return None if agrees else f'triangeln {triangles[0]} pekar bort från rutan pilen går till'
+
+
+def legend_fault(cells, row, kind):
+    """Vad som är fel med teckenförklaringens rad, eller None.
+
+    Raden är en text och en kort exempelpil på samma höjd. Exempelpilen ska rita det slag raden namnger.
+    """
+    texts = [c for i, c in cells.items() if i.startswith('leg') and plain(c.get('value')) == row]
+    if len(texts) != 1:
+        return f'raden "{row}" finns {len(texts)} gånger, inte en'
+    box = texts[0].find('mxGeometry')
+    top, bottom = float(box.get('y')), float(box.get('y')) + float(box.get('height'))
+    glyphs = [c for i, c in cells.items() if i.startswith('leg') and c.get('edge')
+              and any(p.get('as') == 'sourcePoint' and top <= float(p.get('y')) <= bottom
+                      for p in c.find('mxGeometry').iter('mxPoint'))]
+    if len(glyphs) != 1:
+        return f'raden "{row}" har {len(glyphs)} exempelpilar, inte en'
+    drawn = kind_of(glyphs[0].get('style') or '')
+    return None if drawn == kind else f'raden "{row}" ritar slaget {drawn}, inte {kind}'
 
 
 def main():
@@ -141,6 +180,7 @@ def main():
 
     group_id = {}  # rutans grupp -> begreppets id
     boxes = {}
+    drawn_boxes = []  # varje ritad ruta, så att en ruta som ritats två gånger syns
     for cell_id, cell in cells.items():
         if cell.get('style') != 'group':
             continue
@@ -153,12 +193,18 @@ def main():
             fail(f'rutan {ids[0]} heter "{terms[0]}", men concepts/ säger "{term_of(ids[0])}"')
         group_id[cell_id] = ids[0]
         boxes[ids[0]] = terms[0]
+        drawn_boxes.append(ids[0])
+
+    def centre(group):
+        geometry = cells[group].find('mxGeometry')
+        return (float(geometry.get('x', 0)) + float(geometry.get('width')) / 2,
+                float(geometry.get('y', 0)) + float(geometry.get('height')) / 2)
 
     def group_of(cell_id):
         cell = cells[cell_id]
         return cell_id if cell.get('style') == 'group' else cell.get('parent')
 
-    arrows = set()
+    arrows = []
     shown = []
     for cell_id, cell in cells.items():
         if not cell.get('edge') or cell_id.startswith('leg'):
@@ -170,28 +216,35 @@ def main():
             continue
         source, target = group_id.get(group_of(cell.get('source'))), group_id.get(group_of(cell.get('target')))
         kind = kind_of(cell.get('style') or '')
-        label = ' '.join(plain(c.get('value')) for c in children(cell_id)
-                         if not re.fullmatch(r'[\d.*]+', plain(c.get('value'))))
+        label = ' '.join(plain(c.get('value')) for c in children(cell_id))
+        triangles = re.findall(r'[▶◀▲▼]', label)
         label = re.sub(r'[▶◀▲▼]', '', label).strip().lower()
         if kind == 'är en typ av':
             label = ''  # en typ av-pil bär ingen egen relationstext; flera pilar delar en etikett på stammen
         line = f'{boxes.get(source)} ({source}) --[{kind}: {label}]--> {boxes.get(target)} ({target})'
-        arrows.add((kind, source, label, target))
+        if kind != 'är en typ av':
+            reading = reading_fault(triangles, centre(group_of(cell.get('source'))), centre(group_of(cell.get('target'))))
+            if reading:
+                fail(f'pilen {line}: {reading}')
+        arrows.append((kind, source, label, target))
         relation = store_line(kind, source, label, target)
         if relation is None:
             fail(f'pilen {line} har ingen relation i lagret')
             continue
         shown.append(f'{line}   i lagret: {relation}')
 
-    if boxes != BOXES:
+    twice = sorted(i for i in set(drawn_boxes) if drawn_boxes.count(i) > 1)
+    if boxes != BOXES or twice:
         fail(f'rutorna skiljer sig från ärendet: saknas {sorted(set(BOXES) - set(boxes))}, '
-             f'extra {sorted(set(boxes) - set(BOXES))}')
-    if arrows != ARROWS:
-        fail(f'pilarna skiljer sig från ärendet: saknas {sorted(ARROWS - arrows)}, extra {sorted(arrows - ARROWS)}')
-    legend = [plain(c.get('value')) for i, c in cells.items() if i.startswith('leg')]
-    for row in LEGEND:
-        if row not in legend:
-            fail(f'teckenförklaringen saknar raden "{row}"')
+             f'extra {sorted(set(boxes) - set(BOXES))}, ritade två gånger {twice}')
+    twice = sorted(a for a in set(arrows) if arrows.count(a) > 1)
+    if set(arrows) != ARROWS or twice:
+        fail(f'pilarna skiljer sig från ärendet: saknas {sorted(ARROWS - set(arrows))}, '
+             f'extra {sorted(set(arrows) - ARROWS)}, ritade två gånger {twice}')
+    for row, kind in LEGEND.items():
+        fault = legend_fault(cells, row, kind)
+        if fault:
+            fail(f'teckenförklaringen: {fault}')
     if not any(plain(c.get('value')) == 'C-014' for c in cells.values()):
         fail('ingen cell har texten C-014, så sidan för Produkt (C-014) länkar inte till ritningen')
 

@@ -1,10 +1,15 @@
 Ärende #273: begreppsmodell över Produkt (C-014) och dess grannar, prov kört 2026-12-04 från lagrets rot.
 
 Kommando: python3 docs/acceptance-shots/issue-273-ritning.py
-If wrong (ritningen saknas, en pil saknar relation i lagret, eller ritningen har andra rutor eller pilar än ärendet säger): slutkod 1 och raden FALLER.
+If wrong (ritningen saknas, en pil saknar relation i lagret, en triangel pekar åt fel håll, en ruta eller pil är ritad två gånger, teckenförklaringen ritar fel slag, eller ritningen har andra rutor eller pilar än ärendet säger): slutkod 1 och raden FALLER.
 If wrong (det troligaste misstaget): Värdeström (C-190) ritas som att den realiserar Produkt (C-014) i stället för Värdeerbjudande (C-148). Då skulle ritningen ge produkten en egen relation till värdeströmmen, som beslut 81 säger att den inte har. Provat på en kopia av grenen där bara den pilens mål var flyttat. Provet gav slutkod 1 med raderna:
 - pilen Värdeström (C-190) --[association: realiserar]--> Produkt (C-014) har ingen relation i lagret
-- pilarna skiljer sig från ärendet: saknas [('association', 'C-190', 'realiserar', 'C-148')], extra [('association', 'C-190', 'realiserar', 'C-014')]
+- pilarna skiljer sig från ärendet: saknas [('association', 'C-190', 'realiserar', 'C-148')], extra [('association', 'C-190', 'realiserar', 'C-014')], ritade två gånger []
+
+Tre felaktiga kopior till, var och en med ett enda fel, gav slutkod 1:
+- En omvänd mening: texten BYGGER PÅ ▼ ändrad till BYGGER PÅ ▲, så att den läses Produkt bygger på Värdeerbjudande. Raden: pilen Värdeerbjudande (C-148) --[association: bygger på]--> Produkt (C-014): triangeln ▲ pekar bort från rutan pilen går till
+- En pil ritad två gånger: en kopia av pilen erbjuds av. Raden: pilarna skiljer sig från ärendet: saknas [], extra [], ritade två gånger [('association', 'C-014', 'erbjuds av', 'C-055')]
+- En felritad romb: teckenförklaringens rad Har ritad med fylld romb. Raden: teckenförklaringen: raden "Har - delen är självständig" ritar slaget består av, inte har
 
 På basen dc752bb, före ändringen (slutkod 1):
 FALLER:
@@ -56,5 +61,5 @@ Pilar: 23
 HÅLLER: varje pil har en relation i lagret, och ritningen har de rutor och pilar ärendet säger.
 
 Read back (bas dc752bb): slutkod 1, FALLER, ritningen finns inte.
-Read back (med ritningen): slutkod 0, HÅLLER, 17 rutor och 23 pilar, och varje pil har sin rad i lagret.
-Read back (kopia med den felritade pilen): slutkod 1, FALLER, pilen Värdeström (C-190) realiserar Produkt (C-014) har ingen relation i lagret.
+Read back (med ritningen): slutkod 0, HÅLLER, 17 rutor och 23 pilar, varje pil har sin rad i lagret och varje triangel pekar mot rutan pilen går till.
+Read back (fyra felaktiga kopior): slutkod 1 och FALLER på var och en, med raderna ovan.
