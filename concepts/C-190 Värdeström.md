@@ -15,6 +15,8 @@ associative:
     label: realiserar
   - concept: '[[C-195 Värde]]'
     label: använder
+  - concept: '[[C-190 Värdeström]]'
+    label: kan bestå av
 ---
 # C-190 Värdeström
 
