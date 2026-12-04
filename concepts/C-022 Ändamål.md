@@ -14,6 +14,8 @@ associative:
     label: uttolkas ur
   - concept: "[[C-022 Ändamål]]"
     label: härleds ur
+  - concept: '[[C-016 Bärare]]'
+    label: uttolkas ur
 ---
 # C-022 Ändamål
 
