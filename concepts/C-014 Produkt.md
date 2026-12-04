@@ -21,6 +21,8 @@ associative:
     label: kan bestå av
   - concept: '[[C-055 Lösning]]'
     label: erbjuds av
+  - concept: '[[C-127 Verksamhetstjänst]]'
+    label: aggregerar
 ---
 # C-014 Produkt
 
