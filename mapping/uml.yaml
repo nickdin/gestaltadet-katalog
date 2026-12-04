@@ -444,8 +444,11 @@ elements:
   # store's tjänst, word for word (C-075). The subject decides the type: a
   # verksamhetstjänst when the subject is the business or a lösning
   # (C-055), an applikationstjänst when the subject is an application. The
-  # use case's name is the service; its flow of events, the steps, is the
-  # behaviour the service realiseras av (C-094), a process.
+  # use case's name is the service. For a verksamhetstjänst its flow of
+  # events, the steps, is the behaviour the service realiseras av (C-094),
+  # a process. For an applikationstjänst the subject is the applikation
+  # (C-071) the service realiseras av, and the flow of events is the
+  # application's inside, not drawn.
   - name: UseCase
     concepts: [C-127, C-128]
   # A role played by a user or another system interacting with the subject,

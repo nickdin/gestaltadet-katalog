@@ -24,7 +24,7 @@ elements:
     doubtful: true  # a verksamhetsaktivitet performed without an application
   - name: Service Task
     concepts: [C-175]
-    doubtful: true  # a verksamhetsaktivitet realiseras av (C-094) an applikationstjänst (C-128)
+    doubtful: true  # a verksamhetsaktivitet that använder (C-095) an applikationstjänst (C-128), no roll tilldelas
   - name: Script Task
     concepts: [C-175]
     doubtful: true  # as Service Task, with the script inside the application
