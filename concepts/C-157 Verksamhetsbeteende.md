@@ -14,6 +14,8 @@ associative:
     label: skapar
   - concept: '[[C-060 Informationsobjekt]]'
     label: skapar
+  - concept: '[[C-128 Applikationstjänst]]'
+    label: använder
 ---
 # C-157 Verksamhetsbeteende
 
