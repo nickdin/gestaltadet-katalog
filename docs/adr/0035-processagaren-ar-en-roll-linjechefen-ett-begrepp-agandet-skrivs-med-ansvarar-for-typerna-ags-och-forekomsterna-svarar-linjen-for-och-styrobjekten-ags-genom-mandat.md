@@ -2,6 +2,8 @@
 
 *[[0057-en-agarroll-svarar-infor-en-losnings-agare-ordet-ytterst-stryks-ur-tre-definitioner-och-klassen-ar-densamma-i-varje-beteende|Beslut 57]] ändrar en punkt här. Ordet ytterst är struket ur definitionerna av Processägare (`C-206`), Informationsägare (`C-167`) och ansvarar för (`C-208`), eftersom båda ägarrollerna svarar inför en lösnings ägare.*
 
+*Punkten om utgångsläget för informationsägaren kallar det beteende där förekomsterna skapas för objektets hem. Ordet gäller inte längre där. Ett informationsobjekts hem är informationsområdet (`C-198`) det ligger i, och beteendet har inget eget ord. Regeln i punkten står oförändrad ([[0090-ett-informationsobjekts-hem-ar-informationsomradet-och-beteendet-dar-forekomsterna-skapas-har-inget-eget-ord|beslut 90]]).*
+
 Beslutat av Nicklas 3 november 2026, när ett upplägg för informationshantering delade ansvaret för information mellan informationsägaren och den som äger processen. Katalogen hade bara informationsägaren. Beslutet avgör om rollen som äger ett verksamhetsbeteende finns i katalogen, vad den svarar för mot informationsägaren (`C-167`), hur ägande skrivs i lagret, vem som äger en lösning, och när något över huvud taget får en ägarroll.
 
 ## Sammanhang
