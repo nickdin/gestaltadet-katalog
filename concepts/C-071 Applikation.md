@@ -11,6 +11,8 @@ generic: "[[C-122 Resurs]]"
 associative:
   - concept: '[[C-128 Applikationstjänst]]'
     label: använder
+  - concept: '[[C-071 Applikation]]'
+    label: använder
 ---
 # C-071 Applikation
 
