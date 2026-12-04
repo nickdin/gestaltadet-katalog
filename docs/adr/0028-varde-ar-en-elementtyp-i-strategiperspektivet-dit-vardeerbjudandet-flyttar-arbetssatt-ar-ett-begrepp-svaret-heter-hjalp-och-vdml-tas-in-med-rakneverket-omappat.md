@@ -1,5 +1,7 @@
 # Värde är en elementtyp i strategiperspektivet, dit värdeerbjudandet flyttar, arbetssätt är ett begrepp, svaret heter hjälp, och VDML tas in med räkneverket omappat
 
+*Sambandet att produkten ger värdet, som Konsekvenser lade till listan över samband utan relationstyp, får ingen egen relation. Det läses genom värdeerbjudandet ([[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
+
 *Värdet är nyttan, inte mätetalet: Besked om stödet är ett värde, och handläggningstiden är ett sätt att mäta det. Varje värde säger hur det mäts, och ett värde står mellan två steg i värdeströmmen. Det står i [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]].*
 
 *Meningen att valet av arbetssätt är det Metodstyrning (`C-051`) handlar om gäller inte längre. [[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|Beslut 41]] tog bort begreppet: den som har mandatet över styrobjektet väljer arbetssättet.*

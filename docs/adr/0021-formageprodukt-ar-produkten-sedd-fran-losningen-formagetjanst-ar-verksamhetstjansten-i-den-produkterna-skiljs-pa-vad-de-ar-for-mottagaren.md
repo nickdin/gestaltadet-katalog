@@ -1,5 +1,7 @@
 # Förmågeprodukt är produkten sedd från lösningen, förmågetjänst är verksamhetstjänsten i den; produkterna skiljs på vad de är för mottagaren
 
+*Två led gäller inte längre. Ordet för sambandet mellan en produkt och dess lösning är erbjuds av, inte realiseras av. Och leveransprodukten som Registerförvaltningen erbjuder heter Registeruppgifter om föreningar, inte Föreningsregistret ([[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
+
 *Produkten har tre slag, inte två, och verksamhetsprodukten går bara till dem organisationen finns till för. Den är alltså inte intern ([[0086-produkt-har-ett-tredje-slag-bedomningsunderlag-verksamhetsprodukten-gar-till-dem-organisationen-finns-till-for-och-en-intern-produkt-ar-leveransprodukt-eller-bedomningsunderlag|beslut 86]]).*
 
 Beslutat av Nicklas 30 oktober 2026, för att besvara en fråga som länge stått öppen: vad en förmågetjänst är, bredvid förmåga och tjänst. Rättat samma dag: termen Förmågeprodukt sattes först på Leveransprodukt och flyttades till Produkt efter Nicklas invändning att en verksamhetsprodukt lika gärna kommer ur en lösning.

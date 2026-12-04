@@ -1,5 +1,7 @@
 # Processägaren är en roll, linjechefen ett begrepp, ägandet skrivs med ansvarar för, typerna ägs och förekomsterna svarar linjen för, och styrobjekten ägs genom mandat
 
+*Meningen att en intern produkt är en leveransprodukt gäller inte längre ensam. En intern produkt är en leveransprodukt eller ett bedömningsunderlag ([[0086-produkt-har-ett-tredje-slag-bedomningsunderlag-verksamhetsprodukten-gar-till-dem-organisationen-finns-till-for-och-en-intern-produkt-ar-leveransprodukt-eller-bedomningsunderlag|beslut 86]] och [[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
+
 *[[0057-en-agarroll-svarar-infor-en-losnings-agare-ordet-ytterst-stryks-ur-tre-definitioner-och-klassen-ar-densamma-i-varje-beteende|Beslut 57]] ändrar en punkt här. Ordet ytterst är struket ur definitionerna av Processägare (`C-206`), Informationsägare (`C-167`) och ansvarar för (`C-208`), eftersom båda ägarrollerna svarar inför en lösnings ägare.*
 
 *Punkten om utgångsläget för informationsägaren kallar det beteende där förekomsterna skapas för objektets hem. Ordet gäller inte längre där. Ett informationsobjekts hem är informationsområdet (`C-198`) det ligger i, och beteendet har inget eget ord. Regeln i punkten står oförändrad ([[0090-ett-informationsobjekts-hem-ar-informationsomradet-och-beteendet-dar-forekomsterna-skapas-har-inget-eget-ord|beslut 90]]).*

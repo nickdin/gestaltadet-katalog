@@ -1,5 +1,7 @@
 # Produkt har ett tredje slag, bedömningsunderlag; verksamhetsprodukten går till dem organisationen finns till för, och en intern produkt är en leveransprodukt eller ett bedömningsunderlag
 
+*Meningen att leveransprodukten alltid är intern gäller inte längre. Leveransprodukten är oftast intern men kan gå till en mottagare utanför organisationen ([[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
+
 Beslutat av Nicklas 3 december 2026, när Produkt (`C-014`) nämnde tre riktningar men bara hade två slag.
 
 ## Sammanhang

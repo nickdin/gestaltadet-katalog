@@ -1,5 +1,7 @@
 # Förvaltningsobjektet är en lösning som realiserar en förmåga; verksamhetsprodukt och leveransprodukt är begrepp under produkt
 
+*Tre led gäller inte längre. Lösningen omkring Föreningsregistret heter Registerförvaltningen, och Föreningsregistret är applikationen. Ordet för sambandet mellan en produkt och dess lösning är erbjuds av, inte realiseras av. Och orden löpande ansvar under Övervägda alternativ avser ett styrobjekt med ram och ägare, inte Ansvar (`C-209`) och inte en verksamhetsfunktion ([[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
+
 *Ledet att portföljen finansierar leveransprodukterna gäller inte längre för drift och support. De är produktion och betalas ur produktionens ram. Portföljen väger lösningens ram för ändring ([[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|beslut 47]]).*
 
 Beslutat av Nicklas 29 oktober 2026, när en avdelnings verksamhetsuppföljning använde ordet verksamhetsprodukt, som katalogen saknade. Samtidigt hade frågan länge stått öppen om ett förvaltningsobjekt är en produkt.

@@ -1,5 +1,7 @@
 # Lösningen skärs där kopplingen är lös; Ansvar, Ram och Koppling är begrepp utan elementtyp; ramen följer mandatet, och den som svarar för en sak beslutar om den
 
+*Två led i provet för ett snitt gäller inte längre som de står. Ett snitt där två lösningar alltid måste ändras tillsammans är inte fel: det är ett fynd med tre utfall, och förmågekartan visar inte var felet sitter. Och det flera använder bryts ut som egen lösning först när det har eget ändamål och egna användare ([[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
+
 Beslutat av Nicklas 4 november 2026, efter ett samtal om vad effektiv styrning är och om pm3:s objektstyrning är ett effektivt sätt att styra. Beslutet avgör vad ett effektivt snitt av lösningar är, om ansvar och mandat är två begrepp, och vad som måste finnas för att ett mandat ska vara reellt.
 
 [[0049-livskraft-ar-mattstocken-for-styrningen-samordning-granskning-komplexitet-och-centralisering-ar-nya-begrepp-kopplingen-rader-ocksa-mellan-ansvar-och-lagarna-far-en-egen-sida|Beslut 49]] ändrar en punkt här: Koppling (`C-211`) har fått en vidare definition och råder också mellan styrobjekt och mellan det två ägare håller.
