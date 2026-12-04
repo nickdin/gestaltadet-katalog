@@ -11,6 +11,8 @@ generic: "[[C-075 Tjänst]]"
 associative:
   - concept: '[[C-072 Plattform]]'
     label: realiseras av
+  - concept: '[[C-079 Nod]]'
+    label: realiseras av
 ---
 # C-129 Tekniktjänst
 
