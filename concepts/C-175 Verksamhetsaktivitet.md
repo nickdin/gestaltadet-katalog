@@ -10,6 +10,9 @@ definition: avgränsat stycke arbete som en aktör i verksamheten utför som ett
 kind: element-type
 generic: '[[C-126 Aktivitet]]'
 partitive: '[[C-157 Verksamhetsbeteende]]'
+associative:
+  - concept: '[[C-128 Applikationstjänst]]'
+    label: använder
 ---
 # C-175 Verksamhetsaktivitet
 
