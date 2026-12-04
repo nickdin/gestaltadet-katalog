@@ -2,6 +2,8 @@
 
 *Två led gäller inte längre. Produkter står inte i portföljen. Och delportföljen är ingen egen sort: varje verksamhetsdomän har en portfölj, och de ligger i varandra ([[0051-verksamheten-och-varje-verksamhetsdoman-har-en-portfolj-portfoljerna-ligger-i-varandra-som-domanerna-och-portfoljen-vager-ramar-for-andring-och-initiativ|beslut 51]]).*
 
+*Tredje punkten säger att skillnaden mellan verksamhetsmål och effektmål är detaljeringsgrad. Ordet avser där hur preciserat målet är, inte Detaljeringsgrad (`C-038`). Ett mål har ingen detaljeringsgrad. Verksamhetsförändring (`C-172`) har fått Effekt (`C-024`) som överordnat begrepp ([[0091-elva-fynd-om-mal-andamal-effekt-och-bedomning-avgors-effekten-ar-inget-slags-konsekvens-och-utfallet-ar-intern-paverkan|beslut 91]]).*
+
 Beslutat av Nicklas 29 oktober 2026, när han ville kunna rita hur mål, initiativ och portföljer hänger ihop.
 
 ## Sammanhang
