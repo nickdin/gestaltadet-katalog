@@ -15,6 +15,8 @@ generic: "[[C-122 Resurs]]"
 
 ## Anmärkning
 
+En applikation ses på två sätt. Som den är utformad är den en komponent i en lösning ([[C-055 Lösning]]). Det fungerande systemet är en resurs ([[C-122 Resurs]]) i produktionen.
+
 Systemägare är vardagens ord för den som har mandat ([[C-189 Mandat]]) över en applikation. Systemägaren är skild från informationsägaren ([[C-167 Informationsägare]]) till det applikationen lagrar och från lösningsägaren ([[C-055 Lösning]]). Systemägare är inget begrepp ([[0035-processagaren-ar-en-roll-linjechefen-ett-begrepp-agandet-skrivs-med-ansvarar-for-typerna-ags-och-forekomsterna-svarar-linjen-for-och-styrobjekten-ags-genom-mandat|beslut 35]]).
 
 Återställningstiden är ett krav ([[C-021 Krav]]) på applikationen: hur fort applikationen måste vara i bruk igen. Den härleds ur kontinuitetskravet på de verksamhetsbeteenden ([[C-157 Verksamhetsbeteende]]) som använder applikationen. Anta att Åtgärda en felanmälan hos bostadsbolaget får stå still högst fyra timmar. Anta också att en reservrutin säger hur processen utförs utan fastighetssystemet, och att processen då klarar en dag utan det. Utan reservrutinen måste fastighetssystemet vara i bruk inom fyra timmar. När flera beteenden använder samma applikation gäller den kortaste tiden. [[0061-kontinuitet-ar-ett-krav-pa-hela-beteendet-tillgangligheten-far-tva-matt-och-aterstallningstiden-harleds-till-resursen|Beslut 61]].

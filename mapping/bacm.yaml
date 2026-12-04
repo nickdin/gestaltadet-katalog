@@ -20,9 +20,11 @@
 # same reason the store keeps its tillståndsvy. BusinessObject and
 # InformationItem are verksamhetsobjekt (C-159) and informationsobjekt
 # (C-060): the same two boxes, the line drawn by role rather than by
-# tangibility. The customer package lands on the experience perspective:
-# Customer is målgrupp (C-145), the journey resa (C-147), its stages behov
-# (C-146), the touchpoint verksamhetsgränssnitt (C-138). ValueItem, the
+# tangibility. The customer package lands on three perspectives. On the
+# experience perspective: Customer is målgrupp (C-145), the journey resa
+# (C-147), its stages behov (C-146). On the business perspective: the
+# touchpoint is verksamhetsgränssnitt (C-138). On the strategy perspective:
+# ValueProposition is värdeerbjudande (C-148) (beslut 28). ValueItem, the
 # offer's answer per need, is svar (C-194), a concept without a type that
 # lives in the värdeerbjudande's text beside hinder (C-192) and vinst
 # (C-193) in the behov's; the fit (ValueCharacteristic) is a measure and
@@ -309,12 +311,14 @@ relationships:
   # Assignment: the performer carries the role's work.
   - name: Performer assigned to PerformerRole
     concepts: [C-096]
-  # Flow: outcomes carried between activities are verksamhetsobjekt in
-  # their states, flowing on.
+  # An outcome between activities is a verksamhetsobjekt in a state, and a
+  # state is an element: the pair of accesses, the first behaviour writing
+  # the object and the next reading it, never flödar till (beslut 33,
+  # beslut 89).
   - name: Outcome output of AbstractProcess
-    concepts: [C-097]
+    concepts: [C-101]
   - name: Outcome input to AbstractProcess
-    concepts: [C-097]
+    concepts: [C-101]
   - name: InformationItem informs AbstractCapability
     concepts: [C-101]
   # Composition and aggregation

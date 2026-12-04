@@ -283,7 +283,11 @@ relationships:
   - name: Role fills Role in another Collaboration
     concepts: [C-096]
   - name: OrgUnit provides CapabilityOffer
-    concepts: [C-096]
+    unmapped: true
+    reason: >-
+      a lösning (C-055) is neither a behaviour nor a role, so tilldelas
+      (C-096) cannot reach it; the lösning hör hemma i a verksamhetsdomän
+      (C-008) and is owned through mandat (C-189) (beslut 89)
   - name: Collaboration owns Activities
     concepts: [C-096]
   - name: OrgUnit owns CapabilityMethod

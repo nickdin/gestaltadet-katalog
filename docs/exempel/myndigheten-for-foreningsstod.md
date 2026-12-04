@@ -208,7 +208,7 @@ Dataharmonisering äger inga begrepp och inga informationsobjekt. Den upprättar
 
 ## Vem den finns för
 
-Målgruppen är ideella föreningar och de människor som företräder dem, oftast ideellt och vid sidan av ett arbete. Deras behov är att få stöd till verksamheten utan att administrationen äter upp den. Resan de går igenom är att starta en förening, få den att växa och hålla den vid liv över åren. Myndigheten är en av flera parter i den, med Skatteverket, kommunen och banken. Värdeerbjudandet är ett bidrag som går att söka på en kväll och som betalas ut i tid.
+Målgruppen är de människor som företräder ideella föreningar, oftast ideellt och vid sidan av ett arbete. Föreningen själv är en aktör: den ansöker, skriver under och tar emot pengarna. Deras behov är att få stöd till verksamheten utan att administrationen äter upp den. Resan de går igenom är att starta en förening, få den att växa och hålla den vid liv över åren. Myndigheten är en av flera parter i den, med Skatteverket, kommunen och banken. Värdeerbjudandet är ett bidrag som går att söka på en kväll och som betalas ut i tid.
 
 Erbjudandet har en värdeström, Att få stöd, med stegen ansöka, få beslut och få utbetalning. Ekbacken får avslag och begär omprövning. Norrsken bildar två lokalavdelningar till under året och begär att beslutet ändras. Det är två steg till i samma värdeström, få omprövning och få ändring, och båda förutsätter värdet Besked om stödet. Återkravet är inget steg. Norrsken redovisar att 40 000 kronor inte har använts, och handläggningen Pröva ett återkrav startar. Ingen erbjuds ett återkrav, och handläggningen realiserar inget steg i någon värdeström.
 

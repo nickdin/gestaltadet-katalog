@@ -15,6 +15,8 @@ generic: "[[C-122 Resurs]]"
 
 ## Anmärkning
 
+En plattform är delad: flera lösningar ([[C-055 Lösning]]) körs på den. Teknisk infrastruktur som bär en enda lösning är en nod ([[C-079 Nod]]). Myndigheten för föreningsstöd har en gemensam plattform i datahallen, och fyra av systemen körs på den. Leverantörens driftmiljö bär bara Föreningsportalen och är en nod.
+
 ## Motsvarigheter
 
 Delar ArchiMates Node med [[C-079 Nod]]; raden är markerad som tveksam i mappningstabellen för ArchiMate.

@@ -13,9 +13,11 @@ definition: "tillgång som verksamheten förfogar över och behöver för att ut
 
 ## Anmärkning
 
-Resursen hör till produktionen. En lösnings utformning pekar ut roller, system och lokaler. I produktionen fylls de av resurser: en person, ett fungerande system, ett rum. Resurserna ingår inte i lösningen ([[C-055 Lösning]]). En resurs som en annan domän lämnar kommer genom en leveransprodukt ([[C-174 Leveransprodukt]]). [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]].
+Resursen hör till produktionen. En lösnings utformning pekar ut roller, system och lokaler. I produktionen fylls de av resurser: en person, ett fungerande system, ett rum. Det som fyller utformningen i produktionen ingår inte i lösningen ([[C-055 Lösning]]): personen, det fungerande systemet, rummet. En resurs som en annan domän lämnar kommer genom en leveransprodukt ([[C-174 Leveransprodukt]]). [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]].
 
 En person är både resurs och aktör ([[C-073 Aktör]]). Det är två sätt att se samma person: resurs när katalogen säger vad produktionen har att bemanna med, aktör när den säger vem som agerar. HR hos Myndigheten för föreningsstöd anställer en ny handläggare åt Bidragsenheten. Enheten förfogar över handläggaren som resurs, och handläggaren agerar som aktör.
+
+En applikation ([[C-071 Applikation]]) ses också på två sätt. Ekonomisystemet som det är utformat är en komponent i lösningen Betalningshanteringen. Det fungerande Ekonomisystemet, som IT håller igång, är resursen i produktionen.
 
 ## Motsvarigheter
 
