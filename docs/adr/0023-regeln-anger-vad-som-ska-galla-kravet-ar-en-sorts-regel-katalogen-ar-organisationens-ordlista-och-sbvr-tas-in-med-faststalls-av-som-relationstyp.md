@@ -2,6 +2,8 @@
 
 *Ledet att ett forum kan fastställa styrning gäller inte längre. Ett forum bereder och ger råd. Bara en aktör eller en roll fastställer ([[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|beslut 50]]).*
 
+*Nyckeln `decided_by` står på två ställen med två betydelser. På fastställs av (`C-183`) är den relationens namn i lagret. På Princip (`C-018`) och Arkitekturprincip (`C-040`) är den en spärr som säger vilket slags beskrivning som får fastställa en princip. Båda står kvar ([[0089-elva-fynd-om-applikation-teknik-upplevelse-och-relationstyperna-avgors-plattformen-ar-delad-malgruppen-ar-manniskor-och-tre-mappningsrader-flyttar|beslut 89]]).*
+
 Beslutat av Nicklas 30 oktober 2026, när katalogen ställdes mot Semantics of Business Vocabulary and Business Rules (SBVR), standarden för en verksamhets ordlista och regler.
 
 ## Sammanhang

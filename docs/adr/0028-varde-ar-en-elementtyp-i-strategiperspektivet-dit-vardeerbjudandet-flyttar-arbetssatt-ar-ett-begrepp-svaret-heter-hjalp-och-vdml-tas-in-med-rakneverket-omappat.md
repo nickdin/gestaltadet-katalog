@@ -6,6 +6,8 @@
 
 *Raden under Det som flödar att DeliverableFlow är flödar till gäller inte längre: [[0033-flodet-mellan-tva-beteenden-harleds-ur-atkomsten-flodar-till-ar-for-det-som-inte-ar-ett-element-och-de-frammande-flodena-som-bar-ett-element-ar-atkomstparet|beslut 33]] flyttade den till har åtkomst till (`C-101`).*
 
+*Ledet under Övriga relationsrader att tilldelas (`C-096`) bär att enheten tillhandahåller lösningen gäller inte längre. Raden är omappad, eftersom Lösning (`C-055`) varken är ett beteende eller en roll ([[0089-elva-fynd-om-applikation-teknik-upplevelse-och-relationstyperna-avgors-plattformen-ar-delad-malgruppen-ar-manniskor-och-tre-mappningsrader-flyttar|beslut 89]]).*
+
 Beslutat av Nicklas 1 november 2026, när katalogen ställdes mot Value Delivery Modeling Language (VDML) 1.1. Det var den andra av de tre standarder som [[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]] tog in. Beslutet avgör hur katalogen förhåller sig till VDML, byggsten för byggsten, och vad katalogen saknade som VDML visade.
 
 ## Sammanhang

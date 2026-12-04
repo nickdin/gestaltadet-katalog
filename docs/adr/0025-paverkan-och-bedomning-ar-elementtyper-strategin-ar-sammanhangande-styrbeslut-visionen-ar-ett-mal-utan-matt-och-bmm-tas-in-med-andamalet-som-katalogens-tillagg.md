@@ -1,5 +1,7 @@
 # Påverkan och bedömning är elementtyper, strategin är sammanhängande styrbeslut, visionen är ett mål utan mått, och BMM tas in med ändamålet som katalogens tillägg
 
+*Raden att is responsible for Business Process är tilldelas (`C-096`) gäller inte längre. BMM menar ägandet, och raden är omappad: ägandet skrivs med ansvarar för (`C-208`) från rollen Processägare (`C-206`) ([[0089-elva-fynd-om-applikation-teknik-upplevelse-och-relationstyperna-avgors-plattformen-ar-delad-malgruppen-ar-manniskor-och-tre-mappningsrader-flyttar|beslut 89]]).*
+
 Beslutat av Nicklas 31 oktober 2026, när katalogen ställdes mot Business Motivation Model (BMM), standarden för varför en verksamhet gör det den gör. Beslutet avgör det [[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]] sköt hit: business policy mot Princip, mandatet att fastställa styrning, och Mål och Ändamål mot BMM:s Ends.
 
 ## Sammanhang

@@ -2,6 +2,8 @@
 
 *Meningen att stegens ordning inte bär någon betydelse gäller inte längre. Ordningen säger att ett steg förutsätter det värde ett tidigare steg har gett, och ett steg får sakna ordning till de andra. Mellan två steg står ett värde (`C-195`), som nästa steg använder (`C-095`). Det står i [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]].*
 
+*Två meningar gäller inte längre. Kundpaketet landar i tre perspektiv, inte bara i upplevelseperspektivet: Verksamhetsgränssnitt (`C-138`) hör till verksamhetsperspektivet och Värdeerbjudande (`C-148`) till strategiperspektivet. BACM:s Outcome-kopplingar mellan aktiviteter är har åtkomst till (`C-101`), inte flödar till (`C-097`), eftersom Tillstånd (`C-182`) är ett element ([[0089-elva-fynd-om-applikation-teknik-upplevelse-och-relationstyperna-avgors-plattformen-ar-delad-malgruppen-ar-manniskor-och-tre-mappningsrader-flyttar|beslut 89]]).*
+
 Beslutat av Nicklas 1 november 2026, när katalogen ställdes mot Business Architecture Core Metamodel (BACM) 1.0. Det var den första av de tre standarder som [[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]] tog in. Beslutet avgör hur katalogen förhåller sig till BACM, byggsten för byggsten, och vad katalogen saknade som BACM visade.
 
 ## Sammanhang
