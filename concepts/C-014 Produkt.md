@@ -8,7 +8,7 @@ terms:
   - term: Förmågeprodukt
     language: sv
     source: concept change
-definition: "varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare och som utvecklas, vidmakthålls och avvecklas som en sammanhållen enhet"
+definition: varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare
 kind: element-type
 associative:
   - concept: "[[C-084 Överenskommelse]]"
@@ -24,7 +24,7 @@ associative:
 ---
 # C-014 Produkt
 
-**Definition:** varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare och som utvecklas, vidmakthålls och avvecklas som en sammanhållen enhet
+**Definition:** varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare
 
 ## Anmärkning
 
