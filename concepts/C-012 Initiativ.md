@@ -11,6 +11,8 @@ partitive: '[[C-011 Portfölj]]'
 associative:
   - concept: '[[C-172 Verksamhetsförändring]]'
     label: åstadkommer
+  - concept: '[[C-069 Verksamhetsförmåga]]'
+    label: utvecklar
 ---
 # C-012 Initiativ
 
