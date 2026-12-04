@@ -1,5 +1,7 @@
 # Lösningen skärs där kopplingen är lös; Ansvar, Ram och Koppling är begrepp utan elementtyp; ramen följer mandatet, och den som svarar för en sak beslutar om den
 
+*Två definitioner och en relation är ändrade. Ansvar (`C-209`) gäller också förekomsterna av ett arkitekturelement och arkitekturbeskrivningarna av ett arkitekturobjekt. Ram (`C-210`) är styrmedlet som anger vilka resurser ett styrobjekt får förbruka, inte resurserna. Mandat (`C-189`) utövas genom Styrmedel (`C-015`), inte bara genom Styrbeslut (`C-019`) ([[0093-nio-fynd-om-ansvar-mandat-ram-och-agande-avgors-arkitekturansvaret-ar-inget-mandat-och-ramen-ar-ett-styrmedel-om-resurser|beslut 93]]).*
+
 *Två led i provet för ett snitt gäller inte längre som de står. Ett snitt där två lösningar alltid måste ändras tillsammans är inte fel: det är ett fynd med tre utfall, och förmågekartan visar inte var felet sitter. Och det flera använder bryts ut som egen lösning först när det har eget ändamål och egna användare ([[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
 
 Beslutat av Nicklas 4 november 2026, efter ett samtal om vad effektiv styrning är och om pm3:s objektstyrning är ett effektivt sätt att styra. Beslutet avgör vad ett effektivt snitt av lösningar är, om ansvar och mandat är två begrepp, och vad som måste finnas för att ett mandat ska vara reellt.

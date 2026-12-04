@@ -1,5 +1,7 @@
 # Processägaren är en roll, linjechefen ett begrepp, ägandet skrivs med ansvarar för, typerna ägs och förekomsterna svarar linjen för, och styrobjekten ägs genom mandat
 
+*Två meningar gäller inte längre som de står. Lösningsägaren äger inte allt som behövs för att leverera: hen svarar för hela utformningen, och processägaren och informationsägaren svarar inför hen. Ordet systemägare står kvar i Lösning (`C-055`), och systemägaren har inget mandat över applikationen utan ansvarar för den inför lösningens ägare ([[0093-nio-fynd-om-ansvar-mandat-ram-och-agande-avgors-arkitekturansvaret-ar-inget-mandat-och-ramen-ar-ett-styrmedel-om-resurser|beslut 93]]).*
+
 *Meningen att en intern produkt är en leveransprodukt gäller inte längre ensam. En intern produkt är en leveransprodukt eller ett bedömningsunderlag ([[0086-produkt-har-ett-tredje-slag-bedomningsunderlag-verksamhetsprodukten-gar-till-dem-organisationen-finns-till-for-och-en-intern-produkt-ar-leveransprodukt-eller-bedomningsunderlag|beslut 86]] och [[0092-sexton-fynd-om-losning-produkt-formaga-och-strategiperspektivet-avgors-leveransprodukten-kan-vara-extern-och-produkten-erbjuds-av-losningen|beslut 92]]).*
 
 *[[0057-en-agarroll-svarar-infor-en-losnings-agare-ordet-ytterst-stryks-ur-tre-definitioner-och-klassen-ar-densamma-i-varje-beteende|Beslut 57]] ändrar en punkt här. Ordet ytterst är struket ur definitionerna av Processägare (`C-206`), Informationsägare (`C-167`) och ansvarar för (`C-208`), eftersom båda ägarrollerna svarar inför en lösnings ägare.*

@@ -1,5 +1,7 @@
 # Regeln anger vad som ska gälla, kravet är en sorts regel, katalogen är organisationens ordlista, och SBVR tas in med fastställs av som relationstyp
 
+*Meningen att Arkitekturansvar (`C-117`) täcker mandatet för arkitekturen gäller inte längre. Arkitekturansvaret är inget mandat: den som bär det tar fram beskrivningen, och den som har mandatet över arkitekturobjektet fastställer den ([[0093-nio-fynd-om-ansvar-mandat-ram-och-agande-avgors-arkitekturansvaret-ar-inget-mandat-och-ramen-ar-ett-styrmedel-om-resurser|beslut 93]]).*
+
 *Ledet att ett forum kan fastställa styrning gäller inte längre. Ett forum bereder och ger råd. Bara en aktör eller en roll fastställer ([[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|beslut 50]]).*
 
 *Nyckeln `decided_by` står på två ställen med två betydelser. På fastställs av (`C-183`) är den relationens namn i lagret. På Princip (`C-018`) och Arkitekturprincip (`C-040`) är den en spärr som säger vilket slags beskrivning som får fastställa en princip. Båda står kvar ([[0089-elva-fynd-om-applikation-teknik-upplevelse-och-relationstyperna-avgors-plattformen-ar-delad-malgruppen-ar-manniskor-och-tre-mappningsrader-flyttar|beslut 89]]).*
