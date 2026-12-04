@@ -382,3 +382,8 @@ unmapped-concepts:
       stages, VDML's ValueDefinition, ValuePropositionComponent and ValueAdd;
       ArchiMate's Value lies in the motivation layer outside the core this
       table covers and gets its row when the table is reviewed
+  - id: C-223
+    reason: >-
+      skapar joined the catalogue on 2026-12-04 and has not been read against
+      this table's source; no row is claimed for it until it has
+      (gestaltadet-katalog #279)

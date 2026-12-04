@@ -347,3 +347,8 @@ unmapped-concepts:
       its recipient, part of the värdeerbjudande and realised by a värdeström's
       stages, VDML's ValueDefinition, ValuePropositionComponent and ValueAdd;
       ARIS has no value object type
+  - id: C-223
+    reason: >-
+      skapar joined the catalogue on 2026-12-04 and has not been read against
+      this table's source; no row is claimed for it until it has
+      (gestaltadet-katalog #279)
