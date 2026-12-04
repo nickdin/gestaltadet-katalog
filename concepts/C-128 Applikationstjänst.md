@@ -8,6 +8,9 @@ terms:
 definition: "tjänst som en applikation ger sin omgivning"
 kind: element-type
 generic: "[[C-075 Tjänst]]"
+associative:
+  - concept: '[[C-071 Applikation]]'
+    label: realiseras av
 ---
 # C-128 Applikationstjänst
 
