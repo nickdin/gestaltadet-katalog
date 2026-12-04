@@ -8,9 +8,6 @@ terms:
     source: concept new
 definition: verksamhetsobjekt som lämnas över till mottagaren och blir mottagarens
 generic: '[[C-159 Verksamhetsobjekt]]'
-associative:
-  - concept: '[[C-014 Produkt]]'
-    label: ingår i
 ---
 # C-191 Vara
 
