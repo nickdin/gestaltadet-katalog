@@ -8,8 +8,6 @@ terms:
     source: concept new
 definition: skillnaden mellan hur verksamheten är och hur den ska bli, den verkan ett initiativ ska åstadkomma
 associative:
-  - concept: '[[C-024 Effekt]]'
-    label: är en
   - concept: '[[C-170 Effektmål]]'
     label: prövas mot
 ---
