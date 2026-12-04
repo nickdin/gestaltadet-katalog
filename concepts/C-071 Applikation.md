@@ -13,6 +13,8 @@ associative:
     label: använder
   - concept: '[[C-071 Applikation]]'
     label: använder
+  - concept: '[[C-129 Tekniktjänst]]'
+    label: använder
 ---
 # C-071 Applikation
 
