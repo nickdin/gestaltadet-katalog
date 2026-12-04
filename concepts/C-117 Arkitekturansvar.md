@@ -5,7 +5,7 @@ terms:
   - term: Arkitekturansvar
     language: sv
     source: catalogue
-definition: "ansvar som ett team bär för ett eller flera perspektiv hos ett eller flera arkitekturobjekt och som ger ägarskap över de vyer och principer som hör till dem"
+definition: ansvar för att arkitekturbeskrivningarna av ett eller flera arkitekturobjekt tas fram ur ett eller flera perspektiv och är riktiga och sammanhängande
 associative:
   - concept: "[[C-036 Arkitekturperspektiv]]"
     label: gäller
@@ -15,7 +15,7 @@ generic: '[[C-209 Ansvar]]'
 ---
 # C-117 Arkitekturansvar
 
-**Definition:** ansvar som ett team bär för ett eller flera perspektiv hos ett eller flera arkitekturobjekt och som ger ägarskap över de vyer och principer som hör till dem
+**Definition:** ansvar för att arkitekturbeskrivningarna av ett eller flera arkitekturobjekt tas fram ur ett eller flera perspektiv och är riktiga och sammanhängande
 
 ## Anmärkning
 
