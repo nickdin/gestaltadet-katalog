@@ -17,6 +17,8 @@ associative:
     label: härleds ur
   - concept: '[[C-060 Informationsobjekt]]'
     label: har åtkomst till
+  - concept: '[[C-128 Applikationstjänst]]'
+    label: realiseras av
 ---
 # C-178 Beslutslogik
 
