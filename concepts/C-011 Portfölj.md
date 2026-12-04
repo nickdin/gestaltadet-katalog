@@ -13,6 +13,8 @@ associative:
     label: väger
   - concept: '[[C-007 Verksamhet]]'
     label: ingår i
+  - concept: '[[C-011 Portfölj]]'
+    label: kan ingå i
 ---
 # C-011 Portfölj
 
