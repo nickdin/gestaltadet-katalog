@@ -8,6 +8,9 @@ terms:
 definition: "avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt"
 kind: element-type
 generic: "[[C-122 Resurs]]"
+associative:
+  - concept: '[[C-128 Applikationstjänst]]'
+    label: använder
 ---
 # C-071 Applikation
 
