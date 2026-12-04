@@ -20,7 +20,7 @@ Under grillningen kom en fråga till. ArchiMate 4 har en enda tjänst, i den del
 - **Produkten aggregerar bara verksamhetstjänster.** Applikationstjänsten Slå upp förening är en tjänst, men applikationen Föreningsregistret ger den ensam. Katalogen är här snävare än ArchiMate, som låter en produkt aggregera tjänster ur alla domäner.
 - **Vara (`C-191`) har ingen egen relation till Produkt (`C-014`).** Varan är ett verksamhetsobjekt, och produkten aggregerar verksamhetsobjekt. Raden ”ingår i” sa samma sak en gång till med ett annat ord. Verksamhetsbidraget aggregerar verksamhetsobjektet Ärendebeslut och varan Det utbetalda bidraget med samma relation.
 - **Katalogen behåller tre sorters tjänst.** Verksamhetstjänsten Tillhandahålla registeruppgifter ger lösningen Registerförvaltningen som helhet, med människor, process och system. Applikationstjänsten Slå upp förening ger applikationen ensam. Med tre typer syns den gränsen i rutan. Varje typ hör också till exakt ett perspektiv.
-- **Ritningen Produkt begreppsmodell visar Verksamhetstjänst (`C-127`), inte Tjänst (`C-075`).** Rutan Tjänst ovanför hade fått läsaren att tro att en produkt får aggregera vilken sorts tjänst som helst.
+- **Ritningen Produkt begreppsmodell visar Verksamhetstjänst (`C-127`) som en typ av Tjänst (`C-075`).** Pilen från produkten går till Verksamhetstjänst och aldrig till Tjänst. Läsaren ser då att ordet tjänster i definitionen pekar på en av sorterna under Tjänst, på samma sätt som ordet varor pekar på en del av verksamhetsobjekten. Rutan Tjänst lämnades först utanför ritningen, av oro för att läsaren skulle tro att en produkt får aggregera vilken sorts tjänst som helst. Den lades till samma dag, eftersom pilen är en typ av svarar på den oron.
 
 ## Övervägda alternativ
 
@@ -33,7 +33,7 @@ Under grillningen kom en fråga till. ArchiMate 4 har en enda tjänst, i den del
 
 - Produkt (`C-014`) har relationen aggregerar till Verksamhetstjänst (`C-127`). Vara (`C-191`) har inte längre relationen ”ingår i” till Produkt (`C-014`).
 - Anmärkningarna är ändrade i Produkt (`C-014`), Verksamhetstjänst (`C-127`), Leveransprodukt (`C-174`) och Vara (`C-191`). Exemplet är ändrat i Vara (`C-191`). Tjänst (`C-075`) är orörd.
-- Ritningen Produkt begreppsmodell får rutan Verksamhetstjänst (`C-127`) och pilen från Produkt (`C-014`), och förlorar pilen ”ingår i” från Vara (`C-191`).
+- Ritningen Produkt begreppsmodell får rutorna Verksamhetstjänst (`C-127`) och Tjänst (`C-075`), pilen från Produkt (`C-014`) till Verksamhetstjänst och pilen är en typ av mellan de två. Den förlorar pilen ”ingår i” från Vara (`C-191`).
 - Verksamhetstjänst (`C-127`) har fortfarande ingen relation till det som realiserar den. Den frågan har ett eget ärende.
 - Mappningstabellen mot ArchiMate är skriven mot en äldre utgåva, där varje domän har sin egen tjänst. Hur den ska läsas mot ArchiMate 4 har ett eget ärende.
 - #274 stängs.
