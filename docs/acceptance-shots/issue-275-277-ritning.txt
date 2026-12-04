@@ -1,0 +1,68 @@
+Ärende #275 och #277: ritningen Produkt begreppsmodell visar Verksamhetsbeteende (C-157). Verksamhetstjänst (C-127) realiseras av beteendet, och beteendet skapar Verksamhetsobjekt (C-159). Prov kört 2026-12-04 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-273-ritning.py
+Provet är det från #273. Dess tabeller BOXES och ARROWS har fått rutan Verksamhetsbeteende (C-157), pilen Verksamhetstjänst realiseras av Verksamhetsbeteende och pilen Verksamhetsbeteende skapar Verksamhetsobjekt.
+
+If wrong (det troligaste misstaget): pilen mellan beteendet och objektet ritas med texten har åtkomst till, som grillningen av #275 först valde och #277 ändrade. Lagret har den relationen, så pilen har en rad i lagret. Provet faller ändå, eftersom ritningen då har en annan pil än ärendet säger. Provat på en kopia av grenen där bara pilens text var bytt. Provet gav slutkod 1 med raden:
+- pilarna skiljer sig från ärendet: saknas [('association', 'C-157', 'skapar', 'C-159')], extra [('association', 'C-157', 'har åtkomst till', 'C-159')], ritade två gånger []
+
+Tre felaktiga kopior till, var och en med ett enda fel, gav slutkod 1:
+- En omvänd mening: pilen realiseras av dragen från beteendet till tjänsten. Raden: pilen Verksamhetsbeteende (C-157) --[association: realiseras av]--> Verksamhetstjänst (C-127) har ingen relation i lagret
+- En triangel åt fel håll: texten SKAPAR ◀ ändrad till SKAPAR ▶. Raden: pilen Verksamhetsbeteende (C-157) --[association: skapar]--> Verksamhetsobjekt (C-159): triangeln ▶ pekar bort från rutan pilen går till
+- Pilen från fel ruta: realiseras av dragen från familjebegreppet Tjänst (C-075) i stället för från Verksamhetstjänst (C-127). Raden: pilen Tjänst (C-075) --[association: realiseras av]--> Verksamhetsbeteende (C-157) har ingen relation i lagret
+
+På basen, ritningen från #274 med lagret efter #275 och #277 (slutkod 1):
+FALLER:
+- rutorna skiljer sig från ärendet: saknas ['C-157'], extra [], ritade två gånger []
+- pilarna skiljer sig från ärendet: saknas [('association', 'C-127', 'realiseras av', 'C-157'), ('association', 'C-157', 'skapar', 'C-159')], extra [], ritade två gånger []
+
+Med den nya ritningen (slutkod 0):
+Rutor: 20
+  Produkt (C-014)
+  Lösning (C-055)
+  Verksamhetsförmåga (C-069)
+  Aktör (C-073)
+  Tjänst (C-075)
+  Överenskommelse (C-084)
+  Intern produkt (C-118)
+  Extern produkt (C-119)
+  Verksamhetstjänst (C-127)
+  Målgrupp (C-145)
+  Behov (C-146)
+  Värdeerbjudande (C-148)
+  Verksamhetsbeteende (C-157)
+  Verksamhetsobjekt (C-159)
+  Verksamhetsprodukt (C-173)
+  Leveransprodukt (C-174)
+  Värdeström (C-190)
+  Vara (C-191)
+  Värde (C-195)
+  Bedömningsunderlag (C-221)
+Pilar: 26
+  Bedömningsunderlag (C-221) --[är en typ av: ]--> Produkt (C-014)   i lagret: Bedömningsunderlag (C-221) generic: Produkt (C-014)
+  Extern produkt (C-119) --[är en typ av: ]--> Produkt (C-014)   i lagret: Extern produkt (C-119) generic: Produkt (C-014)
+  Intern produkt (C-118) --[är en typ av: ]--> Produkt (C-014)   i lagret: Intern produkt (C-118) generic: Produkt (C-014)
+  Leveransprodukt (C-174) --[är en typ av: ]--> Produkt (C-014)   i lagret: Leveransprodukt (C-174) generic: Produkt (C-014)
+  Lösning (C-055) --[association: realiserar]--> Verksamhetsförmåga (C-069)   i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069)
+  Målgrupp (C-145) --[association: har]--> Behov (C-146)   i lagret: Målgrupp (C-145) har Behov (C-146)
+  Produkt (C-014) --[association: erbjuds av]--> Lösning (C-055)   i lagret: Produkt (C-014) erbjuds av Lösning (C-055)
+  Produkt (C-014) --[association: kan bestå av]--> Produkt (C-014)   i lagret: Produkt (C-014) kan bestå av Produkt (C-014)
+  Produkt (C-014) --[association: levereras till]--> Aktör (C-073)   i lagret: Produkt (C-014) levereras till Aktör (C-073)
+  Produkt (C-014) --[association: regleras av]--> Överenskommelse (C-084)   i lagret: Produkt (C-014) regleras av Överenskommelse (C-084)
+  Produkt (C-014) --[har: aggregerar]--> Verksamhetsobjekt (C-159)   i lagret: Produkt (C-014) aggregerar Verksamhetsobjekt (C-159)
+  Produkt (C-014) --[har: aggregerar]--> Verksamhetstjänst (C-127)   i lagret: Produkt (C-014) aggregerar Verksamhetstjänst (C-127)
+  Vara (C-191) --[är en typ av: ]--> Verksamhetsobjekt (C-159)   i lagret: Vara (C-191) generic: Verksamhetsobjekt (C-159)
+  Verksamhetsbeteende (C-157) --[association: skapar]--> Verksamhetsobjekt (C-159)   i lagret: Verksamhetsbeteende (C-157) skapar Verksamhetsobjekt (C-159)
+  Verksamhetsprodukt (C-173) --[är en typ av: ]--> Produkt (C-014)   i lagret: Verksamhetsprodukt (C-173) generic: Produkt (C-014)
+  Verksamhetstjänst (C-127) --[association: realiseras av]--> Verksamhetsbeteende (C-157)   i lagret: Verksamhetstjänst (C-127) realiseras av Verksamhetsbeteende (C-157)
+  Verksamhetstjänst (C-127) --[är en typ av: ]--> Tjänst (C-075)   i lagret: Verksamhetstjänst (C-127) generic: Tjänst (C-075)
+  Värde (C-195) --[association: realiseras av]--> Värdeström (C-190)   i lagret: Värde (C-195) realiseras av Värdeström (C-190)
+  Värdeerbjudande (C-148) --[association: bygger på]--> Produkt (C-014)   i lagret: Värdeerbjudande (C-148) bygger på Produkt (C-014)
+  Värdeerbjudande (C-148) --[association: möter]--> Behov (C-146)   i lagret: Värdeerbjudande (C-148) möter Behov (C-146)
+  Värdeerbjudande (C-148) --[association: riktas till]--> Aktör (C-073)   i lagret: Värdeerbjudande (C-148) riktas till Aktör (C-073)
+  Värdeerbjudande (C-148) --[association: riktas till]--> Målgrupp (C-145)   i lagret: Värdeerbjudande (C-148) riktas till Målgrupp (C-145)
+  Värdeerbjudande (C-148) --[består av: består av]--> Värde (C-195)   i lagret: Värde (C-195) partitive: Värdeerbjudande (C-148)
+  Värdeström (C-190) --[association: använder]--> Verksamhetsförmåga (C-069)   i lagret: Värdeström (C-190) använder Verksamhetsförmåga (C-069)
+  Värdeström (C-190) --[association: realiserar]--> Värdeerbjudande (C-148)   i lagret: Värdeström (C-190) realiserar Värdeerbjudande (C-148)
+  Överenskommelse (C-084) --[association: ingås med]--> Aktör (C-073)   i lagret: Överenskommelse (C-084) ingås med Aktör (C-073)
+HÅLLER: varje pil har en relation i lagret, och ritningen har de rutor och pilar ärendet säger.
