@@ -1,5 +1,7 @@
 # Aktivitet och beslutslogik är elementtyper; BPMN, CMMN och DMN tas in som beståndsdelar i beteendet, med egna mappningstabeller
 
+*Ledet att ett steg realiseras av en applikationstjänst gäller inte längre. Steget använder (`C-095`) applikationstjänsten, och ett helt automatiskt steg känns igen på att ingen roll tilldelas det. Ledet att en applikationstjänst realiserar beslutslogiken står kvar ([[0098-applikationstjansten-realiseras-av-applikationen-tekniktjansten-av-plattformen-eller-noden-och-verksamhetens-arbete-anvander-applikationstjansten|beslut 98]]).*
+
 Beslutat av Nicklas 30 oktober 2026, när katalogen började ställas mot standarderna från Object Management Group (OMG). De första var Business Process Model and Notation (BPMN), Case Management Model and Notation (CMMN) och Decision Model and Notation (DMN). Beslutet avgör det [[0017-handlaggning-ar-en-elementtyp-under-verksamhetsbeteende|beslut 17]] sköt upp om aktiviteten och milstolpen.
 
 ## Sammanhang
