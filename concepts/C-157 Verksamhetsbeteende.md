@@ -10,6 +10,8 @@ definition: det aktörer i verksamheten gör, ordnat som process, handläggning 
 associative:
   - concept: '[[C-159 Verksamhetsobjekt]]'
     label: har åtkomst till
+  - concept: '[[C-159 Verksamhetsobjekt]]'
+    label: skapar
 ---
 # C-157 Verksamhetsbeteende
 
