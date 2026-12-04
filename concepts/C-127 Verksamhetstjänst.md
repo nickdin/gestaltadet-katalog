@@ -8,6 +8,9 @@ terms:
 definition: "tjänst som verksamheten ger sin omgivning"
 kind: element-type
 generic: "[[C-075 Tjänst]]"
+associative:
+  - concept: '[[C-157 Verksamhetsbeteende]]'
+    label: realiseras av
 ---
 # C-127 Verksamhetstjänst
 
