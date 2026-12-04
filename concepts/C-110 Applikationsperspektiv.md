@@ -5,7 +5,7 @@ terms:
   - term: Applikationsperspektiv
     language: sv
     source: catalogue
-definition: "arkitekturperspektiv som avser verksamhetens applikationer, deras gränssnitt och vad de gör för verksamheten"
+definition: arkitekturperspektiv som avser verksamhetens applikationer, deras gränssnitt, vad de gör för verksamheten och var informationen förvaras
 covers:
   - "[[C-071 Applikation]]"
   - "[[C-165 Lagringsyta]]"
@@ -20,7 +20,7 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 ---
 # C-110 Applikationsperspektiv
 
-**Definition:** arkitekturperspektiv som avser verksamhetens applikationer, deras gränssnitt och vad de gör för verksamheten
+**Definition:** arkitekturperspektiv som avser verksamhetens applikationer, deras gränssnitt, vad de gör för verksamheten och var informationen förvaras
 
 ## Anmärkning
 
