@@ -10,6 +10,7 @@ definition: skillnaden mellan hur verksamheten är och hur den ska bli, den verk
 associative:
   - concept: '[[C-170 Effektmål]]'
     label: prövas mot
+generic: '[[C-024 Effekt]]'
 ---
 # C-172 Verksamhetsförändring
 
