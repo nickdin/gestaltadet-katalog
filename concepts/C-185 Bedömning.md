@@ -15,6 +15,10 @@ associative:
     label: prövar mot
   - concept: '[[C-019 Styrbeslut]]'
     label: leder till
+  - concept: '[[C-022 Ändamål]]'
+    label: prövar mot
+  - concept: '[[C-015 Styrmedel]]'
+    label: prövar mot
 ---
 # C-185 Bedömning
 
