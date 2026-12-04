@@ -26,6 +26,8 @@ associative:
     label: kan ingå i
   - concept: '[[C-211 Koppling]]'
     label: avgränsas av
+  - concept: '[[C-174 Leveransprodukt]]'
+    label: använder
 ---
 # C-055 Lösning
 
