@@ -18,7 +18,7 @@ associative:
 
 Ett styrobjekt ägs av den som har mandatet ([[C-189 Mandat]]) över det, en, aldrig två. Ägaren svarar för dess utfall ([[C-209 Ansvar]]) och håller dess ram ([[C-210 Ram]]). [[0035-processagaren-ar-en-roll-linjechefen-ett-begrepp-agandet-skrivs-med-ansvarar-for-typerna-ags-och-forekomsterna-svarar-linjen-for-och-styrobjekten-ags-genom-mandat|Beslut 35]], [[0036-losningen-skars-dar-kopplingen-ar-los-ansvar-ram-och-koppling-ar-begrepp-utan-elementtyp-ramen-foljer-mandatet-och-den-som-svarar-for-en-sak-beslutar-om-den|beslut 36]].
 
-En produkt ([[C-014 Produkt]]) är inget styrobjekt. Den har ingen egen ägare: ägaren till lösningen ([[C-055 Lösning]]) som realiserar produkten beslutar om den och svarar för den. [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|Beslut 46]].
+En produkt ([[C-014 Produkt]]) är inget styrobjekt. Den har ingen egen ägare: ägaren till lösningen ([[C-055 Lösning]]) som erbjuder produkten beslutar om den och svarar för den. [[0046-portfoljen-och-initiativet-har-var-sin-agare-produkten-har-ingen-ramen-ar-bara-resurserna-och-initiativets-agare-beslutar-om-arbetet|Beslut 46]].
 
 Katalogen har fem styrobjekt: verksamheten, verksamhetsdomänen, lösningen, portföljen och initiativet. Vart och ett har sin styrning. Allt annat i katalogen styrs inte självt. Det beskrivs för att styrobjekten ska kunna styras. Värdeströmmen Att få stöd beskrivs för att chefen för Bidragsenheten ska kunna styra lösningen Ansökningshandläggningen och generaldirektören sin portfölj.
 

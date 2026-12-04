@@ -50,7 +50,7 @@ Källa: David L. Parnas, On the Criteria To Be Used in Decomposing Systems into 
 
 I katalogen: provet för ett snitt i Lösning (C-055) bygger på regeln. Två lösningar ska kunna ändras var för sig, och det som korsar gränsen är en leveransprodukt (C-174) med krav ([[0036-losningen-skars-dar-kopplingen-ar-los-ansvar-ram-och-koppling-ar-begrepp-utan-elementtyp-ramen-foljer-mandatet-och-den-som-svarar-for-en-sak-beslutar-om-den|beslut 36]]).
 
-Exempel: Ansökningshandläggningen använder Föreningsregistret som leveransprodukt. Registret kan byggas om utan att handläggningen ändras.
+Exempel: Ansökningshandläggningen använder leveransprodukten Registeruppgifter om föreningar. Registret kan byggas om utan att handläggningen ändras.
 
 ## Perrow: tät koppling och sammansatta samspel ger olyckor
 

@@ -38,4 +38,4 @@ ISO 42010 säger detsamma: varje system har en arkitektur, beskriven eller inte.
 
 ## Exempel
 
-Arkitekturen hos Myndigheten för föreningsstöd säger att myndigheten har fem verksamhetsdomäner under generaldirektören. Arkitekturen hos domänen Registerföring och tillsyn säger att registerlösningen är en egen lösning, eftersom två lösningar delar Föreningsregistret.
+Arkitekturen hos Myndigheten för föreningsstöd säger att myndigheten har fem verksamhetsdomäner under generaldirektören. Arkitekturen hos domänen Registerföring och tillsyn säger att Registerförvaltningen är en egen lösning, eftersom registret har ett eget ändamål och flera lösningar använder det.

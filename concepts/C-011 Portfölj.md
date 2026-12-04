@@ -44,4 +44,4 @@ ArchiMate har inget portföljelement, så typen står under `unmapped-concepts` 
 
 ## Exempel
 
-Utvecklingsportföljen hos Myndigheten för föreningsstöd. I den står ramen för ändring i domänen Registerföring och tillsyn, 0,5 miljoner kronor per år, bredvid initiativen ny e-tjänst för redovisning och automatisk beräkning av verksamhetsbidraget. Chefen för Register- och tillsynsenheten har en egen portfölj för domänen. Där lägger hen de 0,5 miljonerna på rättningar av registerlösningen.
+Utvecklingsportföljen hos Myndigheten för föreningsstöd. I den står ramen för ändring i domänen Registerföring och tillsyn, 0,5 miljoner kronor per år, bredvid initiativen ny e-tjänst för redovisning och automatisk beräkning av verksamhetsbidraget. Chefen för Register- och tillsynsenheten har en egen portfölj för domänen. Där lägger hen de 0,5 miljonerna på rättningar av Registerförvaltningen.

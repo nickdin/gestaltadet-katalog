@@ -14,4 +14,4 @@ generic: "[[C-014 Produkt]]"
 
 ## Exempel
 
-en e-tjänst som föreningar eller hyresgäster använder.
+Verksamhetsbidraget till föreningarna; Boendet i en hyrd lägenhet; årsredovisningen till ägaren.

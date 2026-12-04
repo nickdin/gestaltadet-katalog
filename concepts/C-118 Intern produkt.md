@@ -14,4 +14,4 @@ generic: "[[C-014 Produkt]]"
 
 ## Exempel
 
-en gemensam integrationsplattform som organisationens verksamhetsdomäner använder.
+Drift och support av Ärendesystemet, som IT lämnar till Bidragsenheten; månadsrapporten till generaldirektören.

@@ -15,7 +15,7 @@ generic: "[[C-075 Tjänst]]"
 
 ## Anmärkning
 
-En verksamhetstjänst kräver mer än applikationstjänster: också processer och kompetens. Den tjänst en lösning ([[C-055 Lösning]]) ger som helhet, erbjuden i en förmågeprodukt ([[C-014 Produkt]]), är därför en verksamhetstjänst. Den är inte en applikations- eller tekniktjänst: de står på komponentnivå. Föreningsregistret erbjuder verksamhetstjänsten Tillhandahålla registeruppgifter, som realiseras av applikationstjänsten Slå upp förening och registerenhetens arbete. [[0021-formageprodukt-ar-produkten-sedd-fran-losningen-formagetjanst-ar-verksamhetstjansten-i-den-produkterna-skiljs-pa-vad-de-ar-for-mottagaren|Beslut 21]].
+En verksamhetstjänst kräver mer än applikationstjänster: också processer och kompetens. Den tjänst en lösning ([[C-055 Lösning]]) ger som helhet, erbjuden i en förmågeprodukt ([[C-014 Produkt]]), är därför en verksamhetstjänst. Den är inte en applikations- eller tekniktjänst: de står på komponentnivå. Leveransprodukten Registeruppgifter om föreningar erbjuder verksamhetstjänsten Tillhandahålla registeruppgifter, som realiseras av applikationstjänsten Slå upp förening och registerenhetens arbete. [[0021-formageprodukt-ar-produkten-sedd-fran-losningen-formagetjanst-ar-verksamhetstjansten-i-den-produkterna-skiljs-pa-vad-de-ar-for-mottagaren|Beslut 21]].
 
 ## Motsvarigheter
 
