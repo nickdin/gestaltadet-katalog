@@ -12,6 +12,8 @@ associative:
     label: har åtkomst till
   - concept: '[[C-159 Verksamhetsobjekt]]'
     label: skapar
+  - concept: '[[C-060 Informationsobjekt]]'
+    label: skapar
 ---
 # C-157 Verksamhetsbeteende
 
