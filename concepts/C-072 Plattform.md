@@ -5,13 +5,13 @@ terms:
   - term: Plattform
     language: sv
     source: catalogue
-definition: "teknisk infrastruktur som en eller flera lösningar körs på"
+definition: teknisk infrastruktur som flera lösningar körs på
 kind: element-type
 generic: "[[C-122 Resurs]]"
 ---
 # C-072 Plattform
 
-**Definition:** teknisk infrastruktur som en eller flera lösningar körs på
+**Definition:** teknisk infrastruktur som flera lösningar körs på
 
 ## Anmärkning
 
