@@ -6,7 +6,7 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod
+definition: styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod
 generic: '[[C-015 Styrmedel]]'
 associative:
   - concept: '[[C-003 Styrobjekt]]'
@@ -16,7 +16,7 @@ associative:
 ---
 # C-210 Ram
 
-**Definition:** resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod
+**Definition:** styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod
 
 ## Anmärkning
 
