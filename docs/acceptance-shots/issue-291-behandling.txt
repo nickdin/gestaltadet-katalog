@@ -1,0 +1,10 @@
+Ärende #291: Behandling (C-168) säger att planen bär reglerna, och beslut 31 får en not om gallringsfristen. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-291-behandling.py
+If wrong (Behandling (C-168) säger fortfarande "för de regler de fastställer", Gallring (C-200) säger inte att regeln inte registreras som element i lagret, eller beslut 31 saknar noten överst eller har fått det avvisade alternativet omskrivet): slutkod 1 och raden FALLER med punktens nummer.
+
+Read back (bas af5b81b före ändringen, slutkod 1):
+1. Behandling (C-168): "för de regler de bär" 0 gång i anmärkningen, "för de regler de fastställer" 1 gånger, definitionen orörd: ja
+2. Gallring (C-200): 0 mening säger att regeln inte registreras som element i lagret, 0 säger motsatsen, tillämpningsbesluten är regler som planen bär: ja, definitionen orörd: ja
+3. Beslut 31: 0 not överst om vad som avvisades, av 5 noter, noten från beslut 100 står kvar: ja, det avvisade alternativet i brödtexten orört: ja
+FALLER: punkt 1, 2, 3
