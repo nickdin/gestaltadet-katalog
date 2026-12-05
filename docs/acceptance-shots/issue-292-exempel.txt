@@ -1,0 +1,113 @@
+Ärende #292: exempelorganisationerna följer utfallet av grillningen i #67. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-292-exempel.py [ROT]
+If wrong (Kontonummer står kvar eller en förteckning eller rapport är en punkt bland informationsobjekten eller en del klassas för sig eller ett exempel i ett begrepp säger något exempelfilerna inte säger): slutkod 1, raden FALLER och en rad per fel med kontrollens nummer inom hakar.
+If wrong (det troligaste misstaget: namnet byts i exempelfilen men inte i begreppen, eller chefen för Analysenheten skrivs som informationsägare för rapporten Utbetalningar per kommun): kontroll 1 skriver raden med Kontonummer i begreppet, och kontroll 2 skriver meningen som kallar rapporten för ett informationsobjekt.
+
+Read back (bas b4cb242 i en egen klon och slutkod 1): alla sex kontrollerna faller, 40 fel.
+1. Namnet: Kontonummer står på 5 rader i docs/exempel/ och concepts/, Bankkonto är ingen punkt bland myndighetens informationsobjekt
+2. Listor och rapporter: 1 punkter bland informationsobjekten namnger en förteckning, en rapport eller Personnummer, 2 meningar kallar en förteckning eller en rapport för ett objekt
+3. Delarna: 3 meningar klassar en del för sig, Hyresgäst är inte Känslig som helhet, Mätvärde är inte förbrukningen per lägenhet och Känslig
+4. Ärendets meningar: 0 av 14 står en gång i sin exempelfil
+5. Begreppens exempel: 4 ord med stor bokstav saknas i exempelfilerna, 0 fel i Resursdata (C-202), 11 av 11 par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, 3 av 5 områden i Informationsområde (C-198) har exempelfilens objekt, 2 av 6 förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i exempelfilerna
+6. Paret i har åtkomst till (C-101): Personnummer med stor bokstav står i 1 begrepp, paret är "Företrädare aggregerar Personnummer" och står INTE i någon exempelfil
+   [1] Kontonummer står kvar: docs/exempel/myndigheten-for-foreningsstod.md:62
+   [1] Kontonummer står kvar: docs/exempel/myndigheten-for-foreningsstod.md:71
+   [1] Kontonummer står kvar: concepts/C-167 Informationsägare.md:32
+   [1] Kontonummer står kvar: concepts/C-198 Informationsområde.md:56
+   [1] Kontonummer står kvar: concepts/C-202 Resursdata.md:33
+   [1] Bankkonto är ingen punkt under Informationsobjekt hos myndigheten
+   [2] punkt bland informationsobjekten: Förteckning över utsatta roller
+   [2] mening: Chefen för analysenheten är processägare för Ta fram statistik och informationsägare för de två objekt som funktionen upprättar.
+   [2] mening: Utformningen är lösningen Statistikframställningen, som rymmer Ta fram statistik, datalagret och de objekt funktionen upprättar, och chefen för Analysenheten är dess lösningsägare.
+   [3] docs/exempel/brinkstadsbostader.md: Känslig i delar:
+   [3] docs/exempel/brinkstadsbostader.md: Den klassas för sig och får högre konfidentialitet än objekten den bygger på.
+   [3] docs/exempel/brinkstadsbostader.md: Mätvärdena per lägenhet är känsligare än per byggnad:
+   [3] Hyresgäst: - **Hyresgäst**: personuppgifter om den som hyr. Känslig i delar: kontaktuppgifter, inkomstuppgifter, betalningshistorik.
+   [3] Mätvärde: - **Mätvärde**: förbrukning av värme, el och vatten per byggnad och lägenhet, var timme.
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, raden för Beslut om bidrag: står inte en gång: - **Beslut om bidrag**: bifall, delvis bifall, avslag. Öppen när det är fattat. Beslutsbrevet, dess representation, är allmän handling när det har expedierats.
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, raden för Beslut om återkrav: står inte en gång: - **Beslut om återkrav**: beslutet att föreningen ska betala tillbaka. Öppen när det är fattat. Beslutsbrevet, dess representation, är allmän handling när det har expedierats.
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, Personnummer: står inte en gång: Personnumret är en uppgift i Företrädare och inget eget informationsobjekt.
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, Bankkonto: står inte en gång: Bankkonto är ett eget informationsobjekt, eftersom utbetalningen hänvisar till det och en förening kan byta konto.
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, förteckningen över företrädare: står inte en gång: Förteckningen över alla föreningars företrädare är en representation av Företrädare och Förening
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, Utbetalningar per kommun: står inte en gång: Utbetalningar per kommun är en rapport
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, linjechefen och rapporten: står inte en gång: Chefen för Analysenheten svarar för rapporten som linjechef
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, ägaren till Utbetalning: står inte en gång: Chefen för Bidragsenheten är fortfarande informationsägare för Utbetalning.
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, ägaren till Riskindikator per förening: står inte en gång: Chefen för Analysenheten är det för Riskindikator per förening.
+   [4] docs/exempel/brinkstadsbostader.md, Hyresgäst: står inte en gång: Känslig som helhet. Kontaktuppgifterna, inkomstuppgifterna och betalningshistoriken gör den känslig.
+   [4] docs/exempel/brinkstadsbostader.md, förteckningen över utsatta roller: står inte en gång: Förteckningen över utsatta roller är en Excelfil som visar Utsatt roll.
+   [4] docs/exempel/brinkstadsbostader.md, förteckningen över utsatta roller: står inte en gång: Den är inget informationsobjekt och aggregerar ingenting.
+   [4] docs/exempel/brinkstadsbostader.md, Utsatt roll: står inte en gång: Utsatt roll står kvar som informationsobjekt, eftersom bolaget hanterar de rollerna för sig.
+   [4] docs/exempel/brinkstadsbostader.md, Förbrukning per byggnad: står inte en gång: Rapporten har därför en egen rad i klassningsförteckningen: öppen, fast Mätvärde är känslig.
+   [5] ordet står inte i någon exempelfil: C-166: Outlook
+   [5] ordet står inte i någon exempelfil: C-166: SharePoint
+   [5] ordet står inte i någon exempelfil: C-198: Fastighetsinformation
+   [5] ordet står inte i någon exempelfil: C-198: Föreningsinformation
+   [5] C-198: Föreningsinformation har ['Förening', 'Företrädare', 'Kontonummer'], exempelfilen har []
+   [5] C-198: Fastighetsinformation har ['Byggnad', 'Fastighet', 'Lokal', 'Lägenhet', 'Mätvärde'], exempelfilen har []
+   [5] C-162: förteckningen över alla föreningars företrädare står inte i någon exempelfil
+   [5] C-162: månadsuppföljningen av hyresfordringar per område står inte i någon exempelfil
+   [5] C-162: distributionslistan för nyhetsbrevet står inte i någon exempelfil
+   [5] C-166: en enhets grupprum i SharePoint står inte i någon exempelfil
+   [6] Personnummer står i concepts/C-101 har åtkomst till.md
+   [6] paret "Företrädare aggregerar Personnummer" står inte i någon exempelfil som två informationsobjekt
+
+FALLER: 40 fel, i kontroll 1, 2, 3, 4, 5, 6
+
+Read back (grenen på commit 80a2867 och slutkod 0): alla sex kontrollerna håller.
+1. Namnet: Kontonummer står på 0 rader i docs/exempel/ och concepts/, Bankkonto är en punkt bland myndighetens informationsobjekt
+2. Listor och rapporter: 0 punkter bland informationsobjekten namnger en förteckning, en rapport eller Personnummer, 0 meningar kallar en förteckning eller en rapport för ett objekt
+3. Delarna: 0 meningar klassar en del för sig, Hyresgäst är Känslig som helhet, Mätvärde är förbrukningen per lägenhet och Känslig
+4. Ärendets meningar: 14 av 14 står en gång i sin exempelfil
+5. Begreppens exempel: 0 ord med stor bokstav saknas i exempelfilerna, 0 fel i Resursdata (C-202), 16 av 16 par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, 5 av 5 områden i Informationsområde (C-198) har exempelfilens objekt, 8 av 8 förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i exempelfilerna
+6. Paret i har åtkomst till (C-101): Personnummer med stor bokstav står i 0 begrepp, paret är "Förening aggregerar Bankkonto" och står i en exempelfil
+
+HÅLLER: Kontonummer är borta, ingen förteckning eller rapport är ett informationsobjekt, ingen del klassas för sig, ärendets meningar står i exempelfilerna, och begreppens exempel stämmer med dem.
+
+Kommando 2: python3 docs/acceptance-shots/issue-292-exempel.py --kopior
+If wrong (provet går igenom på en felaktig kopia eller faller i en annan kontroll än kopian gäller): slutkod 1 och raden FALLER med antalet kopior som inte föll i sin kontroll.
+
+Read back (åtta felaktiga kopior av grenen och slutkod 0): varje kopia föll i sin kontroll. Raderna 1 till 6 för varje kopia är utelämnade här.
+
+Kopia 1: Resursdata (C-202) säger Kontonummer igen (concepts/C-202 Resursdata.md)
+   [1] Kontonummer står kvar: concepts/C-202 Resursdata.md:33
+   [5] ordet står inte i någon exempelfil: C-202: Kontonummer
+   [5] C-202: Kontonummer är ingen punkt i docs/exempel/myndigheten-for-foreningsstod.md
+   föll i kontroll 1, 5, ska falla i kontroll 1, 5
+
+Kopia 2: förteckningen över utsatta roller är åter en punkt bland informationsobjekten (docs/exempel/brinkstadsbostader.md)
+   [2] punkt bland informationsobjekten: Förteckning över utsatta roller
+   föll i kontroll 2, ska falla i kontroll 2
+
+Kopia 3: Utbetalningar per kommun kallas informationsobjekt (docs/exempel/myndigheten-for-foreningsstod.md)
+   [2] mening: Utbetalningar per kommun är en rapport och ett informationsobjekt.
+   föll i kontroll 2, ska falla i kontroll 2
+
+Kopia 4: Hyresgäst är åter Känslig i delar (docs/exempel/brinkstadsbostader.md)
+   [3] docs/exempel/brinkstadsbostader.md: Känslig i delar.
+   [3] Hyresgäst: - **Hyresgäst**: personuppgifter om den som hyr. Känslig i delar. Kontaktuppgifterna, inkomstuppgifterna och betalningshistoriken gör den känslig.
+   [4] docs/exempel/brinkstadsbostader.md, Hyresgäst: står inte en gång: Känslig som helhet. Kontaktuppgifterna, inkomstuppgifterna och betalningshistoriken gör den känslig.
+   föll i kontroll 3, 4, ska falla i kontroll 3, 4
+
+Kopia 5: beslutsbrevet är allmän handling när beslutet är fattat, den omvända meningen (docs/exempel/myndigheten-for-foreningsstod.md)
+   [4] docs/exempel/myndigheten-for-foreningsstod.md, raden för Beslut om återkrav: står inte en gång: - **Beslut om återkrav**: beslutet att föreningen ska betala tillbaka. Öppen när det är fattat. Beslutsbrevet, dess representation, är allmän handling när det har expedierats.
+   föll i kontroll 4, ska falla i kontroll 4
+
+Kopia 6: Informationsområde (C-198) lägger Tillsynsärende i Föreningsinformation (concepts/C-198 Informationsområde.md)
+   [5] C-198: Föreningsinformation har ['Bankkonto', 'Förening', 'Företrädare', 'Tillsynsärende'], exempelfilen har ['Bankkonto', 'Förening', 'Företrädare']
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 7: Informationsägare (C-167) gör chefen för Analysenheten till ägare av Utbetalning (concepts/C-167 Informationsägare.md)
+   [5] C-167: ingen exempelfil säger att chefen för Analysenheten är informationsägare för Utbetalning
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 8: har åtkomst till (C-101) säger åter att Företrädare aggregerar Personnummer (concepts/C-101 har åtkomst till.md)
+   [6] Personnummer står i concepts/C-101 har åtkomst till.md
+   [6] paret "Företrädare aggregerar Personnummer" står inte i någon exempelfil som två informationsobjekt
+   föll i kontroll 6, ska falla i kontroll 6
+
+HÅLLER: provet faller på alla 8 felaktiga kopior, var och en i den kontroll som kopian gäller
+
+Kommando 3: grep -rn Kontonummer docs/exempel concepts
+If wrong (namnet står kvar): minst en rad med fil och radnummer.
+Read back (grenen och slutkod 1 från grep): ingen rad.
