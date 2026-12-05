@@ -17,7 +17,8 @@ FALLER om något av detta inte stämmer:
 5. Begreppens exempel. Det som står under rubriken Exempel i Sammanställning (C-162), Informationsområde (C-198),
    Resursdata (C-202), Informationsägare (C-167) och Informationstillgång (C-166) står också i exempelfilerna: varje ord
    med stor bokstav, varje informationsobjekt, varje område med sina objekt, varje ägare med sina objekt och varje
-   förteckning och rapport.
+   förteckning och rapport. Den löpande texten i Informationstillgång (C-166), allt efter första stycket, står mening
+   för mening ordagrant i en exempelfil, sedan orden "hos bostadsbolaget" och "hos myndigheten" är strukna.
 6. Paret i har åtkomst till (C-101). Begreppet nämner inte Personnummer, och det par det säger att aggregerar (C-100)
    gäller står i en exempelfil.
 
@@ -92,6 +93,9 @@ COPIES = (
      "Åtkomst till Företrädare ger ingen åtkomst till Personnummer, som Företrädare aggregerar", "6"),
     ("raden om Föreningsregistret säger åter kontonummer med liten bokstav", MYND,
      "föreningar, företrädare och bankkonton;", "föreningar, företrädare och kontonummer;", "1"),
+    ("Informationstillgång (C-166) nämner en kopia i en bovärds e-post, som exempelfilen inte har", EXAMPLE_CONCEPTS["C-166"],
+     "Teknisk chef ställer båda kraven som processägare.",
+     "Teknisk chef ställer båda kraven som processägare. I en kopia i en bovärds e-post uppfylls kravet inte alls.", "5"),
 )
 
 
@@ -227,11 +231,18 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
                 if core.lower() not in both.lower():
                     lists_wrong.append(f"{cid}: {item} står inte i någon exempelfil")
     fails["5"] += lists_wrong
+
+    # Löpande text i Informationstillgång (C-166): varje mening efter första stycket står ordagrant i en exempelfil.
+    prose = [s for paragraph in ex["C-166"].strip().split("\n")[1:] for s in sentences(paragraph)]
+    prose_wrong = [f"C-166: meningen står inte i någon exempelfil: {s}" for s in prose
+                   if re.sub(r" hos (bostadsbolaget|myndigheten)\b", "", s) not in both]
+    fails["5"] += prose_wrong
     print(f"5. Begreppens exempel: {len(unknown)} ord med stor bokstav saknas i exempelfilerna, {len(resource_wrong)} fel i Resursdata (C-202), "
           f"{owner_pairs - len(owner_wrong)} av {owner_pairs} par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, "
           f"{area_count - len(area_wrong)} av {area_count} områden i Informationsområde (C-198) har exempelfilens objekt, "
-          f"{lists - len(lists_wrong)} av {lists} förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i exempelfilerna")
-    if area_count < 5 or owner_pairs < 3 or lists < 6:
+          f"{lists - len(lists_wrong)} av {lists} förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i exempelfilerna, "
+          f"{len(prose) - len(prose_wrong)} av {len(prose)} meningar i den löpande texten i Informationstillgång (C-166) står ordagrant i en exempelfil")
+    if area_count < 5 or owner_pairs < 3 or lists < 6 or len(prose) < 2:
         fails["5"].append("exemplen i begreppen gick inte att läsa: för få områden, ägare eller förteckningar")
 
     # 6. Paret i har åtkomst till (C-101).
