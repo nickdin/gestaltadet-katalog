@@ -10,3 +10,34 @@ Read back (gren, kopia, slutkod 0, FELAKTIGT svar):
 layout/: 23 ritningar, 678 pilar, 0 som visar relationen
 HÅLLER: Lösningsstyrning (C-047) har ingen relation "ses från" Produkt (C-014), och ingen ritning visar den.
 Det gamla provet räknar 678 pilar där ritningarna har 694, och missar pilen i omslaget.
+
+Det nya sökprovet issue-302-ses-fran.py läser också celler i omslag. Det gamla provet issue-190-relation.py och dess utfall är orörda. Kopieringsskriptet issue-242-ses-fran-kopia.py lägger nu pilens text i en egen cell under pilen, och har ett andra läge, --omslag.
+
+Körning 2, det nya provet på samma kopia som körning 1:
+  python3 docs/acceptance-shots/issue-302-ses-fran.py
+If wrong (sökningen ser fortfarande inte pilen i omslaget): HÅLLER och "678 pilar", som i körning 1.
+Read back (gren, kopia, slutkod 1):
+  FEL: layout/Exempel/Ta fram statistik karta.drawio.svg: pilen e-access-0 "ses från" mellan "Ta fram statistik ..." och "Ansökan ..." visar relationen
+layout/: 23 ritningar, 694 pilar, 1 som visar relationen
+FALLER: 1 fel.
+
+Körning 3, kopian där texten "ses från" ligger i en egen cell under en ny pil från Lösningsstyrning (C-047) till en ruta Process:
+  python3 docs/acceptance-shots/issue-242-ses-fran-kopia.py <kopia av Styrning flöde> "ses från" "Process"
+  python3 docs/acceptance-shots/issue-302-ses-fran.py
+If wrong (sökningen läser inte cellen under pilen): HÅLLER och "0 som visar relationen".
+Read back (gren, kopia, slutkod 1):
+  FEL: layout/Styrning/Styrning flöde.drawio.svg: pilen kopia-pil "ses från" mellan "Lösningsstyrning styrobjekt: lösningen" och "Process" visar relationen
+layout/: 23 ritningar, 695 pilar, 1 som visar relationen
+FALLER: 1 fel.
+Samma kopia med rutan Produkt i stället för Process: FALLER: 1 fel, slutkod 1. Samma kopia med en pil utan text till rutan Produktion: HÅLLER, slutkod 0, så provet faller inte på varje ny pil.
+
+Körning 4, det nya provet på lagrets egna ritningar (ingen kopia):
+  python3 docs/acceptance-shots/issue-302-ses-fran.py
+If wrong (en ritning visar relationen, eller provet räknar fel antal pilar): FALLER, eller en annan siffra än 694.
+Read back (gren, slutkod 0):
+layout/: 23 ritningar, 694 pilar, 0 som visar relationen
+HÅLLER: Lösningsstyrning (C-047) har ingen relation "ses från" Produkt (C-014), och ingen ritning visar den.
+
+Provet prövat mot två fel i sig självt, i en clone i scratchpad:
+- Provet läser inte omslag (samma fel som det gamla): på kopian i körning 2 räknar det 678 pilar och svarar HÅLLER, slutkod 0.
+- Provet läser bara pilens egen text och inte cellen under den: på kopian i körning 3 svarar det HÅLLER, slutkod 0.
