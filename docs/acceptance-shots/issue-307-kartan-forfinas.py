@@ -32,7 +32,7 @@ BEFORE = (
 )
 REFINED = "Kartan förfinas när verksamheten börjar hantera en del av ett objekt för sig."
 EXAMPLE = (
-    "Bostadsbolaget Brinkstadsbostäder hanterar de utsatta rollerna för sig, "
+    "Bostadsbolaget Brinkstadsbostäder hanterar de utsatta [[C-074 Roll|rollerna]] för sig, "
     "och därför är Utsatt roll ett eget objekt på kartan."
 )
 SPLITS = "Kartan delar ett objekt först när verksamheten hanterar delen för sig."
