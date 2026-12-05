@@ -28,6 +28,8 @@ associative:
     label: avgränsas av
   - concept: '[[C-174 Leveransprodukt]]'
     label: använder
+  - concept: '[[C-198 Informationsområde]]'
+    label: aggregerar
 ---
 # C-055 Lösning
 
