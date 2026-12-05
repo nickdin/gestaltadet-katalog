@@ -55,12 +55,14 @@ FACIT_PRODUKTER = {
 PRODUKTER_RADER = ["Bidragsprövning", "Analys", "Tillsyn"]
 PRODUKTER_KOLUMNER = ["Verksamhetsbidrag", "Riskindikator per förening"]
 
-# Andra tabellen: (förmåga, produkt) -> förmågans mål för produkten.
+# Andra tabellen: (förmåga, produkt) -> förmågans mål för produkten. Cellerna är korta för att
+# tabellen ska få plats på sidan. Stycket före tabellen säger vad de mäter: tiden till ett beslut,
+# och felräknade belopp på hundra beslut.
 FACIT_MAL = {
-    ("Bidragsprövning", "Verksamhetsbidrag"): "ett beslut inom tre månader",
-    ("Bidragsprövning", "Projektbidrag"): "ett beslut inom två månader",
-    ("Beräkning av bidrag", "Verksamhetsbidrag"): "högst ett felräknat belopp på hundra beslut",
-    ("Beräkning av bidrag", "Projektbidrag"): "högst ett felräknat belopp på hundra beslut",
+    ("Bidragsprövning", "Verksamhetsbidrag"): "tre månader",
+    ("Bidragsprövning", "Projektbidrag"): "två månader",
+    ("Beräkning av bidrag", "Verksamhetsbidrag"): "högst ett på hundra",
+    ("Beräkning av bidrag", "Projektbidrag"): "högst ett på hundra",
 }
 MAL_RADER = ["Bidragsprövning", "Beräkning av bidrag"]
 MAL_KOLUMNER = ["Verksamhetsbidrag", "Projektbidrag"]
@@ -181,6 +183,11 @@ def main():
     print(f"ritningen {DRAWING}: {'visas' if shown else 'visas inte'}")
     if not shown:
         fail(f"sidan visar inte ritningen {DRAWING}")
+
+    for sentence in ["Målet för Bidragsprövning är tiden till ett beslut.",
+                     "Målet för Beräkning av bidrag är högst ett felräknat belopp på hundra beslut."]:
+        if sentence not in text_of(body):
+            fail(f"stycket före den andra tabellen säger inte: {sentence}")
 
     seen = text_of(body)
     for word in FORBIDDEN:

@@ -86,13 +86,13 @@ Den som använder en produkt utför inte förmågan som lämnar den. Register- o
 
 En produkt utan delar har exakt en förmåga som lämnar den. Två förmågor som lämnar samma produkt är ett fynd eller en sammansatt produkt. Brinkstadsbostäder har en sammansatt produkt: Boende i en hyrd lägenhet består av Hyresförhållande och Felavhjälpning. Lösningen Hyresadministrationen erbjuder Hyresförhållande, och lösningen Felhanteringen erbjuder Felavhjälpning. Verksamhetsbidraget blandar en prövning och en utbetalning, men det ger inga delar. Det är en produkt ur en lösning.
 
-En andra tabell visar förmågans mål per produkt. Projektbidrag är ett antaget fall: myndigheten har bidragssorten, men exemplet har ingen produkt med det namnet.
+En andra tabell visar förmågans mål per produkt. Målet för Bidragsprövning är tiden till ett beslut. Målet för Beräkning av bidrag är högst ett felräknat belopp på hundra beslut. Projektbidrag är ett antaget fall: myndigheten har bidragssorten, men exemplet har ingen produkt med det namnet.
 
 ```
-Förmåga             | Verksamhetsbidrag                           | Projektbidrag
---------------------|---------------------------------------------|--------------------------------------------
-Bidragsprövning     | ett beslut inom tre månader                 | ett beslut inom två månader
-Beräkning av bidrag | högst ett felräknat belopp på hundra beslut | högst ett felräknat belopp på hundra beslut
+Förmåga             | Verksamhetsbidrag   | Projektbidrag
+--------------------|---------------------|--------------------
+Bidragsprövning     | tre månader         | två månader
+Beräkning av bidrag | högst ett på hundra | högst ett på hundra
 ```
 
 Den andra tabellen tar bara med förmågor som lämnar produkterna i kolumnerna. Båda tabellerna är vyer. Katalogen har ingen relation mellan förmågan och produkten, och tabellerna läses ut ur lösningen.
