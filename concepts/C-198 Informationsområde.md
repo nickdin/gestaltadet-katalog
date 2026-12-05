@@ -35,7 +35,7 @@ Ett informationsområde är en gruppering och inget informationsobjekt ([[C-060 
 
 Varje informationsobjekt ligger direkt i exakt ett område. Ett område får ligga i ett annat område, högst ett. Objektet ligger i området där dess förekomster skapas. Att en annan förmåga använder objektet är ett beroende, inte ett andra hem. Beroendet läses ur lagret: det beteende som har åtkomst till ([[C-101 har åtkomst till]]) objektet, och den lösning ([[C-055 Lösning]]) som aggregerar ([[C-100 aggregerar]]) området som en av sina komponenter.
 
-I lagret ritas ingen relation mellan förmågan och informationen. Området hör hemma i förmågan ([[C-069 Verksamhetsförmåga]]) där förekomsterna skapas. Hemmet läses i lagret genom beteendet som skapar ([[C-223 skapar]]) objektet och lösningen beteendet ligger i.
+I lagret ritas ingen relation mellan förmågan och informationen. Området hör hemma i förmågan ([[C-069 Verksamhetsförmåga]]) där förekomsterna av dess informationsobjekt skapas. Hemmet läses i lagret genom beteendet som skapar ([[C-223 skapar]]) objektet och lösningen beteendet ligger i.
 
 Området är den enhet ägaren och analysen arbetar med. Nivån får vara grov, och ett område får stå utan informationsobjekt. Dag ett kan Fastighetsinformation hos Brinkstadsbostäder stå utan informationsobjekt, med teknisk chef som ägare och en rad i klassningsförteckningen. Byggnad och Lägenhet läggs in när de skiljs ut. Modellen får lika gärna börja med ett informationsobjekt.
 
