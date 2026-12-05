@@ -39,6 +39,10 @@ Till representationen hör format och läsbarhet, märkningen av klassen, signer
 
 En sammanställning ([[C-162 Sammanställning]]) är ett slag av representation: en lista, en rapport eller ett utdrag som satts samman av uppgifter ur ett eller flera informationsobjekt för ett bestämt ändamål. Ett registerutdrag och en fil för dataportabilitet är sammanställningar som myndigheten upprättar på begäran. De är representationer, och formatkravet gäller dem.
 
+Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger. En representation har klassen hos de informationsobjekt den visar, den högsta av dem. Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör. Mätvärde hos Brinkstadsbostäder är känslig, för värdena per lägenhet visar när någon är hemma. Rapporten Förbrukning per byggnad visar bara summor och får en egen rad, öppen. Linjechefen ([[C-207 Linjechef]]) för enheten som tar fram representationen beslutar raden. Mängden ensam höjer aldrig klassen. En lista får en högre rad bara när den visar något som ingen enskild förekomst visar och som inte är modellerat.
+
+Sekretessparagrafen står i organisationens förteckning utanför lagret. Förteckningen pekar på informationsobjektet och namnger uppgiften, eller på representationen som innehåller uppgiften. Sekretessparagrafen står alltså inte i representationens beskrivning. Beskrivningen får fortfarande säga att representationen är allmän handling och när den blir det.
+
 Tre åtgärder på representationen tjänar klassen på informationsobjektet och kraven på behandlingen ([[C-166 Informationstillgång]]): märkning, signering och format.
 
 Märkningen tjänar konfidentialiteten: den gör nivån synlig på formen. Informationsägaren sätter nivån på objektet, men den som håller dokumentet ser inte objektet. Representationen bär därför märkningen själv, till exempel som "Intern" i sidfoten eller som känslighetsetikett på filen. Varje representation av samma objekt bär märket för sig.

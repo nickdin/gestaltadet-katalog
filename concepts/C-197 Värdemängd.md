@@ -31,9 +31,9 @@ associative:
 
 ## Anmärkning
 
-Värdemängden ritas inte som egen ruta utan står som text vid uppgiften ([[C-161 Uppgift]]) i informationsobjektets ([[C-060 Informationsobjekt]]) lista över uppgifter: ett begrepp, ingen elementtyp. Statusuppgiftens värdemängd är verksamhetsobjektets tillstånd ([[C-182 Tillstånd]]): varje värde där är ett läge i tillståndsvyn, och ingen annan värdemängd pekar på element. Värdeförråd och kodverk är alternativa termer, kodverk när värdena är koder med en betydelse var. Domän avråds, eftersom ordet i katalogen är verksamhetsdomänens ([[C-008 Verksamhetsdomän]]).
+Värdemängden ritas aldrig som ruta. Den står som text vid uppgiften ([[C-161 Uppgift]]) i informationsobjektets ([[C-060 Informationsobjekt]]) lista över uppgifter: ett begrepp, ingen elementtyp. Statusuppgiftens värdemängd är verksamhetsobjektets tillstånd ([[C-182 Tillstånd]]): varje värde där är ett läge i tillståndsvyn, och ingen annan värdemängd pekar på element. Värdeförråd och kodverk är alternativa termer, kodverk när värdena är koder med en betydelse var. Domän avråds, eftersom ordet i katalogen är verksamhetsdomänens ([[C-008 Verksamhetsdomän]]).
 
-En värdemängd som organisationen själv fastställer, äger eller ger egna uppgifter, som Stödform med villkor och giltighetstid, är ett informationsobjekt av datakategorin referensdata ([[C-203 Referensdata]]). Den som bara räknas upp vid uppgiften förblir text. [[0032-datakategorin-ar-ett-begrepp-resursdata-referensdata-transaktionsdata-och-handelsedata-sitter-pa-informationsobjektet-hogst-en-och-frivillig-och-referensdata-ar-en-vardemangd-organisationen-sjalv-faststaller|Beslut 32]].
+Referensdata ([[C-203 Referensdata]]) är informationsobjektet vars förekomster är värdena, som Stödform hos Myndigheten för föreningsstöd. Rutan som ritas är då informationsobjektet Stödform, inte värdemängden. Värdemängden för uppgiften stödform är text vid uppgiften: "förekomsterna av Stödform". Värdena får ett informationsobjekt när verksamheten behöver hålla reda på dem och hanterar dem för sig: Stödform har namn, villkor och giltighetstid. Kommunkoderna räknas bara upp vid uppgiften kommun och förblir text.
 
 ## Motsvarigheter
 
