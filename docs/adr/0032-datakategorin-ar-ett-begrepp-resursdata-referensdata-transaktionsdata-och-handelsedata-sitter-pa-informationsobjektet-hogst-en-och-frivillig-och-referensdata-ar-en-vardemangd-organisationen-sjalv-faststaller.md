@@ -1,5 +1,7 @@
 # Datakategorin är ett begrepp, resursdata, referensdata, transaktionsdata och händelsedata sitter på informationsobjektet, högst en och frivillig, och referensdata är en värdemängd organisationen själv fastställer
 
+*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar en punkt här, gränsen mot Värdemängd (`C-197`). Informationsobjekt (`C-060`) har inget golv längre, och att något klassas eller regleras för sig är aldrig ensamt ett skäl att bryta ut det. Värdena får ett informationsobjekt när verksamheten behöver hålla reda på dem och hanterar dem för sig, som Stödform. Referensdata (`C-203`) är informationsobjektet vars förekomster är värdena, och värdemängden ritas aldrig som ruta.*
+
 Beslutat av Nicklas 2–3 november 2026, sedan färgerna i en ritad informationsmodell väckt frågan. Beslutet avgör om indelningen av information i slag, som informationsmodelleringen färgar sina rutor efter, är katalogens sak eller metodens, var den sitter, hur många slagen är, hur ett objekt bär sitt slag och var gränsen mot Värdemängd (`C-197`) går.
 
 ## Sammanhang

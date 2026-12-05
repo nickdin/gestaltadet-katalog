@@ -1,0 +1,53 @@
+Ärende #310: beslut 32 och beslut 34 sa kvar det som beslut 102 ändrade, utan not. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-310-noter.py [rot]
+
+Provet läser tre saker i vart och ett av de två besluten: att noten om beslut 102 står överst, mellan rubriken och raden om vem som beslutade, att noten lyder som provet säger, och att texten under noten står kvar. Det sista läser provet genom att ta bort noten och jämföra resten av filen med ett fingeravtryck av beslutet på basen 187020c. Den delen är en vakt: den går igenom också på basen.
+
+Det troligaste misstaget är att rätta det äldre beslutet i stället för att lägga en not, så att brödtexten skrivs om. Kopia 3 gör det. Det näst troligaste är att noten pekar på fel beslut, som i kopia 1.
+
+If wrong (noten saknas eller står inte överst eller länkar till ett annat beslut eller lyder på annat sätt eller texten under noten är ändrad): slutkod 1, raden FALLER och en rad per fel med beslutets nummer.
+
+Read back (bas 187020c): slutkod 1. Båda raderna säger noten överst NEJ, lyder som väntat NEJ och texten under noten står kvar ja.
+beslut 32: noten överst NEJ, lyder som väntat NEJ, texten under noten står kvar ja
+beslut 34: noten överst NEJ, lyder som väntat NEJ, texten under noten står kvar ja
+FALLER:
+- beslut 32: 0 noter om beslut 102 står mellan rubriken och raden om vem som beslutade, och 0 i hela filen; en väntas på båda ställena
+- beslut 32: noten lyder inte som väntat: []
+- beslut 34: 0 noter om beslut 102 står mellan rubriken och raden om vem som beslutade, och 0 i hela filen; en väntas på båda ställena
+- beslut 34: noten lyder inte som väntat: []
+
+Read back (gren 0b0a066): slutkod 0. Båda raderna säger ja tre gånger.
+beslut 32: noten överst ja, lyder som väntat ja, texten under noten står kvar ja
+beslut 34: noten överst ja, lyder som väntat ja, texten under noten står kvar ja
+GÅR IGENOM
+
+Fyra felaktiga kopior av grenen 0b0a066, var och en med ett fel:
+
+Read back (kopia 1 där noten i beslut 34 länkar till beslut 100 i stället för beslut 102): slutkod 1. Raden för beslut 34 säger NEJ tre gånger. Noten med fel länk räknas inte som not, så den räknas som ändrad text.
+beslut 32: noten överst ja, lyder som väntat ja, texten under noten står kvar ja
+beslut 34: noten överst NEJ, lyder som väntat NEJ, texten under noten står kvar NEJ
+FALLER:
+- beslut 34: 0 noter om beslut 102 står mellan rubriken och raden om vem som beslutade, och 0 i hela filen; en väntas på båda ställena
+- beslut 34: noten lyder inte som väntat: []
+- beslut 34: texten utanför noten lyder inte som på basen 187020c
+
+Read back (kopia 2 där noten i beslut 32 står under raden om vem som beslutade): slutkod 1. Raden för beslut 32 säger NEJ tre gånger. Felraden säger 0 noter överst och 1 i hela filen.
+beslut 32: noten överst NEJ, lyder som väntat NEJ, texten under noten står kvar NEJ
+beslut 34: noten överst ja, lyder som väntat ja, texten under noten står kvar ja
+FALLER:
+- beslut 32: 0 noter om beslut 102 står mellan rubriken och raden om vem som beslutade, och 1 i hela filen; en väntas på båda ställena
+- beslut 32: noten lyder inte som väntat: []
+- beslut 32: texten utanför noten lyder inte som på basen 187020c
+
+Read back (kopia 3 där beslut 34 har noten men brödtexten är omskriven så att Företrädare inte längre aggregerar Personnummer): slutkod 1. Raden för beslut 34 säger texten under noten står kvar NEJ.
+beslut 32: noten överst ja, lyder som väntat ja, texten under noten står kvar ja
+beslut 34: noten överst ja, lyder som väntat ja, texten under noten står kvar NEJ
+FALLER:
+- beslut 34: texten utanför noten lyder inte som på basen 187020c
+
+Read back (kopia 4 där noten i beslut 32 säger att Informationsobjekt C-060 har kvar sitt golv): slutkod 1. Raden för beslut 32 säger lyder som väntat NEJ.
+beslut 32: noten överst ja, lyder som väntat NEJ, texten under noten står kvar ja
+beslut 34: noten överst ja, lyder som väntat ja, texten under noten står kvar ja
+FALLER:
+- beslut 32: noten lyder inte som väntat: ['*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar en punkt här, gränsen mot Värdemängd (`C-197`). Informationsobjekt (`C-060`) har kvar sitt golv, och det som klassas eller regleras för sig är ett eget objekt. Värdena får ett informationsobjekt när verksamheten behöver hålla reda på dem och hanterar dem för sig, som Stödform. Referensdata (`C-203`) är informationsobjektet vars förekomster är värdena, och värdemängden ritas aldrig som ruta.*']

@@ -68,7 +68,7 @@ FORBIDDEN = (
     ("något klassas för sig",
      re.compile(r"klassas för sig", re.I)),
 )
-# En mening som förnekar saken är inte förbjuden.
+# Varje mening som innehåller "inte" eller "aldrig" undantas, också en som säger det förbjudna.
 DENIES = re.compile(r"\b(inte|aldrig)\b", re.I)
 
 faults: list[str] = []

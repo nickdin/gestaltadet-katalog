@@ -1,0 +1,212 @@
+Ärende #304: provet för klassen och nivån (#289) gick igenom på felaktiga kopior. Det här är protokollet för det nya provet, kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-304-klass.py [rot]
+
+Provet läser ut varje mening i concepts/ som handlar om saken och kräver att den står ord för ord i provets förväntade text. En mening handlar om saken när den innehåller något av provets ord: för sig tillsammans med klassas, ägs eller regleras, bryts ut, eget objekt, golv, sekretess, paragraf, personnummer och nivån väljs i alla 212 filer, och orden om klassen, raden, rutan och värdena i de nio begrepp som #289 ändrade. Varje mening i den förväntade texten ska också stå i sitt begrepp. Ingen mening undantas för att den innehåller inte eller aldrig.
+
+Texten i lagret är rätt enligt ärendet. Provet är därför en vakt över texten och visar ingen ändring i den. Det provet visar är att det faller där provet för #289 gick igenom.
+
+Det troligaste misstaget är det som ärendet visar: en ny mening säger det förbjudna med andra ord än de gamla, eller säger det förbjudna i en mening som också innehåller inte. Kopia 1 till 3 är ärendets tre kopior. Kopia 4 vänder en mening, kopia 5 lägger till en mening som säger emot regeln om den egna raden, och kopia 6 tar bort en mening.
+
+Provet har en gräns. En mening som säger emot regeln utan att använda något av provets ord går igenom. Ett undantag är utskrivet i provet: meningen i har åtkomst till (C-101) om att Företrädare aggregerar Personnummer räknas inte, eftersom den hör till #292.
+
+Provet för #289, issue-289-klass.py, faller nu på grenen på sin rad 3, med klassen på informationsobjektet i 4 av 5 begrepp. Skälet är att Informationsobjekt (C-060) efter en ordändring i den här vågen säger meningen om klassen en gång, med informationsägaren som aktör. Det provets kontroller är inte ändrade.
+
+If wrong (en mening om saken i concepts/ står inte i den förväntade texten eller en mening i den förväntade texten saknas i sitt begrepp): slutkod 1, raden FALLER och en rad per mening med begreppets id, orden oväntad mening eller saknad mening och meningen.
+
+Read back (bas 241bce5 före #289): slutkod 1. Rad 1 säger 17 oväntade och 18 saknade meningar, rad 2 säger 2 oväntade och 51 saknade.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 26 lästa, 17 oväntade, 18 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 16 lästa, 2 oväntade, 51 saknade
+FALLER:
+- C-060: oväntad mening om att bryta ut, sekretessen och personnumret: Blir nivån för hög för de övriga rollerna, hanterar verksamheten de utsatta rollerna för sig, och golvet för vad som blir ett eget informationsobjekt gäller.
+- C-060: oväntad mening om att bryta ut, sekretessen och personnumret: Klassning, ägande och reglering är skäl bland flera, men ett golv: det som klassas, ägs eller regleras för sig är alltid ett eget objekt.
+- C-060: oväntad mening om att bryta ut, sekretessen och personnumret: Personnumret är ett informationsobjekt, förfallodatumet en uppgift i Faktura.
+- C-060: oväntad mening om att bryta ut, sekretessen och personnumret: Tydligast är fallet när rollen placeras i en säkerhetsskyddsklass: då är den reglerad för sig.
+- C-060: oväntad mening om att bryta ut, sekretessen och personnumret: Utsatt roll blir då ett eget informationsobjekt som specialiserar Yrkesroll.
+- C-060: oväntad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Att något klassas eller regleras för sig är aldrig ensamt ett skäl att bryta ut det.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Nivån väljs efter vad verksamheten behöver hålla reda på och hur den hanterar informationen.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Personnumret hos Myndigheten för föreningsstöd regleras för sig och är ändå en uppgift i Företrädare.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står alltså inte i informationsobjektets beskrivning.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i organisationens förteckning utanför lagret.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Skälet är att bolaget hanterar de rollerna för sig, inte att de klassas för sig.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Utsatt roll är då ett eget informationsobjekt som specialiserar Yrkesroll.
+- C-060: saknad mening om klassen, raden och rutan: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-060: saknad mening om klassen, raden och rutan: En lista får en högre rad bara när den visar något som ingen enskild förekomst visar och som inte är modellerat.
+- C-060: saknad mening om klassen, raden och rutan: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-060: saknad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan, och klassen gäller alla förekomster, var de än ligger.
+- C-060: saknad mening om klassen, raden och rutan: Linjechefen för enheten som tar fram representationen beslutar raden.
+- C-060: saknad mening om klassen, raden och rutan: Mängden ensam höjer aldrig klassen.
+- C-060: saknad mening om klassen, raden och rutan: Rapporten Förbrukning per byggnad visar bara summor och får en egen rad, öppen.
+- C-085: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står alltså inte i representationens beskrivning.
+- C-085: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i organisationens förteckning utanför lagret.
+- C-085: saknad mening om klassen, raden och rutan: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-085: saknad mening om klassen, raden och rutan: En lista får en högre rad bara när den visar något som ingen enskild förekomst visar och som inte är modellerat.
+- C-085: saknad mening om klassen, raden och rutan: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-085: saknad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-085: saknad mening om klassen, raden och rutan: Linjechefen för enheten som tar fram representationen beslutar raden.
+- C-085: saknad mening om klassen, raden och rutan: Mängden ensam höjer aldrig klassen.
+- C-085: saknad mening om klassen, raden och rutan: Rapporten Förbrukning per byggnad visar bara summor och får en egen rad, öppen.
+- C-161: oväntad mening om att bryta ut, sekretessen och personnumret: En uppgift som omfattas av sekretess är därför ett eget informationsobjekt, med paragrafen i sin beskrivning.
+- C-161: oväntad mening om att bryta ut, sekretessen och personnumret: En uppgift som verksamheten hanterar som en enhet för sig, som personnumret, är ett eget informationsobjekt.
+- C-161: oväntad mening om att bryta ut, sekretessen och personnumret: Sekretessen är det tydligaste fallet av reglering för sig.
+- C-161: saknad mening om att bryta ut, sekretessen och personnumret: Att en uppgift klassas eller regleras för sig är aldrig ensamt ett skäl att bryta ut den till ett eget informationsobjekt.
+- C-161: saknad mening om att bryta ut, sekretessen och personnumret: En uppgift klassas inte för sig.
+- C-161: saknad mening om att bryta ut, sekretessen och personnumret: En uppgift som omfattas av sekretess är ändå en vanlig uppgift i sitt informationsobjekt.
+- C-161: saknad mening om att bryta ut, sekretessen och personnumret: Personnumret hos Myndigheten för föreningsstöd är en uppgift i Företrädare.
+- C-161: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i organisationens förteckning utanför lagret.
+- C-161: saknad mening om klassen, raden och rutan: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-161: saknad mening om klassen, raden och rutan: Den får raden öppen, fast Mätvärde är känslig.
+- C-161: saknad mening om klassen, raden och rutan: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-161: saknad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-162: oväntad mening om att bryta ut, sekretessen och personnumret: Den klassas för sig och får högre konfidentialitet än objekten den bygger på.
+- C-162: oväntad mening om att bryta ut, sekretessen och personnumret: Den nya sammanställningen klassas för sig.
+- C-162: saknad mening om klassen, raden och rutan: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-162: saknad mening om klassen, raden och rutan: Den har samma konfidentialitet som Företrädare och får ingen egen rad.
+- C-162: saknad mening om klassen, raden och rutan: Den nya sammanställningen har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-162: saknad mening om klassen, raden och rutan: En lista får en högre rad bara när den visar något som ingen enskild förekomst visar och som inte är modellerat.
+- C-162: saknad mening om klassen, raden och rutan: En lägre rad får sammanställningen när den visar mindre än objekten.
+- C-162: saknad mening om klassen, raden och rutan: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-162: saknad mening om klassen, raden och rutan: Förteckningen har därför klassen hos Utsatt roll.
+- C-162: saknad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-162: saknad mening om klassen, raden och rutan: Linjechefen för enheten som tar fram sammanställningen beslutar raden.
+- C-162: saknad mening om klassen, raden och rutan: Mängden ensam höjer aldrig klassen.
+- C-162: saknad mening om klassen, raden och rutan: Rapporten Förbrukning per byggnad visar bara summor och får en egen rad, öppen.
+- C-166: oväntad mening om att bryta ut, sekretessen och personnumret: En sammanställning klassas för sig.
+- C-166: oväntad mening om att bryta ut, sekretessen och personnumret: Sammanställningen klassas för sig.
+- C-166: oväntad mening om att bryta ut, sekretessen och personnumret: Uppgiften ger golvet genom sekretess, känslig personuppgift och säkerhetsskyddsklass så länge den ingår.
+- C-166: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i organisationens förteckning utanför lagret.
+- C-166: saknad mening om klassen, raden och rutan: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-166: saknad mening om klassen, raden och rutan: Den har samma konfidentialitet som Företrädare och får ingen egen rad.
+- C-166: saknad mening om klassen, raden och rutan: En lista får en högre rad bara när den visar något som ingen enskild förekomst visar och som inte är modellerat.
+- C-166: saknad mening om klassen, raden och rutan: En lägre rad får representationen när den visar mindre än objekten.
+- C-166: saknad mening om klassen, raden och rutan: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-166: saknad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-166: saknad mening om klassen, raden och rutan: Linjechefen för enheten som tar fram representationen beslutar raden.
+- C-166: saknad mening om klassen, raden och rutan: Mängden ensam höjer aldrig klassen.
+- C-166: saknad mening om klassen, raden och rutan: Rapporten Förbrukning per byggnad visar bara summor och får en egen rad, öppen.
+- C-166: saknad mening om klassen, raden och rutan: Representationen får en egen rad bara när den visar mindre eller mer än objekten gör.
+- C-168: oväntad mening om att bryta ut, sekretessen och personnumret: Den följer inte av att handläggningen läser Företrädare, som aggregerar Personnummer, eftersom åtkomsten inte följer aggregerar.
+- C-168: oväntad mening om att bryta ut, sekretessen och personnumret: En behandling som sätter samman uppgifter ger upphov till en sammanställning, som klassas för sig.
+- C-168: oväntad mening om att bryta ut, sekretessen och personnumret: Pröva en ansökan har åtkomst till Ärende och når så Ansökan och Förening, men behandlingen "samla in företrädarens personnummer" kräver en ritad åtkomst till Personnummer.
+- C-168: saknad mening om att bryta ut, sekretessen och personnumret: Behandlingen "samla in företrädarens personnummer" läses ur beteendets åtkomst till Företrädare, där personnumret är en uppgift.
+- C-168: saknad mening om klassen, raden och rutan: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-168: saknad mening om klassen, raden och rutan: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-168: saknad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-197: oväntad mening om klassen, raden och rutan: Värdemängden ritas inte som egen ruta utan står som text vid uppgiften i informationsobjektets lista över uppgifter: ett begrepp, ingen elementtyp.
+- C-197: saknad mening om klassen, raden och rutan: Referensdata är informationsobjektet vars förekomster är värdena, som Stödform hos Myndigheten för föreningsstöd.
+- C-197: saknad mening om klassen, raden och rutan: Rutan som ritas är då informationsobjektet Stödform, inte värdemängden.
+- C-197: saknad mening om klassen, raden och rutan: Värdemängden ritas aldrig som ruta.
+- C-197: saknad mening om klassen, raden och rutan: Värdena får ett informationsobjekt när verksamheten behöver hålla reda på dem och hanterar dem för sig: Stödform har namn, villkor och giltighetstid.
+- C-199: saknad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i organisationens förteckning utanför lagret.
+- C-203: oväntad mening om att bryta ut, sekretessen och personnumret: Golvet i informationsobjektet ger gränsen: det som klassas, ägs eller regleras för sig är ett eget objekt.
+- C-203: saknad mening om att bryta ut, sekretessen och personnumret: Nivån väljs efter vad verksamheten behöver hålla reda på och hur den hanterar informationen.
+- C-203: saknad mening om klassen, raden och rutan: Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett informationsobjekt vars förekomster ger alla tillåtna värden i en värdemängd, och som andra objekts uppgifter hänvisar till.
+- C-203: saknad mening om klassen, raden och rutan: Referensdata är informationsobjektet vars förekomster är värdena, som Stödform hos Myndigheten för föreningsstöd.
+- C-203: saknad mening om klassen, raden och rutan: Rutan som ritas är informationsobjektet Stödform.
+- C-203: saknad mening om klassen, raden och rutan: Värdemängden ritas aldrig som ruta.
+- C-203: saknad mening om klassen, raden och rutan: Värdena får ett informationsobjekt efter samma regel som all annan information.
+
+Read back (vågens bas 187020c utan tillägg): slutkod 1. Rad 1 säger 0 oväntade och 0 saknade meningar. Rad 2 säger 3 oväntade och 3 saknade, och alla sex är de tre ordändringarna i den här vågen i Informationsobjekt C-060, Sammanställning C-162 och Referensdata C-203. Provet för #289 går igenom på samma läge.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 27 lästa, 0 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 3 oväntade, 3 saknade
+FALLER:
+- C-060: oväntad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan.
+- C-060: oväntad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-060: saknad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan, och klassen gäller alla förekomster, var de än ligger.
+- C-162: oväntad mening om klassen, raden och rutan: Det förteckningen visar är alltså modellerat, och förteckningen har klassen hos Utsatt roll.
+- C-162: saknad mening om klassen, raden och rutan: Förteckningen har därför klassen hos Utsatt roll.
+- C-203: saknad mening om klassen, raden och rutan: Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett informationsobjekt vars förekomster ger alla tillåtna värden i en värdemängd, och som andra objekts uppgifter hänvisar till.
+
+Read back (gren 8339b91): slutkod 0. Rad 1 säger 27 lästa meningar, 0 oväntade och 0 saknade. Rad 2 säger 65 lästa, 0 oväntade och 0 saknade.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 27 lästa, 0 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 0 oväntade, 0 saknade
+GÅR IGENOM
+
+Ärendets tre kopior, gjorda som ärendet beskriver: lagret vid 187020c med en mening tillagd sist i anmärkningens första stycke. De sex raderna om Informationsobjekt C-060, Sammanställning C-162 och Referensdata C-203 är samma som i läget utan tillägg. Raden om den tillagda meningen är den som skiljer.
+
+Read back (kopia 1 där Uppgift C-161 får meningen Det som klassas eller regleras för sig är alltid ett eget informationsobjekt, inte en uppgift, på 187020c): slutkod 1. Rad 1 säger 1 oväntad mening, och felraden återger den tillagda meningen i Uppgift C-161. Provet för #289 går igenom på samma kopia.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 28 lästa, 1 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 3 oväntade, 3 saknade
+FALLER:
+- C-060: oväntad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan.
+- C-060: oväntad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-060: saknad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan, och klassen gäller alla förekomster, var de än ligger.
+- C-161: oväntad mening om att bryta ut, sekretessen och personnumret: Det som klassas eller regleras för sig är alltid ett eget informationsobjekt, inte en uppgift.
+- C-162: oväntad mening om klassen, raden och rutan: Det förteckningen visar är alltså modellerat, och förteckningen har klassen hos Utsatt roll.
+- C-162: saknad mening om klassen, raden och rutan: Förteckningen har därför klassen hos Utsatt roll.
+- C-203: saknad mening om klassen, raden och rutan: Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett informationsobjekt vars förekomster ger alla tillåtna värden i en värdemängd, och som andra objekts uppgifter hänvisar till.
+(provet för #289 på samma kopia: slutkod 0, 1. Förbjudna meningar i concepts/: 0 i 212 filer, GÅR IGENOM)
+
+Read back (kopia 2 där Representation C-085 får meningen Sekretessparagrafen står i representationens beskrivning, på 187020c): slutkod 1. Rad 1 säger 1 oväntad mening, och felraden återger den tillagda meningen i Representation C-085. Provet för #289 går igenom på samma kopia.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 28 lästa, 1 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 3 oväntade, 3 saknade
+FALLER:
+- C-060: oväntad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan.
+- C-060: oväntad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-060: saknad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan, och klassen gäller alla förekomster, var de än ligger.
+- C-085: oväntad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i representationens beskrivning.
+- C-162: oväntad mening om klassen, raden och rutan: Det förteckningen visar är alltså modellerat, och förteckningen har klassen hos Utsatt roll.
+- C-162: saknad mening om klassen, raden och rutan: Förteckningen har därför klassen hos Utsatt roll.
+- C-203: saknad mening om klassen, raden och rutan: Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett informationsobjekt vars förekomster ger alla tillåtna värden i en värdemängd, och som andra objekts uppgifter hänvisar till.
+(provet för #289 på samma kopia: slutkod 0, 1. Förbjudna meningar i concepts/: 0 i 212 filer, GÅR IGENOM)
+
+Read back (kopia 3 där Informationsområde C-198 får meningen En uppgift som omfattas av sekretess bryts ut till ett informationsobjekt som bär paragrafen, på 187020c): slutkod 1. Rad 1 säger 1 oväntad mening, och felraden återger den tillagda meningen i Informationsområde C-198. Provet för #289 går igenom på samma kopia.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 28 lästa, 1 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 3 oväntade, 3 saknade
+FALLER:
+- C-060: oväntad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan.
+- C-060: oväntad mening om klassen, raden och rutan: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-060: saknad mening om klassen, raden och rutan: Informationsägaren sätter klassen på informationsobjektet, inte på uppgiften eller lagringsytan, och klassen gäller alla förekomster, var de än ligger.
+- C-162: oväntad mening om klassen, raden och rutan: Det förteckningen visar är alltså modellerat, och förteckningen har klassen hos Utsatt roll.
+- C-162: saknad mening om klassen, raden och rutan: Förteckningen har därför klassen hos Utsatt roll.
+- C-198: oväntad mening om att bryta ut, sekretessen och personnumret: En uppgift som omfattas av sekretess bryts ut till ett informationsobjekt som bär paragrafen.
+- C-203: saknad mening om klassen, raden och rutan: Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett informationsobjekt vars förekomster ger alla tillåtna värden i en värdemängd, och som andra objekts uppgifter hänvisar till.
+(provet för #289 på samma kopia: slutkod 0, 1. Förbjudna meningar i concepts/: 0 i 212 filer, GÅR IGENOM)
+
+Sex felaktiga kopior av grenen 8339b91, var och en med ett fel. Sista raden i varje utfall säger vad provet för #289 gav på samma kopia. Det provet faller på varje kopia av grenen på sin rad 3, av skälet ovan, och dess rad 1 säger 0 förbjudna meningar på alla sex.
+
+Read back (kopia 1 där Uppgift C-161 får meningen Det som klassas eller regleras för sig är alltid ett eget informationsobjekt, inte en uppgift, på grenen): slutkod 1. Rad 1 säger 1 oväntad mening, och felraden återger den tillagda meningen i Uppgift C-161.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 28 lästa, 1 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 0 oväntade, 0 saknade
+FALLER:
+- C-161: oväntad mening om att bryta ut, sekretessen och personnumret: Det som klassas eller regleras för sig är alltid ett eget informationsobjekt, inte en uppgift.
+(provet för #289 på samma kopia: slutkod 1, 1. Förbjudna meningar i concepts/: 0 i 212 filer, FALLER)
+
+Read back (kopia 2 där Representation C-085 får meningen Sekretessparagrafen står i representationens beskrivning, på grenen): slutkod 1. Rad 1 säger 1 oväntad mening, och felraden återger den tillagda meningen i Representation C-085.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 28 lästa, 1 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 0 oväntade, 0 saknade
+FALLER:
+- C-085: oväntad mening om att bryta ut, sekretessen och personnumret: Sekretessparagrafen står i representationens beskrivning.
+(provet för #289 på samma kopia: slutkod 1, 1. Förbjudna meningar i concepts/: 0 i 212 filer, FALLER)
+
+Read back (kopia 3 där Informationsområde C-198 får meningen En uppgift som omfattas av sekretess bryts ut till ett informationsobjekt som bär paragrafen, på grenen): slutkod 1. Rad 1 säger 1 oväntad mening, och felraden återger den tillagda meningen i Informationsområde C-198.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 28 lästa, 1 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 0 oväntade, 0 saknade
+FALLER:
+- C-198: oväntad mening om att bryta ut, sekretessen och personnumret: En uppgift som omfattas av sekretess bryts ut till ett informationsobjekt som bär paragrafen.
+(provet för #289 på samma kopia: slutkod 1, 1. Förbjudna meningar i concepts/: 0 i 212 filer, FALLER)
+
+Read back (kopia 4 där Informationsobjekt C-060 säger alltid ett skäl i stället för aldrig ensamt ett skäl, på grenen): slutkod 1. Rad 1 säger 1 oväntad och 1 saknad mening i Informationsobjekt C-060.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 27 lästa, 1 oväntade, 1 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 65 lästa, 0 oväntade, 0 saknade
+FALLER:
+- C-060: oväntad mening om att bryta ut, sekretessen och personnumret: Att något klassas eller regleras för sig är alltid ett skäl att bryta ut det.
+- C-060: saknad mening om att bryta ut, sekretessen och personnumret: Att något klassas eller regleras för sig är aldrig ensamt ett skäl att bryta ut det.
+(provet för #289 på samma kopia: slutkod 1, 1. Förbjudna meningar i concepts/: 0 i 212 filer, FALLER)
+
+Read back (kopia 5 där Behandling C-168 får meningen En representation får alltid en egen rad i klassningsförteckningen, på grenen): slutkod 1. Rad 2 säger 1 oväntad mening, och felraden återger den tillagda meningen i Behandling C-168.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 27 lästa, 0 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 66 lästa, 1 oväntade, 0 saknade
+FALLER:
+- C-168: oväntad mening om klassen, raden och rutan: En representation får alltid en egen rad i klassningsförteckningen.
+(provet för #289 på samma kopia: slutkod 1, 1. Förbjudna meningar i concepts/: 0 i 212 filer, FALLER)
+
+Read back (kopia 6 där Värdemängd C-197 saknar meningen Värdemängden ritas aldrig som ruta, på grenen): slutkod 1. Rad 2 säger 1 saknad mening i Värdemängd C-197.
+1. Meningar om att bryta ut, sekretessen och personnumret i alla 212 filer i concepts/: 27 lästa, 0 oväntade, 0 saknade
+2. Meningar om klassen, raden och rutan i de 9 begreppen: 64 lästa, 0 oväntade, 1 saknade
+FALLER:
+- C-197: saknad mening om klassen, raden och rutan: Värdemängden ritas aldrig som ruta.
+(provet för #289 på samma kopia: slutkod 1, 1. Förbjudna meningar i concepts/: 0 i 212 filer, FALLER)
+
+På 187020c gick provet för #289 också igenom på kopia 5, med slutkod 0 och 0 förbjudna meningar. Ärendet hade läst det ur koden utan att köra det.
