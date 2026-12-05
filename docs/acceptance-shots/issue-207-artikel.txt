@@ -35,8 +35,8 @@ tabeller: 2
   | Tillsyn |  | använder |
 
   | Förmåga | Verksamhetsbidrag | Projektbidrag |
-  | Bidragsprövning | ett beslut inom tre månader | ett beslut inom två månader |
-  | Beräkning av bidrag | högst ett felräknat belopp på hundra beslut | högst ett felräknat belopp på hundra beslut |
+  | Bidragsprövning | tre månader | två månader |
+  | Beräkning av bidrag | högst ett på hundra | högst ett på hundra |
 
 ritningen Bidragsprövning förmåga och lösning: visas
 HÅLLER: sidan publiceras med åtta avsnitt och två tabeller som stämmer med facit.
@@ -54,18 +54,18 @@ tabeller: 2
 FEL: tabellen över förmåga och produkt: Analys vid Riskindikator per förening säger 'använder', väntat 'lämnar'
 FEL: tabellen över förmåga och produkt: Tillsyn vid Riskindikator per förening säger 'lämnar', väntat 'använder'
 FALLER: 2 fel.
-Read back (felaktig kopia 1): provet namnger båda cellerna med fel förmåga vid produkten, slutkod 1.
+Read back (felaktig kopia ett): provet namnger båda cellerna med fel förmåga vid produkten, slutkod 1.
 
-Felaktig kopia 2 av grenen: i den andra tabellen har de två förmågorna bytt rad, så att Beräkning av bidrag har målen i månader och Bidragsprövning målet om felräknade belopp (slutkod 1):
+Felaktig kopia 2 av grenen: i den andra tabellen har de två förmågorna bytt rad, så att Beräkning av bidrag har målen i månader och Bidragsprövning målet högst ett på hundra (slutkod 1):
 avsnitt: 8
 tabeller: 2
 FEL: tabellen över förmågans mål per produkt: raderna är ['Beräkning av bidrag', 'Bidragsprövning'], väntat ['Bidragsprövning', 'Beräkning av bidrag']
 FALLER: 1 fel.
-Read back (felaktig kopia 2): provet säger att raderna står vid fel förmåga, slutkod 1.
+Read back (felaktig kopia två): provet säger att raderna står vid fel förmåga, slutkod 1.
 
 Felaktig kopia 3 av grenen: rubriken Nuläge och målläge är borttagen (slutkod 1):
 avsnitt: 7
 tabeller: 2
 FEL: avsnitten är ['Vad förmågan är till för', 'Förmågan och lösningen', 'När en förmåga delas', 'Förmågan och produkten', 'Förmågan och värdeströmmen', 'Vem som ansvarar för vad', 'När ett annat begrepp passar bättre'], väntat ['Vad förmågan är till för', 'Förmågan och lösningen', 'När en förmåga delas', 'Förmågan och produkten', 'Förmågan och värdeströmmen', 'Vem som ansvarar för vad', 'Nuläge och målläge', 'När ett annat begrepp passar bättre']
 FALLER: 1 fel.
-Read back (felaktig kopia 3): provet räknar sju avsnitt och säger vilka, slutkod 1.
+Read back (felaktig kopia tre): provet räknar sju avsnitt och säger vilka, slutkod 1.
