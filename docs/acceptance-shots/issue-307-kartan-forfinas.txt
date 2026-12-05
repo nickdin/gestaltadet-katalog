@@ -18,14 +18,16 @@ FALLER:
 - exemplet med Utsatt roll följer inte direkt efter meningen om när kartan förfinas
 - en mening nämner personnumret tillsammans med ordet objekt: Kartan förfinas när ett perspektiv kräver det, till exempel när personnumret behöver bli ett eget objekt.
 
-Read back (gren 2b01eb3): slutkod 0. Rad 1 säger att meningen lyder som väntat och att exemplet följer, och rad 2 säger 0 meningar.
+Read back (gren 9e85807): slutkod 0. Rad 1 säger att meningen lyder som väntat och att exemplet följer, och rad 2 säger 0 meningar.
 1. Kartan förfinas: 1 mening, lyder som väntat, exemplet följer
 2. Meningar som nämner personnumret tillsammans med ordet objekt: 0
 3. Kartan delar ett objekt först när verksamheten hanterar delen för sig: 1 mening
 4. Stycket före meningen lyder som förut: ja
 GÅR IGENOM
 
-Tre felaktiga kopior av grenen 2b01eb3, var och en med ett fel:
+Exemplet länkar Roll (C-074). Provet issue-175-begrepp.py kräver att sidan länkar varje begrepp vars term står på sidan utanför en länk, och det föll på grenen 2b01eb3 med raden: Roll står på sidan utanför länk, antal 2, och sidan har ingen länk till Roll (C-074). På grenen 9e85807 slutar det HÅLLER.
+
+Tre felaktiga kopior av grenen 9e85807, var och en med ett fel:
 
 Read back (kopia 1 där skälet är kvar och bara exemplet är bytt så att kartan förfinas när ett perspektiv kräver det, till exempel när Utsatt roll behöver bli ett eget objekt): slutkod 1. Rad 1 säger att meningen inte lyder som väntat och att exemplet inte följer.
 1. Kartan förfinas: 1 mening, lyder INTE som väntat, exemplet följer INTE
