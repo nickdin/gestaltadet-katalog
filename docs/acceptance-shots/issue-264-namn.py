@@ -25,13 +25,16 @@ Provet faller (slutkod 1) med en rad per fel. Raden börjar med vilken kontroll 
               inbäddade ritningen eller i bilden. En ruta som tappat store_id, en flyttad pil eller en femte ändrad text
               fäller kontrollen.
 - [godkänd]   En av de tre texter som var godkända 2 december 2026 är ändrad mot basen eller bär ett av namnen.
+              Sidan Besluten bakom katalogen flyttade #262 till docs/adr/README.md utan märkning; där prövas bara
+              att den inte bär ett av namnen.
               Den kontrollen håller också på basen. Den är en vakt och inget bevis på en ändring.
 
 Bilden jämförs utan de PNG-bilder draw.io lägger in som reserv för varje text. De visas bara där webbläsaren inte kan
 visa texten, och provet läser dem inte.
 
 En fil som inte fanns när provet skrevs och som bär ett gammalt ord står inte i facit. Provet skriver ut den som oläst
-och fäller den bara på de mönster som alltid gäller lösningen: "lösningen Felanmälan", "Felanmälans" och liknande.
+och fäller den på de mönster som alltid gäller lösningen: "lösningen Felanmälan", "Felanmälans" och liknande. Den
+fälls också på en produkt i bestämd form med stor bokstav, som "Verksamhetsbidraget".
 """
 import argparse
 import html
