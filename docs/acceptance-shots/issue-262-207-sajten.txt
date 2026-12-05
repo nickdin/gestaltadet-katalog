@@ -1,0 +1,10 @@
+Läst på gestaltadet.se 2026-12-05 efter bygget av main c85bb1f (arbetsflödet Publicera katalogen, körning 47569426238, success). Gäller #262 och #207.
+
+If wrong (besluten finns kvar på sajten): sidan files/ länkar till docs/adr eller besluten-bakom-katalogen, och adressen document/docs/besluten-bakom-katalogen.md/ svarar 200.
+Read back (files/): fem dokument, formbibliotek, informationskartlaggning, lagar, sa-marks-texterna och verksamhetsformagan-och-dess-grannar; 0 träffar på adr och besluten-bakom.
+Read back (sidan Besluten bakom katalogen): document/docs/besluten-bakom-katalogen.md/ svarar 404.
+Read back (ett beslut): document/docs/adr/0031-…md/ svarar 404.
+Read back (meningen på Så märks texterna, authorship/): 4 av 655 texter är granskade. På basen f02b5d4 byggd lokalt av #262: 5 av 749. Skillnaden är 94 beslut och sidan, 95 texter, minus artikeln från #207, som är en ny text.
+
+If wrong (artikeln nås inte): files/ saknar länken och adressen svarar 404.
+Read back (artikeln): document/docs/verksamhetsformagan-och-dess-grannar.md/ svarar 200, och files/ länkar till den.
