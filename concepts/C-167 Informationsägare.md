@@ -29,7 +29,7 @@ Informationsägaren svarar för objektet inför ägaren till lösningen ([[C-055
 
 Klassen är konfidentialitet och riktighet. Informationsägaren sätter båda på objektet, och de är desamma i varje beteende som använder det. Skadan om hyresgästens namn och telefonnummer läcker är densamma hos uthyrningen som hos bovärden. Tre saker skiljer sig mellan beteendena. Den första är ändamålet, alltså vad beteendet får göra med objektet. Den andra är kraven på tillgänglighet och spårbarhet, som processägaren ställer för sin behandling. Den tredje är det beteendet självt skapar, som är ett eget objekt med egen klass. En lösning som får objektet från en annan lösning följer informationsägarens beslut som användare. Felhanteringen får Hyresgäst från uthyrningschefens lösning, och teknisk chef håller sig till uthyrningschefens beslut om vad bovärdarna får se. Informationsägaren beslutar om sitt objekt och aldrig om den andra lösningen. Vill teknisk chef att bovärdarna ska se mer än uthyrningschefen tillåter avgör vd, som gav båda deras mandat.
 
-Klassen står i organisationens klassningsförteckning, som pekar på objektet i lagret. Lagret visar vem som är informationsägare, aldrig vad hen har beslutat. Riktigheten sätter informationsägaren efter den användning som tål minst fel. Ett fel i Kontonummer skickar pengarna till fel konto i Genomföra ansökningsomgången, och kopiorna ärver felet från källan.
+Klassen står i organisationens klassningsförteckning, som pekar på objektet i lagret. Lagret visar vem som är informationsägare, aldrig vad hen har beslutat. Riktigheten sätter informationsägaren efter den användning som tål minst fel. Ett fel i Bankkonto skickar pengarna till fel konto i Genomföra ansökningsomgången, och kopiorna ärver felet från källan.
 
 Informationsägaren klassar utan att känna den framtida användningen. Anta att en ny lösning hos bostadsbolaget om ett år vill skicka hyresavier som sms. Konfidentialiteten håller för all användning, och den nya lösningens processägare ställer sina egna krav på tillgänglighet och spårbarhet. Bara riktigheten kan behöva prövas om: avierna tål färre fel i telefonnumret än uthyrningen gör. Den nya lösningen ställer då ett krav ([[C-021 Krav]]) på uthyrningschefen, som beslutar om nivån höjs.
 
@@ -41,4 +41,4 @@ Typ i verksamhetsperspektivet, en typ av roll ([[C-074 Roll]]).
 
 ## Exempel
 
-chefen för Bidragsenheten för Ansökan, Villkorsbedömning, Bidragsberäkning, Beslut om bidrag, Utbetalning, Återkrav, Beslut om återkrav och Redovisning; uthyrningschefen i bostadsbolaget för Hyresgäst, Hyresavtal och Hyresfordran.
+chefen för Bidragsenheten för Ansökan, Villkorsbedömning, Bidragsberäkning, Beslut om bidrag, Utbetalning, Återkrav, Beslut om återkrav och Redovisning; chefen för Register- och tillsynsenheten för Förening, Företrädare, Bankkonto och Tillsynsärende; chefen för Analysenheten för Riskindikator per förening; uthyrningschefen i bostadsbolaget för Hyresgäst, Hyresavtal och Hyresfordran.

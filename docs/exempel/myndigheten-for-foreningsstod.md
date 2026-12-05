@@ -58,17 +58,20 @@ Beslutslogiken är de regler som ger utfallet ur indata. Verksamhetsbidragets st
 ## Informationsobjekt
 
 - **Förening**: namn, organisationsnummer, säte, antal medlemmar, antal lokalavdelningar. Öppen information.
-- **Företrädare**: personuppgifter om styrelseledamöter och firmatecknare. Känslig: personuppgifter som kan användas för bedrägeri.
-- **Kontonummer**: föreningens konto för utbetalning. Känslig.
+- **Företrädare**: personuppgifter om styrelseledamöter och firmatecknare. Personnumret är en uppgift i Företrädare och inget eget informationsobjekt. Känslig: personuppgifter som kan användas för bedrägeri.
+- **Bankkonto**: föreningens konto för utbetalning. Känslig.
 - **Ansökan**, **Redovisning**: det föreningen lämnar in. Intern tills beslut.
 - **Villkorsbedömning**: varje villkor för bidraget med utfallet uppfyllt eller inte uppfyllt.
 - **Bidragsberäkning**: underlaget och beloppet. Underlaget är antalet medlemmar och lokalavdelningar som de gällde när beloppet räknades ut.
-- **Beslut om bidrag**: bifall, delvis bifall, avslag. Öppen när det är fattat, allmän handling. Exemplet kallar det Beslut där inget annat sägs.
-- **Beslut om återkrav**: beslutet att föreningen ska betala tillbaka. Öppen när det är fattat, allmän handling.
+- **Beslut om bidrag**: bifall, delvis bifall, avslag. Öppen när det är fattat. Beslutsbrevet, dess representation, är allmän handling när det har expedierats. Exemplet kallar det Beslut där inget annat sägs.
+- **Beslut om återkrav**: beslutet att föreningen ska betala tillbaka. Öppen när det är fattat. Beslutsbrevet, dess representation, är allmän handling när det har expedierats.
 - **Utbetalning**, **Återkrav**: beloppet och dess väg. Utbetalning är intern.
 - **Tillsynsärende**: anmälan, granskning, utfall.
+- **Riskindikator per förening**: ett framräknat mått på risken för fel hos varje förening. Tillsynen väljer sitt stickprov ur den. Känslig.
 
-Chefen för Bidragsenheten är informationsägare för Ansökan, Villkorsbedömning, Bidragsberäkning, Beslut om bidrag, Utbetalning, Återkrav, Beslut om återkrav och Redovisning. Chefen för Register- och tillsynsenheten är det för Förening, Företrädare, Kontonummer och Tillsynsärende. Informationsägaren beslutar klassningen och vad som får göras med informationen. Klassen är konfidentialitet och riktighet, och den står i myndighetens klassningsförteckning. Förteckningen över alla företrädare ger ingen ny uppgift och har samma konfidentialitet som Företrädare. Att uppgifterna är många höjer kravet på lagringsytan där förteckningen ligger.
+Chefen för Bidragsenheten är informationsägare för Ansökan, Villkorsbedömning, Bidragsberäkning, Beslut om bidrag, Utbetalning, Återkrav, Beslut om återkrav och Redovisning. Chefen för Register- och tillsynsenheten är det för Förening, Företrädare, Bankkonto och Tillsynsärende. Chefen för Analysenheten är det för Riskindikator per förening. Informationsägaren beslutar klassningen och vad som får göras med informationen. Klassen är konfidentialitet och riktighet, och den står i myndighetens klassningsförteckning.
+
+Förteckningen över alla föreningars företrädare är en representation av Företrädare och Förening: en Excelfil med uppgifter ur de två. Den är inget informationsobjekt. Förteckningen visar varken mindre eller mer än Företrädare. Den har därför samma konfidentialitet som Företrädare och ingen egen rad i klassningsförteckningen. Att uppgifterna är många höjer kravet på lagringsytan där förteckningen ligger.
 
 Objekten ligger i informationsområden, och varje område hör hemma i förmågan där dess förekomster skapas. Bidragsprövning har två delar, och därför består Bidragsinformation av två områden:
 
@@ -81,9 +84,11 @@ Myndigheten prövade snittet med frågan vad som hör ihop mer än något annat.
 
 **Utbetalningsinformation** rymmer Utbetalning, Återkrav, Beslut om återkrav och Redovisning. Den hör hemma i förmågan Utbetalning och återkrav. Norrsken redovisar året efter att 40 000 kronor inte har använts, och handläggningen Pröva ett återkrav startar. Redovisningen skapas alltså inte i prövningen av bidraget. Den skapas i handläggningen Granska en redovisning.
 
+**Föreningsinformation** rymmer Förening, Företrädare och Bankkonto. Den hör hemma i förmågan Registerhållning. Bankkonto är ett eget informationsobjekt, eftersom utbetalningen hänvisar till det och en förening kan byta konto. Förening aggregerar Bankkonto: kontot hör till föreningen men är ingen uppgift i Förening. Utbetalningen använder Bankkonto, men Bankkonto hör hemma i Föreningsinformation.
+
 Chefen för Bidragsenheten är också processägare för processen Genomföra ansökningsomgången och handläggningen Pröva en ansökan, och linjechef för enheten som handlägger. Det är det vanliga fallet: de tre rollerna är samma person, och delningen mellan dem syns inte.
 
-Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager, en lagringsyta i myndighetens analysplattform. Datalagret innehåller också kopior av Förening och Företrädare. Analysenheten sätter samman Utbetalningar per kommun och räknar fram Riskindikator per förening. Generaldirektören tar emot Utbetalningar per kommun och bedömer med den hur bidragen fördelar sig över landet. Chefen för analysenheten är processägare för Ta fram statistik och informationsägare för de två objekt som funktionen upprättar. Läsningen av Bidragsenhetens objekt sker inom det Bidragsenhetens chef beslutat. Ansökan kommer in som ett ansökningsformulär. I datalagret har Ansökan en annan form, ansökningstabellen. Riskindikator per förening har formen riskindikatortabellen.
+Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager, en lagringsyta i myndighetens analysplattform. Datalagret innehåller också kopior av Förening och Företrädare. Analysenheten sätter samman rapporten Utbetalningar per kommun och räknar fram Riskindikator per förening. Generaldirektören tar emot Utbetalningar per kommun och bedömer med den hur bidragen fördelar sig över landet. Utbetalningar per kommun är en rapport, alltså en representation och inget informationsobjekt. Chefen för Analysenheten svarar för rapporten som linjechef: att den är rätt, skyddas och sprids rätt. Chefen för Bidragsenheten är fortfarande informationsägare för Utbetalning. Riskindikator per förening är ett informationsobjekt, eftersom tillsynen hanterar den som en egen sak, och chefen för Analysenheten äger det. Chefen för Analysenheten är också processägare för Ta fram statistik. Läsningen av Bidragsenhetens objekt sker inom det Bidragsenhetens chef beslutat. Ansökan kommer in som ett ansökningsformulär. I datalagret har Ansökan en annan form, ansökningstabellen. Riskindikator per förening har formen riskindikatortabellen.
 
 Tillgängligheten är ett krav på behandlingen, och processägaren ställer det. Pröva en ansökan behöver Förening samma dag och läser objektet i Föreningsregistret. Chefen för Bidragsenheten anger dagen. Ta fram statistik klarar en vecka utan Förening och läser kopian i datalagret. Chefen för Analysenheten anger veckan. Föreningsregistret ska därför klara dagen, och datalagret veckan. Kartan visar vilken yta som får vilket krav: Pröva en ansökan har åtkomst till Föreningsregistret, och Ta fram statistik har åtkomst till datalagret.
 
@@ -137,7 +142,7 @@ Myndigheten har fyra enheter under generaldirektören: Bidragsenheten, Register-
 
 - **Bidragsgivning.** Chefen för Bidragsenheten äger den.
 - **Registerföring och tillsyn.** Chefen för Register- och tillsynsenheten äger den. Den rymmer två av regeringens uppdrag.
-- **Uppföljning.** Chefen för Analysenheten äger den. Utformningen är lösningen Statistikframställningen, som rymmer Ta fram statistik, datalagret och de objekt funktionen upprättar, och chefen för Analysenheten är dess lösningsägare. Produktionen är årets rapport till regeringen, varje analys, varje beräkning av Riskindikator per förening och analytikerna som gör dem.
+- **Uppföljning.** Chefen för Analysenheten äger den. Utformningen är lösningen Statistikframställningen, som rymmer Ta fram statistik, datalagret och informationsobjektet Riskindikator per förening, och chefen för Analysenheten är dess lösningsägare. Produktionen är årets rapport till regeringen, varje analys, varje beräkning av Riskindikator per förening och analytikerna som gör dem.
 - **IT** och **HR.** IT-chefen och HR-chefen äger var sin. Uppdragen är inre och kommer direkt från generaldirektören.
 
 Tillsyn är en domän inuti Registerföring och tillsyn. Chefen för enheten har lämnat tillsynen till en gruppchef med egen ram. Gruppchefen väljer själv att lägga årets pengar på fler stickprov i stället för en ny granskningsmall. Chefen för enheten omsluter både registret och tillsynen och kan väga dem mot varandra. Här skiljer sig domänerna från enheterna, och ingen avvägning blir utan ägare.
@@ -188,7 +193,7 @@ Funktionen Ta fram statistik är kartlagd med arbetssättet Informationskartläg
 
 Arkitekten läser samma karta i arkitekturarbetet med informationsförsörjningen och ser en brist. Datalagret hämtar Förening ur Ärendesystemet och inte ur Föreningsregistret, som är källan. Antalet medlemmar skiljer sig därför ibland mellan datalagret och Föreningsregistret. Myndigheten har ingen regel om att en kopia hämtas ur källan. Den som har arkitekturansvaret bedömer bristen som en svaghet, eftersom skillnaden redan finns.
 
-En skillnad är inget fynd. Analysenheten har satt samman Utbetalningar per kommun ur Utbetalning och Förening. Utbetalningar per kommun är öppen, fast Utbetalning är intern. En summering får klassas lägre än sina delar. Förteckningen över alla företrädare blir däremot inte högre klassad för att uppgifterna är många. Den har samma konfidentialitet som Företrädare.
+En skillnad är inget fynd. Analysenheten har satt samman rapporten Utbetalningar per kommun ur Utbetalning och Förening. Rapporten visar bara summor per kommun, alltså mindre än Utbetalning visar. En sammanställning som visar mindre än sina informationsobjekt får en lägre rad. Chefen för Analysenheten har därför beslutat en egen rad för rapporten i klassningsförteckningen: öppen, fast Utbetalning är intern. Förteckningen över alla föreningars företrädare får däremot ingen högre rad för att uppgifterna är många. Den har samma konfidentialitet som Företrädare.
 
 Den som har mandatet beslutar att åtgärda fyndet eller att leva med det. Varvet slutar när de tre perspektivens fynd har beslut. Arkitektens bedömning håller inte varvet öppet.
 
@@ -206,7 +211,7 @@ För Företrädare räcker inte det breda syftet. Företrädare är personuppgif
 
 Arkitektens bedömning visar också något om förmågorna. Chefen för Analysenheten ansvarar för Uppföljning och rapportering och delar den i två: Dataharmonisering och Analys. Dataharmonisering är att föra samman data från flera källor, så att varje objekt följer ägarens definition och går att koppla till de andra. Analys är att sätta samman, räkna fram och rapportera. Chefen delar förmågan för att kunna sätta ett eget mål för den första delen: varje objekt i datalagret hämtas ur sin källa. Målet rör inte målet för rapporten till regeringen, och det står kvar om myndigheten byter analysplattform. Målet säger vad utformningen ska klara. Själva bytet av källa väntar på målarkitekturen.
 
-Dataharmonisering äger inga begrepp och inga informationsobjekt. Den upprättar representationerna i datalagret, som ansökningstabellen. Utbetalningar per kommun och Riskindikator per förening skapas i Analys. Bara Uppföljning och rapportering behöver Dataharmonisering i dag, och därför är den en del av den förmågan. Behöver Tillsyn den också blir den en egen förmåga bredvid. Beslut 72.
+Dataharmonisering äger inga begrepp och inga informationsobjekt. Den upprättar representationerna i datalagret, som ansökningstabellen. Rapporten Utbetalningar per kommun tas fram i Analys, och Riskindikator per förening skapas där. Bara Uppföljning och rapportering behöver Dataharmonisering i dag, och därför är den en del av den förmågan. Behöver Tillsyn den också blir den en egen förmåga bredvid. Beslut 72.
 
 ## Vem den finns för
 

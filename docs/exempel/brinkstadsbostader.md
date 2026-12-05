@@ -44,19 +44,24 @@ Beslutslogiken: kötid och uthyrningspolicyns villkor avgör vem som får en lä
 ## Informationsobjekt
 
 - **Fastighet**, **Byggnad**, **Lägenhet**, **Lokal**: det bolaget äger, med adress, yta, standard och byggår. Öppen information.
-- **Hyresgäst**: personuppgifter om den som hyr. Känslig i delar: kontaktuppgifter, inkomstuppgifter, betalningshistorik.
+- **Hyresgäst**: personuppgifter om den som hyr. Känslig som helhet. Kontaktuppgifterna, inkomstuppgifterna och betalningshistoriken gör den känslig.
 - **Hyresavtal**: vem som hyr vad, från när, för hur mycket.
 - **Hyresfordran**: avierad hyra, betald eller inte.
 - **Felanmälan** och dess **arbetsorder**: vad som är fel, var, vem som åtgärdar, när det är klart.
 - **Störningsärende**: anmälningar, störningsjourens rapporter, varningar. Känslig.
 - **Underhållsplan**: vad som ska göras i varje byggnad och lägenhet och när.
-- **Mätvärde**: förbrukning av värme, el och vatten per byggnad och lägenhet, var timme.
+- **Mätvärde**: förbrukningen av värme, el och vatten per lägenhet, var timme. Känslig: värdena visar när någon är hemma.
 - **Bostadssökande**: den som står i kön, med kötid och önskemål.
 - **Yrkesroll**: de roller de anställda har hos bolaget, med uppgiften utsatt roll, ja eller nej, som skiljer de utsatta rollerna från de övriga. Först gäller värsta fallet: nivån i varje klass måste hålla för de utsatta rollerna.
 - **Utsatt roll**: blir nivån för hög för de övriga rollerna, hanterar bolaget för sig de yrkesroller som är utsatta för hot, som den som handlägger avhysningar. Utsatt roll står i nuläget bara om bolaget redan hanterar de rollerna för sig. Annars står objektet i målarkitekturen tills bolaget gör så. Som eget objekt specialiserar Utsatt roll Yrkesroll, ärver dess uppgifter och lägger till typ av hot, skyddsåtgärd och datum för senaste bedömning. Uppgiften utsatt roll står kvar i Yrkesroll och skiljer de två objekten åt.
-- **Förteckning över utsatta roller**: en sammanställning som aggregerar Yrkesroll eller Utsatt roll. Den säger vilka anställda som är utsatta för hot, och det visar ingen enskild Yrkesroll. Den ger alltså en ny uppgift. Den klassas för sig och får högre konfidentialitet än objekten den bygger på. Den finns som en Excelfil, dess representation, och är ändå en typ: filen är listan som den ser ut nu, skild från nästa version genom den identifierande uppgiften, versionsdatumet.
 
-Uthyrningschefen är informationsägare för Hyresgäst, Hyresavtal, Hyresfordran, Störningsärende och Bostadssökande. Teknisk chef är det för Fastighet, Byggnad, Lägenhet, Lokal, Underhållsplan och Mätvärde, och chefen för kundcenter för Felanmälan. Mätvärdena per lägenhet är känsligare än per byggnad: de visar när någon är hemma.
+Förteckningen över utsatta roller är en Excelfil som visar Utsatt roll. Den är en representation av Utsatt roll. Den är inget informationsobjekt och aggregerar ingenting. Förteckningen har klassen hos Utsatt roll. Utsatt roll står kvar som informationsobjekt, eftersom bolaget hanterar de rollerna för sig.
+
+Uthyrningschefen är informationsägare för Hyresgäst, Hyresavtal, Hyresfordran, Störningsärende och Bostadssökande. Teknisk chef är det för Fastighet, Byggnad, Lägenhet, Lokal, Underhållsplan och Mätvärde, och chefen för kundcenter för Felanmälan.
+
+Objekten ligger i informationsområden. Fastighetsinformation rymmer Fastighet, Byggnad, Lägenhet, Lokal och Mätvärde, och teknisk chef äger den. Uthyrningen använder Fastighetsinformation för debitering men äger den inte.
+
+Bolaget tar fram två rapporter ur objekten. En rapport är en representation och inget informationsobjekt. Förbrukning per byggnad är satt samman ur Mätvärde. Den visar bara summor per byggnad, alltså mindre än Mätvärde visar. Rapporten har därför en egen rad i klassningsförteckningen: öppen, fast Mätvärde är känslig. Hyresfordringar per område är månadsuppföljningen av hyresfordringarna, satt samman ur Hyresfordran. Linjechefen för den enhet som tar fram en rapport svarar för den och beslutar dess rad.
 
 Processen Åtgärda en felanmälan samlar två informationsägare, en processägare och tre linjechefer, alla olika personer. Teknisk chef äger processen, och områdeskontoren utför den under var sin chef. Processen läser Hyresgäst, som uthyrningschefen äger, och skriver Felanmälan, som chefen för kundcenter äger. Hyresgäst skapas i uthyrningschefens lösning, och Felhanteringen får objektet därifrån. Teknisk chef håller sig till uthyrningschefens beslut om vad bovärdarna får se. Uthyrningschefen beslutar om Hyresgäst och aldrig om Felanmälan. Är de två oense avgör vd.
 

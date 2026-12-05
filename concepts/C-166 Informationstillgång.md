@@ -46,6 +46,6 @@ Lagret bär inga beslut ur regelverken. Klassen står i klassningsförteckningen
 
 ## Exempel
 
-Föreningsregistret, förteckningen över alla företrädare, en enhets grupprum i SharePoint.
+Föreningsregistret, förteckningen över alla föreningars företrädare och Analysenhetens grupprum hos Myndigheten för föreningsstöd.
 
-Åtgärda en felanmälan hos bostadsbolaget behöver Hyresgäst inom en timme vid en vattenläcka, för telefonnumrets skull. Teknisk chef ställer kravet som processägare. I fastighetssystemet uppfylls kravet av driftavtal och säkerhetskopiering. I en kopia i en handläggares Outlook uppfylls det inte alls.
+Åtgärda en felanmälan hos bostadsbolaget behöver Hyresgäst inom en timme vid en vattenläcka, för telefonnumrets skull. Teknisk chef ställer kravet som processägare. I fastighetssystemet uppfylls kravet av driftavtal och säkerhetskopiering. I en kopia i en bovärds e-post uppfylls det inte alls.

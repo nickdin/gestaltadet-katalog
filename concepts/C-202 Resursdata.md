@@ -30,4 +30,4 @@ Informationsarkitektens bidrag är en central källa och bred användning. Varje
 
 ## Exempel
 
-Förening, Företrädare och Kontonummer hos Myndigheten för föreningsstöd; Fastighet, Lägenhet, Hyresgäst och Hyresavtal hos Brinkstadsbostäder.
+Förening, Företrädare och Bankkonto hos Myndigheten för föreningsstöd; Fastighet, Lägenhet, Hyresgäst och Hyresavtal hos Brinkstadsbostäder.

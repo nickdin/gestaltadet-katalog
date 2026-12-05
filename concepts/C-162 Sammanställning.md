@@ -52,4 +52,4 @@ SDMN:s isCollection, flera av samma, är en sammanställning först när verksam
 
 ## Exempel
 
-förteckningen över alla föreningars företrädare, månadsuppföljningen av hyresfordringar per område, distributionslistan för nyhetsbrevet.
+förteckningen över alla föreningars företrädare och rapporten Utbetalningar per kommun hos Myndigheten för föreningsstöd; förteckningen över utsatta roller, rapporten Förbrukning per byggnad och månadsuppföljningen av hyresfordringar per område hos Brinkstadsbostäder.
