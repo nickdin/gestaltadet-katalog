@@ -20,7 +20,8 @@ FALLER om något av detta inte stämmer:
 5. Begreppens exempel. Det som står under rubriken Exempel i Sammanställning (C-162), Informationsområde (C-198),
    Resursdata (C-202), Informationsägare (C-167) och Informationstillgång (C-166) står också i exempelfilerna: varje ord
    med stor bokstav, varje informationsobjekt, varje område med sina objekt, varje ägare med sina objekt och varje
-   förteckning och rapport. Varje förteckning och rapport i Sammanställning (C-162) prövas mot exempelfilen för den
+   förteckning och rapport. Varje område som Informationsområde (C-198) säger hör hemma i en förmåga hör hemma i samma
+   förmåga i exempelfilen. Varje förteckning och rapport i Sammanställning (C-162) prövas mot exempelfilen för den
    organisation begreppet nämner: filen kallar saken för rapport, förteckning eller representation, och saken är ingen
    punkt under Informationsobjekt. Varje tillgång i första stycket i Informationstillgång (C-166) står i sin
    organisations exempelfil och är inget informationsobjekt där. Den löpande texten i Informationstillgång (C-166), allt efter första stycket, står mening
@@ -131,6 +132,8 @@ COPIES = (
     ("förteckningen över utsatta roller kallas objektet", BRINK,
      "Förteckningen har klassen hos Utsatt roll.",
      "Förteckningen har klassen hos Utsatt roll. Bolaget klassar objektet Förteckning över utsatta roller för sig.", "2"),
+    ("Informationsområde (C-198) flyttar Utbetalningsinformation till förmågan Registerhållning", EXAMPLE_CONCEPTS["C-198"],
+     "hör hemma i förmågan Utbetalning och återkrav.", "hör hemma i förmågan Registerhållning.", "5"),
 )
 
 
@@ -310,6 +313,17 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
             area_wrong.append(f"C-198: {m.group(1)} har {sorted(claimed)}, exempelfilen har {sorted(areas.get(m.group(1), []))}")
     fails["5"] += area_wrong
 
+    # Förmågan som varje område i Informationsområde (C-198) hör hemma i, jämförd med exempelfilen.
+    homes = dict(re.findall(r"\*{0,2}(\w+information)\*{0,2} rymmer [^.]*\. Den hör hemma i (?:förmågan )?([^.]*)\.", both))
+    home_count, home_wrong = 0, []
+    for s in sentences(ex["C-198"]):
+        m = re.match(r"([A-ZÅÄÖ]\w+information)\b.* hör hemma i (?:förmågan )?(.+?)\.$", s)
+        if m:
+            home_count += 1
+            if homes.get(m.group(1)) != m.group(2):
+                home_wrong.append(f"C-198: {m.group(1)} hör hemma i {m.group(2)}, exempelfilen säger {homes.get(m.group(1), 'ingenting')}")
+    fails["5"] += home_wrong
+
     lists, lists_wrong = 0, []
     for cid in ("C-162", "C-166"):
         first = ex[cid].strip().split("\n")[0]
@@ -338,10 +352,11 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
     print(f"5. Begreppens exempel: {len(unknown)} ord med stor bokstav saknas i exempelfilerna, {len(resource_wrong)} fel i Resursdata (C-202), "
           f"{owner_pairs - len(owner_wrong)} av {owner_pairs} par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, "
           f"{area_count - len(area_wrong)} av {area_count} områden i Informationsområde (C-198) har exempelfilens objekt, "
+          f"{home_count - len(home_wrong)} av {home_count} områden i Informationsområde (C-198) hör hemma i den förmåga exempelfilen säger, "
           f"{lists - len(lists_wrong)} av {lists} förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i sin organisations exempelfil som det begreppet säger, "
           f"{len(prose) - len(prose_wrong)} av {len(prose)} meningar i den löpande texten i Informationstillgång (C-166) står ordagrant i en exempelfil")
-    if area_count < 5 or owner_pairs < 3 or lists < 6 or len(prose) < 2:
-        fails["5"].append("exemplen i begreppen gick inte att läsa: för få områden, ägare eller förteckningar")
+    if area_count < 5 or owner_pairs < 3 or lists < 6 or len(prose) < 2 or home_count < 3:
+        fails["5"].append("exemplen i begreppen gick inte att läsa: för få områden, förmågor, ägare, förteckningar eller meningar")
 
     # 6. Paret i har åtkomst till (C-101).
     c101 = (root / C101).read_text(encoding="utf-8")
