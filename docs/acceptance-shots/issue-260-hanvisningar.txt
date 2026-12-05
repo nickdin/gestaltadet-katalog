@@ -1,0 +1,52 @@
+Ärende #260: hänvisningarna till beslut tas bort ur sajtens texter, prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-260-hanvisningar.py
+If wrong (en hänvisning står kvar i concepts/, mapping/ eller ett av de tre dokumenten, också en länk vars visade text bara är ett nummer eller en hänvisning som bryts över två rader i en mappningstabell): slutkod 1, raden FALLER och en rad per fil med antal och första rad.
+
+Det troligaste misstaget är att bara söka efter orden "beslut" och ett nummer på samma rad. Då står två slags hänvisningar kvar: de 40 länkar på basen vars visade text bara är numret, och de som bryts över två rader i en kommentar i en mappningstabell. Provet räknar därför länken på dess mål och läser över radbrytningen. Det hände här: det första sökandet missade två hänvisningar i mapping/archimate.yaml (rad 53) och mapping/uml.yaml (rad 404), och provet föll på grenen tills de var strukna.
+
+Read back (bas 627f4cc, slutkod 1, de första raderna av 174):
+Lästa filer: 226 (212 i concepts/, 11 i mapping/, 3 dokument)
+wikilänk till docs/adr: 625
+markdownlänk till adr/: 1
+ordet beslut med nummer: 81
+Summa: 707 hänvisningar i 168 filer
+FALLER: sajtens texter hänvisar till beslut.
+- concepts/C-003 Styrobjekt.md: 4, första på rad 19
+- concepts/C-004 Aspekt.md: 1, första på rad 24
+- concepts/C-006 Aspektbaserad styrning.md: 3, första på rad 26
+(… en rad per fil, 168 filer)
+
+Read back (grenen, slutkod 0):
+Lästa filer: 226 (212 i concepts/, 11 i mapping/, 3 dokument)
+wikilänk till docs/adr: 0
+markdownlänk till adr/: 0
+ordet beslut med nummer: 0
+Summa: 0 hänvisningar i 0 filer
+HÅLLER: ingen fil i concepts/, mapping/ eller de tre dokumenten hänvisar till ett beslut.
+
+Tre felaktiga kopior av grenen, var och en med en enda hänvisning inlagd igen:
+
+Read back (kopia 1, länken till beslutet om återkravet inlagd efter "ingen erbjuds ett återkrav." i concepts/C-130 Verksamhetsprocess.md, med numret 81 som enda visad text, slutkod 1):
+wikilänk till docs/adr: 1
+Summa: 1 hänvisningar i 1 filer
+FALLER: sajtens texter hänvisar till beslut.
+- concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
+
+Read back (kopia 2, orden "beslut 17" inlagda i kommentaren överst i mapping/cmmn.yaml, med radbrytning före ordet, slutkod 1):
+ordet beslut med nummer: 1
+Summa: 1 hänvisningar i 1 filer
+FALLER: sajtens texter hänvisar till beslut.
+- mapping/cmmn.yaml: 1, första på rad 6
+
+Read back (kopia 3, en markdownlänk till adr/ inlagd i docs/formbibliotek.md med en visad text utan ordet beslut, slutkod 1):
+markdownlänk till adr/: 1
+Summa: 1 hänvisningar i 1 filer
+FALLER: sajtens texter hänvisar till beslut.
+- docs/formbibliotek.md: 1, första på rad 50
+
+Kommando: interlingua check .
+If wrong (en struken hänvisning har lämnat en mappningstabell som inte går att läsa som YAML): raden "mapping/<fil>.yaml: not valid YAML". Det hände under arbetet med mapping/sbvr.yaml och är rättat.
+Read back (bas 627f4cc): check: 212 files, no violations
+Read back (grenen): check: 212 files, no violations
+Kontrollen går igenom även på basen och är därför en vakt, inget bevis för ändringen.
