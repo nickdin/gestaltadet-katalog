@@ -15,7 +15,7 @@ Misstaget en noggrann läsare av ärendet lättast gör: att läsa markdownfilen
 lodstreck där. Filen kan ha åtta avsnitt och två tabeller som sajten aldrig visar, eller som den visar
 som löptext. Provet läser därför den publicerade sidan.
 
-If wrong (sidan publiceras inte, nås inte från en annan sida, saknar ett avsnitt, har en tabell som löptext eller har fel förmåga vid en produkt): slutkod 1, en rad FEL per avvikelse som namnger förmågan och produkten, och raden FALLER.
+If wrong (sidan publiceras inte eller nås inte från en annan sida eller saknar ett avsnitt eller har en tabell som löptext eller har fel förmåga vid en produkt): slutkod 1, en rad FEL per avvikelse som namnger förmågan och produkten, och raden FALLER.
 
 På grenen (slutkod 0):
 länkad från 1 publicerade sidor, först files/index.html
