@@ -1,0 +1,49 @@
+Ärende #293: Ta fram statistik karta med fynd, prov kört 2026-12-05 från lagrets rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-293-karta-med-fynd.py
+If wrong (ritningen är som förut eller felritad): slutkod 1 och raden FALLER, med en rad per fel. Felen som provet söker: Utbetalningar per kommun är kvar som Informationsobjekt i typraden, rutan står kvar i raden för informationsobjekt, rutans pilar är kvar som aggregerar, funktionen skriver kvar i Riskindikator per förening, fyndmärket 4 sitter inte på rutan, eller kartan har fått dolda märken.
+
+Read back (bas 241bce5 före ändringen): slutkod 1, 6 fel; det första: Utbetalningar per kommun har typraden C-060, ska vara C-085 Representation
+Kartan läses ur layout/Exempel/Ta fram statistik karta med fynd.drawio.svg.
+
+1. Bilden: filen är 1488114 tecken, exporten av den inbäddade ritningen 1488114, lika
+2. Märken: 0
+3. Utbetalningar per kommun: typraden säger Informationsobjekt (C-060); Sammanställning (C-162) har Representation (C-085) som överordnat: ja
+4. Rutan står 280 i höjdled, raden för representationer 500; fyndmärket 4 står (1413.0, 268.0), hörnet (1413.0, 268.0)
+5. Pilarna: 21 pilar, 0 som begreppen inte har
+5. Pilar ut ur Utbetalningar per kommun: [('b-o-forening', 'aggregerar'), ('b-o-utbetalning', 'aggregerar')]
+5. Pilar från Ta fram statistik till Riskindikator per förening: ['skriver']
+6. Teckenförklaringen: "skapar (C-223)" saknas; "satt samman av" finns kvar
+
+FALLER:
+- Utbetalningar per kommun har typraden C-060, ska vara C-085 Representation
+- Utbetalningar per kommun står i höjd 280, raden för representationer i 500
+- pilarna ut ur Utbetalningar per kommun är [('b-o-forening', 'aggregerar'), ('b-o-utbetalning', 'aggregerar')], ska vara "ger form åt" till Utbetalning och Förening
+- pilarna från funktionen till Riskindikator per förening är ['skriver'], ska vara en pil "skapar"
+- teckenförklaringen har ingen rad "skapar (C-223)"
+- teckenförklaringen säger fortfarande "satt samman av"
+
+Read back (gren issue-293-tre-ritningar-67 med ritningen från 0aae379): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, kartan har inga märken, Utbetalningar per kommun är en Representation (C-085) i raden för representationer som ger form åt Utbetalning och Förening, och fun
+Kartan läses ur layout/Exempel/Ta fram statistik karta med fynd.drawio.svg.
+
+1. Bilden: filen är 1485481 tecken, exporten av den inbäddade ritningen 1485481, lika
+2. Märken: 0
+3. Utbetalningar per kommun: typraden säger Representation (C-085); Sammanställning (C-162) har Representation (C-085) som överordnat: ja
+4. Rutan står 500 i höjdled, raden för representationer 500; fyndmärket 4 står (1413.0, 488.0), hörnet (1413.0, 488.0)
+5. Pilarna: 21 pilar, 0 som begreppen inte har
+5. Pilar ut ur Utbetalningar per kommun: [('b-o-forening', 'ger form åt'), ('b-o-utbetalning', 'ger form åt')]
+5. Pilar från Ta fram statistik till Riskindikator per förening: ['skapar']
+6. Teckenförklaringen: "skapar (C-223)" finns; "satt samman av" finns inte
+
+HÅLLER: bilden är den inbäddade ritningens, kartan har inga märken, Utbetalningar per kommun är en Representation (C-085) i raden för representationer som ger form åt Utbetalning och Förening, och funktionen skapar Riskindikator per förening.
+
+Kommando 2: python3 docs/acceptance-shots/issue-293-felkopior.py
+If wrong (en felaktig kopia går igenom provet): slutkod 0 för kopian, och skriptet slutar med raden INTE FÄLLDA i stället för ALLA FELAKTIGA KOPIOR FÄLLDES.
+
+Read back (felaktiga kopior av ritningen Ta fram statistik karta med fynd): 6 kopior, alla med slutkod 1. Varje kopia är grenens ritning med ett fel, ritad om med draw.io så att bilden stämmer med den inbäddade ritningen, utom kopian bilden-ej-omritad:
+  typraden-kvar: slutkod 1; - Utbetalningar per kommun har typraden C-060, ska vara C-085 Representation
+  aggregerar-kvar: slutkod 1; - pilarna ut ur Utbetalningar per kommun är [('b-o-forening', 'ger form åt'), ('b-o-utbetalning', 'aggregerar')], ska vara "ger form åt" till Utbetalning och Förening
+  skriver-kvar: slutkod 1; - pilarna från funktionen till Riskindikator per förening är ['skriver'], ska vara en pil "skapar"
+  rutan-kvar-bland-informationsobjekten: slutkod 1; - Utbetalningar per kommun står i höjd 280, raden för representationer i 500
+  fyndmarket-kvar: slutkod 1; - fyndmärket 4 står (1413.0, 268.0), ska stå på rutans hörn (1413.0, 488.0)
+  bilden-ej-omritad: slutkod 1; - bilden är inte den som den inbäddade ritningen ger (första skillnaden vid tecken 651770)

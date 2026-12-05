@@ -1,0 +1,46 @@
+Ärende #293: Verksamhetsinformation begreppsmodell, prov kört 2026-12-05 från lagrets rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-293-begreppsmodell.py
+If wrong (ritningen är som förut eller felritad): slutkod 1 och raden FALLER, med en rad per fel. Felen som provet söker: ritningen har kvar pilen från Sammanställning till Informationsobjekt, saknar pilen från Sammanställning till Representation, har gammal definition i rutan Sammanställning, saknar rutan Informationsområde eller dess pil "består av" till Informationsobjekt, ritar området som en typ av Informationsobjekt, eller har en bild som inte är den inbäddade ritningens.
+
+Read back (bas 241bce5 före ändringen): slutkod 1, 6 fel; det första: rutan C-162 Sammanställning säger "informationsobjekt som satts samman av uppgifter ur ett eller flera andra informationsobjekt för ett bestämt ändamål", begreppet säger "representation som satts samm
+Ritningen läses ur layout/Information/Verksamhetsinformation begreppsmodell.drawio.svg.
+
+1. Bilden: filen är 1018515 tecken, exporten av den inbäddade ritningen 1018515, lika
+2. Rutorna: 13 rutor, 2 som inte stämmer med sitt begrepp; Sammanställning (C-162) finns, Informationsområde (C-198) saknas
+3-5. Pilarna: 1 är en typ av, 1 består av, 15 med ord; 1 som begreppen inte har
+3. Sammanställning (C-162) är en typ av Representation (C-085): nej; är en typ av Informationsobjekt (C-060): ja; pilar "är en typ av" vid Informationsområde (C-198): 0
+4. Informationsområde (C-198) består av Informationsobjekt (C-060): nej
+5. Sammanställning (C-162) och Uppgift (C-161): 1 pil med ordet "sätter samman"
+ärvd avvikelse, inte ärendets: rutan C-163 Behandlingsändamål säger "särskilt och uttryckligt syfte som den personuppgiftsansvarige har bestämt för en behandling av personuppgifter", begreppet säger "särskilt och uttryckligt angivet syfte med en behandling av personuppgifter"
+
+FALLER:
+- rutan C-162 Sammanställning säger "informationsobjekt som satts samman av uppgifter ur ett eller flera andra informationsobjekt för ett bestämt ändamål", begreppet säger "representation som satts samman av uppgifter ur ett eller flera informationsobjekt för ett bestämt ändamål"
+- rutan för C-198 Informationsområde finns inte i ritningen
+- pilen e3 säger att C-162 är en typ av C-060, och begreppet har ingen sådan relation `generic`
+- ingen pil "är en typ av" från Sammanställning (C-162) till Representation (C-085)
+- en pil "är en typ av" går från Sammanställning (C-162) till Informationsobjekt (C-060)
+- ingen pil "består av" från Informationsområde (C-198) till Informationsobjekt (C-060)
+
+Read back (gren issue-293-tre-ritningar-67 med ritningen från c0a70d0): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, rutorna stämmer med begreppen och pilarna med deras relationer, Sammanställning (C-162) är en typ av Representation (C-085) och Informationsområde (C-198) b
+Ritningen läses ur layout/Information/Verksamhetsinformation begreppsmodell.drawio.svg.
+
+1. Bilden: filen är 1088164 tecken, exporten av den inbäddade ritningen 1088164, lika
+2. Rutorna: 14 rutor, 1 som inte stämmer med sitt begrepp; Sammanställning (C-162) finns, Informationsområde (C-198) finns
+3-5. Pilarna: 1 är en typ av, 2 består av, 15 med ord; 0 som begreppen inte har
+3. Sammanställning (C-162) är en typ av Representation (C-085): ja; är en typ av Informationsobjekt (C-060): nej; pilar "är en typ av" vid Informationsområde (C-198): 0
+4. Informationsområde (C-198) består av Informationsobjekt (C-060): ja
+5. Sammanställning (C-162) och Uppgift (C-161): 1 pil med ordet "sätter samman"
+ärvd avvikelse, inte ärendets: rutan C-163 Behandlingsändamål säger "särskilt och uttryckligt syfte som den personuppgiftsansvarige har bestämt för en behandling av personuppgifter", begreppet säger "särskilt och uttryckligt angivet syfte med en behandling av personuppgifter"
+
+HÅLLER: bilden är den inbäddade ritningens, rutorna stämmer med begreppen och pilarna med deras relationer, Sammanställning (C-162) är en typ av Representation (C-085) och Informationsområde (C-198) består av Informationsobjekt (C-060).
+
+Kommando 2: python3 docs/acceptance-shots/issue-293-felkopior.py
+If wrong (en felaktig kopia går igenom provet): slutkod 0 för kopian, och skriptet slutar med raden INTE FÄLLDA i stället för ALLA FELAKTIGA KOPIOR FÄLLDES.
+
+Read back (felaktiga kopior av ritningen Verksamhetsinformation begreppsmodell): 5 kopior, alla med slutkod 1. Varje kopia är grenens ritning med ett fel, ritad om med draw.io så att bilden stämmer med den inbäddade ritningen, utom kopian bilden-ej-omritad:
+  sammanstallning-kvar-som-informationsobjekt: slutkod 1; - pilen e3 säger att C-162 är en typ av C-060, och begreppet har ingen sådan relation `generic`
+  omradet-som-typ-av-informationsobjekt: slutkod 1; - pilen e19 säger att C-198 är en typ av C-060, och begreppet har ingen sådan relation `generic`
+  omradet-utan-pil: slutkod 1; - ingen pil "består av" från Informationsområde (C-198) till Informationsobjekt (C-060)
+  gammal-definition: slutkod 1; - rutan C-162 Sammanställning säger "informationsobjekt som satts samman av uppgifter ur ett eller flera andra informationsobjekt för ett bestämt ändamål", begreppet säger "representation som satts samman av uppgifter ur ett eller
+  bilden-ej-omritad: slutkod 1; - bilden är inte den som den inbäddade ritningen ger (första skillnaden vid tecken 82122)

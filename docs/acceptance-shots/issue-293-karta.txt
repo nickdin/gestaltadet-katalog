@@ -1,0 +1,71 @@
+Ärende #293: Ta fram statistik karta, prov kört 2026-12-05 från lagrets rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-293-karta.py
+If wrong (ritningen är som förut eller felritad): slutkod 1 och raden FALLER, med en rad per fel. Felen som provet söker: Utbetalningar per kommun är kvar som Informationsobjekt i typraden eller i det dolda märket, rutan står kvar i raden för informationsobjekt, rutans pilar är kvar som aggregerar, funktionen skriver kvar i Riskindikator per förening i stället för att skapa den, eller inläsningen ger en annan kartläggning än 15 element och 21 relationer.
+
+Read back (bas 241bce5 före ändringen): slutkod 1, 7 fel; det första: b-o-per-kommun: märkena är {'type': 'Informationsobjekt', 'label': 'Utbetalningar per kommun'}, ska vara {'label': 'Utbetalningar per kommun', 'type': 'Representation'}
+Kartan läses ur layout/Exempel/Ta fram statistik karta.drawio.svg.
+
+1. Bilden: filen är 1083762 tecken, exporten av den inbäddade ritningen 1083762, lika
+2. Märkena: 83 märkta celler väntas, 1 med fel märken, 1 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 52 utsmyckning
+2. Kartan med fynd: 0 märken
+3. Utbetalningar per kommun: typraden säger Informationsobjekt (C-060), märket säger Informationsobjekt
+3. Begreppen: rapporten är en Sammanställning (C-162), som har Representation (C-085) som överordnat: ja
+3. Pilarna: 21 pilar, 0 som begreppen inte har
+3. Pilar ut ur Utbetalningar per kommun: [('b-o-forening', 'aggregerar'), ('b-o-utbetalning', 'aggregerar')]
+3. Pilar från Ta fram statistik till Riskindikator per förening: [('skriver', 'har åtkomst till', 'write')]
+3. Rutan står 280 i höjdled, raden för representationer 500
+4. Inläsningen: exit 0, sista raden: import drawio: G-0001 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+4. Lagret efter inläsningen: 15 nya element, 21 relationer, 0 relationer utan typ
+  1 C-095 använder
+  7 C-099 associeras med
+  4 C-100 aggregerar
+  6 C-101 har åtkomst till, read
+  3 C-101 har åtkomst till, write
+match: exit 0
+4. Kön efter match: 15 öppna frågor, 15 termkandidater (väntas, en per nytt element), 0 andra frågor, 0 frågor om en relation
+
+FALLER:
+- b-o-per-kommun: märkena är {'type': 'Informationsobjekt', 'label': 'Utbetalningar per kommun'}, ska vara {'label': 'Utbetalningar per kommun', 'type': 'Representation'}
+- legend-t6: cellen finns inte i ritningen
+- Utbetalningar per kommun har typraden C-060 och märket Informationsobjekt, ska vara C-085 och Representation
+- pilarna ut ur Utbetalningar per kommun är [('b-o-forening', 'aggregerar'), ('b-o-utbetalning', 'aggregerar')], ska vara "ger form åt" till Utbetalning och Förening
+- pilarna från funktionen till Riskindikator per förening är [('b-f-analys', 'skriver', 'har åtkomst till', 'write')], ska vara en pil "skapar" utan åtkomstläge
+- Utbetalningar per kommun står i höjd 280, raden för representationer i 500
+- relationerna per typ är {'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 3, 'C-099 associeras med': 7, 'C-100 aggregerar': 4, 'C-095 använder': 1}, ska vara {'C-095 använder': 1, 'C-099 associeras med': 9, 'C-100 aggregerar': 2, 'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 2, 'C-223 skapar': 1}
+
+Read back (gren issue-293-tre-ritningar-67 med ritningen från eba8221): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, märkena stämmer med typraderna och begreppen, Utbetalningar per kommun är en Representation (C-085) som ger form åt Utbetalning och Förening, funktionen ska
+Kartan läses ur layout/Exempel/Ta fram statistik karta.drawio.svg.
+
+1. Bilden: filen är 1081385 tecken, exporten av den inbäddade ritningen 1081385, lika
+2. Märkena: 85 märkta celler väntas, 0 med fel märken, 0 saknas; 10 pil med typ, 8 pil med typ och åtkomst, 15 ram med namn och typ, 52 utsmyckning
+2. Kartan med fynd: 0 märken
+3. Utbetalningar per kommun: typraden säger Representation (C-085), märket säger Representation
+3. Begreppen: rapporten är en Sammanställning (C-162), som har Representation (C-085) som överordnat: ja
+3. Pilarna: 21 pilar, 0 som begreppen inte har
+3. Pilar ut ur Utbetalningar per kommun: [('b-o-forening', 'ger form åt'), ('b-o-utbetalning', 'ger form åt')]
+3. Pilar från Ta fram statistik till Riskindikator per förening: [('skapar', 'skapar', None)]
+3. Rutan står 500 i höjdled, raden för representationer 500
+4. Inläsningen: exit 0, sista raden: import drawio: G-0002 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+4. Lagret efter inläsningen: 15 nya element, 21 relationer, 0 relationer utan typ
+  1 C-095 använder
+  9 C-099 associeras med
+  2 C-100 aggregerar
+  6 C-101 har åtkomst till, read
+  2 C-101 har åtkomst till, write
+  1 C-223 skapar
+match: exit 0
+4. Kön efter match: 15 öppna frågor, 15 termkandidater (väntas, en per nytt element), 0 andra frågor, 0 frågor om en relation
+
+HÅLLER: bilden är den inbäddade ritningens, märkena stämmer med typraderna och begreppen, Utbetalningar per kommun är en Representation (C-085) som ger form åt Utbetalning och Förening, funktionen skapar Riskindikator per förening, och kartan läses in som 15 element och 21 relationer.
+
+Kommando 2: python3 docs/acceptance-shots/issue-293-felkopior.py
+If wrong (en felaktig kopia går igenom provet): slutkod 0 för kopian, och skriptet slutar med raden INTE FÄLLDA i stället för ALLA FELAKTIGA KOPIOR FÄLLDES.
+
+Read back (felaktiga kopior av ritningen Ta fram statistik karta): 6 kopior, alla med slutkod 1. Varje kopia är grenens ritning med ett fel, ritad om med draw.io så att bilden stämmer med den inbäddade ritningen, utom kopian bilden-ej-omritad:
+  markeringen-kvar: slutkod 1; - b-o-per-kommun: märkena är {'type': 'Informationsobjekt', 'label': 'Utbetalningar per kommun'}, ska vara {'label': 'Utbetalningar per kommun', 'type': 'Representation'}
+  typraden-kvar: slutkod 1; - o-per-kommun: typraden säger Informationsobjekt (C-060), men det dolda märket säger Representation
+  aggregerar-kvar: slutkod 1; - pilarna ut ur Utbetalningar per kommun är [('b-o-forening', 'ger form åt'), ('b-o-utbetalning', 'aggregerar')], ska vara "ger form åt" till Utbetalning och Förening
+  skriver-kvar: slutkod 1; - pilarna från funktionen till Riskindikator per förening är [('b-f-analys', 'skriver', 'har åtkomst till', 'write')], ska vara en pil "skapar" utan åtkomstläge
+  rutan-kvar-bland-informationsobjekten: slutkod 1; - Utbetalningar per kommun står i höjd 280, raden för representationer i 500
+  bilden-ej-omritad: slutkod 1; - bilden är inte den som den inbäddade ritningen ger (första skillnaden vid tecken 650667)
