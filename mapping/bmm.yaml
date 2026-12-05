@@ -65,7 +65,7 @@ elements:
     doubtful: true  # the family styrmedel, never itself a type: a directive is a princip or a regel
   - name: Business Policy
     concepts: [C-018]
-  # Adopted from SBVR; a krav (C-021) is a kind of regel since beslut 23.
+  # Adopted from SBVR; a krav (C-021) is a kind of regel.
   - name: Business Rule
     concepts: [C-020]
   - name: Business Rule Enforcement Level
@@ -234,7 +234,7 @@ unmapped-concepts:
       is the uppdrag, and none of its Ends is given with the uppdrag; the
       catalogue's addition
   - id: C-021
-    reason: krav is a kind of regel (C-020) since [[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]] and is reached through the Business Rule row
+    reason: krav is a kind of regel (C-020) and is reached through the Business Rule row
   - id: C-040
     reason: arkitekturprincip is a kind of princip (C-018) whose styrobjekt is the architecture, reached through the Business Policy row
   - id: C-016

@@ -80,12 +80,12 @@ elements:
   # Many of the same: a sammanställning only when the business handles the
   # collection as a unit for a purpose (the list of everyone in an exposed
   # role); otherwise the many end of the relation between informationsobjekt
-  # (beslut 23, interlingua #904).
+  # (interlingua #904).
   - name: isCollection
     concepts: [C-162]
   - name: multiplicityKind
     unmapped: true
-    reason: multiplicity stands on the relation between informationsobjekt, per end ([[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]], interlingua #904), not on the element
+    reason: multiplicity stands on the relation between informationsobjekt, per end (interlingua #904), not on the element
   - name: preAssignment
     unmapped: true
     reason: values of an instance, the systems' data, never in the store
@@ -104,12 +104,12 @@ relationships:
   - name: CompositionConnector
     concepts: [C-062]
   # The part exists on its own and may be pointed at from several: the shared
-  # part, as beslut 18 reads a field that sits in many objects.
+  # part, the way the catalogue reads a field that sits in many objects.
   - name: ReferenceConnector
     concepts: [C-100]
   # A folder or a physical container holds something: the lagringsyta (C-165)
   # aggregerar the representations (C-085) that lie on it, the convention
-  # written into both concepts by beslut 24.
+  # written into both concepts.
   - name: ContainmentConnector
     concepts: [C-100]
   - name: DataAssociation

@@ -10,23 +10,23 @@
 # kind not reached by any row is named once under `unmapped-concepts:`,
 # with its own reason; `check` fails if one is named by neither.
 #
-# Every type belongs to exactly one perspective (interlinguas beslut 8), so each
+# Every type belongs to exactly one perspective, so each
 # per-layer ArchiMate element maps to the type of its own layer: a Business
 # Service is a verksamhetstjänst (C-127), an Application Service an
 # applikationstjänst (C-128), and so on. Those rows are not doubtful. Business
-# Function is a verksamhetsfunktion (C-158) since beslut 15, and Business
-# Object a verksamhetsobjekt (C-159) since beslut 16, with Data Object its
+# Function is a verksamhetsfunktion (C-158), and Business
+# Object a verksamhetsobjekt (C-159), with Data Object its
 # information side (C-060). The three Interaction elements are unmapped:
 # interaktion is a concept with no types, so an import reports them and
 # creates nothing.
 #
 # The governance types join the table (interlingua #238): `check` requires each to be
 # named by a row or an `unmapped-concepts` entry. Five motivation elements
-# have a row: Principle, Goal, Requirement, and since beslut 25 Driver
+# have a row: Principle, Goal, Requirement, Driver
 # (påverkan, C-184) and Assessment (bedömning, C-185). The other four
 # (Stakeholder, Constraint, Meaning, Value) have no governance type to map
 # to and no row, so an import reports them and creates nothing.
-# Outcome has a row since beslut 19: it maps to C-017 like Goal, doubtful.
+# Outcome has a row: it maps to C-017 like Goal, doubtful.
 # An aspect is no element's type, so no aspect is named here.
 #
 # Association has two concepts: associeras med (C-099) and ansvarar för

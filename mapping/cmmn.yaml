@@ -2,8 +2,8 @@
 #
 # One row per CMMN building block the store meets, in `archimate.yaml`'s
 # format; `check` does not validate this table yet (interlingua issue). CMMN
-# draws the inside of a case, which the store calls a handläggning (C-160,
-# beslut 17). Its planning vocabulary (sentries, planning tables, discretion)
+# draws the inside of a case, which the store calls a handläggning (C-160).
+# Its planning vocabulary (sentries, planning tables, discretion)
 # lands on relations and text, said per row.
 
 elements:

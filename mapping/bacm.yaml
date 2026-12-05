@@ -253,8 +253,7 @@ elements:
     unmapped: true
     reason: a relation of any arity between offerings; text in the produkt
 
-  # Strategy package: BMM's Ends and Means plus Initiative and Change
-  # (beslut 25 for the first two).
+  # Strategy package: BMM's Ends and Means plus Initiative and Change.
   - name: StrategyModel
     concepts: [C-188]
   - name: Means

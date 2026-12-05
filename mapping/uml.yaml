@@ -6,8 +6,7 @@
 # draws the inside of what the store's application and technology elements
 # point at: classes with attributes and operations, components with ports
 # and interfaces, state machines, activities, interactions, deployments.
-# The table is written for readers who think in UML (beslut 26, the third
-# reason for a table): the main compartment is outside the store, and the
+# The table is written for readers who think in UML: the main compartment is outside the store, and the
 # rows below say where the line goes, building block by building block.
 # Abstract metaclasses (Element, NamedElement, Classifier, Type, Feature,
 # Behavior, ActivityNode, ...) have no row: a reader draws none of them.

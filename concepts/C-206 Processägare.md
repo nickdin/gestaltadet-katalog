@@ -31,7 +31,7 @@ Processägaren ställer också kontinuitetskravet på sitt beteende: den längst
 
 Reservrutinen säger hur beteendet utförs när en resurs är borta. Reservrutinen är en bärare ([[C-016 Bärare]]) som fastställs av ([[C-183 fastställs av]]) processägaren. Beteendet är detsamma, och reservrutinen blir inget eget beteende.
 
-Avvägningen mellan två beteenden följer [[0050-ett-beslut-fattas-av-den-som-har-bade-ram-och-mandat-ett-forum-beslutar-aldrig-aspekten-avgor-inga-enskilda-fall-och-domanens-agare-satter-losningens-ram|beslut 50]]. Anta att bovärdarna inte räcker till både akuta fel och besiktningarna när hyresgäster flyttar ut. Då beslutar den som har både ram och mandat, och hos bostadsbolaget är det vd.
+Den som har både ram och mandat avgör avvägningen mellan två beteenden. Anta att bovärdarna inte räcker till både akuta fel och besiktningarna när hyresgäster flyttar ut. Hos bostadsbolaget beslutar då vd.
 
 Vd kan avgöra i förväg med en princip ([[C-018 Princip]]), som bolagets Akuta fel före planerat underhåll. Prioritetsordningen är en sådan princip och inget eget begrepp.
 

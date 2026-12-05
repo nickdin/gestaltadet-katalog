@@ -34,7 +34,7 @@ Outcome i Business Architecture Core Metamodel (BACM), det läge hos ett objekt 
 
 BPMN:s dataState och CMMN:s livscykel för aktens delar ligger på beteendesidan, och det är därför tillståndet är verksamhetsobjektets.
 
-SBVR:s characteristic med ett led, "ärendet är avslutat", är ett tillstånd när ett verksamhetsbeteende driver övergången. En egenskap som inget beteende ändrar, "beslutet är gynnande", är en uppgift. En som ger egna regler eller eget beteende, "ärendet är ett omprövningsärende", är en specialisering ([[C-063 specialiserar]]). Characteristic [[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]].
+SBVR:s characteristic med ett led, "ärendet är avslutat", är ett tillstånd när ett verksamhetsbeteende driver övergången. En egenskap som inget beteende ändrar, "beslutet är gynnande", är en uppgift. En som ger egna regler eller eget beteende, "ärendet är ett omprövningsärende", är en specialisering ([[C-063 specialiserar]]).
 
 SDMN (Shared Data Model and Notation) har inget tillstånd.
 

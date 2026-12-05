@@ -30,12 +30,12 @@
 # `unmapped-concepts:` rather than mapped — that is a real property of
 # ARIS's vocabulary, not a shortfall of this table.
 #
-# Every type belongs to exactly one perspective (interlinguas beslut 8), so this table
+# Every type belongs to exactly one perspective, so this table
 # names the per-perspective types and not the family concepts they
 # specialise. OT_EVT is mapped to verksamhetshändelse (C-135), the one event
 # type of the verksamhet perspective, which is where an EPC event belongs.
 # OT_FUNC maps to verksamhetsaktivitet (C-175): an EPC function is
-# a step in a process, not a running function (C-158), and since beslut 22 the
+# a step in a process, not a running function (C-158), and the
 # step is a type of its own. EPC's rule nodes (and, or, xor) have no row: a
 # branching is an activity that uses a beslutslogik with several outgoing
 # utlöser relations, not an element.
@@ -146,7 +146,7 @@ unmapped-concepts:
   - id: C-011
     reason: >-
       a portfölj (a set of initiatives and products prioritised and funded
-      together) has no ARIS object type confirmed; [[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|beslut 19]]
+      together) has no ARIS object type confirmed
   - id: C-074
     reason: >-
       no ARIS object type confirmed for a role distinct from an
