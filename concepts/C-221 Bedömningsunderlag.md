@@ -33,4 +33,4 @@ Bedömningsunderlaget bär inget värdeerbjudande ([[C-148 Värdeerbjudande]]). 
 
 ## Exempel
 
-månadsrapporten till generaldirektören om ansökningar äldre än tre månader; Utbetalningar per kommun; Analysenhetens omvärldsanalys; rapporten till regeringen om föreningslivets utveckling; myndighetens årsredovisning till regeringen; vd:s kvartalsrapport till styrelsen; bolagets årsredovisning till ägaren.
+månadsrapporten till generaldirektören om ansökningar äldre än tre månader; Utbetalningar per kommun; Analysenhetens omvärldsanalys; rapporten till regeringen om föreningslivets utveckling; Utredning åt regeringen, med en leverans per regeringsuppdrag; myndighetens årsredovisning till regeringen; vd:s kvartalsrapport till styrelsen; bolagets årsredovisning till ägaren.

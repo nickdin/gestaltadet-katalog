@@ -51,6 +51,8 @@ Fem förmågor säger vad myndigheten kan göra, oavsett vem som gör det eller 
 
 Varje process och handläggning lämnar ett resultat. Pröva en ansökan lämnar ett ärendebeslut, och utfallet är bifall, delvis bifall eller avslag. Verksamhetsbidraget är en produkt: myndigheten erbjuder föreningarna en prövning med ett beslut och, vid bifall, en utbetalning. Prövningen är en tjänst. Det utbetalda bidraget är en vara, för det blir föreningens att förfoga över. Bidraget har ingen egen ägare. Chefen för Bidragsenheten äger lösningen som erbjuder det. Som lösningsägare svarar hen för vad bidraget lovar och för att utformningen ger rätt beslut. Som linjechef svarar hen för varje enskilt bifall. Rapporten till regeringen om föreningslivets utveckling är också en produkt. Regeringen bedömer med den om bidragen når sina mål, och den är därför ett bedömningsunderlag och ingen verksamhetsprodukt. Beslutet om återkrav är ett resultat som inte hör till någon produkt. Föreningen tar emot det, men det är inte till för föreningen. En tillsyn som slutar utan anmärkning hör inte heller till någon produkt.
 
+Regeringen beställer ibland en utredning av myndigheten, till exempel om hur stödet når små föreningar. Varje sådant regeringsuppdrag är ett ärende i handläggningen **Besvara ett regeringsuppdrag**. Rapporten är en leverans av produkten Utredning åt regeringen. Regeringen bedömer stödet med rapporten, och produkten är ett bedömningsunderlag. Lösningen i domänen Uppföljning erbjuder den, också när utredningen gäller registret. Registerförvaltningen bidrar då med leveransprodukten Registeruppgifter om föreningar. Alla regeringsuppdrag är inte ärenden. Ett uppdrag att införa ett nytt stöd till ungdomsföreningar förändrar verksamheten och är ett initiativ. Ett uppdrag att under ett år ge kommunerna en vägledning om hur de prövar föreningsbidrag ger en leveransprodukt mot kommunerna, för kommunernas handläggare prövar med den.
+
 Beslutslogiken är de regler som ger utfallet ur indata. Verksamhetsbidragets storlek beräknas ur antal medlemmar och antal lokalavdelningar. En förening är bidragsberättigad om den är demokratiskt uppbyggd, har funnits i två år och har minst tusen medlemmar. Reglerna står i bidragsförordningen och i myndighetens föreskrifter, och de används i varje ärende.
 
 ## Informationsobjekt
@@ -231,6 +233,7 @@ Myndigheten står för förvaltningens mekanik. Hämta härifrån exempel på:
 - verksamhetsförmåga (C-069), med Bidragsprövning som består av två förmågor Uppföljning och rapportering som delas i Dataharmonisering och Analys och två enheter som utför arbete i Analys, verksamhetsprocess (C-130) och handläggning (C-160)
 - ärendebeslut (C-181) och beslutslogik (C-178)
 - produkt (C-014), verksamhetsprodukt (C-173), bedömningsunderlag (C-221) och vara (C-191), och resultat som saknar produkt
+- regeringsuppdrag som ärende i en handläggning (C-160), som initiativ (C-012) och med en leveransprodukt (C-174) mot kommunerna
 - informationsobjekt (C-060), uppgift (C-161) och sammanställning (C-162)
 - lagringsyta (C-165) med datalagret, harmoniserad data och Analysenhetens grupprum
 - arbetssättet Informationskartläggning med Ta fram statistik: tre fynd, ett per perspektiv, arkitektens bedömning om källan och en skillnad som inte är ett fynd

@@ -94,7 +94,7 @@ Hur en målarkitektur säger att en sak blir en annan sak: ett nytt element som 
 
 ### Förvaltning och förändring
 
-Fyra vanliga ord som inte är begrepp i katalogen. De förklaras tillsammans i Initiativ (C-012), där gränserna mellan dem står (beslut 46).
+Fem vanliga ord som inte är begrepp i katalogen. De förklaras tillsammans i Initiativ (C-012), där gränserna mellan dem står (beslut 46 och 99).
 
 **Vidmakthållande**:
 Att hålla en lösning i det skick den har: drift, support och rättningar. Produkterna består så länge lösningen erbjuder dem (beslut 94). Det har inget slut och är inget initiativ. Drift och support är produktion. Rättningar av lösningen ändrar utformningen, och lösningens ram betalar dem (beslut 47).
@@ -105,8 +105,11 @@ Ett initiativ som ändrar en lösning som finns. Byte av uttjänt teknik hör hi
 **Nyutveckling**:
 Ett initiativ som lämnar en lösning som inte fanns. Den blivande lösningsägaren utses när initiativet startar.
 
+**Avveckling**:
+Ett initiativ som lämnar en lösning som inte längre finns. Att ta bort en produkt ur en lösning som står kvar är vidareutveckling.
+
 **Innovation**:
-Ett initiativ som prövar en idé och lämnar kunskap: en bedömning som leder till ett styrbeslut om att gå vidare eller låta bli.
+Ett initiativ som prövar en idé och lämnar kunskap: en bedömning som leder till ett styrbeslut om att gå vidare eller låta bli. Försöket gör det nya i liten skala. En analys på beställning beskriver bara och är ett ärende i en handläggning, inget initiativ.
 
 ### Utformning och produktion
 
