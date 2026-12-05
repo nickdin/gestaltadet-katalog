@@ -17,15 +17,20 @@ FALLER om något av detta inte stämmer:
 5. Begreppens exempel. Det som står under rubriken Exempel i Sammanställning (C-162), Informationsområde (C-198),
    Resursdata (C-202), Informationsägare (C-167) och Informationstillgång (C-166) står också i exempelfilerna: varje ord
    med stor bokstav, varje informationsobjekt, varje område med sina objekt, varje ägare med sina objekt och varje
-   förteckning och rapport. Den löpande texten i Informationstillgång (C-166), allt efter första stycket, står mening
+   förteckning och rapport. Varje förteckning och rapport i Sammanställning (C-162) prövas mot exempelfilen för den
+   organisation begreppet nämner: filen kallar saken för rapport, förteckning eller representation, och saken är ingen
+   punkt under Informationsobjekt. Varje tillgång i första stycket i Informationstillgång (C-166) står i sin
+   organisations exempelfil och är inget informationsobjekt där. Den löpande texten i Informationstillgång (C-166), allt efter första stycket, står mening
    för mening ordagrant i en exempelfil, sedan orden "hos bostadsbolaget" och "hos myndigheten" är strukna.
 6. Paret i har åtkomst till (C-101). Begreppet nämner inte Personnummer, och det par det säger att aggregerar (C-100)
    gäller står i en exempelfil.
 
-Med --kopior gör provet åtta felaktiga kopior av lagret i en tillfällig mapp och kör sig självt på var och en. Varje
-kopia ska falla i den kontroll som kopian gäller och i ingen annan. Två kopior faller i två kontroller. Kopian med
-Kontonummer i Resursdata (C-202) faller i 1 och 5, eftersom Kontonummer inte heller är en punkt i exempelfilen. Kopian
-där Hyresgäst är Känslig i delar faller i 3 och 4, eftersom ärendets mening om Hyresgäst då också saknas.
+Med --kopior gör provet de felaktiga kopiorna i COPIES av lagret i en tillfällig mapp och kör sig självt på var och
+en. Varje kopia ska falla i den kontroll som kopian gäller och i ingen annan. Tre kopior faller i två kontroller. Kopian
+med Kontonummer i Resursdata (C-202) faller i 1 och 5, eftersom Kontonummer inte heller är en punkt i exempelfilen.
+Kopian där Utbetalningar per kommun kallas informationsobjekt faller i 2 och 5, eftersom exempelfilen då inte längre
+säger det Sammanställning (C-162) säger om rapporten. Kopian där Hyresgäst är Känslig i delar faller i 3 och 4, eftersom
+ärendets mening om Hyresgäst då också saknas.
 
 Provet har en gräns. Det känner igen en förteckning och en rapport på orden förteckning, rapport och de fyra namnen i
 REPORTS. En lista med ett annat namn går igenom.
@@ -49,6 +54,7 @@ C101 = "concepts/C-101 har åtkomst till.md"
 REPORTS = re.compile(
     r"[Ff]örteckning(en)? över|[Rr]apport|Utbetalningar per kommun|Förbrukning per byggnad|Hyresfordringar per område"
 )
+ORGS = {"Myndigheten för föreningsstöd": MYND, "Brinkstadsbostäder": BRINK}
 F119 = "Öppen när det är fattat. Beslutsbrevet, dess representation, är allmän handling när det har expedierats."
 
 # Ärendets meningar: (fil, det som ska stå, vad raden gäller).
@@ -77,7 +83,7 @@ COPIES = (
      "- **Bostadssökande**", "- **Förteckning över utsatta roller**: en fil.\n- **Bostadssökande**", "2"),
     ("Utbetalningar per kommun kallas informationsobjekt", MYND,
      "Utbetalningar per kommun är en rapport, alltså en representation och inget informationsobjekt.",
-     "Utbetalningar per kommun är en rapport och ett informationsobjekt.", "2"),
+     "Utbetalningar per kommun är en rapport och ett informationsobjekt.", "2, 5"),
     ("Hyresgäst är åter Känslig i delar", BRINK, "Känslig som helhet.", "Känslig i delar.", "3, 4"),
     ("beslutsbrevet är allmän handling när beslutet är fattat, den omvända meningen", MYND,
      "- **Beslut om återkrav**: beslutet att föreningen ska betala tillbaka. " + F119,
@@ -96,6 +102,18 @@ COPIES = (
     ("Informationstillgång (C-166) nämner en kopia i en bovärds e-post, som exempelfilen inte har", EXAMPLE_CONCEPTS["C-166"],
      "Teknisk chef ställer båda kraven som processägare.",
      "Teknisk chef ställer båda kraven som processägare. I en kopia i en bovärds e-post uppfylls kravet inte alls.", "5"),
+    ("Sammanställning (C-162) räknar informationsobjektet Riskindikator per förening som sammanställning", EXAMPLE_CONCEPTS["C-162"],
+     "förteckningen över alla föreningars företrädare och rapporten Utbetalningar",
+     "Riskindikator per förening, förteckningen över alla föreningars företrädare och rapporten Utbetalningar", "5"),
+    ("Sammanställning (C-162) lägger rapporten Förbrukning per byggnad hos Myndigheten för föreningsstöd", EXAMPLE_CONCEPTS["C-162"],
+     "rapporten Utbetalningar per kommun hos Myndigheten för föreningsstöd; förteckningen över utsatta roller, rapporten Förbrukning per byggnad och",
+     "rapporten Utbetalningar per kommun och rapporten Förbrukning per byggnad hos Myndigheten för föreningsstöd; förteckningen över utsatta roller och", "5"),
+    ("Informationstillgång (C-166) räknar informationsobjektet Bankkonto bland tillgångarna i första stycket", EXAMPLE_CONCEPTS["C-166"],
+     "Föreningsregistret, förteckningen", "Föreningsregistret, Bankkonto, förteckningen", "5"),
+    ("Informationstillgång (C-166) lägger Föreningsregistret och Analysenhetens grupprum hos Brinkstadsbostäder", EXAMPLE_CONCEPTS["C-166"],
+     "Analysenhetens grupprum hos Myndigheten för föreningsstöd.", "Analysenhetens grupprum hos Brinkstadsbostäder.", "5"),
+    ("Informationstillgång (C-166) gör uthyrningschefen till processägare i andra stycket", EXAMPLE_CONCEPTS["C-166"],
+     "Teknisk chef ställer båda kraven som processägare.", "Uthyrningschefen ställer båda kraven som processägare.", "5"),
 )
 
 
@@ -123,6 +141,29 @@ def items(text: str) -> list[str]:
 
 def named(names: list[str], text: str) -> set[str]:
     return {name for name in names if re.search(rf"(?<!om )\b{re.escape(name)}\b", text)}
+
+
+def is_object(example_text: str, core: str) -> bool:
+    """Är saken en punkt under Informationsobjekt, eller säger en mening att den är ett informationsobjekt?"""
+    return (core.lower() in [name.lower() for name in bullet_names(example_text)]
+            or bool(re.search(rf"{re.escape(core)} är ett (eget )?informationsobjekt", example_text, re.I)))
+
+
+def called_report(example_text: str, core: str) -> bool:
+    """Kallar exempelfilen saken för rapport, förteckning eller representation?
+
+    Det gör den när en mening utanför listan under Informationsobjekt börjar med sakens namn, och stycket som meningen
+    står i säger rapport, förteckning eller representation och orden inget informationsobjekt.
+    """
+    listed = set(bullets(example_text))
+    for paragraph in example_text.splitlines():
+        if paragraph in listed or "inget informationsobjekt" not in paragraph:
+            continue
+        if not re.search(r"rapport|förteckning|representation", paragraph, re.I):
+            continue
+        if any(s.lower().startswith(core.lower() + " ") for s in sentences(paragraph)):
+            return True
+    return False
 
 
 def owns(example_text: str, owner: str, thing: str) -> bool:
@@ -225,11 +266,20 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
     for cid in ("C-162", "C-166"):
         first = ex[cid].strip().split("\n")[0]
         for part in first.split(";"):
-            for item in items(part.split(" hos ")[0]):
+            things, _, org = part.strip(" .\n").partition(" hos ")
+            path = ORGS.get(org)
+            for item in items(things):
                 lists += 1
                 core = re.sub(r"^(rapporten|månadsuppföljningen av) ", "", item)
-                if core.lower() not in both.lower():
-                    lists_wrong.append(f"{cid}: {item} står inte i någon exempelfil")
+                if path is None:
+                    lists_wrong.append(f"{cid}: {item} står hos \"{org}\", som inte är någon av de två exempelorganisationerna")
+                    continue
+                if is_object(examples[path], core):
+                    lists_wrong.append(f"{cid}: {item} är ett informationsobjekt i {path}")
+                if cid == "C-162" and not called_report(examples[path], core):
+                    lists_wrong.append(f"{cid}: {path} kallar inte {item} för rapport, förteckning eller representation")
+                if cid == "C-166" and core.lower() not in examples[path].lower():
+                    lists_wrong.append(f"{cid}: {item} står inte i {path}")
     fails["5"] += lists_wrong
 
     # Löpande text i Informationstillgång (C-166): varje mening efter första stycket står ordagrant i en exempelfil.
@@ -240,7 +290,7 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
     print(f"5. Begreppens exempel: {len(unknown)} ord med stor bokstav saknas i exempelfilerna, {len(resource_wrong)} fel i Resursdata (C-202), "
           f"{owner_pairs - len(owner_wrong)} av {owner_pairs} par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, "
           f"{area_count - len(area_wrong)} av {area_count} områden i Informationsområde (C-198) har exempelfilens objekt, "
-          f"{lists - len(lists_wrong)} av {lists} förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i exempelfilerna, "
+          f"{lists - len(lists_wrong)} av {lists} förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i sin organisations exempelfil som det begreppet säger, "
           f"{len(prose) - len(prose_wrong)} av {len(prose)} meningar i den löpande texten i Informationstillgång (C-166) står ordagrant i en exempelfil")
     if area_count < 5 or owner_pairs < 3 or lists < 6 or len(prose) < 2:
         fails["5"].append("exemplen i begreppen gick inte att läsa: för få områden, ägare eller förteckningar")
