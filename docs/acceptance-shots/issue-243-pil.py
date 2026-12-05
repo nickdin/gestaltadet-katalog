@@ -305,7 +305,7 @@ def main():
     if old_words != [OLD_LABEL]:
         fail(f'pilens text på basen är inte {OLD_LABEL}')
     for i in own[1:]:
-        if dict(base[i][1]).get('value') != dict(now[i][1]).get('value', '').replace(LABEL, OLD_LABEL):
+        if dict(base[i][1]).get('value') != dict(now[i][1]).get('value', '').replace(words[0], OLD_LABEL):
             fail(f'cell {i} har ändrat mer än ordet {OLD_LABEL}, till exempel läsriktningens triangel')
     return finish()
 
