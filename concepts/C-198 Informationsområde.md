@@ -22,6 +22,8 @@ associative:
     label: hör hemma i
   - concept: '[[C-060 Informationsobjekt]]'
     label: består av
+  - concept: '[[C-198 Informationsområde]]'
+    label: kan bestå av
 ---
 # C-198 Informationsområde
 
