@@ -32,8 +32,8 @@
 # stage realises. PracticeDefinition is the new concept arbetssätt (C-196).
 # Store and Pool, the stocks of resources between activities, are unmapped:
 # they exist to compute waiting time and availability, and what they hold
-# already has its box. Measures wait for a measure concept, taken with SMM
-#; a Scenario is a set of measurements, and a current- and
+# already has its box. Measures wait for a measure concept, taken with SMM;
+# a Scenario is a set of measurements, and a current- and
 # future-state scenario is the tidsperspektiv (C-037) of an
 # arkitekturbeskrivning.
 

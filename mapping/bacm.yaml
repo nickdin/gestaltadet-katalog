@@ -115,8 +115,8 @@ elements:
   - name: InformationItem
     concepts: [C-060]
   # The state of an object a capability produces or needs, held outside the
-  # object so capabilities can point at it: the store's tillståndsvy
-  #. The triggering event, an outcome nothing produces, is the
+  # object so capabilities can point at it: the store's tillståndsvy. The
+  # triggering event, an outcome nothing produces, is the
   # verksamhetshändelse (C-135) that marks the state reached.
   - name: Outcome
     concepts: [C-182]
