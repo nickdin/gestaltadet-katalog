@@ -1,0 +1,183 @@
+issue-244-store-id.txt: utfallet av docs/acceptance-shots/issue-244-store-id.py, ärende #244.
+
+Provet kördes från lagrets rot, på grenen, på en kopia av basen 241bce5 och på sex felaktiga kopior av grenens ritning. Basen är en klon av arbetsträdet med git checkout --detach 241bce5; provfilen lades in i klonen utan att checkas in.
+
+Vad provet frågar: läser interlinguas shown_ids C-055 och C-069 ur ritningen, bär varje ruta i båda lägena store_id för sitt slag, är bilden (filen utan den inbäddade ritningen) lika med basens, och listar sidorna för Verksamhetsförmåga (C-069) och Lösning (C-055) ritningen under Visas i ritningarna.
+
+If wrong (rutor utan store_id eller med fel): provet skriver FALLER och en rad per ruta, till exempel 'rutan b-tjanst (MINDRE LÖSNING) saknar store_id, ska vara C-055', och slutar med kod 1.
+If wrong (bilden ändrad): raden 'bilden (filen utan den inbäddade ritningen) är annan än basens' och FALLER med kod 1.
+If wrong (bara en av de två begreppssidorna listar ritningen): FALLER med namnet på sidan som saknar ritningen.
+If wrong (vanligaste misstaget – store_id bara på rutorna i ena läget eller på bara en av de två sorterna): en rad per ruta som saknar det, och visade id blir bara ett av C-055 och C-069.
+
+Read back (gren a541395): provet med --publicera på grenen, sist i denna fil, slutar HÅLLER med kod 0; shown_ids ger C-055 och C-069 där basen ger inga.
+Read back (bas 241bce5): samma prov på basen slutar med FALLER, kod 1: visade id är tomt, alla nio rutor saknar store_id och båda begreppssidorna saknar ritningen.
+Read back (trasig kopia 1 – mindre lösningen utan store_id): FALLER på rutan b-tjanst, kod 1.
+Read back (trasig kopia 2 – mindre lösningen med C-069): FALLER, rutan b-tjanst har store_id C-069 och ska ha C-055, kod 1.
+Read back (trasig kopia 3 – läge b utan store_id): FALLER på fem rutor i läge b, kod 1.
+Read back (trasig kopia 4 – en text ändrad i den inbäddade ritningen): FALLER, den inbäddade ritningen skiljer sig från basens efter uppackningen, kod 1.
+Read back (trasig kopia 5 – lösningsrutorna utan store_id – med --publicera): FALLER, visade id är bara C-069, och sidan för Lösning (C-055) listar inte ritningen; sidan för Verksamhetsförmåga (C-069) gör det, kod 1.
+Read back (trasig kopia 6 – en text ändrad i själva bilden): FALLER, filen utan den inbäddade ritningen skiljer sig från basens, kod 1.
+
+=== Basen 241bce5, med --publicera ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger []
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id None
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id None
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id None
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id None
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id None
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id None
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id None
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id None
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id None
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är lika med basens
+publicering:
+  sidan för Verksamhetsförmåga (C-069): "Visas i ritningarna" listar inte Bidragsprövning förmåga och lösning
+  sidan för Lösning (C-055): "Visas i ritningarna" listar inte Bidragsprövning förmåga och lösning
+FALLER: visade id är [], ska vara ['C-055', 'C-069']
+FALLER: rutan a-provning (FÖRMÅGA) saknar store_id, ska vara C-069
+FALLER: rutan a-bedomning (DEL) saknar store_id, ska vara C-069
+FALLER: rutan a-berakning (DEL) saknar store_id, ska vara C-069
+FALLER: rutan a-handlaggning (LÖSNING) saknar store_id, ska vara C-055
+FALLER: rutan b-provning (FÖRMÅGA) saknar store_id, ska vara C-069
+FALLER: rutan b-bedomning (DEL) saknar store_id, ska vara C-069
+FALLER: rutan b-berakning (DEL) saknar store_id, ska vara C-069
+FALLER: rutan b-handlaggning (LÖSNING) saknar store_id, ska vara C-055
+FALLER: rutan b-tjanst (MINDRE LÖSNING) saknar store_id, ska vara C-055
+FALLER: sidan för Verksamhetsförmåga (C-069) listar inte ritningen Bidragsprövning förmåga och lösning under "Visas i ritningarna"
+FALLER: sidan för Lösning (C-055) listar inte ritningen Bidragsprövning förmåga och lösning under "Visas i ritningarna"
+rc=1
+
+=== Trasig kopia 1-tjanst-saknar ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-055', 'C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id None
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är lika med basens
+FALLER: rutan b-tjanst (MINDRE LÖSNING) saknar store_id, ska vara C-055
+slutkod 1
+
+=== Trasig kopia 2-tjanst-fel-id ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-055', 'C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id C-069
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är lika med basens
+FALLER: rutan b-tjanst (MINDRE LÖSNING) har store_id C-069, ska vara C-055
+slutkod 1
+
+=== Trasig kopia 3-lage-b-saknar ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-055', 'C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id None
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id None
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id None
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id None
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id None
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är lika med basens
+FALLER: rutan b-provning (FÖRMÅGA) saknar store_id, ska vara C-069
+FALLER: rutan b-bedomning (DEL) saknar store_id, ska vara C-069
+FALLER: rutan b-berakning (DEL) saknar store_id, ska vara C-069
+FALLER: rutan b-handlaggning (LÖSNING) saknar store_id, ska vara C-055
+FALLER: rutan b-tjanst (MINDRE LÖSNING) saknar store_id, ska vara C-055
+slutkod 1
+
+=== Trasig kopia 4-text-ändrad ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-055', 'C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id C-055
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är annan än basens
+FALLER: den inbäddade ritningen skiljer sig från basens efter uppackningen: en text, en pil eller en form har ändrats
+slutkod 1
+
+=== Trasig kopia 6-bild-ändrad ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-055', 'C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id C-055
+bilden (filen utan den inbäddade ritningen) är annan än basens
+den inbäddade ritningen, uppackad, är lika med basens
+FALLER: filen utan den inbäddade ritningen skiljer sig från basens: bilden på sajten har ändrats
+slutkod 1
+
+=== Trasig kopia 5-losning-saknar, med --publicera ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id None
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id None
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id None
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är lika med basens
+publicering:
+  sidan för Verksamhetsförmåga (C-069): "Visas i ritningarna" listar Bidragsprövning förmåga och lösning
+  sidan för Lösning (C-055): "Visas i ritningarna" listar inte Bidragsprövning förmåga och lösning
+FALLER: visade id är ['C-069'], ska vara ['C-055', 'C-069']
+FALLER: rutan a-handlaggning (LÖSNING) saknar store_id, ska vara C-055
+FALLER: rutan b-handlaggning (LÖSNING) saknar store_id, ska vara C-055
+FALLER: rutan b-tjanst (MINDRE LÖSNING) saknar store_id, ska vara C-055
+FALLER: sidan för Lösning (C-055) listar inte ritningen Bidragsprövning förmåga och lösning under "Visas i ritningarna"
+rc=1
+
+=== Grenen, med --publicera ===
+interlinguas läsning av visade id: bas 241bce5 ger [], filen ger ['C-055', 'C-069']
+rutorna:
+  a-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  a-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-provning: rubrik FÖRMÅGA, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-bedomning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-berakning: rubrik DEL, id-rad Verksamhetsförmåga (C-069), store_id C-069
+  b-handlaggning: rubrik LÖSNING, id-rad Lösning (C-055), store_id C-055
+  b-tjanst: rubrik MINDRE LÖSNING, id-rad Lösning (C-055), store_id C-055
+bilden (filen utan den inbäddade ritningen) är lika med basens
+den inbäddade ritningen, uppackad, är lika med basens
+publicering:
+  sidan för Verksamhetsförmåga (C-069): "Visas i ritningarna" listar Bidragsprövning förmåga och lösning
+  sidan för Lösning (C-055): "Visas i ritningarna" listar Bidragsprövning förmåga och lösning
+HÅLLER: varje ruta bär store_id för sitt slag i båda lägena, bilden är oförändrad, och sidorna för C-069 och C-055 listar ritningen.
+rc=0
