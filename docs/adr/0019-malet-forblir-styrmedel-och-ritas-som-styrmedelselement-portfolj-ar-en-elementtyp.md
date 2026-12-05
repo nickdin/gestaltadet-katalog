@@ -1,5 +1,7 @@
 # Målet förblir styrmedel och ritas som styrmedelselement; portfölj är en elementtyp i strategiperspektivet
 
+*[[0101-informationsomradet-ar-en-egen-elementtyp-en-gruppering-utan-forekomster-och-varje-informationsobjekt-ligger-direkt-i-exakt-ett-omrade|Beslut 101]] gör Informationsområde (`C-198`) till en egen elementtyp i informationsperspektivet. Skälet är inte detaljeringsgrad, som det här beslutet avvisade som skäl för en typ, utan att området är ett annat slags sak än ett Informationsobjekt (`C-060`).*
+
 *Två led gäller inte längre. Produkter står inte i portföljen. Och delportföljen är ingen egen sort: varje verksamhetsdomän har en portfölj, och de ligger i varandra ([[0051-verksamheten-och-varje-verksamhetsdoman-har-en-portfolj-portfoljerna-ligger-i-varandra-som-domanerna-och-portfoljen-vager-ramar-for-andring-och-initiativ|beslut 51]]).*
 
 *Tredje punkten säger att skillnaden mellan verksamhetsmål och effektmål är detaljeringsgrad. Ordet avser där hur preciserat målet är, inte Detaljeringsgrad (`C-038`). Ett mål har ingen detaljeringsgrad. Verksamhetsförändring (`C-172`) har fått Effekt (`C-024`) som överordnat begrepp ([[0091-elva-fynd-om-mal-andamal-effekt-och-bedomning-avgors-effekten-ar-inget-slags-konsekvens-och-utfallet-ar-intern-paverkan|beslut 91]]).*

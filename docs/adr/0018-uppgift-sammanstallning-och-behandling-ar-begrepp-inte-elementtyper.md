@@ -1,5 +1,7 @@
 # Uppgift, sammanställning och behandling är begrepp, inte elementtyper
 
+*[[0101-informationsomradet-ar-en-egen-elementtyp-en-gruppering-utan-forekomster-och-varje-informationsobjekt-ligger-direkt-i-exakt-ett-omrade|Beslut 101]] gör Informationsområde (`C-198`) till en egen elementtyp. Skälet är inte detaljeringsgrad, som det här beslutet avvisade som skäl för en typ, utan att området är ett annat slags sak än ett Informationsobjekt (`C-060`).*
+
 *[[0100-sammanstallningen-ar-en-representation-inget-informationsobjekt-strukturen-ar-informationsagarens-och-listan-linjechefens|Beslut 100]] ändrar en punkt här. En Sammanställning (`C-162`) registreras inte längre som informationsobjekt. Den är ett slag av Representation (`C-085`), och relationen aggregerar (`C-100`) är inget tecken på en sammanställning.*
 
 Beslutat av Nicklas 29 oktober 2026, när en ritmall för draw.io med en ruta per elementtyp visade att informationsperspektivet hade typer som inte hörde dit.

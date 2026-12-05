@@ -1,5 +1,7 @@
 # Ett informationsområde delas när dess förmåga delas, hemmet ligger då alltid i en del, och beslutet om bidrag skapas i bedömningen
 
+*[[0101-informationsomradet-ar-en-egen-elementtyp-en-gruppering-utan-forekomster-och-varje-informationsobjekt-ligger-direkt-i-exakt-ett-omrade|Beslut 101]] ändrar en punkt här. Ett område förfinas inte längre genom att nya objekt läggs under ett informationsobjekt. Informationsområde (`C-198`) är en egen elementtyp som får stå utan informationsobjekt, och informationsobjekten läggs in i området när de skiljs ut. Regeln om när ett område delas står kvar.*
+
 *Vilken lösning som håller Utbetalningsinformation är avgjort. Lösningen heter Betalningshanteringen, och chefen för Bidragsenheten äger den. Det står i [[0088-en-process-ligger-i-exakt-en-losning-och-ett-steg-kan-bestalla-det-en-annan-losning-lamnar-betalningshanteringen-realiserar-utbetalning-och-aterkrav|beslut 88]].*
 
 Beslutat av Nicklas 23 november 2026, när [[0069-en-formaga-kan-besta-av-formagor-delarna-tacker-helheten-utan-overlapp-och-formagan-finns-for-att-verksamheten-ska-kunna-planera-sin-utveckling|beslut 69]] hade sagt att ett informationsområde får ha sitt hem i en del av en förmåga, men ingen hade modellerat informationen i Bidragsprövning mot dess två delar.
