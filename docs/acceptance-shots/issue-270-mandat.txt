@@ -1,0 +1,62 @@
+Prov för #270: Mandat och ansvar begreppsmodell, pilen utövas genom går till Styrmedel (C-015), definitionerna är begreppens.
+Kommando: python3 docs/acceptance-shots/issue-270-mandat.py, från roten av lagret. Basens pillista är läst ur commit 41b18ba (issue-270-pilar.golden.txt).
+If wrong (pilen står kvar vid Styrbeslut (C-019), en definition är skriven för hand eller en annan pil är flyttad): provet skriver FEL-rader och FALLER med slutkod 1.
+Vanligaste misstaget: att flytta pilen men låta Ram (C-210), Ansvar (C-209) och Mandat (C-189) stå med de gamla orden, eller att bara byta pilens mål och glömma att rutan Styrmedel (C-015) inte finns i ritningen.
+
+=== Basen 627f4cc (kopia av basen) ===
+Ritningen har 14 rutor och 18 pilar.
+Villkor 1: pilen utövas genom
+  FEL: ingen pil "utövas genom" från Mandat (C-189) till Styrmedel (C-015); pilarna med den texten: [('Mandat', 'Styrbeslut', 'utövas genom')]
+  FEL: pilen "utövas genom" går kvar från Mandat (C-189) till Styrbeslut (C-019)
+Villkor 2: definitionerna
+  C-003 Styrobjekt: ordagrant
+  C-011 Portfölj: ordagrant
+  C-012 Initiativ: ordagrant
+  C-017 Mål: ordagrant
+  C-019 Styrbeslut: ordagrant
+  C-020 Regel: ordagrant
+  C-055 Lösning: ordagrant
+  C-074 Roll: ordagrant
+  C-185 Bedömning: ordagrant
+  FEL: C-189 Mandat: ritningen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen", filen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen"
+  FEL: C-209 Ansvar: ritningen säger "skyldighet för en roll att svara för ett styrobjekts utfall eller för ett arkitekturelement, och att stå till svars för det", filen säger "skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det"
+  FEL: C-210 Ram: ritningen säger "resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod", filen säger "styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod"
+  C-211 Koppling: ordagrant
+  C-214 Delegation: ordagrant
+Villkor 3: inga andra pilar
+  basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+
+FALLER: 5 fel.
+Read back (bas 627f4cc): slutkod 1, FALLER: 5 fel. Pilen går till Styrbeslut (C-019); Mandat (C-189), Ansvar (C-209) och Ram (C-210) har gamla definitioner.
+
+=== Grenen ===
+Ritningen har 15 rutor och 18 pilar.
+Villkor 1: pilen utövas genom
+  Mandat (C-189) -> Styrmedel (C-015): "utövas genom" finns
+Villkor 2: definitionerna
+  C-003 Styrobjekt: ordagrant
+  C-011 Portfölj: ordagrant
+  C-012 Initiativ: ordagrant
+  C-015 Styrmedel: ordagrant
+  C-017 Mål: ordagrant
+  C-019 Styrbeslut: ordagrant
+  C-020 Regel: ordagrant
+  C-055 Lösning: ordagrant
+  C-074 Roll: ordagrant
+  C-185 Bedömning: ordagrant
+  C-189 Mandat: ordagrant
+  C-209 Ansvar: ordagrant
+  C-210 Ram: ordagrant
+  C-211 Koppling: ordagrant
+  C-214 Delegation: ordagrant
+Villkor 3: inga andra pilar
+  basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+
+HÅLLER: pilen går till Styrmedel, varje definition är begreppets, och inga andra pilar har ändrats.
+Read back (gren): slutkod 0, HÅLLER. 15 rutor och 18 pilar; 15 av 15 definitioner ordagranna; 17 av 17 övriga pilar lika.
+
+=== Trasiga kopior av grenen ===
+Kopia A: pilens mål är Styrbeslut (C-019) igen. Faller med: ingen pil utövas genom till Styrmedel (C-015), och pilen går kvar till Styrbeslut (C-019). 2 fel, slutkod 1.
+Kopia B: pilen tilldelas från Ram (C-210) slutar vid Bedömning (C-185) i stället för Styrobjekt (C-003). Faller med: pilen (Ram, Styrobjekt, tilldelas) saknas och (Ram, Bedömning, tilldelas) är ny. 2 fel, slutkod 1.
+Kopia C: Ram (C-210) har sin gamla definition. Faller med: C-210 Ram: ritningen säger den gamla texten, filen den nya. 1 fel, slutkod 1.
+Read back (kopior A, B och C): alla tre slutkod 1 och FALLER.

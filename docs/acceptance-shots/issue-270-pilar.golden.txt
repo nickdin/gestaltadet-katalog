@@ -1,0 +1,18 @@
+Ansvar | Bedömning | prövas genom
+Ansvar | Mandat | förutsätter
+Ansvar | Roll | bärs av
+Ansvar | Styrobjekt | avser
+Bedömning | Mål | prövar mot
+Bedömning | Styrbeslut | leder till
+Delegation | Mandat | överlämnar
+Delegation | Regel | sker genom
+Koppling | Lösning | råder mellan
+Lösning | Koppling | avgränsas av
+Mandat | Regel | ges som
+Mandat | Roll | bärs av
+Mandat | Styrbeslut | utövas genom
+Mandat | Styrobjekt | avser
+Portfölj | Initiativ | aggregerar
+Portfölj | Ram | väger
+Ram | Mandat | följer
+Ram | Styrobjekt | tilldelas
