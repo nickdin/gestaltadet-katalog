@@ -1,39 +1,58 @@
 """issue-252-vagar.py: prov för ärende #252, kört från lagrets rot.
 
-Läser ritningen med de två vägarna från Produkt (C-014) till Verksamhetsförmåga (C-069) och skriver ut
-varje pil som 'från --[text]--> till', med relationen i begreppets front matter som bär den.
+Läser ritningen med de två vägarna från Produkt (C-014) till Verksamhetsförmåga (C-069), både den inbäddade
+modellen (det draw.io redigerar) och bilden i samma fil (det gestaltadet.se visar), och skriver ut varje pil som
+'från --[text]--> till', med relationen i begreppets front matter som bär den. Provet bygger också sajten med
+interlingua publish in i en egen tillfällig mapp och läser ritningssidan och artikelsidan där.
 Valfritt argument: en annan ritning att pröva i stället (en trasig kopia).
 Provet faller (slutkod 1) om
 
-- ritningens mapp inte står under drawings: i settings.yaml, eller ritningen inte går att läsa,
+- ritningens mapp inte står under drawings: i settings.yaml (en rad i en kommentar eller under documents: räknas inte),
+  eller ritningen inte går att läsa,
 - en av de sex rutorna saknas eller har fel id eller term,
 - Strategiperspektivet (C-108) inte innehåller förmågan, värdeströmmen, värdeerbjudandet och värdet,
   Verksamhetsperspektivet (C-109) inte innehåller produkten, eller lösningen ligger i något perspektiv,
-- en pil saknar text, har lös ände, eller saknar relation i begreppets front matter (relation, text och mål ska stämma),
+- någon pil i modellen, i vilket lager eller vilken grupp som helst, saknar text, har lös ände, eller saknar relation
+  i begreppets front matter (relation, text och mål ska stämma),
 - väg 1 (produkt -> lösning -> förmåga) eller väg 2 (värdeerbjudande -> produkt, värdeström -> värdeerbjudande,
-  värdeström -> förmåga) inte är ritad med exakt de pilarna, eller en pil ritas utöver dem,
-- artikeln inte bäddar in ritningen i avsnittet Förmågan och värdeströmmen.
+  värdeström -> förmåga) inte är ritad med exakt de pilarna, eller en pil ritas utöver dem; den sjätte pilen,
+  värdeström -> värde, hör till ingen väg och prövas som en pil för sig,
+- en pil är ritad som något annat än en association: en pilspets i någon ände (den ofyllda triangeln betyder
+  Är en typ av, specialiserar (C-063)), eller en text som saknar lästriangeln (▶ ◀ ▲ ▼),
+- teckenförklaringen saknar raderna Är en typ av och Association, eller Association har en pilspets,
+- bilden i filen inte visar samma text som modellen, eller visar en pilspets på någon av de sex pilarna,
+- ritningssidan på den byggda sajten inte visar ritningen, eller artikelsidan inte visar just denna ritning i
+  avsnittet Förmågan och värdeströmmen.
 """
 import glob
 import html
+import os
 import re
+import subprocess
 import sys
+import tempfile
+import urllib.parse
 import xml.etree.ElementTree as ET
 
 DRAWING = 'layout/Arkitektur/Arkitektur två vägar från produkt till förmåga.drawio.svg'
+FOLDER = 'layout/Arkitektur'
 ARTICLE = 'docs/verksamhetsformagan-och-dess-grannar.md'
 SECTION = '## Förmågan och värdeströmmen'
+INTERLINGUA = os.environ.get('INTERLINGUA', os.path.expanduser('~/Devbox/interlingua/.venv/bin/interlingua'))
+TRIANGLES = '▶◀▲▼'
 
 BOXES = {'C-069': 'Verksamhetsförmåga', 'C-190': 'Värdeström', 'C-148': 'Värdeerbjudande',
          'C-195': 'Värde', 'C-055': 'Lösning', 'C-014': 'Produkt'}
 FRAMES = {'STRATEGIPERSPEKTIV (C-108)': {'C-069', 'C-190', 'C-148', 'C-195'},
           'VERKSAMHETSPERSPEKTIV (C-109)': {'C-014'}}
-# De sex pilarna: från, till, text. Väg 1 först, sedan väg 2.
+# Väg 1 (de två första pilarna), väg 2 (de tre följande) och sist pilen Värdeström (C-190) använder Värde (C-195),
+# som hör till ingen väg.
 ARROWS = [
     ('C-014', 'C-055', 'erbjuds av'), ('C-055', 'C-069', 'realiserar'),
     ('C-148', 'C-014', 'bygger på'), ('C-190', 'C-148', 'realiserar'),
     ('C-190', 'C-069', 'använder'), ('C-190', 'C-195', 'använder'),
 ]
+LEGEND_ROWS = {'Är en typ av': 'hollow', 'Association - läses åt triangelns håll': 'none'}
 
 failures = []
 
@@ -46,6 +65,15 @@ def plain(value):
     return ' '.join(html.unescape(re.sub('<[^>]+>', ' ', value or '')).split())
 
 
+def style_of(cell):
+    return dict(part.split('=', 1) for part in (cell.get('style') or '').split(';') if '=' in part)
+
+
+def has_head(style):
+    """En pilspets i någon ände: draw.io ritar spets på slutänden om endArrow saknas."""
+    return style.get('endArrow', 'classic') != 'none' or style.get('startArrow', 'none') != 'none'
+
+
 def associative(concept_id):
     """[(målets id, text)] ur begreppets associative: i front matter."""
     files = glob.glob(f'concepts/{concept_id} *.md')
@@ -56,11 +84,98 @@ def associative(concept_id):
     return [(c, label.strip()) for c, label in pairs]
 
 
+def listed_drawings():
+    """Mapparna under drawings: i settings.yaml; kommentarer och andra listor räknas inte."""
+    lines = open('settings.yaml', encoding='utf-8').read().splitlines()
+    folders, inside = [], False
+    for line in lines:
+        if re.match(r'drawings:\s*(#.*)?$', line):
+            inside = True
+        elif inside and re.match(r'\s+-\s+\S', line):
+            folders.append(line.split('-', 1)[1].split(' #')[0].strip())
+        elif inside and re.match(r'\S', line):
+            break
+    return folders
+
+
+def image_texts(raw):
+    """{cellens id: texten bilden visar för cellen} ur SVG-delen av filen."""
+    root = ET.fromstring(raw)
+    texts = {}
+
+    def walk(element, current):
+        tag = element.tag.rsplit('}', 1)[-1]
+        if tag == 'g' and element.get('data-cell-id'):
+            current = element.get('data-cell-id')
+            texts.setdefault(current, [])
+        if current is not None and element.text and element.text.strip():
+            texts[current].append(element.text)
+        for child in element:
+            walk(child, current)
+            if current is not None and child.tail and child.tail.strip():
+                texts[current].append(child.tail)
+
+    walk(root, None)
+    return {cell: ' '.join(' '.join(parts).split()) for cell, parts in texts.items()}, root
+
+
+def check_image(raw, cells):
+    """Bilden ska visa modellens texter och inga pilspetsar på de sex pilarna."""
+    try:
+        shown, root = image_texts(raw)
+    except ET.ParseError as error:
+        fail(f'bilden i filen går inte att läsa som SVG ({error})')
+        return
+    if not shown:
+        fail('bilden i filen är tom: den innehåller ingen cell')
+        return
+    for cell_id, cell in cells.items():
+        expected = plain(cell.get('value'))
+        if expected and shown.get(cell_id) != expected:
+            fail(f'bilden: cellen {cell_id} visar {shown.get(cell_id)!r}, modellen säger {expected!r}')
+    arrows = {i for i, c in cells.items() if c.get('edge') == '1' and (c.get('source') or c.get('target'))}
+    for element in root.iter():
+        cell_id = element.get('data-cell-id')
+        if cell_id in arrows:
+            # ritas en pilspets är den en sluten bana (…Z) i pilens egen cell
+            heads = [p.get('d') for p in element.iter() if p.tag.endswith('path') and (p.get('d') or '').rstrip().endswith('Z')]
+            if heads:
+                fail(f'bilden: pilen {cell_id} visar en pilspets')
+
+
+def check_site(name):
+    """Bygger sajten till en tillfällig mapp och läser ritningssidan och artikelsidan."""
+    if not os.path.exists(INTERLINGUA):
+        fail(f'{INTERLINGUA}: finns inte, sajten kan inte byggas')
+        return
+    encoded = urllib.parse.quote(name)
+    with tempfile.TemporaryDirectory(prefix='issue-252-site-') as scratch:
+        site = os.path.join(scratch, 'site')
+        done = subprocess.run([INTERLINGUA, 'publish', '.', site], capture_output=True, text=True)
+        if done.returncode != 0:
+            fail(f'interlingua publish föll med slutkod {done.returncode}: {done.stderr.strip()[-200:]}')
+            return
+        page = open(os.path.join(site, 'drawings', 'index.html'), encoding='utf-8').read()
+        on_page = f'/drawing/{FOLDER}/{encoded}' in page
+        print(f'Ritningssidan drawings/index.html visar ritningen: {"ja" if on_page else "nej"}')
+        if not on_page:
+            fail(f'drawings/index.html på den byggda sajten visar inte {name}')
+        article_page = os.path.join(site, 'document', ARTICLE, 'index.html')
+        if not os.path.exists(article_page):
+            fail(f'artikelsidan {ARTICLE} finns inte på den byggda sajten')
+            return
+        article = open(article_page, encoding='utf-8').read()
+        heading = re.search(r'<h2[^>]*>\s*' + re.escape(SECTION[3:]) + r'\s*</h2>(.*?)(?=<h2|\Z)', article, re.S)
+        shown = bool(heading) and f'/drawing/{FOLDER}/{encoded}' in heading.group(1)
+        print(f'Artikelsidan visar ritningen i "{SECTION[3:]}": {"ja" if shown else "nej"}')
+        if not shown:
+            fail(f'artikelsidan visar inte {name} i avsnittet {SECTION[3:]}')
+
+
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else DRAWING
-    settings = open('settings.yaml', encoding='utf-8').read()
-    if 'layout/Arkitektur' not in settings:
-        fail('settings.yaml: layout/Arkitektur står inte under drawings:')
+    if FOLDER not in listed_drawings():
+        fail(f'settings.yaml: {FOLDER} står inte under drawings:')
     try:
         raw = open(path, encoding='utf-8').read()
         content = re.search(r'content="([^"]+)"', raw).group(1)
@@ -102,22 +217,38 @@ def main():
         if not any(plain(c.get('value')) == frame for c in cells.values()):
             fail(f'{frame}: ramen saknas')
 
-    # pilar
+    def box_of(cell_id):
+        """Rutans begrepp för en pils ände: gruppen själv eller en cell i gruppen."""
+        if cell_id in group_of:
+            return group_of[cell_id]
+        return group_of.get(cells[cell_id].get('parent')) if cell_id in cells else None
+
+    # pilar: varje kant i modellen, i vilket lager eller vilken grupp som helst. En kant utan källa och mål är
+    # bara tillåten som skiljelinje i en ruta (r-…) eller i teckenförklaringen (leg-…).
     found = []
     for cid, cell in cells.items():
-        if cell.get('edge') != '1' or cell.get('source') is None and cell.get('target') is None and cell.get('parent') != '1':
+        if cell.get('edge') != '1':
             continue
-        if cell.get('parent') != '1':
+        if cell.get('source') is None and cell.get('target') is None:
+            if not cid.startswith(('r-', 'leg-')):
+                fail(f'pilen {cid}: har en lös ände')
             continue
-        src = group_of.get(cells[cell.get('source')].get('parent')) if cell.get('source') in cells else None
-        dst = group_of.get(cells[cell.get('target')].get('parent')) if cell.get('target') in cells else None
-        label = next((plain(k.get('value')).lower() for k in cells.values() if k.get('parent') == cid and k.get('value')), '')
+        src, dst = box_of(cell.get('source')), box_of(cell.get('target'))
+        label = next((plain(k.get('value')) for k in cells.values() if k.get('parent') == cid and k.get('value')), '')
         if src is None or dst is None:
             fail(f'pilen {cid}: har en lös ände')
             continue
         if not label:
             fail(f'pilen {cid} ({src} -> {dst}): saknar text')
-        found.append((src, dst, label))
+        style = style_of(cell)
+        if has_head(style):
+            hollow = style.get('endArrow') == 'block' and style.get('endFill') == '0'
+            fail(f'pilen {cid} ({src} -> {dst}): har en pilspets' +
+                 (' med ofylld triangel, som betyder Är en typ av, specialiserar (C-063)' if hollow else '') +
+                 '; en association ritas utan spets')
+        if label and not (len(label) > 2 and label[-1] in TRIANGLES and label[-2] == ' '):
+            fail(f'pilen {cid} ({src} -> {dst}): texten {label!r} saknar lästriangeln ({" ".join(TRIANGLES)})')
+        found.append((src, dst, label.rstrip(TRIANGLES).strip().lower()))
     print(f'Pilar i {path}: {len(found)}')
     for src, dst, label in found:
         carried = (dst, label) in associative(src)
@@ -125,8 +256,8 @@ def main():
         if not carried:
             fail(f'pilen {src} --[{label}]--> {dst}: ingen relation med den texten och det målet i concepts/{src}')
     for arrow in ARROWS:
-        if arrow not in found:
-            fail(f'pilen {arrow[0]} --[{arrow[2]}]--> {arrow[1]} saknas')
+        if found.count(arrow) != 1:
+            fail(f'pilen {arrow[0]} --[{arrow[2]}]--> {arrow[1]} finns {found.count(arrow)} gånger, ska finnas en')
     for arrow in found:
         if arrow not in ARROWS:
             fail(f'pilen {arrow[0]} --[{arrow[2]}]--> {arrow[1]} ska inte finnas')
@@ -135,14 +266,26 @@ def main():
     print('Väg 2: Värdeerbjudande (C-148) -> Produkt (C-014); Värdeström (C-190) -> Värdeerbjudande (C-148), -> Verksamhetsförmåga (C-069):',
           'ritad' if all(a in found for a in ARROWS[2:5]) else 'SAKNAS')
 
-    # artikeln
-    article = open(ARTICLE, encoding='utf-8').read()
-    section = article.split(SECTION)[1].split('\n## ')[0] if SECTION in article else ''
-    name = DRAWING.split('/')[-1]
-    embedded = bool(re.search(r'!\[[^\]]*\]\(<\.\./layout/Arkitektur/' + re.escape(name) + r'>\)', section))
-    print(f'Artikeln bäddar in ritningen i "{SECTION[3:]}": {"ja" if embedded else "nej"}')
-    if not embedded:
-        fail(f'{ARTICLE}: avsnittet {SECTION[3:]} bäddar inte in {name}')
+    # teckenförklaringen: raderna Är en typ av och Association, och glyfen vid var och en
+    for text, form in LEGEND_ROWS.items():
+        row = next((i for i, c in cells.items() if i.startswith('leg-x') and plain(c.get('value')) == text), None)
+        glyph = cells.get(row.replace('leg-x', 'leg-g')) if row else None
+        if row is None or glyph is None:
+            fail(f'teckenförklaringen saknar raden "{text}" med sin glyf')
+            continue
+        style = style_of(glyph)
+        if form == 'hollow' and not (style.get('endArrow') == 'block' and style.get('endFill') == '0'):
+            fail(f'teckenförklaringen: glyfen vid "{text}" är inte den ofyllda triangeln')
+        if form == 'none' and has_head(style):
+            fail(f'teckenförklaringen: glyfen vid "{text}" har en pilspets')
+    print('Teckenförklaringen har raderna Är en typ av och Association:', 'ja' if not any('teckenförklaringen' in f for f in failures) else 'nej')
+
+    # bilden i filen
+    check_image(raw, cells)
+    print('Bilden i filen visar modellens texter och inga pilspetsar:', 'ja' if not any(f.startswith('bilden') for f in failures) else 'nej')
+
+    # sajten
+    check_site(DRAWING.split('/')[-1])
 
     if failures:
         print('FALLER:')
