@@ -4,6 +4,8 @@
 
 *Ledet att portföljen finansierar leveransprodukterna gäller inte längre för drift och support. De är produktion och betalas ur produktionens ram. Portföljen väger lösningens ram för ändring ([[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|beslut 47]]).*
 
+*Ledet att det handläggningen av ett regeringsuppdrag tillhandahåller är en verksamhetsprodukt gäller inte längre. Slaget följer vad mottagaren gör med produkten, och utredningen åt regeringen är ett bedömningsunderlag ([[0099-ett-regeringsuppdrag-ar-ett-initiativ-nar-det-forandrar-verksamheten-och-annars-ett-arende-slaget-foljer-mottagaren-inte-bestallaren-och-avveckling-ar-ett-initiativ|beslut 99]]).*
+
 Beslutat av Nicklas 29 oktober 2026, när en avdelnings verksamhetsuppföljning använde ordet verksamhetsprodukt, som katalogen saknade. Samtidigt hade frågan länge stått öppen om ett förvaltningsobjekt är en produkt.
 
 ## Sammanhang
