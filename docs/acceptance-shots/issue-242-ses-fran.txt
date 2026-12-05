@@ -52,3 +52,5 @@ Read back (gren 79326cf, slutkod 0): layout/: 23 ritningar, 679 pilar, 0 som vis
 
 Kommando 3: interlingua check .
 Read back (gren, med provets två filer): check: 212 files, no violations
+
+Tillägg: sökningen i ärende #242 såg inte en pil i ett omslag, och kopian skrev pilens text på pilen själv, en form ingen ritning har. Ärende #302 rättar båda; se issue-302-ses-fran.txt.
