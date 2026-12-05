@@ -1,0 +1,32 @@
+Prov för #296 (mot #256): issue-256-proven-224.py, kört från lagrets rot.
+
+Provet är en kopia av issue-224-namnet.py som läser cellens id och text också när ett märke (#256) har lagt ett <object> runt cellen. Det gamla provet är orört. Det nya mäter samma sak som det gamla: att rutan heter Ta fram statistik, att alla andra celler är som i basen 729621e och att inget gammalt namn är kvar. Det är en vakt över något som ska hålla, inte ett bevis för en ändring: det går igenom också på basen 41b18ba, som inte har några märken.
+
+If wrong (ett omslag vars id är fel, eller ett prov som läser omslaget fel): raden FEL namnger rutan eller cellen som inte är som i basen, och provet slutar med 1.
+
+== det gamla provet på grenen (orört, för jämförelsen) ==
+issue-224-namnet.py: TypeError: '<' not supported between instances of 'NoneType' and 'str' / exit 1
+
+== issue-256-proven-224.py på basen 41b18ba (git clone, checkout --detach 41b18ba, provet kopierat in) ==
+layout/Exempel/Ta fram statistik karta.drawio.svg: 102 rutor och texter, 41 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 119 rutor och texter, 42 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+0 fel
+exit 0
+Read back (bas 41b18ba): 0 fel, exit 0. Basen har inga märken, så provet är en vakt där.
+
+== issue-256-proven-224.py på grenen ==
+layout/Exempel/Ta fram statistik karta.drawio.svg: 102 rutor och texter, 41 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 119 rutor och texter, 42 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+0 fel
+exit 0
+Read back (gren): 0 fel, exit 0. 102 och 119 rutor och texter, 41 och 42 pilar, samma antal som i basen.
+
+== felaktig kopia: omslaget runt namnraden t-f-analys i Ta fram statistik karta har id t-f-analys-x ==
+layout/Exempel/Ta fram statistik karta.drawio.svg: 102 rutor och texter, 41 pilar, rutan "t-f-analys" heter ""
+layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 119 rutor och texter, 42 pilar, rutan "t-f-analys" heter "Ta fram statistik"
+FEL: layout/Exempel/Ta fram statistik karta.drawio.svg: rutan "t-f-analys" heter "", inte "Ta fram statistik"
+FEL: layout/Exempel/Ta fram statistik karta.drawio.svg: cellen "t-f-analys" är inte som i basen
+FEL: layout/Exempel/Ta fram statistik karta.drawio.svg: cellen "t-f-analys-x" är inte som i basen
+3 fel
+exit 1
+Read back (felkopia fel-id-på-omslag): FEL på t-f-analys (rutan heter "" och cellen saknas) och på t-f-analys-x, 3 fel, exit 1.
