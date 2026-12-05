@@ -55,7 +55,7 @@ slutkod 0
 
 Fem felaktiga kopior av grenen d499541, var och en med ett fel:
 
-Read back (felkopia 1 där Informationsobjekt (C-060) åter säger att ett informationsområde registreras som informationsobjekt): slutkod 1. Rad 2 säger 1 förbjuden mening och pekar ut den.
+Read back (felkopia 1): Felet i kopian, där Informationsobjekt (C-060) åter säger att ett informationsområde registreras som informationsobjekt. Utfallet är slutkod 1. Rad 2 säger 1 förbjuden mening och pekar ut den.
 1. Definitionen och elementtypen: stämmer
 2. Förbjudna meningar i concepts/: 1 i 212 filer
 3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
@@ -65,7 +65,7 @@ FALLER:
 - C-060 Informationsobjekt.md: området registreras som informationsobjekt: Ett informationsområde ([[C-198 Informationsområde]]) registreras som informationsobjekt. Det är en gruppering utan förekomster och en egen elementtyp, som best
 slutkod 1
 
-Read back (felkopia 2 där den omvända meningen står i Informationsområde (C-198) - Ett informationsområde är ett informationsobjekt): slutkod 1. Rad 2 säger 1 förbjuden mening och pekar ut den.
+Read back (felkopia 2): Felet i kopian, där den omvända meningen står i Informationsområde (C-198) - Ett informationsområde är ett informationsobjekt. Utfallet är slutkod 1. Rad 2 säger 1 förbjuden mening och pekar ut den.
 1. Definitionen och elementtypen: stämmer
 2. Förbjudna meningar i concepts/: 1 i 212 filer
 3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
@@ -75,7 +75,7 @@ FALLER:
 - C-198 Informationsområde.md: området är ett informationsobjekt: Ett informationsområde är ett informationsobjekt ([[C-060 Informationsobjekt]]). Området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Läg
 slutkod 1
 
-Read back (felkopia 3 där regeln i Informationsobjekt (C-060) lyder Varje informationsobjekt hör hemma i exakt ett område): slutkod 1. Rad 3 säger 1 av 2 begrepp.
+Read back (felkopia 3): Felet i kopian, där regeln i Informationsobjekt (C-060) lyder Varje informationsobjekt hör hemma i exakt ett område. Utfallet är slutkod 1. Rad 3 säger 1 av 2 begrepp.
 1. Definitionen och elementtypen: stämmer
 2. Förbjudna meningar i concepts/: 0 i 212 filer
 3. Samma ord: regeln om exakt ett område i 1 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
@@ -85,7 +85,7 @@ FALLER:
 - C-060: regeln om exakt ett område står inte med ärendets ord
 slutkod 1
 
-Read back (felkopia 4 där noten överst i beslut 30 länkar till beslut 100 i stället för beslut 101): slutkod 1. Rad 4 säger 3 av 4 noter.
+Read back (felkopia 4): Felet i kopian, där noten överst i beslut 30 länkar till beslut 100 i stället för beslut 101. Utfallet är slutkod 1. Rad 4 säger 3 av 4 noter.
 1. Definitionen och elementtypen: stämmer
 2. Förbjudna meningar i concepts/: 0 i 212 filer
 3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
@@ -95,7 +95,7 @@ FALLER:
 - beslut 30: ingen not överst som länkar till beslut 101
 slutkod 1
 
-Read back (felkopia 5 där raden kind: element-type är struken i Informationsområde (C-198)): slutkod 1. Rad 1 säger FALLER.
+Read back (felkopia 5): Felet i kopian, där raden kind: element-type är struken i Informationsområde (C-198). Utfallet är slutkod 1. Rad 1 säger FALLER.
 1. Definitionen och elementtypen: FALLER
 2. Förbjudna meningar i concepts/: 0 i 212 filer
 3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
