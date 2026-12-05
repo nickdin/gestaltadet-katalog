@@ -1,0 +1,138 @@
+Prov för #256: python3 docs/acceptance-shots/issue-256-marken.py, kört från lagrets rot.
+
+If wrong (en typ med begreppsnumret kvar, en text eller bakgrundsram utan märke, en pil med omvänt åtkomstläge, ett märke på en ordbit, eller en bild som sparats om): raden FALLER namnger varje cell med fel märken, eller bilden som skiljer sig från facit, eller inläsningens avslag eller fel antal, och provet slutar med 1.
+
+== basen 41b18ba (git clone av arbetskopian, checkout --detach 41b18ba; provet och facit kopierade in) ==
+Kartan läses ur layout/Exempel/Ta fram statistik karta.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, lika
+märkena: 82 märkta celler väntas, 82 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 2, sista raden: 
+  stderr: import drawio: layout/Exempel/Ta fram statistik karta.drawio.svg: shape 'frame': '' matches no concept of kind element-type or architecture-object-type
+
+FALLER:
+- a-arende-def: märkena är inga, ska vara {'decoration': 'true'}
+- a-arende-id: märkena är inga, ska vara {'decoration': 'true'}
+- a-plattform-def: märkena är inga, ska vara {'decoration': 'true'}
+- a-plattform-id: märkena är inga, ska vara {'decoration': 'true'}
+- a-register-def: märkena är inga, ska vara {'decoration': 'true'}
+- a-register-id: märkena är inga, ska vara {'decoration': 'true'}
+- b-a-arende: märkena är {'label': None}, ska vara {'label': 'Ärendesystemet', 'type': 'Applikation'}
+- b-a-plattform: märkena är {'label': None}, ska vara {'label': 'Myndighetens analysplattform', 'type': 'Applikation'}
+- b-a-register: märkena är {'label': None}, ska vara {'label': 'Föreningsregistret', 'type': 'Applikation'}
+- b-f-analys: märkena är {'label': None}, ska vara {'label': 'Ta fram statistik', 'type': 'Verksamhetsfunktion'}
+- b-o-ansokan: märkena är {'label': None}, ska vara {'label': 'Ansökan', 'type': 'Informationsobjekt'}
+- b-o-beslut: märkena är {'label': None}, ska vara {'label': 'Beslut', 'type': 'Informationsobjekt'}
+- ... och 71 till
+exit 1
+Read back (bas 41b18ba): märkena 82 av 82 fel, inläsningen avslås med exit 2 (rutan 'frame' matchar ingen typ), provet slutar med 1. Bilden är lika, eftersom basen är facit.
+
+== grenen issue-256-kartan-dolda-marken vid 7bb3972 ==
+Kartan läses ur layout/Exempel/Ta fram statistik karta.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, lika
+märkena: 82 märkta celler väntas, 0 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 0, sista raden: import drawio: G-0002 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+lagret efter inläsningen: 15 nya element, 21 relationer, 0 relationer utan typ, 0 öppna frågor i kön
+  1 C-095 använder
+  7 C-099 associeras med
+  4 C-100 aggregerar
+  6 C-101 har åtkomst till, read
+  3 C-101 har åtkomst till, write
+
+HÅLLER: bilden är den förra, märkena är de som ärendet ber om, och kartan läses in som 15 element och 21 relationer.
+exit 0
+Read back (gren 7bb3972): bilden lika med facit, 82 märkta celler utan fel, 15 nya element, 21 relationer, 0 utan typ, 0 öppna frågor i kön, exit 0.
+
+== felkopia typ-med-nummer: rutan Ansökan har typen med begreppsnumret kvar (docs/acceptance-shots/issue-256-fel-kopior.py skrev den; provet kört med --fil) ==
+Kartan läses ur /tmp/claude-1000/s/284760017377/scratchpad/fel/typ-med-nummer.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, lika
+märkena: 82 märkta celler väntas, 1 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 2, sista raden: 
+  stderr: import drawio: layout/Exempel/Ta fram statistik karta.drawio.svg: shape 'b-o-ansokan': 'Informationsobjekt (C-060)' matches no concept of kind element-type or architecture-object-type
+
+FALLER:
+- b-o-ansokan: märkena är {'type': 'Informationsobjekt (C-060)', 'label': 'Ansökan'}, ska vara {'label': 'Ansökan', 'type': 'Informationsobjekt'}
+- inläsningen slutade med 2: import drawio: layout/Exempel/Ta fram statistik karta.drawio.svg: shape 'b-o-ansokan': 'Informationsobjekt (C-060)' matches no concept of kind element-type or architecture-object-type
+exit 1
+
+== felkopia pil-omvänd: pilen till Utbetalningar per kommun skriver men har read (docs/acceptance-shots/issue-256-fel-kopior.py skrev den; provet kört med --fil) ==
+Kartan läses ur /tmp/claude-1000/s/284760017377/scratchpad/fel/pil-omvänd.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, lika
+märkena: 82 märkta celler väntas, 1 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 0, sista raden: import drawio: G-0002 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+lagret efter inläsningen: 15 nya element, 21 relationer, 0 relationer utan typ, 0 öppna frågor i kön
+  1 C-095 använder
+  7 C-099 associeras med
+  4 C-100 aggregerar
+  7 C-101 har åtkomst till, read
+  2 C-101 har åtkomst till, write
+
+FALLER:
+- e-access-5: märkena är {'type': 'har åtkomst till', 'access': 'read'}, ska vara {'type': 'har åtkomst till', 'access': 'write'}
+- relationerna per typ är {'C-101 har åtkomst till, read': 7, 'C-101 har åtkomst till, write': 2, 'C-099 associeras med': 7, 'C-100 aggregerar': 4, 'C-095 använder': 1}, ska vara {'C-095 använder': 1, 'C-099 associeras med': 7, 'C-100 aggregerar': 4, 'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 3}
+exit 1
+
+== felkopia text-omärkt: texten i rutan Beslut är inte märkt som utsmyckning (docs/acceptance-shots/issue-256-fel-kopior.py skrev den; provet kört med --fil) ==
+Kartan läses ur /tmp/claude-1000/s/284760017377/scratchpad/fel/text-omärkt.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, lika
+märkena: 82 märkta celler väntas, 1 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 2, sista raden: 
+  stderr: import drawio: layout/Exempel/Ta fram statistik karta.drawio.svg: shape 'o-beslut-def': 'Öppen när det är fattat. Informationsägare (C-167): chefen för Bidragsenheten.' matches no concept of kind element-type or architecture-object-type
+
+FALLER:
+- o-beslut-def: märkena är inga, ska vara {'decoration': 'true'}
+- inläsningen slutade med 2: import drawio: layout/Exempel/Ta fram statistik karta.drawio.svg: shape 'o-beslut-def': 'Öppen när det är fattat. Informationsägare (C-167): chefen för Bidragsenheten.' matches no concept of kind element-type or architecture-object-type
+exit 1
+
+== felkopia ordbit-märkt: ordet på pilen till Ansökan är märkt som utsmyckning (docs/acceptance-shots/issue-256-fel-kopior.py skrev den; provet kört med --fil) ==
+Kartan läses ur /tmp/claude-1000/s/284760017377/scratchpad/fel/ordbit-märkt.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, lika
+märkena: 82 märkta celler väntas, 1 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 0, sista raden: import drawio: G-0002 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+lagret efter inläsningen: 15 nya element, 21 relationer, 0 relationer utan typ, 0 öppna frågor i kön
+  1 C-095 använder
+  7 C-099 associeras med
+  4 C-100 aggregerar
+  6 C-101 har åtkomst till, read
+  3 C-101 har åtkomst till, write
+
+FALLER:
+- e-access-0-l: märkena är {'decoration': 'true'}, ska vara inga
+exit 1
+
+== felkopia bilden-ändrad: en färg i bilden är ändrad (docs/acceptance-shots/issue-256-fel-kopior.py skrev den; provet kört med --fil) ==
+Kartan läses ur /tmp/claude-1000/s/284760017377/scratchpad/fel/bilden-ändrad.drawio.svg.
+
+bilden: filen utan ritning är 1001346 tecken, facit 1001346, OLIKA
+märkena: 82 märkta celler väntas, 0 med fel märken, 0 saknas; 7 pil med typ, 9 pil med typ och åtkomst, 15 ram med namn och typ, 51 utsmyckning
+kartan med fynd: 0 märken
+inläsningen: exit 0, sista raden: import drawio: G-0002 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+lagret efter inläsningen: 15 nya element, 21 relationer, 0 relationer utan typ, 0 öppna frågor i kön
+  1 C-095 använder
+  7 C-099 associeras med
+  4 C-100 aggregerar
+  6 C-101 har åtkomst till, read
+  3 C-101 har åtkomst till, write
+
+FALLER:
+- bilden skiljer sig från facit vid tecken 929
+exit 1
+
+Read back (felkopia typ-med-nummer): FALLER på b-o-ansokan och på inläsningen, som avslås med exit 2 (typen matchar ingen begreppstyp), exit 1.
+Read back (felkopia pil-omvänd): FALLER på e-access-5 och på relationerna per typ, 7 read och 2 write i stället för 6 och 3, exit 1.
+Read back (felkopia text-omärkt): FALLER på o-beslut-def och på inläsningen, som avslås med exit 2, exit 1.
+Read back (felkopia ordbit-märkt): FALLER på e-access-0-l; inläsningen går igenom som vanligt, så märkesdelen är den som fäller, exit 1.
+Read back (felkopia bilden-ändrad): FALLER på bilden, den skiljer sig från facit vid tecken 929; märkena och inläsningen är som de ska, exit 1.
+
+Ritningens omritning i draw.io (xvfb-run drawio -x -f png), inget prov utan ett mått: kartan före märkena och kartan efter ger samma PNG (md5 f82e3eab8cee33b572d8d1ccc4d39cb5). Samma karta utan `noLabel=1` på rutornas ramar ger en annan (md5 f5490f06cec48d7acd8d6eb41e38fdef), för då ritar draw.io rutans namn över ramens mitt.

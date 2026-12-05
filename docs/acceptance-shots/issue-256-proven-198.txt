@@ -1,0 +1,53 @@
+Prov för #256, box 3: issue-256-proven-198-bilden.py, issue-256-proven-198-kopior.py och issue-256-proven-213.py, kört från lagrets rot.
+
+Proven är kopior av issue-198-bilden.py, issue-198-kopior.py och issue-213-tabellerna.py som läser cellens id och text också när ett märke lagt ett <object> runt cellen. De gamla proven är orörda. De nya mäter samma sak som de gamla och är vakter över något som ska hålla, inte bevis för en ändring: de går igenom också på basen.
+
+If wrong (en cell vars omslag har fel id, eller ett nytt prov som läser fel): raden FALLER namnger rutan med 0 ritade ramar, en pil som skär en ruta, en text som klipps, eller cellen som saknar sin text, och provet slutar med 1.
+
+== de gamla proven på grenen (orörda, för jämförelsen) ==
+issue-198-bilden.py: exit 1, första raden under FALLER: - Ta fram statistik karta.drawio.svg: rutan "f-analys" har 0 ritade ramar i bilden, inte en
+issue-213-tabellerna.py: 2 fel / exit 1
+
+== issue-256-proven-198-bilden.py på basen 41b18ba (git clone, checkout --detach 41b18ba, provet kopierat in) ==
+
+HÅLLER: i bilden ryms texten i rutan för steg 2, och ingen pil skär en annan ruta än sina egna ändar.
+exit 0
+Read back (bas 41b18ba): HÅLLER, exit 0. Basen har inga märken, så provet är en vakt där.
+
+== issue-256-proven-198-bilden.py på grenen 28724c5 ==
+rutan för steg 2 har ramen 336.5-572.5 i sidled och 191.5-365.5 i höjdled, och alla 3 texter ryms i den
+10 pilar och linjer prövade mot 8 rutors ramar, ingen skär en annan ruta än sina egna ändar
+
+HÅLLER: i bilden ryms texten i rutan för steg 2, och ingen pil skär en annan ruta än sina egna ändar.
+exit 0
+Read back (gren 28724c5): HÅLLER, exit 0: texten i rutan för steg 2 ryms, 10 pilar och linjer prövade mot 8 rutors ramar, ingen skär en annan ruta.
+
+== issue-256-proven-198-kopior.py skrev två felkopior (python3 docs/acceptance-shots/issue-256-proven-198-kopior.py MÅL); provet kört på var och en med --ritningar ==
+-- pil-genom-ruta
+FALLER:
+- Ta fram statistik karta.drawio.svg: pilen  ->  ("e-access-datalager") skär rutan "" i bilden
+- Ta fram statistik karta.drawio.svg: pilen  ->  ("e-access-datalager") skär rutan "" i bilden
+exit 1
+Read back (felkopia pil-genom-ruta): FALLER med 2 rader, exit 1.
+-- krympt-ruta
+FALLER:
+- Informationskartläggning steg.drawio.svg: texten "s1-def" är ritad utanför ramen för rutan "Intervju" i bilden: texten når 348-562 i sidled och 272.5-360.75 i höjdled, ramen 336.5-572.5 och 218.5-338.5
+- Informationskartläggning steg.drawio.svg: texten "s1-def" i rutan "Intervju" klipps i bilden: texten är 88.25 hög, och cellen visar 67
+exit 1
+Read back (felkopia krympt-ruta): FALLER med 2 rader, exit 1.
+
+== felkopia wrapper-id-fel: omslaget runt ramen b-o-ansokan har id b-o-ansokan-fel; de två andra ritningarna är orörda ==
+FALLER:
+- Ta fram statistik karta.drawio.svg: rutan "" har 0 ritade ramar i bilden, inte en
+exit 1
+Read back (felkopia wrapper-id-fel): FALLER med 1 rad, exit 1: rutan o-ansokan har 0 ritade ramar, eftersom ramens cell inte längre hör till gruppen. Rutans namn skrivs som "" på de här raderna, eftersom provet hämtar namnet ur cellens `value`, som i en märkt cell ligger i omslagets `label`; det ändrar inte vad provet fäller på.
+
+== issue-256-proven-213.py ==
+Basen 41b18ba: 0 fel, exit 0
+Read back (bas 41b18ba): 0 fel, exit 0 (vakt).
+Read back (gren 28724c5): 0 fel, exit 0.
+-- felkopia wrapper-id-fel (omslaget runt namnraden t-r-kopior har id t-r-kopior-fel, kopia av grenen i en tillfällig mapp)
+FEL: layout/Exempel/Ta fram statistik karta.drawio.svg: cellen "t-r-kopior" i den inbäddade ritningen saknar "Tabellerna i datalagret"
+1 fel
+exit 1
+Read back (felkopia wrapper-id-fel): FALLER med 1 fel, exit 1: cellen t-r-kopior saknar Tabellerna i datalagret.
