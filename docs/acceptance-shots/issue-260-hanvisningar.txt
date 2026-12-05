@@ -52,42 +52,51 @@ HÅLLER: ingen fil i concepts/, mapping/ eller dokumenten hänvisar till ett bes
 
 Femton felaktiga kopior av grenen, var och en med ett enda fel inlagt. Kopia 1 till 7 är de sju i ärende #317. Tillägget står efter "ingen erbjuds ett återkrav." i concepts/C-130 Verksamhetsprocess.md, Verksamhetsprocess (C-130), där inget annat sägs. Det första provet, som det stod vid 651e14e, kördes på samma kopior. Det gav slutkod 0 på kopia 1 till 10 och på kopia 14.
 
-Read back (kopia 1 med tillägget [[docs/adr/0081-aterkravet|se här]] och slutkod 1):
+Tilläggen i kopia 1 till 7, ordagrant:
+kopia 1: [[docs/adr/0081-aterkravet|se här]]
+kopia 2: [[docs/adr/0081-aterkravet|81]]
+kopia 3: Se https://github.com/nickdin/gestaltadet-katalog/blob/main/docs/adr/0081-aterkravet.md.
+kopia 4: <a href="../docs/adr/0081-aterkravet.md">se här</a>
+kopia 5: ADR 81.
+kopia 6: Beslut nr 81.
+kopia 7: Enligt beslut nummer 81.
+
+Read back (kopia 1 med en wikilänk med sökväg genom adr och ord som visad text och slutkod 1):
 wikilänk till ett beslut: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 2 med tillägget [[docs/adr/0081-aterkravet|81]] och slutkod 1):
+Read back (kopia 2 med en wikilänk med sökväg genom adr och numret som visad text och slutkod 1):
 wikilänk till ett beslut: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 3 med tillägget Se https://github.com/nickdin/gestaltadet-katalog/blob/main/docs/adr/0081-aterkravet.md. och slutkod 1):
+Read back (kopia 3 med en bar webbadress till ett beslut och slutkod 1):
 annan adress genom adr/: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 4 med tillägget <a href="../docs/adr/0081-aterkravet.md">se här</a> och slutkod 1):
+Read back (kopia 4 med en HTML-länk till ett beslut och slutkod 1):
 annan adress genom adr/: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 5 med tillägget ADR 81. och slutkod 1):
+Read back (kopia 5 med ordet ADR och numret 81 och slutkod 1):
 ordet beslut eller ADR med nummer: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 6 med tillägget Beslut nr 81. och slutkod 1):
+Read back (kopia 6 med orden Beslut nr och numret 81 och slutkod 1):
 ordet beslut eller ADR med nummer: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 7 med tillägget Enligt beslut nummer 81. och slutkod 1):
+Read back (kopia 7 med orden beslut nummer och numret 81 och slutkod 1):
 ordet beslut eller ADR med nummer: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
 
-Read back (kopia 8 med raden Beslut 39. sist i docs/sa-marks-texterna.md som det första provet aldrig läste och slutkod 1):
+Read back (kopia 8 med orden Beslut 39 på en egen rad sist i docs/sa-marks-texterna.md som det första provet aldrig läste och slutkod 1):
 ordet beslut eller ADR med nummer: 1
 Summa: 1 fynd i 1 filer
 - docs/sa-marks-texterna.md: 1, första på rad 54
@@ -123,7 +132,7 @@ Summa: 2 fynd i 2 filer
 - mapping/bacm.yaml: 1, första på rad 119
 - mapping/vdml.yaml: 1, första på rad 36
 
-Read back (kopia 15 med tillägget Beslut 81. som är kontrollen i ärende #317 och slutkod 1):
+Read back (kopia 15 med orden Beslut 81 som är kontrollen i ärende #317 och slutkod 1):
 ordet beslut eller ADR med nummer: 1
 Summa: 1 fynd i 1 filer
 - concepts/C-130 Verksamhetsprocess.md: 1, första på rad 24
