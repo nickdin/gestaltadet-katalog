@@ -1,0 +1,115 @@
+Ärende #290: Informationsområde (C-198) är en egen elementtyp, en gruppering utan förekomster. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-290-omrade.py [rot]
+
+Provet läser fem saker: definitionen av Informationsområde (C-198), att begreppet är en elementtyp och inte har Informationsobjekt (C-060) som överordnat begrepp, de meningar i concepts/ som ärendets andra ruta förbjuder, att regeln om exakt ett område står med samma ord i Informationsområde (C-198) och Informationsobjekt (C-060), beslut 101 med noterna på beslut 18, 19, 30 och 71, och raden om den omappade typen i tre mappningstabeller.
+
+Det troligaste misstaget är att ändra Informationsområde (C-198) men lämna ekot i Informationsobjekt (C-060), där en mening sa att ett område registreras som informationsobjekt och en annan att det grova objektet "då är ett informationsområde". Det näst troligaste är att skriva regeln om exakt ett område med olika ord i de två begreppen.
+
+If wrong (en mening i concepts/ gör området till ett informationsobjekt eller regeln står med olika ord i de två begreppen eller en not saknas): slutkod 1, raden FALLER och en rad per fel med filens namn och meningen.
+
+Read back (bas af5b81b): slutkod 1. Rad 1 säger FALLER, rad 2 säger 10 förbjudna meningar, rad 3 säger 0 av 2 begrepp, rad 4 säger 0 fil och 0 av 4 noter, rad 5 säger 0 av 3 tabeller.
+1. Definitionen och elementtypen: FALLER
+2. Förbjudna meningar i concepts/: 10 i 212 filer
+3. Samma ord: regeln om exakt ett område i 0 av 2 begrepp, meningen om förmågan och informationen i 0 av 2 begrepp
+4. Beslut 101: 0 fil, första raden FALLER, Nicklas nämnd 0 gånger i resten, 0 av 4 noter
+5. Mappningstabellerna: omappad i 0 av 3 tabeller
+FALLER:
+- C-198: definition: i front matter är inte den nya definitionen
+- C-198: raden **Definition:** är inte den nya definitionen
+- C-198: begreppet är ingen elementtyp (kind: element-type saknas)
+- C-198: Informationsobjekt (C-060) är överordnat begrepp
+- C-066: Informationsperspektiv täcker inte Informationsområde (C-198)
+- C-060 Informationsobjekt.md: området registreras som informationsobjekt: Ett informationsområde ([[C-198 Informationsområde]]) registreras som informationsobjekt och består av ([[C-062 består av]]) de objekt det samlar. Varje informa
+- C-060 Informationsobjekt.md: området är ett informationsobjekt: Den får vara grov och förfinas över tid: nya objekt läggs under det grova, som då är ett informationsområde ([[C-198 Informationsområde]]). Klassning, ägande oc
+- C-069 Verksamhetsförmåga.md: förmågan saknar relation till informationen: Förmågan har ingen relation till informationen. Den information som hör till förmågan läses genom lösningen som realiserar den och de informationsområden ([[C-1
+- C-198 Informationsområde.md: området registreras som informationsobjekt: Ett begrepp, ingen elementtyp: ett informationsområde registreras som ett informationsobjekt ([[C-060 Informationsobjekt]]) som består av ([[C-062 består av]]) 
+- C-198 Informationsområde.md: området är ett informationsobjekt: Dag ett kan ett område vara ett enda informationsobjekt med en ägare och en rad i klassningsförteckningen; det förfinas genom att nya objekt läggs under det. Et
+- C-198 Informationsområde.md: området är ett informationsobjekt: definition: informationsobjekt som samlar de informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
+- C-198 Informationsområde.md: området är ett informationsobjekt: **Definition:** informationsobjekt som samlar de informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
+- C-198 Informationsområde.md: området är ingen elementtyp: Ett begrepp, ingen elementtyp: ett informationsområde registreras som ett informationsobjekt ([[C-060 Informationsobjekt]]) som består av ([[C-062 består av]]) 
+- C-198 Informationsområde.md: en relation visar området: Ett begrepp, ingen elementtyp: ett informationsområde registreras som ett informationsobjekt ([[C-060 Informationsobjekt]]) som består av ([[C-062 består av]]) 
+- C-198 Informationsområde.md: förmågan saknar relation till informationen: Förmågan ([[C-069 Verksamhetsförmåga]]) själv har ingen relation till informationen: förmågan är en möjlighet, lösningen gör och använder.
+- C-198: regeln om exakt ett område står inte med ärendets ord
+- C-060: regeln om exakt ett område står inte med ärendets ord
+- C-198: meningen om förmågan och informationen står inte med ärendets ord
+- C-069: meningen om förmågan och informationen står inte med ärendets ord
+- docs/adr: 0 filer börjar med 0101-, en väntas
+- beslut 18: ingen not överst som länkar till beslut 101
+- beslut 19: ingen not överst som länkar till beslut 101
+- beslut 30: ingen not överst som länkar till beslut 101
+- beslut 71: ingen not överst som länkar till beslut 101
+- mapping/archimate.yaml: Informationsområde (C-198) står inte under unmapped-concepts
+- mapping/aris.yaml: Informationsområde (C-198) står inte under unmapped-concepts
+- mapping/uml.yaml: Informationsområde (C-198) står inte under unmapped-concepts
+slutkod 1
+
+Read back (gren d499541): slutkod 0 och raden GÅR IGENOM.
+1. Definitionen och elementtypen: stämmer
+2. Förbjudna meningar i concepts/: 0 i 212 filer
+3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
+4. Beslut 101: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, 4 av 4 noter
+5. Mappningstabellerna: omappad i 3 av 3 tabeller
+GÅR IGENOM
+slutkod 0
+
+Fem felaktiga kopior av grenen d499541, var och en med ett fel:
+
+Read back (felkopia 1 där Informationsobjekt (C-060) åter säger att ett informationsområde registreras som informationsobjekt): slutkod 1. Rad 2 säger 1 förbjuden mening och pekar ut den.
+1. Definitionen och elementtypen: stämmer
+2. Förbjudna meningar i concepts/: 1 i 212 filer
+3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
+4. Beslut 101: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, 4 av 4 noter
+5. Mappningstabellerna: omappad i 3 av 3 tabeller
+FALLER:
+- C-060 Informationsobjekt.md: området registreras som informationsobjekt: Ett informationsområde ([[C-198 Informationsområde]]) registreras som informationsobjekt. Det är en gruppering utan förekomster och en egen elementtyp, som best
+slutkod 1
+
+Read back (felkopia 2 där den omvända meningen står i Informationsområde (C-198) - Ett informationsområde är ett informationsobjekt): slutkod 1. Rad 2 säger 1 förbjuden mening och pekar ut den.
+1. Definitionen och elementtypen: stämmer
+2. Förbjudna meningar i concepts/: 1 i 212 filer
+3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
+4. Beslut 101: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, 4 av 4 noter
+5. Mappningstabellerna: omappad i 3 av 3 tabeller
+FALLER:
+- C-198 Informationsområde.md: området är ett informationsobjekt: Ett informationsområde är ett informationsobjekt ([[C-060 Informationsobjekt]]). Området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Läg
+slutkod 1
+
+Read back (felkopia 3 där regeln i Informationsobjekt (C-060) lyder Varje informationsobjekt hör hemma i exakt ett område): slutkod 1. Rad 3 säger 1 av 2 begrepp.
+1. Definitionen och elementtypen: stämmer
+2. Förbjudna meningar i concepts/: 0 i 212 filer
+3. Samma ord: regeln om exakt ett område i 1 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
+4. Beslut 101: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, 4 av 4 noter
+5. Mappningstabellerna: omappad i 3 av 3 tabeller
+FALLER:
+- C-060: regeln om exakt ett område står inte med ärendets ord
+slutkod 1
+
+Read back (felkopia 4 där noten överst i beslut 30 länkar till beslut 100 i stället för beslut 101): slutkod 1. Rad 4 säger 3 av 4 noter.
+1. Definitionen och elementtypen: stämmer
+2. Förbjudna meningar i concepts/: 0 i 212 filer
+3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
+4. Beslut 101: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, 3 av 4 noter
+5. Mappningstabellerna: omappad i 3 av 3 tabeller
+FALLER:
+- beslut 30: ingen not överst som länkar till beslut 101
+slutkod 1
+
+Read back (felkopia 5 där raden kind: element-type är struken i Informationsområde (C-198)): slutkod 1. Rad 1 säger FALLER.
+1. Definitionen och elementtypen: FALLER
+2. Förbjudna meningar i concepts/: 0 i 212 filer
+3. Samma ord: regeln om exakt ett område i 2 av 2 begrepp, meningen om förmågan och informationen i 2 av 2 begrepp
+4. Beslut 101: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, 4 av 4 noter
+5. Mappningstabellerna: omappad i 3 av 3 tabeller
+FALLER:
+- C-198: begreppet är ingen elementtyp (kind: element-type saknas)
+slutkod 1
+
+Prov av programmet, kört 2026-12-05 i en kopia av katalogen i en tillfällig mapp, med interlingua på dess main:
+
+- `interlingua check` godtog Informationsområde (C-198) som elementtyp först när typen stod under unmapped-concepts i mapping/archimate.yaml och mapping/aris.yaml. Utan raderna skrev den "concept of kind 'element-type' is named by no mapping-table row and no unmapped-concepts entry".
+- `interlingua element new --type C-198` skrev området Fastighetsinformation. `interlingua relation new` skrev fem relationer: Fastighetsinformation består av Byggnad, Fastighetsinformation består av Bostadsinformation, Bostadsinformation består av Lägenhet, Teknisk chef som informationsägare ansvarar för Fastighetsinformation och Fastighetsförvaltning aggregerar Fastighetsinformation. `interlingua check` slutade sedan "no violations".
+- `interlingua render svg` ritade Fastighetsinformation som en ram runt Byggnad och Bostadsinformation, och Bostadsinformation som en ram runt Lägenhet. Teckenförklaringen skrev "frame round Informationsområde: består av".
+- Programmet har ingen kontroll av regeln om exakt ett område. Med Lägenhet i två områden och Bostadsinformation i två områden slutade `interlingua check` fortfarande "no violations".
+- Programmet härleder inte ägaren nedåt. `interlingua walk` från Lägenhet visar området ovanför, och ägaren läses genom att följa relationerna.
+- Inget kommando gör ett befintligt begrepp till en elementtyp eller lägger en typ till ett perspektiv. Raderna kind och nesting_relation_type i Informationsområde (C-198) och raden under covers i Informationsperspektiv (C-066) är skrivna för hand.
