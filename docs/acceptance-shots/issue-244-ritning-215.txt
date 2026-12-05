@@ -1,0 +1,21 @@
+issue-244-ritning-215.txt: utfallet av docs/acceptance-shots/issue-244-ritning-215.py, ärende #244.
+
+Provet är en vakt över något som fortfarande gäller, inte ett bevis på en ändring: det håller på basen 241bce5 och på grenen. Det kör de gamla proven issue-215-ritning.py och issue-240-ritning.py oförändrade på en kopia där varje <object> är uppackat till sin cell igen, eftersom de gamla proven slår upp celler som mxCell med id och text, och de två flyttar till <object> när en ruta får store_id.
+
+Som de står faller båda gamla proven på grenen, på samma rad: AttributeError: 'NoneType' object has no attribute 'startswith', issue-215-ritning.py rad 117 och issue-240-ritning.py rad 284. Orsaken är bara att cellens id flyttat till <object>.
+
+If wrong (en pil eller ett läge ändrat i ritningen): minst ett av de gamla proven faller med sin egen rad om pilarna eller rutorna, provet skriver FALLER och slutar med kod 1.
+
+Read back (gren a541395): båda gamla proven slutar HÅLLER på den uppackade kopian och provet slutar HÅLLER med kod 0.
+Read back (bas 241bce5): samma kod 0 på en kopia av basen. Provet är därför en vakt och ger inget rött på basen.
+Read back (trasig kopia utan pilen Beräkningstjänsten ingår i Ansökningshandläggningen): FALLER, 2 av 2 gamla prov faller, kod 1.
+
+=== Grenen ===
+docs/acceptance-shots/issue-215-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har en relation i lagret, och båda lägena har rutorna och pilarna ärendet säger.
+docs/acceptance-shots/issue-240-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+HÅLLER: båda gamla proven håller på den uppackade kopian
+
+=== Basen 241bce5 ===
+docs/acceptance-shots/issue-215-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har en relation i lagret, och båda lägena har rutorna och pilarna ärendet säger.
+docs/acceptance-shots/issue-240-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+HÅLLER: båda gamla proven håller på den uppackade kopian
