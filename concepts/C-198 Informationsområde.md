@@ -20,6 +20,10 @@ nesting_relation_type: composed_of
 associative:
   - concept: '[[C-069 Verksamhetsförmåga]]'
     label: hör hemma i
+  - concept: '[[C-060 Informationsobjekt]]'
+    label: består av
+  - concept: '[[C-198 Informationsområde]]'
+    label: kan bestå av
 ---
 # C-198 Informationsområde
 
@@ -27,11 +31,11 @@ associative:
 
 ## Anmärkning
 
-Ett informationsområde är en gruppering och inget informationsobjekt ([[C-060 Informationsobjekt]]). Området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Lägenhet och en Hyresgäst, men ingen kan peka på "en Fastighetsinformation". Området har ändå en egen uppgift: det bär ägaren, raden i klassningsförteckningen och hemmet i förmågan.
+Ett informationsområde är en gruppering och inget informationsobjekt ([[C-060 Informationsobjekt]]). Området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Lägenhet och en Hyresgäst, men ingen kan peka på "en Fastighetsinformation". Området gör ändå något eget: det bär ägaren, raden i klassningsförteckningen och hemmet i förmågan.
 
 Varje informationsobjekt ligger direkt i exakt ett område. Ett område får ligga i ett annat område, högst ett. Objektet ligger i området där dess förekomster skapas. Att en annan förmåga använder objektet är ett beroende, inte ett andra hem. Beroendet läses ur lagret: det beteende som har åtkomst till ([[C-101 har åtkomst till]]) objektet, och den lösning ([[C-055 Lösning]]) som aggregerar ([[C-100 aggregerar]]) området som en av sina komponenter.
 
-I lagret ritas ingen relation mellan förmågan och informationen. Området hör hemma i förmågan ([[C-069 Verksamhetsförmåga]]) där förekomsterna skapas. Hemmet läses i lagret genom beteendet som skapar ([[C-223 skapar]]) objektet och lösningen beteendet ligger i.
+I lagret ritas ingen relation mellan förmågan och informationen. Området hör hemma i förmågan ([[C-069 Verksamhetsförmåga]]) där förekomsterna av dess informationsobjekt skapas. Hemmet läses i lagret genom beteendet som skapar ([[C-223 skapar]]) objektet och lösningen beteendet ligger i.
 
 Området är den enhet ägaren och analysen arbetar med. Nivån får vara grov, och ett område får stå utan informationsobjekt. Dag ett kan Fastighetsinformation hos Brinkstadsbostäder stå utan informationsobjekt, med teknisk chef som ägare och en rad i klassningsförteckningen. Byggnad och Lägenhet läggs in när de skiljs ut. Modellen får lika gärna börja med ett informationsobjekt.
 

@@ -12,6 +12,8 @@ generic: '[[C-074 Roll]]'
 associative:
   - concept: '[[C-060 Informationsobjekt]]'
     label: ansvarar för
+  - concept: '[[C-198 Informationsområde]]'
+    label: ansvarar för
 ---
 # C-167 Informationsägare
 
