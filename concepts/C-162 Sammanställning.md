@@ -6,15 +6,15 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: informationsobjekt som satts samman av uppgifter ur ett eller flera andra informationsobjekt för ett bestämt ändamål
-generic: '[[C-060 Informationsobjekt]]'
+definition: representation som satts samman av uppgifter ur ett eller flera informationsobjekt för ett bestämt ändamål
+generic: '[[C-085 Representation]]'
 associative:
   - concept: '[[C-161 Uppgift]]'
     label: sätter samman
 ---
 # C-162 Sammanställning
 
-**Definition:** informationsobjekt som satts samman av uppgifter ur ett eller flera andra informationsobjekt för ett bestämt ändamål
+**Definition:** representation som satts samman av uppgifter ur ett eller flera informationsobjekt för ett bestämt ändamål
 
 ## Anmärkning
 
