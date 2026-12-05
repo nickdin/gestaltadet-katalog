@@ -26,10 +26,10 @@ Underlaget `docs/research/perspektivens-dokumentation.md` läste lag, föreskrif
 
 ### Förteckningarna
 
-- **Kontinuitetskravet står i en egen förteckning över kontinuitetskraven.** Raden pekar på beteendet: Genomföra ansökningsomgången, en dag.
+- **Kontinuitetskravet står i en egen förteckning över kontinuitetskraven.** Raden pekar på verksamhetsbeteendet (`C-157`): Genomföra ansökningsomgången, en dag.
 - **Återställningstiden står på en egen rad i samma förteckning.** Raden pekar på applikationen eller lagringsytan: Föreningsregistret, en dag. Den som går igenom kartan frågar då om resursen klarar tiden, utan att härleda tiden själv.
 - **Förteckningen över kraven på behandlingarna bär bara tillgänglighet och spårbarhet.** Varje rad pekar på paret beteende och objekt.
-- **Processägaren ställer kraven, och informationssäkerheten håller förteckningen.** Chefen för Bidragsenheten säger hur länge Genomföra ansökningsomgången klarar sig utan Företrädare. Kravet står sedan bland informationssäkerhetens dokument. Varje förteckning har på så sätt ett perspektiv som håller den.
+- **Processägaren (`C-206`) ställer kraven, och informationssäkerheten håller förteckningen.** Chefen för Bidragsenheten säger hur länge Genomföra ansökningsomgången klarar sig utan Företrädare. Kravet står sedan bland informationssäkerhetens dokument. Varje förteckning har på så sätt ett perspektiv som håller den.
 - **Processägaren är ofta också informationsägare för objekten i sin process.** Chefen för Bidragsenheten äger både Genomföra ansökningsomgången och Ansökan. Ett objekt som många processer använder har en annan ägare: chefen för Register- och tillsynsenheten äger Förening.
 - **Klassningsförteckningen står kvar som i [[0058-nulaget-bar-inga-beslut-ur-informationshanteringens-perspektiv-klassen-fasts-pa-objektet-kraven-pa-behandlingen-och-mangden-gor-aldrig-klassen-hogre|beslut 58]].** Sidan säger att förteckningen är en rekommendation i myndigheternas metodstöd och inget krav i föreskrifterna.
 

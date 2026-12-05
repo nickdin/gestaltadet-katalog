@@ -22,7 +22,18 @@ from pathlib import Path
 # Par där beslutet inte säger något om begreppet. Hänvisningen på
 # begreppssidan är då fel, och id:t skrivs inte in i beslutet.
 # Formen är (begreppets id, beslutets nummer).
-FELAKTIGA: set[tuple[str, str]] = set()
+FELAKTIGA: set[tuple[str, str]] = {
+    # Beslut 23 talar om multiplicitet på relationen mellan två
+    # informationsobjekt, vilken relationstyp det än är. Det nämner inte
+    # associeras med.
+    ("C-099", "0023"),
+    # Beslut 23 säger ingenting om sammanställningar.
+    ("C-162", "0023"),
+    # Beslut 48 säger var produktionen ska ligga. Det nämner inte förmågan.
+    ("C-069", "0048"),
+    # Beslut 70 säger vem en delning vägs mot. Det nämner inte team.
+    ("C-123", "0070"),
+}
 
 DOCUMENTS = ("docs/lagar.md", "docs/informationskartlaggning.md", "docs/formbibliotek.md")
 
@@ -125,8 +136,11 @@ def main() -> int:
     # Upplysning: mappningstabellerna och de tre dokumenten har inget eget id.
     # Där är ett par ett begrepp och ett beslut som nämns i samma stycke
     # (dokumenten) eller på samma rad i tabellen med dess kommentar (mapping/).
+    # Måttet är grovt: att två saker nämns ihop betyder inte att texten stöder
+    # sig på beslutet för just det begreppet.
     print()
     print("Upplysning, påverkar inte slutkoden:")
+    total_near = total_lacking = 0
     others = sorted((root / "mapping").glob("*.yaml")) + [root / d for d in DOCUMENTS]
     for path in others:
         if not path.exists():
@@ -144,8 +158,9 @@ def main() -> int:
             f"  {path}: {len(near)} par av beslut och begrepp som nämns ihop, "
             f"{len(lacking)} där beslutet saknar begreppets id"
         )
-        for number, concept_id in lacking:
-            print(f"    beslut {number}: {concept_id}")
+        total_near += len(near)
+        total_lacking += len(lacking)
+    print(f"  Summa: {total_near} par, {total_lacking} där beslutet saknar begreppets id")
 
     print()
     if open_pairs or dangling or unused:
