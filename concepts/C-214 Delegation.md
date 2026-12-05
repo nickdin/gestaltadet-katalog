@@ -31,7 +31,7 @@ Ansvaret för det omslutande styrobjektet stannar hos den som delegerar. Dit hö
 
 Varje mandat under högsta ledningen är delegerat. Positionen har sitt mandat därför att någon ovanför har lämnat det dit. Högsta ledningens mandat kommer utifrån: generaldirektörens ur regeringens instruktion, styrelsens från bolagets ägare.
 
-En delegation kan vara begränsad till en aspekt ([[C-004 Aspekt]]). Den aspektbaserade styrningen ([[C-006 Aspektbaserad styrning]]) har ett sådant mandat. Det har också kallats utdelat mandat. Den delegationen flyttar inget ägande: varje styrobjekt behåller sin ägare. Den som har aspektens mandat fastställer reglerna men beslutar aldrig i ett enskilt fall.
+En delegation kan vara begränsad till en aspekt ([[C-004 Aspekt]]). Den aspektbaserade styrningen ([[C-006 Aspektbaserad styrning]]) har ett sådant mandat. Den delegationen flyttar inget ägande: varje styrobjekt behåller sin ägare. Den som har aspektens mandat fastställer reglerna men beslutar aldrig i ett enskilt fall.
 
 Delegation av ärendebeslut ([[C-181 Ärendebeslut]]) lämnar över beslutanderätt, som är lagens ord, men inget mandat. Den som beslutar i ärendet får inget styrobjekt och ingen ram och fastställer ingen styrning. Den delegationen flyttar inget ansvar i katalogens mening. Linjechefen ([[C-207 Linjechef]]) svarar för de faktiska ärendena, och processägaren ([[C-206 Processägare]]) för hur handläggningen är upplagd, inför lösningsägaren som svarar för hela utformningen. Det ansvar en tjänsteman har för sitt eget beslut ligger utanför katalogen. Attesträtten är också beslutanderätt. Den som attesterar förbrukar ur en ram som redan är satt men håller den inte.
 

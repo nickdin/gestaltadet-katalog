@@ -34,7 +34,7 @@ Arkitekturen har två sorters delar. Arkitekturprinciperna ([[C-040 Arkitekturpr
 
 ## Motsvarigheter
 
-ISO 42010 säger detsamma: varje system har en arkitektur, beskriven eller inte. Standardens definition från 2022 räknar principerna till arkitekturen: grundläggande begrepp och egenskaper samt styrande principer för realisering och utveckling. Enligt en annan läsning har ett objekt som är byggt utan ritning struktur men ingen arkitektur. Katalogen följer inte den läsningen.
+ISO 42010 säger detsamma: varje system har en arkitektur, beskriven eller inte. Standardens definition från 2022 räknar principerna till arkitekturen: grundläggande begrepp och egenskaper samt styrande principer för realisering och utveckling. Enligt en annan läsning har ett objekt struktur men ingen arkitektur när det är byggt utan ritning. Katalogen följer inte den läsningen.
 
 ## Exempel
 
