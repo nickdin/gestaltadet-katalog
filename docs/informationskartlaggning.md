@@ -61,7 +61,7 @@ Exempel: Ta fram statistik har tre fynd, ett per perspektiv.
 
 Arkitekten läser samma karta i arkitekturarbetet med informationsförsörjningen och ser en brist. Datalagret hämtar Förening ur Ärendesystemet och inte ur Föreningsregistret, som är källan. Antalet medlemmar skiljer sig därför ibland mellan datalagret och Föreningsregistret. Myndigheten har ingen regel om att en kopia hämtas ur källan. Den som har [[C-117 Arkitekturansvar|arkitekturansvaret]] bedömer bristen som en svaghet, eftersom skillnaden redan finns.
 
-En skillnad är inget fynd. Analysenheten har satt samman Utbetalningar per kommun ur Utbetalning och Förening. Utbetalningar per kommun är öppen, fast Utbetalning är intern. En sammanställning som visar mindre än sina informationsobjekt får en lägre rad.
+En skillnad är inget fynd. Analysenheten har satt samman Utbetalningar per kommun ur Utbetalning och Förening. Utbetalningar per kommun är öppen, fast Utbetalning är intern. En [[C-162 Sammanställning|sammanställning]] som visar mindre än sina informationsobjekt får en lägre rad.
 
 ## Steg 6: låt den som har mandatet besluta om varje fynd
 
