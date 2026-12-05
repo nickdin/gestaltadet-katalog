@@ -22,7 +22,7 @@ En sammanställning är en lista, en rapport eller ett utdrag. Den är alltid en
 
 Ändamålet avgör vilka uppgifter ([[C-161 Uppgift]]) som ingår i sammanställningen. Ändamålet kommer från den behandling ([[C-168 Behandling]]) som gav upphov till sammanställningen: det är dess behandlingsändamål ([[C-163 Behandlingsändamål]]), dataskyddets ändamål, inte styrningens ([[C-022 Ändamål]]).
 
-Ett begrepp, ingen elementtyp: i lagret står en sammanställning som en representation som ger form åt de informationsobjekt den hämtar uppgifter ur, ett eller flera. Förteckningen över alla föreningars företrädare hos Myndigheten för föreningsstöd är en Excelfil med uppgifter ur Företrädare och Förening, och den ger form åt de två. Uppgifterna i en sammanställning är uppgifter i de informationsobjekt den ger form åt.
+Ett begrepp, ingen elementtyp. I lagret står en sammanställning som en representation, och den ger form åt varje informationsobjekt som dess uppgifter kommer ur, ett eller flera. Förteckningen över alla föreningars företrädare hos Myndigheten för föreningsstöd är en Excelfil med uppgifter ur Företrädare och Förening, och den ger form åt de två. Uppgifterna i en sammanställning är uppgifter i de informationsobjekt den ger form åt.
 
 Mellan två informationsobjekt används associeras med ([[C-099 associeras med]]), specialiserar ([[C-063 specialiserar]]), består av ([[C-062 består av]]) och aggregerar ([[C-100 aggregerar]]) som i en vanlig informationsmodell. Ingen av dem är ett tecken på en sammanställning. Sammanställningen känns igen på att den är en representation.
 
