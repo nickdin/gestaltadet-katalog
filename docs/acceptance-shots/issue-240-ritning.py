@@ -128,7 +128,7 @@ def with_terms(sentence):
 
 
 def type_source(type_id):
-    """Där provet läser relationstypen: (källans namn, den läsa meningen), eller (källans namn, None) om den inte säger det.
+    """Där provet läser relationstypen: (källans namn, den lästa meningen), eller (källans namn, None) om den inte säger det.
 
     Typen får stå på en rad bara när provet har läst den här. Lagrets begreppsfiler binder
     Lösning (C-055) 'realiserar' inte till någon typ, så för realiseras av (C-094) är källan beslut 27.
