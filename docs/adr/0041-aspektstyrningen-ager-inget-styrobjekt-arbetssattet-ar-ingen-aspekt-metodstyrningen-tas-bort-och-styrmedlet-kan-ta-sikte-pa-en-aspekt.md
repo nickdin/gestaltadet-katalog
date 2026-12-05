@@ -15,8 +15,8 @@ Katalogen sade inte heller varifrån en aspektbaserad styrning har sin befogenhe
 ## Beslut
 
 - **Indelningen i objektbaserad och aspektbaserad styrning håller.** Den objektbaserade styrningen äger sitt styrobjekt genom mandat. Den aspektbaserade äger inget styrobjekt. Myndighetens generaldirektör äger utvecklingsportföljen. Ekonomichefen styr kostnaden i portföljen, i handläggningen och i Ärendesystemet utan att äga något av dem.
-- **Aspektstyrningens mandat är utdelat och begränsat till en aspekt.** Ägaren av det omslutande styrobjektet delar ut det, och ägandet stannar hos den ägaren. Generaldirektören ger ekonomichefen rätt att fastställa ekonomiregler för hela myndigheten. Mandat (`C-189`) behåller sin definition.
-- **Aspektens styrmedel binder ägaren.** Ägaren beslutar inom dem. Ett undantag avgör den som gav båda sina mandat. Chefen för Bidragsenheten kan inte sätta regeln om personalbudgeten åt sidan, och ekonomichefen kan inte besluta om handläggningen. Generaldirektören avgör.
+- **Aspektstyrningens mandat är utdelat och begränsat till en aspekt.** Ägaren av det omslutande styrobjektet delar ut det, och ägandet stannar hos den ägaren. Ett sådant utdelat mandat är i dag en Delegation (`C-214`) som är begränsad till en aspekt. Generaldirektören ger ekonomichefen rätt att fastställa ekonomiregler för hela myndigheten. Mandat (`C-189`) behåller sin definition.
+- **Aspektens styrmedel binder ägaren.** Ägaren beslutar inom dem. Ett undantag, i dag Avvikelse (`C-213`), avgör den som gav båda sina mandat. Chefen för Bidragsenheten kan inte sätta regeln om personalbudgeten åt sidan, och ekonomichefen kan inte besluta om handläggningen. Generaldirektören avgör.
 - **Aspekterna är fyra, och listan är sluten.** Arbetssätt är ingen aspekt. En aspekt gäller tvärs över alla perspektiv. Säkerheten gäller handläggningen, informationsobjektet Företrädare och Ärendesystemet. Handboken för handläggning av stöd gäller bara handläggningen.
 - **Varje aspekt kan bära en styrning, och katalogen namnger dem den behöver.** Säkerhet (`C-112`) och Juridik (`C-113`) får ingen namngiven styrning nu.
 - **Metod är Arbetssätt (`C-196`).** Metod står kvar som tillåten term. Ett arbetssätt kan beskrivas med de element lagret redan har, som ett återanvändbart mönster för beteendet. När en organisation antar arbetssättet står mönstret i en referensarkitektur (`C-041`).
@@ -30,7 +30,7 @@ Katalogen sade inte heller varifrån en aspektbaserad styrning har sin befogenhe
 - **En namngiven styrning per aspekt**, med två nya begrepp för säkerheten och juridiken. Två begrepp utan användning kostar mer än luckan. Avvisat.
 - **Arbetssätt som en sort av referensarkitektur.** Scrum finns innan någon antagit det, och en referensarkitektur är antagen. Avvisat.
 - **Metodstyrning kvar som begrepp eller som hänvisning i Arbetssätt (`C-196`).** Ordet ska inte vara med som begrepp. Avvisat.
-- **En relation till Aspekt per sort av styrmedel.** [[0037-arkitekturen-finns-alltid-bararen-bar-bedomningar-hallningen-ar-intern-paverkan-regeln-lamnar-inget-bedomningsutrymme-och-principen-star-i-en-barare-som-den-med-mandat-faststaller|Beslut 37]] avvisade den för arkitekturprincipen. En relation på familjen säger samma sak en gång. Avvisat.
+- **En relation till Aspekt per sort av styrmedel.** [[0037-arkitekturen-finns-alltid-bararen-bar-bedomningar-hallningen-ar-intern-paverkan-regeln-lamnar-inget-bedomningsutrymme-och-principen-star-i-en-barare-som-den-med-mandat-faststaller|Beslut 37]] avvisade den för arkitekturprincipen (`C-040`). En relation på familjen säger samma sak en gång. Avvisat.
 
 ## Konsekvenser
 

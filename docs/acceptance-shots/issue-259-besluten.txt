@@ -1,0 +1,148 @@
+Ärende #259: besluten nämner id:t för varje begrepp som hänvisar till dem, prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-259-besluten.py
+Ett par är en fil i concepts/ och ett beslut i docs/adr/ som filen länkar till. Provet räknar de par där beslutets text saknar begreppets id.
+If wrong (ett beslut som en begreppssida länkar till saknar begreppets id, och paret är inte listat som felaktig hänvisning): slutkod 1, raden FALLER och paret utskrivet under "Par där beslutet saknar begreppets id".
+If wrong (ett par är listat som felaktig hänvisning fast beslutet nämner id:t): slutkod 1 och raden "Listat som felaktigt men beslutet nämner id:t".
+If wrong (fler par än de fyra har listats som felaktiga för att få räkningen till 0): raden "Par listade som felaktiga hänvisningar" visar ett högre tal än 4 och skriver ut paren.
+
+Read back (bas 41b18ba, slutkod 1): Par där beslutet saknar begreppets id: 23, och 4 par listade som felaktiga hänvisningar. Tillsammans 27 par där beslutet saknar id:t.
+Read back (grenen, slutkod 0): Par där beslutet saknar begreppets id: 0, och 4 par listade som felaktiga hänvisningar.
+Read back (felaktig kopia 1 av grenen, slutkod 1): Par där beslutet saknar begreppets id: 1, beslut 0014: Verksamhetsprocess (C-130).
+Read back (felaktig kopia 2 av grenen, slutkod 1): Listat som felaktigt men beslutet nämner id:t: beslut 0070, C-123.
+Read back (kopia 3 av grenen, slutkod 0): Listat som felaktigt, och hänvisningen finns inte längre: beslut 0070, C-123.
+
+De fyra par som är listade som felaktiga hänvisningar står i provets lista FELAKTIGA med skälet för vart och ett. I de paren säger beslutet ingenting om begreppet, och varken beslutet eller begreppssidan är ändrad.
+
+Kopia 3 är inget fel. Den visar vad provet gör när någon senare tar bort en felaktig hänvisning ur en begreppssida: provet håller och säger att raden i listan inte längre behövs.
+
+Upplysningen sist i varje utskrift gäller mapping/ och tre dokument under docs/. Den räknar begrepp och beslut som nämns i samma stycke eller på samma rad i en tabell. Måttet är grovt och påverkar inte slutkoden. Ingen fil utanför docs/adr/ är ändrad, så talen är nästan desamma på basen och på grenen.
+
+--- På basen 41b18ba, före ändringen (slutkod 1) ---
+Par av begreppssida och beslut som sidan länkar till: 439
+Par där beslutet nämner begreppets id: 412
+Par listade som felaktiga hänvisningar: 4
+  beslut 0023: associeras med (C-099)
+  beslut 0023: Sammanställning (C-162)
+  beslut 0048: Verksamhetsförmåga (C-069)
+  beslut 0070: Team (C-123)
+Par där beslutet saknar begreppets id: 23
+  beslut 0014: flödar till (C-097)
+  beslut 0014: Verksamhetsprocess (C-130)
+  beslut 0014: Verksamhetsobjekt (C-159)
+  beslut 0014: Verksamhetsaktivitet (C-175)
+  beslut 0019: Bärare (C-016)
+  beslut 0020: Lösningsstyrning (C-047)
+  beslut 0020: Ram (C-210)
+  beslut 0026: Applikation (C-071)
+  beslut 0026: Värde (C-195)
+  beslut 0030: ansvarar för (C-208)
+  beslut 0031: Verksamhetsbeteende (C-157)
+  beslut 0031: ansvarar för (C-208)
+  beslut 0035: Styrobjekt (C-003)
+  beslut 0035: Lösningsstyrning (C-047)
+  beslut 0036: Lösningsstyrning (C-047)
+  beslut 0041: Arkitekturprincip (C-040)
+  beslut 0041: Avvikelse (C-213)
+  beslut 0041: Delegation (C-214)
+  beslut 0047: Portföljstyrning (C-044)
+  beslut 0047: Lösningsstyrning (C-047)
+  beslut 0053: Verksamhetsdomän (C-008)
+  beslut 0064: Verksamhetsbeteende (C-157)
+  beslut 0064: Processägare (C-206)
+
+Upplysning, påverkar inte slutkoden:
+  mapping/archimate.yaml: 78 par av beslut och begrepp som nämns ihop, 46 där beslutet saknar begreppets id
+  mapping/aris.yaml: 19 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/bacm.yaml: 84 par av beslut och begrepp som nämns ihop, 26 där beslutet saknar begreppets id
+  mapping/bmm.yaml: 24 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/bpmn.yaml: 10 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/cmmn.yaml: 8 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/dmn.yaml: 1 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/sbvr.yaml: 7 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/sdmn.yaml: 6 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/uml.yaml: 65 par av beslut och begrepp som nämns ihop, 26 där beslutet saknar begreppets id
+  mapping/vdml.yaml: 61 par av beslut och begrepp som nämns ihop, 28 där beslutet saknar begreppets id
+  docs/lagar.md: 5 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  docs/informationskartlaggning.md: 5 par av beslut och begrepp som nämns ihop, 3 där beslutet saknar begreppets id
+  docs/formbibliotek.md: 0 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  Summa: 373 par, 132 där beslutet saknar begreppets id
+
+FALLER: spåret från beslut till begrepp är inte helt.
+
+--- På grenen, efter ändringen (slutkod 0) ---
+Par av begreppssida och beslut som sidan länkar till: 439
+Par där beslutet nämner begreppets id: 435
+Par listade som felaktiga hänvisningar: 4
+  beslut 0023: associeras med (C-099)
+  beslut 0023: Sammanställning (C-162)
+  beslut 0048: Verksamhetsförmåga (C-069)
+  beslut 0070: Team (C-123)
+Par där beslutet saknar begreppets id: 0
+
+Upplysning, påverkar inte slutkoden:
+  mapping/archimate.yaml: 78 par av beslut och begrepp som nämns ihop, 45 där beslutet saknar begreppets id
+  mapping/aris.yaml: 19 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/bacm.yaml: 84 par av beslut och begrepp som nämns ihop, 26 där beslutet saknar begreppets id
+  mapping/bmm.yaml: 24 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/bpmn.yaml: 10 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/cmmn.yaml: 8 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/dmn.yaml: 1 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/sbvr.yaml: 7 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/sdmn.yaml: 6 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/uml.yaml: 65 par av beslut och begrepp som nämns ihop, 25 där beslutet saknar begreppets id
+  mapping/vdml.yaml: 61 par av beslut och begrepp som nämns ihop, 27 där beslutet saknar begreppets id
+  docs/lagar.md: 5 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  docs/informationskartlaggning.md: 5 par av beslut och begrepp som nämns ihop, 3 där beslutet saknar begreppets id
+  docs/formbibliotek.md: 0 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  Summa: 373 par, 129 där beslutet saknar begreppets id
+
+HÅLLER: varje beslut nämner id:t för varje begrepp som länkar till det.
+
+--- Felaktig kopia 1 av grenen (slutkod 1) ---
+Kopian är grenen med ett id struket ur ett beslut: i beslut 14 står "En verksamhetsprocess har en egen start" i stället för "En verksamhetsprocess (`C-130`) har en egen start". Provet föll på det paret och på inget annat.
+Par av begreppssida och beslut som sidan länkar till: 439
+Par där beslutet nämner begreppets id: 434
+Par listade som felaktiga hänvisningar: 4
+  beslut 0023: associeras med (C-099)
+  beslut 0023: Sammanställning (C-162)
+  beslut 0048: Verksamhetsförmåga (C-069)
+  beslut 0070: Team (C-123)
+Par där beslutet saknar begreppets id: 1
+  beslut 0014: Verksamhetsprocess (C-130)
+
+Upplysning, påverkar inte slutkoden:
+  mapping/archimate.yaml: 78 par av beslut och begrepp som nämns ihop, 45 där beslutet saknar begreppets id
+  mapping/aris.yaml: 19 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/bacm.yaml: 84 par av beslut och begrepp som nämns ihop, 26 där beslutet saknar begreppets id
+  mapping/bmm.yaml: 24 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/bpmn.yaml: 10 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/cmmn.yaml: 8 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/dmn.yaml: 1 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/sbvr.yaml: 7 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  mapping/sdmn.yaml: 6 par av beslut och begrepp som nämns ihop, 1 där beslutet saknar begreppets id
+  mapping/uml.yaml: 65 par av beslut och begrepp som nämns ihop, 25 där beslutet saknar begreppets id
+  mapping/vdml.yaml: 61 par av beslut och begrepp som nämns ihop, 27 där beslutet saknar begreppets id
+  docs/lagar.md: 5 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  docs/informationskartlaggning.md: 5 par av beslut och begrepp som nämns ihop, 3 där beslutet saknar begreppets id
+  docs/formbibliotek.md: 0 par av beslut och begrepp som nämns ihop, 0 där beslutet saknar begreppets id
+  Summa: 373 par, 129 där beslutet saknar begreppets id
+
+FALLER: spåret från beslut till begrepp är inte helt.
+
+--- Felaktig kopia 2 av grenen (slutkod 1) ---
+Kopian är grenen med raden "Team (`C-123`)." tillagd sist i beslut 70, fast paret står kvar i listan FELAKTIGA. Provet föll med:
+Listat som felaktigt men beslutet nämner id:t: beslut 0070, C-123
+FALLER: spåret från beslut till begrepp är inte helt.
+
+--- Kopia 3 av grenen (slutkod 0) ---
+Kopian är grenen där länken till beslut 70 är borttagen ur Team (C-123). Provet höll med:
+Par där beslutet saknar begreppets id: 0
+Listat som felaktigt, och hänvisningen finns inte längre: beslut 0070, C-123
+HÅLLER: varje beslut nämner id:t för varje begrepp som länkar till det.
+
+Kommando: interlingua check .
+Kontrollen går igenom också på basen. Den vaktar att lagret fortfarande håller och bevisar ingen ändring.
+If wrong (en ändring i ett beslut har brutit en länk eller ett id i lagret): raden slutar inte "no violations".
+Read back (bas 41b18ba): check: 212 files, no violations
+Read back (grenen): check: 212 files, no violations
