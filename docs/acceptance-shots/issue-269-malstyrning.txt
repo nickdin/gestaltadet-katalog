@@ -1,6 +1,8 @@
 Prov för #269, Målstyrning begreppsmodell. Körs från lagrets rot: python3 docs/acceptance-shots/issue-269-malstyrning.py
 
-Körning på basen (627f4cc), före ändringen:
+If wrong (om pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) vore kvar som association, rutan Effekt (C-024) visade den gamla definitionen, pilen "härleds ur" saknade eller gick från Ändamål (C-022) till sig själv, Initiativ (C-012) bar ordet "påverkar" eller en pil vore borttagen): provet skriver en rad FEL för var och en, slutar med FALLER och slutkod 1.
+
+=== Körning på basen (627f4cc), en kopia i scratchpad med provet inlagt
 layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 15 pilar
   e13: C-172 -> C-024, etikett "är en", ihålig triangel nej
   FEL: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har inte den ihåliga triangeln som "Är en typ av" har i teckenförklaringen
@@ -21,3 +23,42 @@ layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 15 pilar
   pilar kvar av de 15 som fanns: 15
 FALLER: 9 fel
 slutkod 1
+Read back (bas 627f4cc): FALLER: 9 fel, slutkod 1. Pilen e13 är en association med etiketten "är en", Effekts ruta visar den gamla definitionen i modellen och i bilden, ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022), och Initiativs pilar bär "påverkar".
+
+=== Körning på grenen, efter ändringen (commit 006a9f4)
+layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 16 pilar
+  e13: C-172 -> C-024, etikett "", ihålig triangel ja
+  definition ur begreppets fil: "verkan hos verksamheten eller styrobjektet som följer av ett val eller en förändring"
+  i modellen: finns; i bilden: finns
+  pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 1
+  Initiativ (C-012) "åstadkommer" C-172: 1 pil
+  Initiativ (C-012) "utvecklar" C-069: 1 pil
+  Initiativ (C-012) "prövas mot" C-017: 1 pil
+  pilar kvar av de 15 som fanns: 15
+HÅLLER: ritningen stämmer med lagret på alla fem punkter
+slutkod 0
+Read back (gren 006a9f4): HÅLLER: ritningen stämmer med lagret på alla fem punkter, slutkod 0. 16 pilar: de 15 som fanns och den nya "härleds ur" från Mål (C-017) till Ändamål (C-022).
+
+=== Felaktiga kopior av grenen, gjorda i scratchpad; provet kördes i varje kopia
+--- kopia: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) ritad åt fel håll
+  FEL: väntade en pil från Verksamhetsförändring (C-172) till Effekt (C-024), fann 0
+  FEL: pilen e13 går inte längre från C-172 till C-024, utan ('C-024', 'C-172')
+FALLER: 2 fel
+slutkod 1
+--- kopia: modellen har den nya definitionen men bilden visar den gamla
+  FEL: bilden visar inte begreppets definition i rutan Effekt (C-024)
+FALLER: 1 fel
+slutkod 1
+--- kopia: den nya pilen "härleds ur" går från Ändamål (C-022) till Ändamål, inte från Mål (C-017)
+  FEL: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
+FALLER: 1 fel
+slutkod 1
+--- kopia: pilen från Initiativ (C-012) till Verksamhetsförmåga (C-069) bär "påverkar" och inte "utvecklar"
+  FEL: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
+FALLER: 1 fel
+slutkod 1
+--- kopia: pilen e15 från Bärare (C-016) till Styrmedel (C-015) är borttagen
+  FEL: pilen e15 (C-016 -> C-015) är borttagen
+FALLER: 1 fel
+slutkod 1
+Read back (felaktiga kopior): alla fem kopior ger FALLER och slutkod 1, var och en med raden FEL för just det som gjordes fel.
