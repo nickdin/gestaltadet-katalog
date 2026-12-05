@@ -1,0 +1,28 @@
+Ärende #303: Informationsområde (C-198) har sina begreppsrelationer. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-303-relationer.py [rot]
+
+Provet läser fyra saker. Den första är fyra begreppsrelationer under associative: i begreppens filer: Informationsområde (C-198) består av Informationsobjekt (C-060), Informationsområde (C-198) kan bestå av Informationsområde (C-198), Informationsägare (C-167) ansvarar för Informationsområde (C-198) och Lösning (C-055) aggregerar Informationsområde (C-198). Den andra är att anmärkningen i ansvarar för (C-208) nämner området i meningen om vad relationen går till. Den tredje är orden i Informationsområde (C-198) och beslut 101: ingen av dem säger "en egen uppgift", och meningen om hemmet säger vems förekomsterna är. Den fjärde är att skälet för Informationsområde (C-198) i de tre mappningstabellerna slutar med ärendets nummer.
+
+Det troligaste misstaget är att skriva en relation åt fel håll, så att Informationsobjekt (C-060) består av Informationsområde (C-198). Det näst troligaste är att lägga området i anmärkningen i ansvarar för (C-208) men glömma relationen i Informationsägare (C-167), eller tvärtom.
+
+If wrong (en relation saknas eller går åt fel håll eller anmärkningen i ansvarar för nämner inte området eller ett av orden står kvar): slutkod 1, raden FALLER och en rad per fel med begreppets id eller filens namn.
+
+Read back (bas f9cd89c): slutkod 1. Rad 1 säger 0 av 4, rad 2 säger nämns INTE, rad 3 säger 2 ställen och säger INTE, rad 4 säger 0 av 3 tabeller.
+1. Begreppsrelationerna: 0 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns INTE
+3. Orden: "en egen uppgift" på 2 ställen, meningen om hemmet säger INTE vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 0 av 3 tabeller
+FALLER:
+- C-198: relationen Informationsområde (C-198) består av Informationsobjekt (C-060) står inte under associative:
+- C-198: relationen Informationsområde (C-198) kan bestå av Informationsområde (C-198) står inte under associative:
+- C-167: relationen Informationsägare (C-167) ansvarar för Informationsområde (C-198) står inte under associative:
+- C-055: relationen Lösning (C-055) aggregerar Informationsområde (C-198) står inte under associative:
+- C-208: meningen om vad relationen går till nämner inte Informationsområde (C-198)
+- C-198: anmärkningen säger "en egen uppgift"
+- docs/adr/0101: beslutet säger "en egen uppgift"
+- C-198: meningen om hemmet säger inte vems förekomsterna är: Området hör hemma i förmågan ([[C-069 Verksamhetsförmåga]]) där förekomsterna skapas.
+- mapping/archimate.yaml: skälet för Informationsområde (C-198) slutar inte med (gestaltadet-katalog #290)
+- mapping/aris.yaml: skälet för Informationsområde (C-198) slutar inte med (gestaltadet-katalog #290)
+- mapping/uml.yaml: skälet för Informationsområde (C-198) slutar inte med (gestaltadet-katalog #290)
+slutkod 1
