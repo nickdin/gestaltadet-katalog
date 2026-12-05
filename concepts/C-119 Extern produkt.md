@@ -14,4 +14,4 @@ generic: "[[C-014 Produkt]]"
 
 ## Exempel
 
-Verksamhetsbidraget till föreningarna; Boendet i en hyrd lägenhet; årsredovisningen till ägaren.
+Verksamhetsbidrag till föreningarna; Boende i en hyrd lägenhet; årsredovisningen till ägaren.

@@ -29,4 +29,4 @@ Katalogen säger inte att decentralisering alltid är bättre. En liten verksamh
 
 ## Exempel
 
-Behåller generaldirektören hos Myndigheten för föreningsstöd beslutet om varje anställning är det vald centralisering. Vd hos Brinkstadsbostäder avgör varje avvägning mellan fler bovärdar och en ändrad process för felanmälan. Det har ingen valt. Det följer av att teknisk chef äger Felanmälan och kontorscheferna håller bovärdarna. Får en gruppchef för tillsynen inte välja stickprovens storlek går frågan till chefen för Register- och tillsynsenheten. Måste den chefen i sin tur fråga generaldirektören är det centralisering i två led.
+Behåller generaldirektören hos Myndigheten för föreningsstöd beslutet om varje anställning är det vald centralisering. Vd hos Brinkstadsbostäder avgör varje avvägning mellan fler bovärdar och en ändrad process för felanmälan. Det har ingen valt. Det följer av att teknisk chef äger Felhanteringen och kontorscheferna håller bovärdarna. Får en gruppchef för tillsynen inte välja stickprovens storlek går frågan till chefen för Register- och tillsynsenheten. Måste den chefen i sin tur fråga generaldirektören är det centralisering i två led.

@@ -15,7 +15,7 @@ generic: '[[C-014 Produkt]]'
 
 ## Anmärkning
 
-Verksamhetsprodukten är det organisationen finns till för att leverera. Myndigheten för föreningsstöd finns till för föreningarna, och Verksamhetsbidraget är dess verksamhetsprodukt. Brinkstadsbostäder finns till för hyresgästerna, och Boendet i en hyrd lägenhet är bolagets. Verksamhetsprodukten fullgör organisationens uppdrag ([[C-149 Uppdrag]]) mot mottagaren, och den är det verksamhetsuppföljningen följer.
+Verksamhetsprodukten är det organisationen finns till för att leverera. Myndigheten för föreningsstöd finns till för föreningarna, och Verksamhetsbidrag är dess verksamhetsprodukt. Brinkstadsbostäder finns till för hyresgästerna, och Boende i en hyrd lägenhet är bolagets. Verksamhetsprodukten fullgör organisationens uppdrag ([[C-149 Uppdrag]]) mot mottagaren, och den är det verksamhetsuppföljningen följer.
 
 Mottagaren avgör om en produkt är en verksamhetsprodukt. Rapporten om föreningslivets utveckling fullgör också ett uppdrag, men myndigheten finns inte till för regeringen. Regeringen gör en bedömning med rapporten, och den är ett bedömningsunderlag ([[C-221 Bedömningsunderlag]]). Det som lämnas inom organisationen är aldrig en verksamhetsprodukt. Mottagaren producerar med det, och då är det en leveransprodukt ([[C-174 Leveransprodukt]]), eller bedömer med det.
 

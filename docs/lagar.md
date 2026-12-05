@@ -40,7 +40,7 @@ Källa: Melvin E. Conway, How Do Committees Invent? (1968).
 
 I katalogen: provet för ett snitt i Lösning (C-055) frågar om ägaren kan besluta över varje komponent innanför. En lösnings hemdomän ska rymma produktionen som utför dess beteende. Snittet mellan lösningar och snittet mellan ansvar måste alltså göras tillsammans.
 
-Exempel: fastighetssystemets moduler Hyra och Teknisk förvaltning följer bolagets avdelningar, och lösningarna Hyra och Felanmälan har fått samma gräns.
+Exempel: fastighetssystemets moduler Hyra och Teknisk förvaltning följer bolagets avdelningar, och lösningarna Hyresadministrationen och Felhanteringen har fått samma gräns.
 
 ## Parnas regel: dela där ett beslut kan gömmas
 
@@ -60,4 +60,4 @@ Källa: Charles Perrow, Normal Accidents (1984).
 
 I katalogen: Koppling (C-211) är måttet på ett snitt, mellan lösningar och mellan ansvar. En tät koppling som går att lösa blir ett initiativ. En som inte går att lösa bär ägaren som en bedömning.
 
-Exempel: modulerna i fastighetssystemet delar grunddata och release. En ändring i Hyra tvingar fram en ändring i Felanmälan.
+Exempel: modulerna i fastighetssystemet delar grunddata och release. En ändring i lösningen Hyresadministrationen tvingar fram en ändring i lösningen Felhanteringen.

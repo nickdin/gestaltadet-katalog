@@ -20,7 +20,7 @@ associative:
 
 ## Anmärkning
 
-Ramen anger vad en överordnad styrning tilldelar: pengar, personal, tid, för en period. Resursen ([[C-122 Resurs]]) är det verksamheten förfogar över. Ramen säger hur mycket av det styrobjektet får förbruka. Årsramen för lösningen Felanmälan är raden i budgeten som säger vad teknisk chef får förbruka. Pengarna och bovärdarna är resurserna. Den står i en bärare ([[C-016 Bärare]]): budgeten, verksamhetsplanen eller regleringsbrevet.
+Ramen anger vad en överordnad styrning tilldelar: pengar, personal, tid, för en period. Resursen ([[C-122 Resurs]]) är det verksamheten förfogar över. Ramen säger hur mycket av det styrobjektet får förbruka. Årsramen för lösningen Felhanteringen är raden i budgeten som säger vad teknisk chef får förbruka. Pengarna och bovärdarna är resurserna. Den står i en bärare ([[C-016 Bärare]]): budgeten, verksamhetsplanen eller regleringsbrevet.
 
 Ramen följer mandatet ([[C-189 Mandat]]). Den som har mandatet över ett styrobjekt håller dess ram, och den som äger det omslutande styrobjektet sätter ramen: domänägaren för lösningen, ledningen för domänen. Delegeras ett styrobjekt ([[C-214 Delegation]]) följer ramen med: den som delegerar sätter ramen, och den som tar emot håller den. Ramen går till lösningen ([[C-055 Lösning]]), aldrig till förmågan, som får målet. Pengaflödet självt är ekonomistyrning ([[C-050 Ekonomistyrning]]) och ritas inte.
 
@@ -34,4 +34,4 @@ Ett begrepp, ingen egen typ, under Styrmedel ([[C-015 Styrmedel]]). Ritas ramen 
 
 ## Exempel
 
-Anslaget i regleringsbrevet; affärsplanens underhållsbudget per områdeskontor; årsramen för Felanmälan som lösning; 2 miljoner kronor och två utvecklare på halvtid till initiativet automatisk beräkning av verksamhetsbidraget.
+Anslaget i regleringsbrevet; affärsplanens underhållsbudget per områdeskontor; årsramen för lösningen Felhanteringen; 2 miljoner kronor och två utvecklare på halvtid till initiativet automatisk beräkning av verksamhetsbidraget.

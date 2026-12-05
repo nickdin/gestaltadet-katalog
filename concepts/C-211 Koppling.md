@@ -33,4 +33,4 @@ Ordet är Charles Perrows, ur Normal Accidents (1984), där tät koppling tillsa
 
 ## Exempel
 
-Fastighetssystemets moduler delar grunddata och release: tät koppling mellan Felanmälan och Hyra. Ansökningshandläggningen använder leveransprodukten Registeruppgifter om föreningar: lös koppling. Processen Åtgärda en felanmälan och bovärdarnas ärenden: tät koppling mellan det teknisk chef och kontorscheferna håller. Målet för Beräkning av bidrag skärps utan att målet för Bedömning av rätt till bidrag ändras: lös koppling mellan två förmågor.
+Fastighetssystemets moduler delar grunddata och release: tät koppling mellan Felhanteringen och Hyresadministrationen. Ansökningshandläggningen använder leveransprodukten Registeruppgifter om föreningar: lös koppling. Processen Åtgärda en felanmälan och bovärdarnas ärenden: tät koppling mellan det teknisk chef och kontorscheferna håller. Målet för Beräkning av bidrag skärps utan att målet för Bedömning av rätt till bidrag ändras: lös koppling mellan två förmågor.

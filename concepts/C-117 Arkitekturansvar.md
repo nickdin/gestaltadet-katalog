@@ -25,7 +25,7 @@ Arkitekturansvaret ger inget ägarskap och är inget mandat ([[C-189 Mandat]]). 
 
 Till ansvaret hör att ta fram förslag till målarkitektur, utformade enligt principerna. Ägaren väljer och fastställer. Myndigheten för föreningsstöd har två förslag för lösningen Ansökningshandläggningen: manuell beräkning med en ny mall och automatisk beräkning. Den som bär arkitekturansvaret svarar för tre saker. Förslagen finns när generaldirektören ska välja. De följer principerna som redan är fastställda. De hänger ihop med resten av myndighetens arkitektur. Valet svarar generaldirektören för.
 
-Den som bär arkitekturansvaret väntar inte på en beställning. Håller nuläget inte mot principerna eller målen ska hen säga det och föreslå ett målläge. IT-chefen hos Brinkstadsbostäder räknar inför affärsplanen de avvägningar om Felanmälan som gick till vd under året. Hen skriver sedan bedömningen ([[C-185 Bedömning]]) att ordningen är en svaghet.
+Den som bär arkitekturansvaret väntar inte på en beställning. Håller nuläget inte mot principerna eller målen ska hen säga det och föreslå ett målläge. IT-chefen hos Brinkstadsbostäder räknar inför affärsplanen de avvägningar om Felhanteringen som gick till vd under året. Hen skriver sedan bedömningen ([[C-185 Bedömning]]) att ordningen är en svaghet.
 
 Arkitekturansvaret är inte en arkitekturdomän: en domän har ett eget uppdrag, medan arkitekturarbete tjänar någon annans.
 

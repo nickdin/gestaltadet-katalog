@@ -25,4 +25,4 @@ MerchandiseOffering i Business Architecture Core Metamodel (BACM) är en produkt
 
 ## Exempel
 
-det utbetalda bidraget, en såld bostadsrätt; en hyrd lägenhet är ingen vara, den förblir bolagets, och Boendet i en hyrd lägenhet är en produkt som bara aggregerar verksamhetstjänster.
+det utbetalda bidraget, en såld bostadsrätt; en hyrd lägenhet är ingen vara, den förblir bolagets, och Boende i en hyrd lägenhet är en produkt som bara aggregerar verksamhetstjänster.
