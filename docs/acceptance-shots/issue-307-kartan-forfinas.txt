@@ -1,0 +1,54 @@
+Ärende #307: sidan Informationskartläggning sa att kartan förfinas när ett perspektiv kräver det, till exempel när personnumret behöver bli ett eget objekt. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-307-kartan-forfinas.py [rot]
+
+Provet läser fyra saker i docs/informationskartlaggning.md: meningen som börjar med Kartan förfinas och exemplet efter den, meningar som nämner personnumret tillsammans med ordet objekt, meningen om när kartan delar ett objekt, och stycket före den ändrade meningen. Rad 3 och 4 är vakter: de går igenom också på basen.
+
+Det troligaste misstaget är att byta exemplet men låta skälet stå kvar, så att kartan fortfarande förfinas när ett perspektiv kräver det. Kopia 1 gör det.
+
+If wrong (meningen om när kartan förfinas ger ett annat skäl än att verksamheten börjar hantera en del av ett objekt för sig eller sidan nämner personnumret tillsammans med ordet objekt): slutkod 1, raden FALLER och en rad per fel.
+
+Read back (bas 187020c): slutkod 1. Rad 1 säger att meningen inte lyder som väntat, och rad 2 säger 1 mening.
+1. Kartan förfinas: 1 mening, lyder INTE som väntat, exemplet följer INTE
+2. Meningar som nämner personnumret tillsammans med ordet objekt: 1
+3. Kartan delar ett objekt först när verksamheten hanterar delen för sig: 1 mening
+4. Stycket före meningen lyder som förut: ja
+FALLER:
+- meningen om när kartan förfinas lyder inte som väntat: ['Kartan förfinas när ett perspektiv kräver det, till exempel när personnumret behöver bli ett eget objekt.']
+- exemplet med Utsatt roll följer inte direkt efter meningen om när kartan förfinas
+- en mening nämner personnumret tillsammans med ordet objekt: Kartan förfinas när ett perspektiv kräver det, till exempel när personnumret behöver bli ett eget objekt.
+
+Read back (gren 2b01eb3): slutkod 0. Rad 1 säger att meningen lyder som väntat och att exemplet följer, och rad 2 säger 0 meningar.
+1. Kartan förfinas: 1 mening, lyder som väntat, exemplet följer
+2. Meningar som nämner personnumret tillsammans med ordet objekt: 0
+3. Kartan delar ett objekt först när verksamheten hanterar delen för sig: 1 mening
+4. Stycket före meningen lyder som förut: ja
+GÅR IGENOM
+
+Tre felaktiga kopior av grenen 2b01eb3, var och en med ett fel:
+
+Read back (kopia 1 där skälet är kvar och bara exemplet är bytt så att kartan förfinas när ett perspektiv kräver det, till exempel när Utsatt roll behöver bli ett eget objekt): slutkod 1. Rad 1 säger att meningen inte lyder som väntat och att exemplet inte följer.
+1. Kartan förfinas: 1 mening, lyder INTE som väntat, exemplet följer INTE
+2. Meningar som nämner personnumret tillsammans med ordet objekt: 0
+3. Kartan delar ett objekt först när verksamheten hanterar delen för sig: 1 mening
+4. Stycket före meningen lyder som förut: ja
+FALLER:
+- meningen om när kartan förfinas lyder inte som väntat: ['Kartan förfinas när ett perspektiv kräver det, till exempel när Utsatt roll behöver bli ett eget objekt.']
+- exemplet med Utsatt roll följer inte direkt efter meningen om när kartan förfinas
+
+Read back (kopia 2 där stycket efter den rätta meningen också säger Personnumret är ett eget objekt på kartan): slutkod 1. Rad 1 säger att exemplet inte följer direkt, och rad 2 säger 1 mening.
+1. Kartan förfinas: 1 mening, lyder som väntat, exemplet följer INTE
+2. Meningar som nämner personnumret tillsammans med ordet objekt: 1
+3. Kartan delar ett objekt först när verksamheten hanterar delen för sig: 1 mening
+4. Stycket före meningen lyder som förut: ja
+FALLER:
+- exemplet med Utsatt roll följer inte direkt efter meningen om när kartan förfinas
+- en mening nämner personnumret tillsammans med ordet objekt: Personnumret är ett eget objekt på kartan.
+
+Read back (kopia 3 där meningen om när kartan delar ett objekt är struken): slutkod 1. Rad 3 säger 0 mening.
+1. Kartan förfinas: 1 mening, lyder som väntat, exemplet följer
+2. Meningar som nämner personnumret tillsammans med ordet objekt: 0
+3. Kartan delar ett objekt först när verksamheten hanterar delen för sig: 0 mening
+4. Stycket före meningen lyder som förut: ja
+FALLER:
+- meningen om när kartan delar ett objekt står 0 gånger, en väntas
