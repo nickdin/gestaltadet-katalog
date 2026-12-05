@@ -1,0 +1,41 @@
+Ärende #305: sidan Informationskartläggning och kartan med fynd säger samma sak, och meningen om en summering är ersatt. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-305-sidan.py [--fil KARTA] [--sida SIDA]
+
+Provet läser de fem fyndraderna i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg, ur den inbäddade ritningen och ur bilden, och jämför varje mening med avsnittet Steg 5 på docs/informationskartlaggning.md. Det jämför också de klassord som sidan ger rutorna, känslig, öppen och intern, med rutornas klassord i kartan. Dessutom bär det de tre kontrollerna ur issue-256-proven-224.py som saknade ersättare: ordet "analysfunktion" saknas, dataskyddsfyndets meningar står ordagrant i exemplet, och de gamla ritningsnamnen saknas. Rad 28 på sidan läses inte.
+
+Meningen "En summering får klassas lägre än sina delar" står i rad 5 i kartan och på rad 64 på sidan. Den är ersatt med "En sammanställning som visar mindre än sina informationsobjekt får en lägre rad." i kartans inbäddade ritning och bild och på rad 64. Meningen står kvar i exemplet docs/exempel/myndigheten-for-foreningsstod.md rad 191, som ärendet inte äger.
+
+If wrong (en rad, ett klassord eller en mening skiljer sig mellan kartan och sidan, den gamla meningen står kvar, bilden är inte ritad om, eller en av de tre kontrollerna ur det äldre provet bryts): slutkod 1 och raden FALLER, med en rad per fel.
+
+Read back (bas 187020c, kartan och sidan som förut): slutkod 1; 4 felrader. Kontrollerna 1, 2, 4, 5 och 6 håller på basen och är vakter över det som redan gällde; det som faller är kontroll 3, den gamla meningen.
+- meningen "En summering får klassas lägre än sina delar." står kvar, i rad 5, i bilden eller på sidan
+- rad 5 i kartan har inte meningen "En sammanställning som visar mindre än sina informationsobjekt får en lägre rad."
+- bilden har inte meningen ...
+- sidan har inte meningen ...
+
+Read back (gren fix-305-on-293-244): slutkod 0.
+1. Fyndraderna: 5 rader i kartan, 0 fel mot sidan och bilden
+2. Klassorden: sidan ger 3 rutor ett klassord, 0 som rutan säger emot
+3. Meningen om en lägre rad: i rad 5 ja, i bilden ja, i avsnittet ja
+4. Ordet "analysfunktion": 0 ställen där det står kvar
+5. Dataskyddsfyndet: 2 meningar, 0 som inte står i exemplet
+6. De gamla ritningsnamnen: 0 ställen där de står kvar
+HÅLLER
+
+Read back (felaktiga kopior av grenens sida, en mening ändrad per kopia, alla med slutkod 1):
+- rad 1: "hela myndigheten" ändrat till "bara enheten": row-1 står inte ordagrant på sidan
+- rad 4: Ärendesystemet och Föreningsregistret bytt plats: row-4 står inte ordagrant på sidan
+- rad 5: klassorden bytta: row-5 står inte ordagrant, och två rader om att sidan säger emot rutornas klassord
+- den gamla meningen tillbaka: den gamla meningen står kvar och sidan saknar den nya
+- klassordet "känslig" ändrat till "öppen" för Riskindikator per förening: row-1 står inte ordagrant, och sidan säger emot rutans klassord
+
+Read back (felaktiga kopior av grenens karta, båda med slutkod 1):
+- rad 4 ändrad bara i den inbäddade ritningen, bilden inte ritad om: bilden har inte raden som den inbäddade ritningen har den
+- rad 4 ändrad och ritad om med draw.io: row-4 står inte ordagrant på sidan
+
+Read back (de tre kontrollerna ur det äldre provet, en felaktig kopia av lagret per kontroll, alla med slutkod 1):
+- ordet Analysfunktionen tillagt sist i exemplet: docs/exempel/myndigheten-for-foreningsstod.md: ordet står kvar
+- meningen i dataskyddsfyndet i exemplet ändrad: meningen i cellen row-2 står inte i exemplet
+- ritningsnamnet "Analysfunktionen karta" tillagt i docs/agents/domain.md: nämner det gamla namnet
+Kopiorna gjordes i arbetskopian och ändringarna är tagna tillbaka.
