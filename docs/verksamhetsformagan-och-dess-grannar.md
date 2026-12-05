@@ -84,7 +84,7 @@ Tillsyn         |                   | använder
 
 Den som använder en produkt utför inte förmågan som lämnar den. Register- och tillsynsenheten tar emot Riskindikator per förening, och enheten står ändå inte vid Analys på kartan.
 
-En produkt utan delar har exakt en förmåga som lämnar den. Två förmågor som lämnar samma produkt är ett fynd eller en sammansatt produkt. Brinkstadsbostäder har en sammansatt produkt: Boende i en hyrd lägenhet består av Hyresförhållande och Felavhjälpning. Lösningen Hyresadministrationen erbjuder Hyresförhållande, och lösningen Felhanteringen erbjuder Felavhjälpning. Verksamhetsbidraget blandar en prövning och en utbetalning, men det ger inga delar. Det är en produkt ur en lösning.
+En produkt utan delar har exakt en förmåga som lämnar den. Två förmågor som lämnar samma produkt är ett fynd eller en sammansatt produkt. Brinkstadsbostäder har en sammansatt produkt: Boende i en hyrd lägenhet består av Hyresförhållande och Felavhjälpning. Lösningen Hyresadministrationen erbjuder Hyresförhållande, och lösningen Felhanteringen erbjuder Felavhjälpning. Verksamhetsbidrag blandar en prövning och en utbetalning, men produkten har inga delar. Det är en produkt ur en lösning.
 
 En andra tabell visar förmågans mål per produkt. Målet för Bidragsprövning är tiden till ett beslut. Målet för Beräkning av bidrag är högst ett felräknat belopp på hundra beslut. Projektbidrag är ett antaget fall: myndigheten har bidragssorten, men exemplet har ingen produkt med det namnet.
 
