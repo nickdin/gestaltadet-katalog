@@ -1,0 +1,10 @@
+Läst på gestaltadet.se 2026-12-06 efter bygget av main f6fcece (arbetsflödet Publicera katalogen, körning 47581238124, success). Gäller #292 och #252.
+
+If wrong (bygget för #292 är rött eller sajten visar de gamla exemplen): körningen slutar failure, och sidan file/C-166/ visar exemplet med kopian i en bovärds e-post.
+Read back (bygget): körning 47581238124 för f6fcece, completed success.
+Read back (file/C-166/): sidan svarar och exemplet säger kravet på en timme vid en vattenläcka, för telefonnumrets skull; ingen mening om en kopia i en bovärds e-post. Ordet driftavtal står kvar på rad 29 i begreppet, utanför exemplet.
+Read back (file/C-101/): exemplet säger Bankkonto, som Förening aggregerar.
+
+If wrong (ritningen syns inte på ritningssidan): sidan katalog/drawings/ nämner inte ritningen Arkitektur två vägar från produkt till förmåga.
+Read back (katalog/drawings/): sidan svarar 200 och nämner ritningens namn två gånger.
+Read back (artikeln): katalog/document/docs/verksamhetsformagan-och-dess-grannar.md/ svarar 200 och nämner ritningens namn en gång.
