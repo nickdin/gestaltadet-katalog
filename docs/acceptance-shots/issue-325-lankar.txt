@@ -1,0 +1,9 @@
+Prov för #325, 2026-12-05: artikeln Verksamhetsförmågan och dess grannar länkar Arbetssätt (C-196), Målgrupp (C-145), Informationsobjekt (C-060), Verksamhetsprocess (C-130) och Ansvar (C-209) första gången de nämns.
+
+Körs från katalogens rot: python3 docs/acceptance-shots/issue-325-lankar.py
+
+If wrong (ett begrepp saknar länk där det nämns första gången): provet skriver en rad FEL med begreppet och raden, och slutar FALLER.
+Read back (main 3591357): FALLER: 5 av 5 begrepp är inte länkade första gången de nämns.
+Read back (grenen fix-325-on-207): HÅLLER: alla 5 begrepp är länkade första gången de nämns.
+Read back (felaktig kopia, länken på rad 3 borttagen och Ansvar länkat först senare): FEL: Ansvar (C-209) nämns först på rad 3 utan länk till begreppet.
+Read back (felaktig kopia, Målgrupp olänkad): FEL: Målgrupp (C-145) nämns först på rad 150 utan länk till begreppet.
