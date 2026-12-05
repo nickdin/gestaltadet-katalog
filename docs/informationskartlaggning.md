@@ -25,7 +25,7 @@ Arkitekten fångar också vilka lagringsytor beteendet använder. På kartan har
 
 I intervjun sveper arkitekten också över lagringsytorna. Svepet hittar det som inget beteende når, till exempel en fil som ingen längre använder.
 
-Kartan får börja grovt. Första dagen räcker ett [[C-198 Informationsområde|informationsområde]] med en ägare. Klassen står i klassningsförteckningen, på områdets rad. Kartan förfinas när verksamheten börjar hantera en del av ett objekt för sig. Bostadsbolaget Brinkstadsbostäder hanterar de utsatta rollerna för sig, och därför är Utsatt roll ett eget objekt på kartan.
+Kartan får börja grovt. Första dagen räcker ett [[C-198 Informationsområde|informationsområde]] med en ägare. Klassen står i klassningsförteckningen, på områdets rad. Kartan förfinas när verksamheten börjar hantera en del av ett objekt för sig. Bostadsbolaget Brinkstadsbostäder hanterar de utsatta [[C-074 Roll|rollerna]] för sig, och därför är Utsatt roll ett eget objekt på kartan.
 
 Exempel: Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager i myndighetens analysplattform. Datalagret innehåller också kopior av Förening och Företrädare. Analysenheten sätter samman Utbetalningar per kommun och räknar fram Riskindikator per förening. Ansökan kommer in som ett ansökningsformulär. I datalagret har Ansökan en annan form, ansökningstabellen. Riskindikator per förening har formen riskindikatortabellen. På kartan finns också en Excelfil i enhetens grupprum.
 
