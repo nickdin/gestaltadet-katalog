@@ -1,5 +1,7 @@
 # Nivån i en klass beror på värdet i en uppgift: värsta fallet gäller, eller delmängden blir ett eget informationsobjekt, och en förteckning i ett exemplar är ändå en typ
 
+*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar två punkter här. Golvet gäller inte längre: en delmängd blir ett eget Informationsobjekt (`C-060`) när verksamheten hanterar den för sig, inte för att den klassas eller regleras för sig. Förteckningen över utsatta roller visar Utsatt roll och har dess klass.*
+
 *[[0058-nulaget-bar-inga-beslut-ur-informationshanteringens-perspektiv-klassen-fasts-pa-objektet-kraven-pa-behandlingen-och-mangden-gor-aldrig-klassen-hogre|Beslut 58]] skärper en punkt här. Nuläget visar delmängden som ett eget informationsobjekt först när verksamheten hanterar den för sig. Fram till dess står uppdelningen i målarkitekturen.*
 
 Beslutat av Nicklas 3 november 2026, i ett samtal. Han avvisade att öppna uppgiften som elementtyp, eftersom det skulle riva upp [[0018-uppgift-sammanstallning-och-behandling-ar-begrepp-inte-elementtyper|beslut 18]], [[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|24]] och [[0030-informationsomradet-ar-ett-begrepp-utan-elementtyp-ett-informationsobjekt-som-bestar-av-sina-objekt-varje-objekt-har-ett-hem-och-nivan-far-vara-grov|30]] utan att behövas.

@@ -1,5 +1,7 @@
 # Klassen är informationsobjektet, tillståndsmaskinen är tillståndsvyn, användningsfallet är tjänsten, värdemängd är ett begrepp, och UML tas in för läsarnas skull utan tveksamma rader
 
+*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] förtydligar en punkt här. Värdemängd (`C-197`) ritas aldrig som ruta, som förut. Referensdata (`C-203`) är informationsobjektet vars förekomster är värdena, och värdemängden står som text vid uppgiften.*
+
 Beslutat av Nicklas 2 november 2026, när katalogen ställdes mot Unified Modeling Language (UML) 2.5.1. Det var den sista av de tre standarder som [[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]] tog in. Beslutet avgör hur katalogen förhåller sig till UML i den del katalogen möter, byggsten för byggsten, och vad katalogen saknade som UML visade.
 
 ## Sammanhang

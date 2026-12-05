@@ -1,5 +1,7 @@
 # Informationsområdet är ett begrepp utan elementtyp, ett informationsobjekt som består av sina objekt, varje objekt har ett hem, och nivån får vara grov
 
+*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar en punkt här. Skärregeln i Informationsobjekt (`C-060`) är inte längre ett golv. Nivån väljs efter vad verksamheten behöver hålla reda på och hur den hanterar informationen, och att något klassas eller regleras för sig är aldrig ensamt ett skäl att bryta ut det.*
+
 *[[0101-informationsomradet-ar-en-egen-elementtyp-en-gruppering-utan-forekomster-och-varje-informationsobjekt-ligger-direkt-i-exakt-ett-omrade|Beslut 101]] ändrar fyra punkter här. Informationsområde (`C-198`) är en egen elementtyp och inget Informationsobjekt (`C-060`): en gruppering utan förekomster. Regeln om hemmet lyder nu "Varje informationsobjekt ligger direkt i exakt ett område. Ett område får ligga i ett annat område, högst ett." Ett område får stå utan informationsobjekt, så det grova är inte längre ett informationsobjekt som nya objekt läggs under. Och relationen består av (`C-062`) är inget tecken på ett område.*
 
 *Meningen att ett område aldrig förfinas genom att det delas gäller inte längre i den formen. Ett område delas när dess förmåga delas, och bara då ([[0071-ett-informationsomrade-delas-nar-dess-formaga-delas-hemmet-ligger-da-alltid-i-en-del-och-beslutet-om-bidrag-skapas-i-bedomningen|beslut 71]]).*

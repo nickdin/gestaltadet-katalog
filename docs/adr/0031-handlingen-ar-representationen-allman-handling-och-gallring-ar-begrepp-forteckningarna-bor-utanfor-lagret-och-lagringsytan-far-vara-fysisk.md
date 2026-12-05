@@ -1,5 +1,7 @@
 # Handlingen är representationen, allmän handling och gallring är begrepp, förteckningarna bor utanför lagret, och lagringsytan får vara fysisk
 
+*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar två punkter här. En Uppgift (`C-161`) som omfattas av sekretess är inget eget informationsobjekt, och paragrafen står inte i någon beskrivning i lagret: den står i organisationens förteckning utanför lagret. En Representation (`C-085`) har klassen hos de informationsobjekt den visar och får en egen rad i klassningsförteckningen bara när den visar mindre eller mer än objekten gör.*
+
 *Grillningen av ärende #67 den 5 december 2026 förtydligar en punkt här. Det som avvisades under "Gallringsfrist som regel (`C-020`) med representationen som styrobjekt" var att rita fristen i lagret med representationen som styrobjekt. Fristen är ändå en Regel (`C-020`): "ansökan om bidrag gallras tio år efter avslutat ärende" är en regel som informationshanteringsplanen bär. Regeln registreras inte som element i lagret. Där står planen som Bärare (`C-016`), och raderna stannar i planen.*
 
 *[[0100-sammanstallningen-ar-en-representation-inget-informationsobjekt-strukturen-ar-informationsagarens-och-listan-linjechefens|Beslut 100]] ändrar en punkt här. Registerutdraget och filen för dataportabilitet är fortfarande sammanställningar, men en Sammanställning (`C-162`) är nu ett slag av Representation (`C-085`) och inget informationsobjekt.*

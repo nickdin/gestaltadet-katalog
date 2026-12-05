@@ -1,5 +1,7 @@
 # Nuläget bär inga beslut ur informationshanteringens perspektiv, klassen fästs på objektet, kraven på behandlingen, och mängden gör aldrig klassen högre
 
+*[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar en punkt här. En Sammanställning (`C-162`) klassas inte alltid för sig. Den är en Representation (`C-085`) och har klassen hos de informationsobjekt den visar, den högsta av dem. Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör, och Linjechefen (`C-207`) för enheten som tar fram den beslutar raden.*
+
 *[[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|Beslut 64]] ändrar en punkt här. Informationshanteringen har tre perspektiv, inte fyra, och informationssäkerheten håller förteckningen över kraven på behandlingarna.*
 
 *[[0060-grundnivan-i-klassningen-ar-ett-beslut-av-informationsagaren-aldrig-tystnad-och-den-nar-objektet-genom-egen-rad-eller-omradets-rad|Beslut 60]] ändrar en punkt här. Huvudfrågan i informationssäkerheten är om informationsägaren har tagit ställning till varje objekt på kartan, själv eller genom området. Frågan om en baslinje är avgjord där, med ordet grundnivå.*
