@@ -20,6 +20,8 @@ nesting_relation_type: composed_of
 associative:
   - concept: '[[C-069 Verksamhetsförmåga]]'
     label: hör hemma i
+  - concept: '[[C-060 Informationsobjekt]]'
+    label: består av
 ---
 # C-198 Informationsområde
 
