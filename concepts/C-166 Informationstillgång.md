@@ -48,4 +48,4 @@ Lagret bär inga beslut ur regelverken. Klassen står i klassningsförteckningen
 
 Föreningsregistret, förteckningen över alla föreningars företrädare och Analysenhetens grupprum hos Myndigheten för föreningsstöd.
 
-Åtgärda en felanmälan hos bostadsbolaget behöver Hyresgäst inom en timme vid en vattenläcka, för telefonnumrets skull. Teknisk chef ställer kravet som processägare. I fastighetssystemet uppfylls kravet av driftavtal och säkerhetskopiering. I en kopia i en bovärds e-post uppfylls det inte alls.
+Åtgärda en felanmälan hos bostadsbolaget behöver Hyresgäst inom en timme vid en vattenläcka, för telefonnumrets skull. Samma process klarar flera dagar utan Hyresavtal. Teknisk chef ställer båda kraven som processägare.
