@@ -1,5 +1,7 @@
 # Informationskartläggning är ett arbetssätt: en gemensam karta, fyra perspektiv, verksamheten gör arbetet, och varvet slutar när varje fynd har ett beslut
 
+*[[0075-andamalet-star-i-registret-over-behandling-for-att-lagen-kraver-det-och-den-rattsliga-grunden-for-att-organisationen-valjer-det|Beslut 75]] preciserar två ställen här: huvudfrågan för dataskydd och punkten "Kartan bär bara nivån i varje klass". Lagen kräver bara ändamålet i registret över behandling, som beslutet här kallar registerförteckningen. Kravet står i artikel 30 i dataskyddsförordningen. Den rättsliga grunden står i registret för att organisationen väljer det.*
+
 *[[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|Beslut 64]] ändrar två punkter här. Perspektiven är tre: informationsförsörjningen är arkitekturarbete och inget perspektiv. Varvet slutar när de tre perspektivens fynd har beslut.*
 
 *[[0068-en-kopierad-representation-ger-ingen-ny-handlingstyp-men-innehall-i-ny-form-med-nytt-syfte-i-ett-annat-beteende-gor-det|Beslut 68]] ändrar exemplets tredje fynd. Planen saknar en rad för ansökningstabellen i datalagret, som är en egen handlingstyp. Fyndet gäller inte kopior.*
