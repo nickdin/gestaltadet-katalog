@@ -257,8 +257,8 @@ def check_picture_form(line, picture, cell, form, ends):
     elif kind == 'romb' and not filled:
         fail(f'pilen {line}: rombens fyllning i bilden är inte fylld, och en ofylld romb betyder aggregerar (C-100), inte består av (C-062)')
     if nearest != form[1] or distances[nearest] > NEAR:
-        fail(f'pilen {line}: bildens {kind} sitter vid {ends[nearest]} ({distances[nearest]:.0f} från rutan), '
-             f'men ska sitta vid {ends[form[1]]}')
+        fail(f'pilen {line}: bilden har en {kind} vid {ends[nearest]} ({distances[nearest]:.0f} från rutan), '
+             f'men den ska sitta vid {ends[form[1]]}')
     return f'bilden: {described}'
 
 
