@@ -1,0 +1,164 @@
+Ärende #262: besluten och sidan Besluten bakom katalogen lämnar gestaltadet.se. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-262-besluten.py
+
+Provet bygger sajten med interlingua publish i en tillfällig mapp utanför lagret och läser de byggda sidorna. A är arbetskopian. B är en kopia av arbetskopian där ändringen är gjord ogjord. C är basen f02b5d4.
+
+If wrong (mappen docs/adr eller sidan om besluten står kvar under documents i settings.yaml): slutkod 1 och raden FALLER. Fråga 1 svarar nej och skriver ut raden ur settings.yaml. Fråga 2 svarar nej och räknar sidorna för beslut och länkarna till dem på den byggda sajten. Fråga 3 svarar nej, för meningen på Så märks texterna räknar då inte 95 texter färre.
+If wrong (posten är borta men sidan ligger kvar i docs/ med sin märkning eller README.md säger att besluten publiceras): slutkod 1 och raden FALLER. Fråga 4 eller fråga 5 svarar nej och säger vad som står kvar.
+
+Read back (bas f02b5d4): slutkod 1 och FALLER. Sajten visar 96 sidor för beslut eller för sidan om dem. Meningen lyder 5 av 749 texter är granskade.
+Read back (gren 4a8a262): slutkod 0 och HÅLLER. Sajten visar 0 sidor för beslut och 0 länkar till dem. Meningen lyder 4 av 654 texter är granskade och räknar 95 texter färre än på B och på basen. Det är 94 beslut och sidan om dem.
+Read back (felaktig kopia 1 där mappen står kvar i settings.yaml): slutkod 1 och FALLER. Sajten visar 95 sidor för beslut och meningen räknar 749 texter.
+Read back (felaktig kopia 2 där sidan inte är flyttad och står som eget dokument): slutkod 1 och FALLER. Sajten visar sidan Besluten bakom katalogen och meningen räknar 655 texter.
+Read back (felaktig kopia 3 där märkningen står kvar i docs/adr/README.md): slutkod 1 och FALLER. Fråga 4 svarar att sidan bär märkningen.
+Read back (felaktig kopia 4 där README.md säger att besluten publiceras som sidor): slutkod 1 och FALLER. Fråga 5 svarar nej.
+
+Talen i meningen: antalet granskade går från 5 till 4 därför att sidan Besluten bakom katalogen var en godkänd text. Antalet texter går från 749 till 654. Grenen är mätt utan artikeln som #207 lägger till under documents i samma våg.
+
+Historiksidan (history/) återger commit-meddelanden, och de nämner besluten med ord. Provet läser den sidan på länkar och inte på ord, och skriver ut att det gör så.
+
+## På basen f02b5d4, före ändringen (slutkod 1)
+
+1. documents: i settings.yaml nämner varken mappen docs/adr eller sidan om besluten: nej, - folder: docs/adr; introduction: docs/besluten-bakom-katalogen.md
+   bygge A: publish: 1661 files written
+   bygge C: publish: 1661 files written
+2. Sajten A visar inget beslut och ingen sida Besluten bakom katalogen: nej
+   sidor för beslut eller för sidan om dem: 96, först document/docs/adr/0009-utsidan-ar-ett-sjatte-perspektiv.md/index.html
+   länkar till ett beslut eller till sidan om dem: 610, först authorship/index.html -> ../documents/docs/adr/index.html
+   sidor med rubriken Besluten bakom katalogen: 514, först authorship/index.html
+   historiksidan (history/) är läst på länkar och inte på ord
+   meningen på A: 5 av 749 texter är granskade
+3. Meningen räknar lika många texter färre som sajten tappar: nej, kopian B går inte att göra (documents: i settings.yaml nämner redan mappen eller sidan), så ändringen är inte gjord i arbetskopian
+   meningen på basen C (f02b5d4): 5 av 749 texter är granskade; skillnad mot A: 0 texter (upplysning)
+4. Sidan om besluten ligger i docs/adr/README.md, utan märkning och utan meningen om etiketten vid varje beslut: nej, docs/besluten-bakom-katalogen.md finns kvar; docs/adr/README.md finns inte
+5. README.md säger att besluten inte publiceras på gestaltadet.se: nej
+   raden: - Besluten bakom katalogen (`docs/adr/`): varför ett begrepp finns, var gränsen mot grannen går och vad som valdes bort. De publiceras som sidor i katalogen.
+FALLER:
+- documents: i settings.yaml nämner mappen docs/adr eller sidan om besluten
+- sajten visar 96 sidor för beslut eller för sidan om dem
+- sajten har 610 länkar till ett beslut eller till sidan om dem
+- 514 sidor på sajten bär rubriken Besluten bakom katalogen
+- ändringen är inte gjord i arbetskopian, så meningen räknar inga texter färre
+- docs/besluten-bakom-katalogen.md finns kvar
+- docs/adr/README.md finns inte
+- README.md säger inte att besluten inte publiceras på gestaltadet.se
+
+## På grenen 4a8a262, efter ändringen (slutkod 0)
+
+1. documents: i settings.yaml nämner varken mappen docs/adr eller sidan om besluten: ja
+   bygge A: publish: 1565 files written
+   bygge B: publish: 1661 files written
+   bygge C: publish: 1661 files written
+2. Sajten A visar inget beslut och ingen sida Besluten bakom katalogen: ja
+   sidor för beslut eller för sidan om dem: 0
+   länkar till ett beslut eller till sidan om dem: 0
+   sidor med rubriken Besluten bakom katalogen: 0
+   historiksidan (history/) är läst på länkar och inte på ord
+   meningen på A: 4 av 654 texter är granskade
+   meningen på B: 4 av 749 texter är granskade
+3. Meningen räknar 95 texter färre på A än på B, och sajten tappar 94 beslut och sidan om dem, 95 texter: ja
+   meningen på basen C (f02b5d4): 5 av 749 texter är granskade; skillnad mot A: 95 texter (upplysning)
+4. Sidan om besluten ligger i docs/adr/README.md, utan märkning och utan meningen om etiketten vid varje beslut: ja
+5. README.md säger att besluten inte publiceras på gestaltadet.se: ja
+   raden: - Besluten bakom katalogen (`docs/adr/`): varför ett begrepp finns, var gränsen mot grannen går och vad som valdes bort. De är arbetsanteckningar och publiceras inte på gestaltadet.se. Mappens `README.md` säger hur ett beslut är uppbyggt.
+HÅLLER: besluten och sidan om dem är borta från sajten, och meningen räknar dem inte.
+
+## Felaktig kopia 1: mappen står kvar i settings.yaml (slutkod 1)
+
+Kopian är grenen med två rader tillagda först under documents i settings.yaml: "  - folder: docs/adr" och "    introduction: docs/adr/README.md". Provet föll på fråga 1, 2 och 3: sajten visar besluten igen, och meningen räknar 749 texter.
+
+1. documents: i settings.yaml nämner varken mappen docs/adr eller sidan om besluten: nej, - folder: docs/adr; introduction: docs/adr/README.md
+   bygge A: publish: 1660 files written
+   bygge C: publish: 1661 files written
+2. Sajten A visar inget beslut och ingen sida Besluten bakom katalogen: nej
+   sidor för beslut eller för sidan om dem: 95, först document/docs/adr/0009-utsidan-ar-ett-sjatte-perspektiv.md/index.html
+   länkar till ett beslut eller till sidan om dem: 608, först authorship/index.html -> ../documents/docs/adr/index.html
+   sidor med rubriken Besluten bakom katalogen: 513, först authorship/index.html
+   historiksidan (history/) är läst på länkar och inte på ord
+   meningen på A: 4 av 749 texter är granskade
+3. Meningen räknar lika många texter färre som sajten tappar: nej, kopian B går inte att göra (documents: i settings.yaml nämner redan mappen eller sidan), så ändringen är inte gjord i arbetskopian
+   meningen på basen C (f02b5d4): 5 av 749 texter är granskade; skillnad mot A: 0 texter (upplysning)
+4. Sidan om besluten ligger i docs/adr/README.md, utan märkning och utan meningen om etiketten vid varje beslut: ja
+5. README.md säger att besluten inte publiceras på gestaltadet.se: ja
+   raden: - Besluten bakom katalogen (`docs/adr/`): varför ett begrepp finns, var gränsen mot grannen går och vad som valdes bort. De är arbetsanteckningar och publiceras inte på gestaltadet.se. Mappens `README.md` säger hur ett beslut är uppbyggt.
+FALLER:
+- documents: i settings.yaml nämner mappen docs/adr eller sidan om besluten
+- sajten visar 95 sidor för beslut eller för sidan om dem
+- sajten har 608 länkar till ett beslut eller till sidan om dem
+- 513 sidor på sajten bär rubriken Besluten bakom katalogen
+- ändringen är inte gjord i arbetskopian, så meningen räknar inga texter färre
+
+## Felaktig kopia 2: sidan är inte flyttad och står som eget dokument (slutkod 1)
+
+Kopian är grenen där docs/adr/README.md ligger kvar som docs/besluten-bakom-katalogen.md och raden "  - docs/besluten-bakom-katalogen.md" står under documents i settings.yaml. Mappen docs/adr står inte där. Provet föll på fråga 1, 2, 3 och 4: besluten är borta men sidan om dem visas, och meningen räknar 655 texter, en för mycket.
+
+1. documents: i settings.yaml nämner varken mappen docs/adr eller sidan om besluten: nej, - docs/besluten-bakom-katalogen.md
+   bygge A: publish: 1566 files written
+   bygge C: publish: 1661 files written
+2. Sajten A visar inget beslut och ingen sida Besluten bakom katalogen: nej
+   sidor för beslut eller för sidan om dem: 1, först document/docs/besluten-bakom-katalogen.md/index.html
+   länkar till ett beslut eller till sidan om dem: 1, först files/index.html -> ../document/docs/besluten-bakom-katalogen.md/index.html
+   sidor med rubriken Besluten bakom katalogen: 2, först document/docs/besluten-bakom-katalogen.md/index.html
+   historiksidan (history/) är läst på länkar och inte på ord
+   meningen på A: 4 av 655 texter är granskade
+3. Meningen räknar lika många texter färre som sajten tappar: nej, kopian B går inte att göra (documents: i settings.yaml nämner redan mappen eller sidan), så ändringen är inte gjord i arbetskopian
+   meningen på basen C (f02b5d4): 5 av 749 texter är granskade; skillnad mot A: 94 texter (upplysning)
+4. Sidan om besluten ligger i docs/adr/README.md, utan märkning och utan meningen om etiketten vid varje beslut: nej, docs/besluten-bakom-katalogen.md finns kvar; docs/adr/README.md finns inte
+5. README.md säger att besluten inte publiceras på gestaltadet.se: ja
+   raden: - Besluten bakom katalogen (`docs/adr/`): varför ett begrepp finns, var gränsen mot grannen går och vad som valdes bort. De är arbetsanteckningar och publiceras inte på gestaltadet.se. Mappens `README.md` säger hur ett beslut är uppbyggt.
+FALLER:
+- documents: i settings.yaml nämner mappen docs/adr eller sidan om besluten
+- sajten visar 1 sidor för beslut eller för sidan om dem
+- sajten har 1 länkar till ett beslut eller till sidan om dem
+- 2 sidor på sajten bär rubriken Besluten bakom katalogen
+- ändringen är inte gjord i arbetskopian, så meningen räknar inga texter färre
+- docs/besluten-bakom-katalogen.md finns kvar
+- docs/adr/README.md finns inte
+
+## Felaktig kopia 3: märkningen står kvar i docs/adr/README.md (slutkod 1)
+
+Kopian är grenen där docs/adr/README.md börjar med basens rader om godkännandet (authorship, ai-approved, 2026-11-23). Provet föll på fråga 4. Sajten är densamma som grenens, för filen publiceras inte.
+
+1. documents: i settings.yaml nämner varken mappen docs/adr eller sidan om besluten: ja
+   bygge A: publish: 1565 files written
+   bygge B: publish: 1661 files written
+   bygge C: publish: 1661 files written
+2. Sajten A visar inget beslut och ingen sida Besluten bakom katalogen: ja
+   sidor för beslut eller för sidan om dem: 0
+   länkar till ett beslut eller till sidan om dem: 0
+   sidor med rubriken Besluten bakom katalogen: 0
+   historiksidan (history/) är läst på länkar och inte på ord
+   meningen på A: 4 av 654 texter är granskade
+   meningen på B: 4 av 749 texter är granskade
+3. Meningen räknar 95 texter färre på A än på B, och sajten tappar 94 beslut och sidan om dem, 95 texter: ja
+   meningen på basen C (f02b5d4): 5 av 749 texter är granskade; skillnad mot A: 95 texter (upplysning)
+4. Sidan om besluten ligger i docs/adr/README.md, utan märkning och utan meningen om etiketten vid varje beslut: nej, docs/adr/README.md börjar inte med rubriken Besluten bakom katalogen; docs/adr/README.md bär märkningen
+5. README.md säger att besluten inte publiceras på gestaltadet.se: ja
+   raden: - Besluten bakom katalogen (`docs/adr/`): varför ett begrepp finns, var gränsen mot grannen går och vad som valdes bort. De är arbetsanteckningar och publiceras inte på gestaltadet.se. Mappens `README.md` säger hur ett beslut är uppbyggt.
+FALLER:
+- docs/adr/README.md börjar inte med rubriken Besluten bakom katalogen
+- docs/adr/README.md bär märkningen
+
+## Felaktig kopia 4: README.md säger att besluten publiceras som sidor (slutkod 1)
+
+Kopian är grenen där raden om docs/adr/ i README.md har basens mening "De publiceras som sidor i katalogen.". Provet föll på fråga 5.
+
+1. documents: i settings.yaml nämner varken mappen docs/adr eller sidan om besluten: ja
+   bygge A: publish: 1565 files written
+   bygge B: publish: 1661 files written
+   bygge C: publish: 1661 files written
+2. Sajten A visar inget beslut och ingen sida Besluten bakom katalogen: ja
+   sidor för beslut eller för sidan om dem: 0
+   länkar till ett beslut eller till sidan om dem: 0
+   sidor med rubriken Besluten bakom katalogen: 0
+   historiksidan (history/) är läst på länkar och inte på ord
+   meningen på A: 4 av 654 texter är granskade
+   meningen på B: 4 av 749 texter är granskade
+3. Meningen räknar 95 texter färre på A än på B, och sajten tappar 94 beslut och sidan om dem, 95 texter: ja
+   meningen på basen C (f02b5d4): 5 av 749 texter är granskade; skillnad mot A: 95 texter (upplysning)
+4. Sidan om besluten ligger i docs/adr/README.md, utan märkning och utan meningen om etiketten vid varje beslut: ja
+5. README.md säger att besluten inte publiceras på gestaltadet.se: nej
+   raden: - Besluten bakom katalogen (`docs/adr/`): varför ett begrepp finns, var gränsen mot grannen går och vad som valdes bort. De publiceras som sidor i katalogen.
+FALLER:
+- README.md säger inte att besluten inte publiceras på gestaltadet.se
