@@ -1,6 +1,6 @@
 # Verksamhetsförmågan och dess grannar
 
-En förmåga säger vad verksamheten ska kunna, och grannarna säger resten.
+En förmåga säger vad verksamheten ska kunna. Grannarna säger hur det görs, vad det ger och vem som [[C-209 Ansvar|ansvarar]].
 
 En [[C-069 Verksamhetsförmåga|verksamhetsförmåga]] är något verksamheten kan göra, oberoende av hur och av vem det utförs. Sidan är till för den som ska rita en förmågekarta och planera utveckling efter den. En förmågekarta är en bild av verksamhetens förmågor och deras delar. Sidan förklarar förmågan tillsammans med sina grannar: [[C-055 Lösning|lösningen]], [[C-014 Produkt|produkten]], [[C-190 Värdeström|värdeströmmen]], [[C-148 Värdeerbjudande|värdeerbjudandet]], [[C-017 Mål|målet]], [[C-021 Krav|kravet]] och [[C-011 Portfölj|portföljen]].
 
@@ -10,7 +10,7 @@ Sidan följer ett exempel från början till slut: Myndigheten för föreningsst
 
 Förmågan finns för att verksamheten ska kunna planera sin utveckling. Den säger vad som ska bli bättre och hur man vet att det är nått.
 
-Förmågan står kvar när lösning, arbetssätt och organisation byts. Bidragsprövning är att avgöra om en förening har rätt till bidrag och hur mycket. Det ska myndigheten kunna vilket system den än har och vilken enhet som än prövar.
+Förmågan står kvar när lösning, [[C-196 Arbetssätt|arbetssätt]] och organisation byts. Bidragsprövning är att avgöra om en förening har rätt till bidrag och hur mycket. Det ska myndigheten kunna vilket system den än har och vilken enhet som än prövar.
 
 En förmåga skärs därför så att dess mål kan ändras utan att målen för förmågorna bredvid måste ändras. Myndigheten byter från manuell till automatisk beräkning av bidraget. Målet för Beräkning av bidrag står kvar, och planen för Tillsyn rörs inte.
 
@@ -64,7 +64,7 @@ Tre tecken visar att en del kanske inte är en förmåga:
 
 Ett tecken fäller inte delen ensamt. De två kraven fäller. Fördelning av ansökningar på handläggare försvinner om ansökningarna läggs i en gemensam kö, och det är ett tecken. Delen faller först på att ingen vill sätta ett mål för den. Myndigheten bedömer rätten till bidrag innan den räknar ut beloppet. Beräkning av bidrag är ändå en förmåga, för den uppfyller de två kraven.
 
-En lösning realiserar förmågan på den nivå där lösningen är skuren. Ansökningshandläggningen realiserar Bidragsprövning. Delen Beräkning av bidrag har ingen egen lösning, och helhetens lösning bär den. Anta att chefen för Bidragsenheten skär ut Beloppsuträkningen med sina rutiner. Den blir då en mindre lösning som ingår i Ansökningshandläggningen och realiserar delen. En förmågekarta som är finare än lösningarna visar alltså var en lösning kan skäras.
+En lösning realiserar förmågan på den nivå där lösningen är skuren. Ansökningshandläggningen realiserar Bidragsprövning. Delen Beräkning av bidrag har ingen egen lösning, och helhetens lösning bär den. Anta att chefen för Bidragsenheten skär ut Beräkningstjänsten med sina rutiner som en mindre lösning. Den lösningen heter Beloppsuträkningen, ingår i Ansökningshandläggningen och realiserar delen. En förmågekarta som är finare än lösningarna visar alltså var en lösning kan skäras.
 
 ![Bidragsprövning förmåga och lösning](<../layout/Exempel/Bidragsprövning förmåga och lösning.drawio.svg>)
 
@@ -101,7 +101,7 @@ Den andra tabellen tar bara med förmågor som lämnar produkterna i kolumnerna.
 
 Värdeerbjudandet är det myndigheten lovar föreningarna: ett bidrag som går att söka på en kväll och som betalas ut i tid. Erbjudandet bygger på produkten Verksamhetsbidrag. Det har en värdeström, Att få stöd, med stegen ansöka, få beslut och få utbetalning.
 
-Mellan två steg står ett [[C-195 Värde|värde]]. Steget få beslut ger värdet Besked om stödet, och steget få utbetalning förutsätter det. Ordningen mellan stegen säger just det: ett steg förutsätter det värde ett tidigare steg har gett. Ordningen i en process säger något annat, nämligen vilket arbete som följer på vilket.
+Mellan två steg står ett [[C-195 Värde|värde]]. Steget få beslut ger värdet Besked om stödet, och steget få utbetalning förutsätter det. Ordningen mellan stegen säger just det: ett steg förutsätter det värde ett tidigare steg har gett. Ordningen i en [[C-130 Verksamhetsprocess|process]] säger något annat, nämligen vilket arbete som följer på vilket.
 
 Löftet är värdet med en utlovad nivå. Pengar på kontot är värdet. Att pengarna kommer inom fyra månader från ansökan är nivån myndigheten lovar. Löftet är alltså inget mål. Tre saker har var sin plats:
 
@@ -116,7 +116,7 @@ Två vägar går från produkten till förmågan, och de svarar på olika frågo
 - **Den första vägen går genom lösningen och säger var produkten kommer ifrån.** Lösningen erbjuder produkten och realiserar förmågan. Verksamhetsbidrag lämnas av Bidragsprövning ensam. De två tabellerna hör till den vägen.
 - **Den andra vägen går genom värdeströmmen och säger vilka förmågor löftet kräver.** Värdeerbjudandet bygger på produkten, och värdeströmmens steg använder förmågorna. Att få stöd använder flera förmågor: steget få utbetalning använder Utbetalning och återkrav.
 
-Vägarna hålls isär med perspektivet utsatt vid varje begrepp. Produkten hör till [[C-109 Verksamhetsperspektiv|verksamhetsperspektivet]]. Förmågan, värdeströmmen, värdeerbjudandet och värdet hör till [[C-108 Strategiperspektiv|strategiperspektivet]].
+Katalogen håller vägarna isär genom att sätta ut perspektivet vid varje begrepp. Produkten hör till [[C-109 Verksamhetsperspektiv|verksamhetsperspektivet]]. Förmågan, värdeströmmen, värdeerbjudandet och värdet hör till [[C-108 Strategiperspektiv|strategiperspektivet]].
 
 ## Vem som ansvarar för vad
 
@@ -130,7 +130,7 @@ Förmågan och värdeströmmen får olika ansvariga när lösningarna är flera,
 
 Ingenting binder samman två lösningar för samma förmåga. Anta att Bidragsprövning har två lösningar hos två enhetschefer. Ingen av cheferna kan då svara för hela förmågan. Generaldirektören ansvarar, sätter målet och fördelar det på de två lösningsägarna.
 
-Krav och [[C-084 Överenskommelse|överenskommelse]] binder samman stegen i en värdeström. Anta att utbetalningen ligger i en egen lösning hos ekonomichefen. En förening som har väntat sex veckor på pengarna vänder sig ändå till chefen för Bidragsenheten, och ekonomichefen svarar inför hen. Utbetalningen är då en [[C-174 Leveransprodukt|leveransprodukt]] till Ansökningshandläggningen.
+Krav och [[C-084 Överenskommelse|överenskommelse]] binder samman stegen i en värdeström. Anta att utbetalningen ligger i en egen lösning hos ekonomichefen. En förening som har väntat sex veckor på pengarna vänder sig ändå till chefen för Bidragsenheten, och ekonomichefen svarar inför hen. Utbetalning av bidrag är då en [[C-174 Leveransprodukt|leveransprodukt]] till Ansökningshandläggningen.
 
 Ett värdeerbjudande kan bygga på produkter ur flera lösningar. Svarar den ena ägaren inför den andra ansvarar den som erbjuder produkten, som chefen för Bidragsenheten ovan. Annars ansvarar den närmaste som håller alla lösningarna. Brinkstadsbostäder visar det andra fallet. Hyresgästen anmäler själv felet i appen, och fem arbetsdagar är Felhanteringens eget löfte. Teknisk chef svarar därför direkt mot hyresgästen och inte inför uthyrningschefen. För Boende i en hyrd lägenhet, för värdeerbjudandet och för värdeströmmen Att hyra en bostad ansvarar vd.
 
@@ -147,7 +147,7 @@ En [[C-105 Gapanalys|gapanalys]] jämför nuläget med [[C-054 Målarkitektur|m�
 Två förändringar syns inte i kartan. De syns i målen och lösningarna.
 
 - **Ett höjt mål.** Målet för Bidragsprövning går från tre månader till två. Förmågan är densamma, och ett nytt mål ersätter det gamla.
-- **Nya målgrupper och ärendeslag.** Anta att myndigheten börjar lämna ett lokalbidrag. Bidragsprövning är densamma, och det nya syns som ett nytt mål eller en ny lösning.
+- **Nya [[C-145 Målgrupp|målgrupper]] och ärendeslag.** Anta att myndigheten börjar lämna ett lokalbidrag. Bidragsprövning är densamma, och det nya syns som ett nytt mål eller en ny lösning.
 
 ## När ett annat begrepp passar bättre
 
@@ -156,4 +156,4 @@ Förmågan säger vad verksamheten ska kunna. Fyra andra frågor har egna begrep
 - **Hur arbetet går till: processen.** Ordningen i arbetet hör hemma i [[C-130 Verksamhetsprocess|processen]]. Att ansökningarna fördelas på handläggare är ett steg i processen Genomföra ansökningsomgången och ingen förmåga.
 - **Vem som gör arbetet: organisationen.** En [[C-121 Organisationsenhet|organisationsenhet]] utför arbete i en förmåga genom ett [[C-157 Verksamhetsbeteende|beteende]] som enheten tilldelas. Analysenheten och Bidragsenheten utför båda arbete i Analys. Förmågan är densamma, vem som än utför den.
 - **När och i vilken ordning: portföljen.** Portföljens ägare beslutar vad som startar, i vilken ordning och med vilken ram. Man investerar för förmågan, inte i den: pengarna går till initiativet och till lösningen.
-- **Informationen: informationsområdet.** Ett [[C-198 Informationsområde|informationsområde]] hör hemma i förmågan där förekomsterna av dess informationsobjekt skapas. Ansökan, Villkorsbedömning och Beslut om bidrag skapas i Bedömning av rätt till bidrag.
+- **Informationen: informationsområdet.** Ett [[C-198 Informationsområde|informationsområde]] hör hemma i förmågan där förekomsterna av dess [[C-060 Informationsobjekt|informationsobjekt]] skapas. Ansökan, Villkorsbedömning och Beslut om bidrag skapas i Bedömning av rätt till bidrag.
