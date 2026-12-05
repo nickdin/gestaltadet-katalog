@@ -401,8 +401,8 @@ elements:
     unmapped: true
     reason: as VariableAction
 
-  # Interactions (17): the message order between parts, the inside (beslut
-  # 26). The lifelines may be elements the store has, applikationer and
+  # Interactions (17): the message order between parts, the inside.
+  # The lifelines may be elements the store has, applikationer and
   # roller, but what the diagram shows is how they call one another.
   - name: Interaction
     unmapped: true

@@ -50,8 +50,8 @@ elements:
     concepts: [C-141]
   - name: Business Interface
     concepts: [C-138]
-  # A handläggning (C-160) and a verksamhetsaktivitet (C-175, beslut
-  # 22) have no ArchiMate element of their own: each is written out as a
+  # A handläggning (C-160) and a verksamhetsaktivitet (C-175)
+  # have no ArchiMate element of their own: each is written out as a
   # Business Process so that it shows in ArchiMate drawings, the distinction
   # lost on the way out, and a Business Process read in is a
   # verksamhetsprocess, the row's first concept.
