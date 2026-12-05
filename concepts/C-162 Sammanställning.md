@@ -48,7 +48,7 @@ Den potentiella handlingen i tryckfrihetsförordningen 2 kap. 6 § är en samman
 
 ## Motsvarigheter
 
-SDMN:s isCollection, flera av samma, är en sammanställning först när verksamheten hanterar samlingen som en enhet för ett ändamål, som förteckningen över alla företrädare; annars är "flera" bara många-änden på relationen mellan informationsobjekten.
+SDMN:s isCollection, flera av samma, är en sammanställning först när verksamheten hanterar samlingen som en enhet för ett ändamål, som förteckningen över alla föreningars företrädare; annars är "flera" bara många-änden på relationen mellan informationsobjekten.
 
 ## Exempel
 
