@@ -8,9 +8,13 @@ If wrong (fler par än de fyra har listats som felaktiga för att få räkningen
 
 Read back (bas 41b18ba, slutkod 1): Par där beslutet saknar begreppets id: 23, och 4 par listade som felaktiga hänvisningar. Tillsammans 27 par där beslutet saknar id:t.
 Read back (grenen, slutkod 0): Par där beslutet saknar begreppets id: 0, och 4 par listade som felaktiga hänvisningar.
-Read back (felaktig kopia av grenen, slutkod 1): Par där beslutet saknar begreppets id: 1, beslut 0014: Verksamhetsprocess (C-130).
+Read back (felaktig kopia 1 av grenen, slutkod 1): Par där beslutet saknar begreppets id: 1, beslut 0014: Verksamhetsprocess (C-130).
+Read back (felaktig kopia 2 av grenen, slutkod 1): Listat som felaktigt men beslutet nämner id:t: beslut 0070, C-123.
+Read back (kopia 3 av grenen, slutkod 0): Listat som felaktigt, och hänvisningen finns inte längre: beslut 0070, C-123.
 
 De fyra par som är listade som felaktiga hänvisningar står i provets lista FELAKTIGA med skälet för vart och ett. I de paren säger beslutet ingenting om begreppet, och varken beslutet eller begreppssidan är ändrad.
+
+Kopia 3 är inget fel. Den visar vad provet gör när någon senare tar bort en felaktig hänvisning ur en begreppssida: provet håller och säger att raden i listan inte längre behövs.
 
 Upplysningen sist i varje utskrift gäller mapping/ och tre dokument under docs/. Den räknar begrepp och beslut som nämns i samma stycke eller på samma rad i en tabell. Måttet är grovt och påverkar inte slutkoden. Ingen fil utanför docs/adr/ är ändrad, så talen är nästan desamma på basen och på grenen.
 
@@ -95,7 +99,7 @@ Upplysning, påverkar inte slutkoden:
 
 HÅLLER: varje beslut nämner id:t för varje begrepp som länkar till det.
 
---- På en felaktig kopia av grenen (slutkod 1) ---
+--- Felaktig kopia 1 av grenen (slutkod 1) ---
 Kopian är grenen med ett id struket ur ett beslut: i beslut 14 står "En verksamhetsprocess har en egen start" i stället för "En verksamhetsprocess (`C-130`) har en egen start". Provet föll på det paret och på inget annat.
 Par av begreppssida och beslut som sidan länkar till: 439
 Par där beslutet nämner begreppets id: 434
@@ -125,6 +129,17 @@ Upplysning, påverkar inte slutkoden:
   Summa: 373 par, 129 där beslutet saknar begreppets id
 
 FALLER: spåret från beslut till begrepp är inte helt.
+
+--- Felaktig kopia 2 av grenen (slutkod 1) ---
+Kopian är grenen med raden "Team (`C-123`)." tillagd sist i beslut 70, fast paret står kvar i listan FELAKTIGA. Provet föll med:
+Listat som felaktigt men beslutet nämner id:t: beslut 0070, C-123
+FALLER: spåret från beslut till begrepp är inte helt.
+
+--- Kopia 3 av grenen (slutkod 0) ---
+Kopian är grenen där länken till beslut 70 är borttagen ur Team (C-123). Provet höll med:
+Par där beslutet saknar begreppets id: 0
+Listat som felaktigt, och hänvisningen finns inte längre: beslut 0070, C-123
+HÅLLER: varje beslut nämner id:t för varje begrepp som länkar till det.
 
 Kommando: interlingua check .
 Kontrollen går igenom också på basen. Den vaktar att lagret fortfarande håller och bevisar ingen ändring.

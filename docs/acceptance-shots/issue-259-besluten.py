@@ -104,6 +104,7 @@ def main() -> int:
 
     pairs = 0
     missing: list[tuple[str, str, str]] = []
+    existing: set[tuple[str, str]] = set()
     dangling: list[tuple[str, str]] = []
     for path in sorted((root / "concepts").glob("C-*.md")):
         concept_id = path.name[:5]
@@ -113,12 +114,17 @@ def main() -> int:
                 dangling.append((path.name, number))
                 continue
             pairs += 1
+            existing.add((concept_id, number))
             if not mentions(adr[number][1], concept_id):
                 missing.append((number, concept_id, term))
 
     wrong = sorted(m for m in missing if (m[1], m[0]) in FELAKTIGA)
     open_pairs = sorted(m for m in missing if (m[1], m[0]) not in FELAKTIGA)
-    unused = sorted(FELAKTIGA - {(m[1], m[0]) for m in missing})
+    listed_not_missing = FELAKTIGA - {(m[1], m[0]) for m in missing}
+    # Beslutet nämner id:t fast paret är listat som felaktigt: listan stämmer inte.
+    unused = sorted(listed_not_missing & existing)
+    # Begreppssidan länkar inte längre till beslutet: hänvisningen är borttagen.
+    gone = sorted(listed_not_missing - existing)
 
     print(f"Par av begreppssida och beslut som sidan länkar till: {pairs}")
     print(f"Par där beslutet nämner begreppets id: {pairs - len(missing)}")
@@ -130,6 +136,8 @@ def main() -> int:
         print(f"  beslut {number}: {term} ({concept_id})")
     for name, number in dangling:
         print(f"Länk till ett beslut som inte finns: {name} -> {number}")
+    for concept_id, number in gone:
+        print(f"Listat som felaktigt, och hänvisningen finns inte längre: beslut {number}, {concept_id}")
     for concept_id, number in unused:
         print(f"Listat som felaktigt men beslutet nämner id:t: beslut {number}, {concept_id}")
 
