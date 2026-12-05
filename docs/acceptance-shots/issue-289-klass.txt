@@ -1,0 +1,107 @@
+Ärende #289: klassen sätts på informationsobjektet, representationen får en egen rad, och inget bryts ut för att klassas. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-289-klass.py [rot]
+
+Provet läser fem saker: de meningar i concepts/ som ärendets första ruta förbjuder, ärendets två meningar om nivån i Informationsobjekt (C-060), tre meningar om klassen och den egna raden som ska stå med samma ord i Informationsobjekt (C-060), Informationstillgång (C-166), Representation (C-085), Uppgift (C-161) och Behandling (C-168), två meningar om rutan i Värdemängd (C-197) och Referensdata (C-203) med etiketten på begreppsrelationen mellan dem, och beslut 102 med noterna på beslut 18, 29, 30, 31, 40 och 58. Noten söks på sina ord bland noterna överst i beslutet, inte på sin plats.
+
+Det troligaste misstaget är att ta bort golvet i Informationsobjekt (C-060) men lämna ekot i ett annat begrepp: meningen i Uppgift (C-161) om att en uppgift med sekretess är ett eget informationsobjekt med paragrafen i sin beskrivning, eller orden "klassas för sig" om sammanställningen i Informationstillgång (C-166), Behandling (C-168) och Sammanställning (C-162). Det näst troligaste är att skriva regeln om den egna raden med olika ord i de fem begreppen.
+
+If wrong (en mening i concepts/ bryter ut det som klassas eller regleras för sig eller lägger sekretessparagrafen i en beskrivning eller de fem begreppen säger olika saker om klassen eller etiketten är den gamla eller en not saknas): slutkod 1, raden FALLER och en rad per fel med filens namn och meningen.
+
+Read back (bas 241bce5): slutkod 1. Rad 1 säger 14 förbjudna meningar, rad 2 säger 0 av 1 begrepp, rad 3 säger 0 av 5 begrepp tre gånger, rad 4 säger 0 av 2 begrepp två gånger och etiketten "är en fastställd", rad 5 säger 0 fil och 0 av 6 noter.
+1. Förbjudna meningar i concepts/: 14 i 212 filer
+2. Nivån: ärendets två meningar står ord för ord i 0 av 1 begrepp
+3. Samma ord: klassen på informationsobjektet i 0 av 5 begrepp, representationens klass i 0 av 5, den egna raden i 0 av 5
+4. Rutan: värdemängden ritas aldrig som ruta i 0 av 2 begrepp, referensdata är informationsobjektet i 0 av 2, etiketten är "är en fastställd"
+5. Beslut 102: 0 fil, första raden FALLER, Nicklas nämnd 0 gånger i resten, principen i 0 av 1, 0 av 6 noter, 0 länkar dit ur concepts/
+FALLER:
+- C-060 Informationsobjekt.md: det som klassas eller regleras för sig är ett eget objekt: Klassning, ägande och reglering är skäl bland flera, men ett golv: det som klassas, ägs eller regleras för sig är alltid ett eget objekt.
+- C-060 Informationsobjekt.md: personnumret är ett informationsobjekt: Personnumret är ett informationsobjekt, förfallodatumet en uppgift i Faktura ([[0030-informationsomradet-ar-ett-begrepp-utan-elementtyp-ett-informatio
+- C-060 Informationsobjekt.md: golvet för vad som blir ett eget objekt: Blir nivån för hög för de övriga rollerna, hanterar verksamheten de utsatta rollerna för sig, och golvet för vad som blir ett eget informationsobjekt 
+- C-060 Informationsobjekt.md: reglering för sig ger ett eget objekt: Tydligast är fallet när rollen placeras i en säkerhetsskyddsklass: då är den reglerad för sig.
+- C-161 Uppgift.md: personnumret är ett informationsobjekt: En uppgift som verksamheten hanterar som en enhet för sig, som personnumret, är ett eget informationsobjekt.
+- C-161 Uppgift.md: reglering för sig ger ett eget objekt: Sekretessen är det tydligaste fallet av reglering för sig.
+- C-161 Uppgift.md: en uppgift med sekretess är ett eget informationsobjekt: En uppgift som omfattas av sekretess är därför ett eget informationsobjekt, med paragrafen i sin beskrivning.
+- C-162 Sammanställning.md: något klassas för sig: Den nya sammanställningen klassas för sig.
+- C-162 Sammanställning.md: något klassas för sig: Den klassas för sig och får högre konfidentialitet än objekten den bygger på.
+- C-166 Informationstillgång.md: något klassas för sig: En sammanställning ([[C-162 Sammanställning]]) klassas för sig.
+- C-166 Informationstillgång.md: golvet för vad som blir ett eget objekt: Uppgiften ([[C-161 Uppgift]]) ger golvet genom sekretess, känslig personuppgift och säkerhetsskyddsklass så länge den ingår.
+- C-166 Informationstillgång.md: något klassas för sig: Sammanställningen klassas för sig.
+- C-168 Behandling.md: något klassas för sig: En behandling som sätter samman uppgifter ger upphov till en sammanställning ([[C-162 Sammanställning]]), som klassas för sig.
+- C-203 Referensdata.md: det som klassas eller regleras för sig är ett eget objekt: Golvet i informationsobjektet ger gränsen: det som klassas, ägs eller regleras för sig är ett eget objekt.
+- C-060: meningarna om nivån står inte med ärendets ord
+- C-060: saknar meningen: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-166: saknar meningen: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-085: saknar meningen: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-161: saknar meningen: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-168: saknar meningen: Klassen sätts på informationsobjektet och gäller alla förekomster, var de än ligger.
+- C-060: saknar meningen: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-166: saknar meningen: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-085: saknar meningen: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-161: saknar meningen: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-168: saknar meningen: En representation har klassen hos de informationsobjekt den visar, den högsta av dem.
+- C-060: saknar meningen: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-166: saknar meningen: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-085: saknar meningen: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-161: saknar meningen: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-168: saknar meningen: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+- C-197: saknar meningen: Värdemängden ritas aldrig som ruta.
+- C-203: saknar meningen: Värdemängden ritas aldrig som ruta.
+- C-197: saknar meningen: Referensdata är informationsobjektet vars förekomster är värdena, som Stödform hos Myndigheten för föreningsstöd.
+- C-203: saknar meningen: Referensdata är informationsobjektet vars förekomster är värdena, som Stödform hos Myndigheten för föreningsstöd.
+- C-203: begreppsrelationen till Värdemängd (C-197) heter "är en fastställd", inte "ger värdena i"
+- C-203: etiketten "är en fastställd" står kvar
+- docs/adr: 0 filer börjar med 0102-, en väntas
+- beslut 18: ingen not överst som länkar till beslut 102
+- beslut 29: ingen not överst som länkar till beslut 102
+- beslut 30: ingen not överst som länkar till beslut 102
+- beslut 31: ingen not överst som länkar till beslut 102
+- beslut 40: ingen not överst som länkar till beslut 102
+- beslut 58: ingen not överst som länkar till beslut 102
+
+Read back (gren 7e32a70): slutkod 0. Rad 1 säger 0 förbjudna meningar, rad 2 säger 1 av 1 begrepp, rad 3 säger 5 av 5 begrepp tre gånger, rad 4 säger 2 av 2 begrepp två gånger och etiketten "ger värdena i", rad 5 säger 1 fil och 6 av 6 noter.
+1. Förbjudna meningar i concepts/: 0 i 212 filer
+2. Nivån: ärendets två meningar står ord för ord i 1 av 1 begrepp
+3. Samma ord: klassen på informationsobjektet i 5 av 5 begrepp, representationens klass i 5 av 5, den egna raden i 5 av 5
+4. Rutan: värdemängden ritas aldrig som ruta i 2 av 2 begrepp, referensdata är informationsobjektet i 2 av 2, etiketten är "ger värdena i"
+5. Beslut 102: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, principen i 1 av 1, 6 av 6 noter, 0 länkar dit ur concepts/
+GÅR IGENOM
+
+Fyra felaktiga kopior av grenen 7e32a70, var och en med ett fel:
+
+Read back (kopia 1 där Uppgift C-161 åter säger att en uppgift med sekretess är därför ett eget informationsobjekt med paragrafen i sin beskrivning): slutkod 1. Rad 1 säger 1 förbjuden mening.
+1. Förbjudna meningar i concepts/: 1 i 212 filer
+2. Nivån: ärendets två meningar står ord för ord i 1 av 1 begrepp
+3. Samma ord: klassen på informationsobjektet i 5 av 5 begrepp, representationens klass i 5 av 5, den egna raden i 5 av 5
+4. Rutan: värdemängden ritas aldrig som ruta i 2 av 2 begrepp, referensdata är informationsobjektet i 2 av 2, etiketten är "ger värdena i"
+5. Beslut 102: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, principen i 1 av 1, 6 av 6 noter, 0 länkar dit ur concepts/
+FALLER:
+- C-161 Uppgift.md: en uppgift med sekretess är ett eget informationsobjekt: En uppgift som omfattas av sekretess är därför ett eget informationsobjekt, med paragrafen i sin beskrivning.
+
+Read back (kopia 2 där Behandling C-168 säger att representationen alltid får en egen rad): slutkod 1. Rad 3 säger den egna raden i 4 av 5.
+1. Förbjudna meningar i concepts/: 0 i 212 filer
+2. Nivån: ärendets två meningar står ord för ord i 1 av 1 begrepp
+3. Samma ord: klassen på informationsobjektet i 5 av 5 begrepp, representationens klass i 5 av 5, den egna raden i 4 av 5
+4. Rutan: värdemängden ritas aldrig som ruta i 2 av 2 begrepp, referensdata är informationsobjektet i 2 av 2, etiketten är "ger värdena i"
+5. Beslut 102: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, principen i 1 av 1, 6 av 6 noter, 0 länkar dit ur concepts/
+FALLER:
+- C-168: saknar meningen: Den får en egen rad i klassningsförteckningen när den visar mindre eller mer än objekten gör.
+
+Read back (kopia 3 där etiketten på begreppsrelationen från Referensdata C-203 till Värdemängd C-197 åter är den gamla): slutkod 1. Rad 4 säger etiketten "är en fastställd".
+1. Förbjudna meningar i concepts/: 0 i 212 filer
+2. Nivån: ärendets två meningar står ord för ord i 1 av 1 begrepp
+3. Samma ord: klassen på informationsobjektet i 5 av 5 begrepp, representationens klass i 5 av 5, den egna raden i 5 av 5
+4. Rutan: värdemängden ritas aldrig som ruta i 2 av 2 begrepp, referensdata är informationsobjektet i 2 av 2, etiketten är "är en fastställd"
+5. Beslut 102: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, principen i 1 av 1, 6 av 6 noter, 0 länkar dit ur concepts/
+FALLER:
+- C-203: begreppsrelationen till Värdemängd (C-197) heter "är en fastställd", inte "ger värdena i"
+- C-203: etiketten "är en fastställd" står kvar
+
+Read back (kopia 4 där noten på beslut 40 länkar till beslut 100): slutkod 1. Rad 5 säger 5 av 6 noter.
+1. Förbjudna meningar i concepts/: 0 i 212 filer
+2. Nivån: ärendets två meningar står ord för ord i 1 av 1 begrepp
+3. Samma ord: klassen på informationsobjektet i 5 av 5 begrepp, representationens klass i 5 av 5, den egna raden i 5 av 5
+4. Rutan: värdemängden ritas aldrig som ruta i 2 av 2 begrepp, referensdata är informationsobjektet i 2 av 2, etiketten är "ger värdena i"
+5. Beslut 102: 1 fil, första raden stämmer, Nicklas nämnd 0 gånger i resten, principen i 1 av 1, 5 av 6 noter, 0 länkar dit ur concepts/
+FALLER:
+- beslut 40: ingen not överst som länkar till beslut 102
