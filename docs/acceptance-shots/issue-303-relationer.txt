@@ -26,3 +26,58 @@ FALLER:
 - mapping/aris.yaml: skälet för Informationsområde (C-198) slutar inte med (gestaltadet-katalog #290)
 - mapping/uml.yaml: skälet för Informationsområde (C-198) slutar inte med (gestaltadet-katalog #290)
 slutkod 1
+
+Read back (gren f0ba9e7): slutkod 0 och raden GÅR IGENOM.
+1. Begreppsrelationerna: 4 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns
+3. Orden: "en egen uppgift" på 0 ställen, meningen om hemmet säger vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 3 av 3 tabeller
+GÅR IGENOM
+slutkod 0
+
+Fem felaktiga kopior av grenen f0ba9e7, var och en med ett fel:
+
+Read back (felkopia 1): En kopia där relationen går åt fel håll - Informationsobjekt (C-060) består av Informationsområde (C-198), och området har ingen relation till informationsobjektet. Utfallet är slutkod 1. Rad 1 säger 3 av 4.
+1. Begreppsrelationerna: 3 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns
+3. Orden: "en egen uppgift" på 0 ställen, meningen om hemmet säger vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 3 av 3 tabeller
+FALLER:
+- C-198: relationen Informationsområde (C-198) består av Informationsobjekt (C-060) står inte under associative:
+slutkod 1
+
+Read back (felkopia 2): En kopia där Informationsägare (C-167) saknar relationen ansvarar för till Informationsområde (C-198), medan anmärkningen i ansvarar för (C-208) nämner området. Utfallet är slutkod 1. Rad 1 säger 3 av 4.
+1. Begreppsrelationerna: 3 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns
+3. Orden: "en egen uppgift" på 0 ställen, meningen om hemmet säger vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 3 av 3 tabeller
+FALLER:
+- C-167: relationen Informationsägare (C-167) ansvarar för Informationsområde (C-198) står inte under associative:
+slutkod 1
+
+Read back (felkopia 3): En kopia där anmärkningen i ansvarar för (C-208) nämner området i en annan mening än den om vad relationen går till. Utfallet är slutkod 1. Rad 2 säger nämns INTE.
+1. Begreppsrelationerna: 4 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns INTE
+3. Orden: "en egen uppgift" på 0 ställen, meningen om hemmet säger vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 3 av 3 tabeller
+FALLER:
+- C-208: meningen om vad relationen går till nämner inte Informationsområde (C-198)
+slutkod 1
+
+Read back (felkopia 4): En kopia där meningen om hemmet i Informationsområde (C-198) åter slutar med där förekomsterna skapas. Utfallet är slutkod 1. Rad 3 säger INTE.
+1. Begreppsrelationerna: 4 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns
+3. Orden: "en egen uppgift" på 0 ställen, meningen om hemmet säger INTE vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 3 av 3 tabeller
+FALLER:
+- C-198: meningen om hemmet säger inte vems förekomsterna är: Området hör hemma i förmågan ([[C-069 Verksamhetsförmåga]]) där förekomsterna skapas.
+slutkod 1
+
+Read back (felkopia 5): En kopia där skälet i mappningstabellen för ARIS slutar med nummer 279 i stället för 290. Utfallet är slutkod 1. Rad 4 säger 2 av 3 tabeller.
+1. Begreppsrelationerna: 4 av 4
+2. Anmärkningen i ansvarar för (C-208): området nämns
+3. Orden: "en egen uppgift" på 0 ställen, meningen om hemmet säger vems förekomsterna är
+4. Mappningstabellerna: skälet bär ärendets nummer i 2 av 3 tabeller
+FALLER:
+- mapping/aris.yaml: skälet för Informationsområde (C-198) slutar inte med (gestaltadet-katalog #290)
+slutkod 1
