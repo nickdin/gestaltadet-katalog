@@ -1,0 +1,39 @@
+Ärende #291: Behandling (C-168) säger att planen bär reglerna, och beslut 31 får en not om gallringsfristen. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-291-behandling.py
+If wrong (Behandling (C-168) säger fortfarande "för de regler de fastställer", Gallring (C-200) säger inte att regeln inte registreras som element i lagret, eller beslut 31 saknar noten överst eller har fått det avvisade alternativet omskrivet): slutkod 1 och raden FALLER med punktens nummer.
+
+Read back (bas af5b81b före ändringen, slutkod 1):
+1. Behandling (C-168): "för de regler de bär" 0 gång i anmärkningen, "för de regler de fastställer" 1 gånger, definitionen orörd: ja
+2. Gallring (C-200): 0 mening säger att regeln inte registreras som element i lagret, 0 säger motsatsen, tillämpningsbesluten är regler som planen bär: ja, definitionen orörd: ja
+3. Beslut 31: 0 not överst om vad som avvisades, av 5 noter, noten från beslut 100 står kvar: ja, det avvisade alternativet i brödtexten orört: ja
+FALLER: punkt 1, 2, 3
+
+Read back (grenen issue-291-behandling-planen-bar på commit 9ffdfee efter ändringen, slutkod 0):
+1. Behandling (C-168): "för de regler de bär" 1 gång i anmärkningen, "för de regler de fastställer" 0 gånger, definitionen orörd: ja
+2. Gallring (C-200): 1 mening säger att regeln inte registreras som element i lagret, 0 säger motsatsen, tillämpningsbesluten är regler som planen bär: ja, definitionen orörd: ja
+3. Beslut 31: 1 not överst om vad som avvisades, av 6 noter, noten från beslut 100 står kvar: ja, det avvisade alternativet i brödtexten orört: ja
+HÅLLER: planen bär reglerna, och regeln registreras inte som element i lagret.
+
+Fyra felaktiga kopior av grenen på commit 9ffdfee. Varje kopia har ett fel, och provet föll på alla fyra med slutkod 1.
+
+Felkopia a: Behandling (C-168) säger åter "för de regler de fastställer".
+Read back (felkopia a): 1. Behandling (C-168): "för de regler de bär" 0 gång i anmärkningen, "för de regler de fastställer" 1 gånger, definitionen orörd: ja
+Read back (felkopia a sista raden): FALLER: punkt 1
+
+Felkopia b: meningen i Gallring (C-200) är omvänd, "En sådan regel registreras som element i lagret".
+Read back (felkopia b): 2. Gallring (C-200): 0 mening säger att regeln inte registreras som element i lagret, 1 säger motsatsen, tillämpningsbesluten är regler som planen bär: ja, definitionen orörd: ja
+Read back (felkopia b sista raden): FALLER: punkt 2
+
+Felkopia c: noten i beslut 31 står inte överst utan i brödtexten, på raden under det avvisade alternativet.
+Read back (felkopia c): 3. Beslut 31: 0 not överst om vad som avvisades, av 5 noter, noten från beslut 100 står kvar: ja, det avvisade alternativet i brödtexten orört: ja
+Read back (felkopia c sista raden): FALLER: punkt 3
+
+Felkopia d: beslut 31 har ingen not, och det avvisade alternativet i brödtexten är i stället omskrivet. Det är det fel en noggrann läsare av ärendet lättast gör: att rätta det äldre beslutets text i stället för att lägga en not överst.
+Read back (felkopia d): 3. Beslut 31: 0 not överst om vad som avvisades, av 5 noter, noten från beslut 100 står kvar: ja, det avvisade alternativet i brödtexten orört: NEJ
+Read back (felkopia d sista raden): FALLER: punkt 3
+
+Kommando 2: interlingua check .
+Vakt (guard): kontrollen går igenom också på basen och visar bara att lagret fortfarande håller.
+Read back (bas af5b81b): check: 212 files, no violations
+Read back (grenen på commit 9ffdfee): check: 212 files, no violations
