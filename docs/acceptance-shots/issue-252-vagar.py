@@ -28,7 +28,7 @@ BOXES = {'C-069': 'Verksamhetsförmåga', 'C-190': 'Värdeström', 'C-148': 'Vä
          'C-195': 'Värde', 'C-055': 'Lösning', 'C-014': 'Produkt'}
 FRAMES = {'STRATEGIPERSPEKTIV (C-108)': {'C-069', 'C-190', 'C-148', 'C-195'},
           'VERKSAMHETSPERSPEKTIV (C-109)': {'C-014'}}
-# De sju pilarna: från, till, text. Väg 1 först, sedan väg 2.
+# De sex pilarna: från, till, text. Väg 1 först, sedan väg 2.
 ARROWS = [
     ('C-014', 'C-055', 'erbjuds av'), ('C-055', 'C-069', 'realiserar'),
     ('C-148', 'C-014', 'bygger på'), ('C-190', 'C-148', 'realiserar'),
