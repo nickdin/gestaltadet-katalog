@@ -110,3 +110,13 @@ HÅLLER: alla 3 gamla proven håller på den uppackade kopian
 Kommando 4: python3 docs/acceptance-shots/issue-260-hanvisningar.py
 If wrong (en ändrad mening hänvisar till ett beslut): slutkod 1 och raden FALLER.
 Read back (grenen): slutkod 0. Sista raden: HÅLLER: ingen fil i concepts/, mapping/ eller dokumenten hänvisar till ett beslut.
+
+## Efter våg 5 (#319, #320), 2026-12-05
+
+#262 flyttade sidan Besluten bakom katalogen till docs/adr/README.md i samma våg och tog bort dess märkning. Vakten [godkänd] läser nu en flyttad text på sin nya plats och prövar där bara att den inte bär något av namnen.
+
+If wrong (vakten läser bara den gamla platsen): provet avbryter med FileNotFoundError på docs/besluten-bakom-katalogen.md, eller släpper igenom ett gammalt namn i den flyttade sidan.
+Read back (main 98c7246, provet före #319): FileNotFoundError: docs/besluten-bakom-katalogen.md.
+Read back (main 98c7246, provet efter #319): FALLER: 1 fel, [produkt] docs/verksamhetsformagan-och-dess-grannar.md:87, Verksamhetsbidraget i en fil facit inte känner (#320).
+Read back (felaktig kopia, docs/adr/README.md med meningen Lösningen Beräkningstjänsten): [godkänd] docs/adr/README.md (flyttad från docs/besluten-bakom-katalogen.md): texten bär namnet Beräkningstjänsten.
+Read back (#319 och #320 tillsammans): HÅLLER: varje lösning och produkt bär sitt nya namn, varje del heter som förut, ritningen är basens med de fyra texterna bytta, och de tre godkända texterna är orörda.

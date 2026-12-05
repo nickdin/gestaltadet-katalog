@@ -50,6 +50,8 @@ BRINK = 'docs/exempel/brinkstadsbostader.md'
 MYND = 'docs/exempel/myndigheten-for-foreningsstod.md'
 RESEARCH = 'docs/research/informationsklassning-var-klassen-sitter.md'
 APPROVED = ['docs/startsida.md', 'docs/sa-marks-texterna.md', 'docs/besluten-bakom-katalogen.md']
+# En godkänd text som ett annat ärende har flyttat, och dess nya plats (#262).
+MOVED = {'docs/besluten-bakom-katalogen.md': 'docs/adr/README.md'}
 
 OLD_WORD = re.compile(r'Felanmälan\w*|\bHyra\b|[Ff]astighetssystemet\w*|Beräkningstjänsten\w*|[Rr]egisterlösning\w*')
 PRODUCT_WORD = re.compile(r'Verksamhetsbidraget\w*|Felavhjälpningen\w*|Hyresförhållandet\w*|Boendet\w*')
@@ -353,6 +355,17 @@ def check_drawing(root):
 def check_approved(root):
     """Vakt: de tre texter som var godkända 2 december 2026 är basens, och ingen bär ett av namnen."""
     for path in APPROVED:
+        if not os.path.exists(os.path.join(root, path)) and path in MOVED:
+            # #262 flyttade sidan och tog bort dess märkning: den är inte längre
+            # en godkänd text. Vakten prövar bara att den inte bär ett av namnen.
+            moved = MOVED[path]
+            if not os.path.exists(os.path.join(root, moved)):
+                fail('godkänd', f'{path} saknas, och inte heller {moved} finns')
+                continue
+            match = NAMES.search(read(root, moved))
+            if match:
+                fail('godkänd', f'{moved} (flyttad från {path}): texten bär namnet {match.group(0)}')
+            continue
         text = read(root, path)
         if text != base_text(path):
             fail('godkänd', f'{path}: texten är ändrad mot basen {BASE}')
