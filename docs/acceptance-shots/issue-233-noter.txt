@@ -1,0 +1,37 @@
+#233 — Beslut 31 och beslut 55 har var sin not om beslut 75. Kört av våg 5, 2026-12-05.
+
+Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-233-noter.py [rot]
+
+Provet hittar noten på innehållet: ett kursivt stycke som länkar till filen för beslut 75. Det läser inte noten på platsen bland de andra noterna. Basen är en klon av grenen med f02b5d4 utcheckad. De felaktiga kopiorna är kloner av grenen på 16049e8, var och en med ett fel.
+
+If wrong (noten saknas i ett av besluten): raden "beslut N: noter som länkar till beslut 75: 0, väntat 1" och sista raden FALLER, slutkod 1.
+If wrong (noten länkar till ett annat beslut, säger saken omvänt eller står efter raden om vem som beslutade): en rad med NEJ eller raden med 0 noter, och sista raden FALLER, slutkod 1.
+
+Read back (bas f02b5d4): slutkod 1.
+beslut 31: noter som länkar till beslut 75: 0, väntat 1
+beslut 55: noter som länkar till beslut 75: 0, väntat 1
+FALLER: 2 fel
+
+Read back (gren 16049e8): slutkod 0. Femton rader, alla med 1 eller ja.
+HÅLLER: beslut 31 och beslut 55 har var sin not om beslut 75
+
+Read back (kopia där bara beslut 31 har noten): slutkod 1.
+beslut 55: noter som länkar till beslut 75: 0, väntat 1
+FALLER: 1 fel
+
+Read back (kopia där bara beslut 55 har noten): slutkod 1.
+beslut 31: noter som länkar till beslut 75: 0, väntat 1
+FALLER: 1 fel
+
+Read back (kopia där noten i beslut 55 länkar till filen för beslut 64 men visar orden Beslut 75): slutkod 1.
+beslut 55: noter som länkar till beslut 75: 0, väntat 1
+FALLER: 1 fel
+
+Read back (kopia där noten i beslut 31 säger att lagen bara kräver den rättsliga grunden och att organisationen väljer ändamålet): slutkod 1.
+beslut 31: lagen kräver bara ändamålet: NEJ
+beslut 31: organisationen väljer den rättsliga grunden: NEJ
+FALLER: 2 fel
+
+Read back (kopia där noten i beslut 31 står efter raden om vem som beslutade): slutkod 1.
+beslut 31: står före raden om vem som beslutade: NEJ
+FALLER: 1 fel
