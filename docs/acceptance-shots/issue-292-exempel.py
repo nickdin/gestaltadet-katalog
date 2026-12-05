@@ -9,10 +9,13 @@ FALLER om något av detta inte stämmer:
 1. Namnet. Ordet kontonummer står inte i docs/exempel/ eller concepts/, varken med stor eller liten bokstav, och
    Bankkonto står som informationsobjekt i listan hos Myndigheten för föreningsstöd.
 2. Listor och rapporter. Ingen punkt i listan under rubriken Informationsobjekt i en exempelfil namnger en förteckning
-   eller en rapport, och Personnummer är ingen punkt där. Ingen mening kallar en förteckning eller en rapport för ett
-   informationsobjekt, och ingen säger att funktionen upprättar objekt i flertal.
+   eller en rapport, och Personnummer är ingen punkt där. Ingen mening som nämner en förteckning eller en rapport har
+   ordet objekt, objektet eller informationsobjekt, om den inte säger inget informationsobjekt. Ingen mening säger att
+   funktionen upprättar objekt i flertal.
 3. Delarna. Ingen exempelfil klassar en del av ett informationsobjekt för sig: Hyresgäst är Känslig som helhet, Mätvärde
    är förbrukningen per lägenhet och Känslig, och orden "i delar", "känsligare än" och "klassas för sig" står inte.
+   Varje klassord, Öppen, Intern eller Känslig med stor eller liten bokstav, står om ett helt informationsobjekt eller
+   om raden för en rapport. Funktionen class_wrong säger på vilka fyra sätt det får stå.
 4. Ärendets meningar. Raderna för de två besluten, förteckningarna, rapporterna och ägarna säger det ärendet säger.
 5. Begreppens exempel. Det som står under rubriken Exempel i Sammanställning (C-162), Informationsområde (C-198),
    Resursdata (C-202), Informationsägare (C-167) och Informationstillgång (C-166) står också i exempelfilerna: varje ord
@@ -32,8 +35,10 @@ Kopian där Utbetalningar per kommun kallas informationsobjekt faller i 2 och 5,
 säger det Sammanställning (C-162) säger om rapporten. Kopian där Hyresgäst är Känslig i delar faller i 3 och 4, eftersom
 ärendets mening om Hyresgäst då också saknas.
 
-Provet har en gräns. Det känner igen en förteckning och en rapport på orden förteckning, rapport och de fyra namnen i
-REPORTS. En lista med ett annat namn går igenom.
+Provet har tre gränser. Det känner igen en förteckning och en rapport på orden förteckning, rapport och de fyra namnen
+i REPORTS, så en lista med ett annat namn går igenom. Det känner igen ett klassord i grundformen, så böjda former som
+känsliga går igenom när inget klassord i grundform står i samma mening. Det ser inte vad ett pronomen syftar på, så
+"Den är ett objekt" om en rapport går igenom.
 """
 import pathlib
 import re
@@ -114,6 +119,18 @@ COPIES = (
      "Analysenhetens grupprum hos Myndigheten för föreningsstöd.", "Analysenhetens grupprum hos Brinkstadsbostäder.", "5"),
     ("Informationstillgång (C-166) gör uthyrningschefen till processägare i andra stycket", EXAMPLE_CONCEPTS["C-166"],
      "Teknisk chef ställer båda kraven som processägare.", "Uthyrningschefen ställer båda kraven som processägare.", "5"),
+    ("personnumret i Företrädare klassas för sig hos myndigheten", MYND,
+     "Personnumret är en uppgift i Företrädare och inget eget informationsobjekt.",
+     "Personnumret är en uppgift i Företrädare och inget eget informationsobjekt. Personnumret är Känslig, resten av Företrädare är Öppen.", "3"),
+    ("inkomstuppgifterna i Hyresgäst klassas för sig hos bostadsbolaget", BRINK,
+     "Uthyrningschefen sätter konfidentialiteten och riktigheten på Hyresgäst,",
+     "Inkomstuppgifterna i Hyresgäst är känsliga och resten av Hyresgäst är intern. Uthyrningschefen sätter konfidentialiteten och riktigheten på Hyresgäst,", "3"),
+    ("rapporten Utbetalningar per kommun kallas objekt och får en ägare", MYND,
+     "Chefen för Analysenheten svarar för rapporten som linjechef:",
+     "Utbetalningar per kommun är ett objekt som chefen för Analysenheten äger. Chefen för Analysenheten svarar för rapporten som linjechef:", "2"),
+    ("förteckningen över utsatta roller kallas objektet", BRINK,
+     "Förteckningen har klassen hos Utsatt roll.",
+     "Förteckningen har klassen hos Utsatt roll. Bolaget klassar objektet Förteckning över utsatta roller för sig.", "2"),
 )
 
 
@@ -141,6 +158,36 @@ def items(text: str) -> list[str]:
 
 def named(names: list[str], text: str) -> set[str]:
     return {name for name in names if re.search(rf"(?<!om )\b{re.escape(name)}\b", text)}
+
+
+def class_wrong(example_text: str) -> list[str]:
+    """Meningarna där ett klassord står om något annat än ett helt informationsobjekt.
+
+    Ett klassord är Öppen, Intern eller Känslig, med stor eller liten bokstav. Det står om ett helt informationsobjekt
+    på fyra sätt, och varje annat sätt är ett fel:
+    - först i en mening i en punkt under Informationsobjekt, där det gäller punktens objekt
+    - i orden "gör den känslig" i en sådan punkt
+    - direkt efter namnet på en punkt under Informationsobjekt och ordet är, som i "Utbetalning är intern"
+    - direkt efter "klassningsförteckningen:", där det är raden för en rapport.
+    """
+    names = set(bullet_names(example_text))
+    listed = set(bullets(example_text))
+    wrong = []
+    for paragraph in example_text.splitlines():
+        # Kolon delar inte meningen här: raden för en rapport står efter "klassningsförteckningen:".
+        for s in (part.strip() for part in re.split(r"(?<=[.!?;])\s+", paragraph) if part.strip()):
+            for found in re.finditer(r"\b(öppen|intern(?! påverkan)|känslig)\b", s, re.I):
+                before = s[:found.start()]
+                subject = re.search(r"(?:^|, |: )(?:och |fast |men )?([^,:]+) är $", before)
+                if paragraph in listed and (not before or before.endswith("gör den ")):
+                    continue
+                if subject and subject.group(1) in names:
+                    continue
+                if before.endswith("klassningsförteckningen: "):
+                    continue
+                wrong.append(s)
+                break
+    return wrong
 
 
 def is_object(example_text: str, core: str) -> bool:
@@ -198,7 +245,7 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
     # 2. Listor och rapporter.
     wrong_points = [name for text in (mynd, brink) for name in bullet_names(text) if REPORTS.search(name) or name == "Personnummer"]
     wrong_sentences = [s for text in (mynd, brink) for s in sentences(text)
-                       if (REPORTS.search(s) and "informationsobjekt" in s and "inget informationsobjekt" not in s)
+                       if (REPORTS.search(s) and re.search(r"objekt(et)?\b", s) and "inget informationsobjekt" not in s)
                        or re.search(r"objekt (som )?funktionen upprättar", s)
                        or (re.search(r"[Ff]örteckning", s) and "aggregerar" in s and "aggregerar ingenting" not in s)]
     print(f"2. Listor och rapporter: {len(wrong_points)} punkter bland informationsobjekten namnger en förteckning, en rapport "
@@ -209,6 +256,7 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
     # 3. Delarna.
     parts = [f"{path}: {s}" for path, text in examples.items() for s in sentences(text)
              if re.search(r"\bi delar\b|känsligare än|klassas för sig", s)]
+    parts += [f"{path}: klassordet står inte om ett helt informationsobjekt: {s}" for path, text in examples.items() for s in class_wrong(text)]
     tenant = next((line for line in bullets(brink) if line.startswith("- **Hyresgäst**")), "")
     reading = next((line for line in bullets(brink) if line.startswith("- **Mätvärde**")), "")
     tenant_ok = "Känslig som helhet." in tenant
