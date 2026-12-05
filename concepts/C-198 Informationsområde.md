@@ -14,15 +14,14 @@ terms:
     language: sv
     source: concept change
     status: admitted
-definition: informationsobjekt som samlar de informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
-generic: '[[C-060 Informationsobjekt]]'
+definition: gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
 associative:
   - concept: '[[C-069 Verksamhetsförmåga]]'
     label: hör hemma i
 ---
 # C-198 Informationsområde
 
-**Definition:** informationsobjekt som samlar de informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
+**Definition:** gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
 
 ## Anmärkning
 
