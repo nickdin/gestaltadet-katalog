@@ -1,64 +1,112 @@
 Prov för #269, Målstyrning begreppsmodell. Körs från lagrets rot: python3 docs/acceptance-shots/issue-269-malstyrning.py
+Provet läser både den inbäddade ritningen (modellen) och bilden som sajten visar, och prövar åtta villkor på båda.
 
-If wrong: Om pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) vore kvar som association, rutan Effekt (C-024) visade den gamla definitionen, pilen "härleds ur" saknade eller gick från Ändamål (C-022) till sig själv, Initiativ (C-012) bar ordet "påverkar" eller en pil vore borttagen, skriver provet en rad FEL för var och en, slutar med FALLER och slutkod 1.
+If wrong: Om pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) vore kvar som association eller hade en triangel i båda ändar, rutan Effekt (C-024) visade den gamla definitionen, pilen "härleds ur" saknades eller gick från Ändamål (C-022) till sig själv, Initiativ (C-012) bar ordet "påverkar", en pil vore borttagen, någon triangel i en pils text pekade åt fel håll mot linjen, eller bilden och modellen var olika ritningar, skriver provet en rad FEL för var och en, slutar med FALLER och slutkod 1.
 
-=== Körning på basen (627f4cc), en kopia i scratchpad med provet inlagt
+=== Körning på basen 627f4cc (en kopia med provet inlagt)
+  modellen: 15 pilar
+  bilden: 15 pilar
 layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 15 pilar
-  e13: C-172 -> C-024, etikett "är en", ihålig triangel nej
-  FEL: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har inte den ihåliga triangeln som "Är en typ av" har i teckenförklaringen
-  FEL: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) bär fortfarande etiketten "är en"
+  modellen: e13: C-172 -> C-024, etikett "är en", form: ingen
+  FEL: i modellen: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "ingen", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i modellen: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) bär fortfarande etiketten "är en"
+  bilden: e13: C-172 -> C-024, etikett "är en", form: ingen
+  FEL: i bilden: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "ingen", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i bilden: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) bär fortfarande etiketten "är en"
   definition ur begreppets fil: "verkan hos verksamheten eller styrobjektet som följer av ett val eller en förändring"
-  i modellen: saknas; i bilden: saknas
+  i modellen: saknas; i bilden, i samma cell: saknas
   FEL: rutan Effekt (C-024) visar inte begreppets definition i modellen
-  FEL: bilden visar inte begreppets definition i rutan Effekt (C-024)
-  FEL: bilden visar den gamla definitionen av Effekt (C-024)
+  FEL: bilden visar den gamla definitionen av Effekt (C-024), någonstans i bilden
   FEL: modellen visar den gamla definitionen av Effekt (C-024)
-  pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 0
-  FEL: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
-  Initiativ (C-012) "åstadkommer" C-172: 1 pil
-  Initiativ (C-012) "utvecklar" C-069: 0 pil
-  FEL: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
-  Initiativ (C-012) "prövas mot" C-017: 0 pil
-  FEL: ingen pil från Initiativ (C-012) till C-017 bär lagrets ord "prövas mot"
-  pilar kvar av de 15 som fanns: 15
-FALLER: 9 fel
+  modellen: pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 0
+  FEL: i modellen: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
+  bilden: pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 0
+  FEL: i bilden: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
+  modellen: Initiativ (C-012) "åstadkommer" C-172: 1 pil
+  bilden: Initiativ (C-012) "åstadkommer" C-172: 1 pil
+  modellen: Initiativ (C-012) "utvecklar" C-069: 0 pil
+  FEL: i modellen: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
+  bilden: Initiativ (C-012) "utvecklar" C-069: 0 pil
+  FEL: i bilden: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
+  modellen: Initiativ (C-012) "prövas mot" C-017: 0 pil
+  FEL: i modellen: ingen pil från Initiativ (C-012) till C-017 bär lagrets ord "prövas mot"
+  bilden: Initiativ (C-012) "prövas mot" C-017: 0 pil
+  FEL: i bilden: ingen pil från Initiativ (C-012) till C-017 bär lagrets ord "prövas mot"
+  modellen: pilar kvar av de 15 som fanns: 15
+  bilden: pilar kvar av de 15 som fanns: 15
+  FEL: i modellen: pilen e13 har formen "ingen", ska vara "triangel ihålig vid slutet"
+  FEL: i bilden: pilen e13 har formen "ingen", ska vara "triangel ihålig vid slutet"
+FALLER: 15 fel
 slutkod 1
-Read back (bas 627f4cc): FALLER: 9 fel, slutkod 1. Pilen e13 är en association med etiketten "är en", Effekts ruta visar den gamla definitionen i modellen och i bilden, ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022), och Initiativs pilar bär "påverkar".
+Read back (bas 627f4cc): FALLER: 15 fel, slutkod 1. Pilen e13 är en association, Effekts ruta visar den gamla definitionen i modellen och i bilden, ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022), och Initiativs pilar bär "påverkar" i modellen och i bilden.
 
-=== Körning på grenen, efter ändringen (commit 006a9f4)
+=== Körning på grenen
+  modellen: 16 pilar
+  bilden: 16 pilar
 layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 16 pilar
-  e13: C-172 -> C-024, etikett "", ihålig triangel ja
+  modellen: e13: C-172 -> C-024, etikett "", form: triangel ihålig vid slutet
+  bilden: e13: C-172 -> C-024, etikett "", form: triangel ihålig vid slutet
   definition ur begreppets fil: "verkan hos verksamheten eller styrobjektet som följer av ett val eller en förändring"
-  i modellen: finns; i bilden: finns
-  pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 1
-  Initiativ (C-012) "åstadkommer" C-172: 1 pil
-  Initiativ (C-012) "utvecklar" C-069: 1 pil
-  Initiativ (C-012) "prövas mot" C-017: 1 pil
-  pilar kvar av de 15 som fanns: 15
-HÅLLER: ritningen stämmer med lagret på alla fem punkter
+  i modellen: finns; i bilden, i samma cell: finns
+  modellen: pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 1
+  bilden: pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 1
+  modellen: Initiativ (C-012) "åstadkommer" C-172: 1 pil
+  bilden: Initiativ (C-012) "åstadkommer" C-172: 1 pil
+  modellen: Initiativ (C-012) "utvecklar" C-069: 1 pil
+  bilden: Initiativ (C-012) "utvecklar" C-069: 1 pil
+  modellen: Initiativ (C-012) "prövas mot" C-017: 1 pil
+  bilden: Initiativ (C-012) "prövas mot" C-017: 1 pil
+  modellen: pilar kvar av de 15 som fanns: 15
+  bilden: pilar kvar av de 15 som fanns: 15
+HÅLLER: ritningen stämmer med lagret på alla åtta punkter, i modellen och i bilden
 slutkod 0
-Read back (gren 006a9f4): HÅLLER: ritningen stämmer med lagret på alla fem punkter, slutkod 0. 16 pilar: de 15 som fanns och den nya "härleds ur" från Mål (C-017) till Ändamål (C-022).
+Read back (gren): HÅLLER på alla åtta punkter, slutkod 0. 16 pilar i modellen och 16 i bilden: de 15 som fanns och den nya "härleds ur" från Mål (C-017) till Ändamål (C-022); e13 är en ihålig triangel vid Effekt (C-024) och inget vid Verksamhetsförändring (C-172); triangeln i varje pils text pekar åt linjens håll.
+Read back (main 651e14e): slutkod 0, HÅLLER, samma ritning som grenen.
 
-=== Felaktiga kopior av grenen, gjorda i scratchpad; provet kördes i varje kopia
---- kopia: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) ritad åt fel håll
-  FEL: väntade en pil från Verksamhetsförändring (C-172) till Effekt (C-024), fann 0
-  FEL: pilen e13 går inte längre från C-172 till C-024, utan ('C-024', 'C-172')
+=== Felaktiga kopior av grenen: grenens ritning med en enda ändring; provet kördes från varje kopias rot
+Kopia 1: grenens modell med basens bild, där bara definitionen av Effekt (C-024) är utbytt. Kopia 2a, 2b, 2c: triangeln på den nya pilen "härleds ur" är vänd till ▼ och på pilen "prövas mot" från Initiativ (C-012) till Mål (C-017) till ▶, i modellen, i båda, i bilden. Kopia 3a, 3b, 3c: samma ihåliga triangel också vid Verksamhetsförändring (C-172), i modellen, i båda, i bilden.
+=== kopia1-bilden-är-basens-med-ny-definition: rc=1
+  FEL: pilen e17 finns i modellen men inte i bilden
+  FEL: i bilden: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "ingen", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i bilden: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
+  FEL: i bilden: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
+  FEL: i bilden: ingen pil från Initiativ (C-012) till C-017 bär lagrets ord "prövas mot"
+  FEL: modellen har 16 pilar och bilden 15
+  FEL: i bilden: pilen e13 har formen "ingen", ska vara "triangel ihålig vid slutet"
+  FEL: cellen l-e7: modellen säger "◀ prövas mot", bilden säger "◀ påverkar"
+  FEL: cellen l-e9: modellen säger "utvecklar ▶", bilden säger "påverkar ▶"
+  FEL: cellen l-e17 med texten "härleds ur ▲" finns i modellen men inte i bilden
+FALLER: 10 fel
+=== kopia2a-trianglar-vända-i-modellen: rc=1
+  FEL: pilen e7 har triangeln ▶ i modellen och ◀ i bilden
+  FEL: pilen e17 har triangeln ▼ i modellen och ▲ i bilden
+  FEL: cellen l-e7: modellen säger "prövas mot ▶", bilden säger "◀ prövas mot"
+  FEL: cellen l-e17: modellen säger "härleds ur ▼", bilden säger "härleds ur ▲"
+FALLER: 4 fel
+=== kopia2b-trianglar-vända-i-modellen-och-bilden: rc=1
+  FEL: pilen e7 (C-012 -> C-017) "prövas mot" har triangeln ▶ i bilden, men linjen går ◀ där texten sitter
+  FEL: pilen e17 (C-017 -> C-022) "härleds ur" har triangeln ▼ i bilden, men linjen går ▲ där texten sitter
 FALLER: 2 fel
-slutkod 1
---- kopia: modellen har den nya definitionen men bilden visar den gamla
-  FEL: bilden visar inte begreppets definition i rutan Effekt (C-024)
-FALLER: 1 fel
-slutkod 1
---- kopia: den nya pilen "härleds ur" går från Ändamål (C-022) till Ändamål, inte från Mål (C-017)
-  FEL: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
-FALLER: 1 fel
-slutkod 1
---- kopia: pilen från Initiativ (C-012) till Verksamhetsförmåga (C-069) bär "påverkar" och inte "utvecklar"
-  FEL: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
-FALLER: 1 fel
-slutkod 1
---- kopia: pilen e15 från Bärare (C-016) till Styrmedel (C-015) är borttagen
-  FEL: pilen e15 (C-016 -> C-015) är borttagen
-FALLER: 1 fel
-slutkod 1
-Read back (felaktiga kopior): alla fem kopior ger FALLER och slutkod 1, var och en med raden FEL för just det som gjordes fel.
+=== kopia2c-trianglar-vända-i-bilden: rc=1
+  FEL: pilen e7 (C-012 -> C-017) "prövas mot" har triangeln ▶ i bilden, men linjen går ◀ där texten sitter
+  FEL: pilen e7 har triangeln ◀ i modellen och ▶ i bilden
+  FEL: pilen e17 (C-017 -> C-022) "härleds ur" har triangeln ▼ i bilden, men linjen går ▲ där texten sitter
+  FEL: pilen e17 har triangeln ▲ i modellen och ▼ i bilden
+  FEL: cellen l-e7: modellen säger "◀ prövas mot", bilden säger "prövas mot ▶"
+  FEL: cellen l-e17: modellen säger "härleds ur ▲", bilden säger "härleds ur ▼"
+FALLER: 6 fel
+=== kopia3a-triangel-i-båda-ändar-i-modellen: rc=1
+  FEL: i modellen: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "triangel ihålig vid början, triangel ihålig vid slutet", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i modellen: pilen e13 har formen "triangel ihålig vid början, triangel ihålig vid slutet", ska vara "triangel ihålig vid slutet"
+FALLER: 2 fel
+=== kopia3b-triangel-i-båda-ändar-i-modellen-och-bilden: rc=1
+  FEL: i modellen: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "triangel ihålig vid början, triangel ihålig vid slutet", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i bilden: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "triangel ihålig vid början, triangel ihålig vid slutet", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i modellen: pilen e13 har formen "triangel ihålig vid början, triangel ihålig vid slutet", ska vara "triangel ihålig vid slutet"
+  FEL: i bilden: pilen e13 har formen "triangel ihålig vid början, triangel ihålig vid slutet", ska vara "triangel ihålig vid slutet"
+FALLER: 4 fel
+=== kopia3c-triangel-i-båda-ändar-i-bilden: rc=1
+  FEL: i bilden: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har formen "triangel ihålig vid början, triangel ihålig vid slutet", inte en ihålig triangel vid Effekt (C-024) och ingenting vid Verksamhetsförändring (C-172), som "Är en typ av" har i teckenförklaringen
+  FEL: i bilden: pilen e13 har formen "triangel ihålig vid början, triangel ihålig vid slutet", ska vara "triangel ihålig vid slutet"
+FALLER: 2 fel
+Read back (felaktiga kopior): alla sju kopior ger slutkod 1 och FALLER. Kopia 1 på 10 fel (bilden visar pilen e13 utan triangel, saknar pilen "härleds ur" och har "påverkar" på Initiativs pilar), kopia 2 på triangelns håll mot linjen (2b och 2c) eller mot den andra formen (2a), kopia 3 på formen "triangel ihålig vid början, triangel ihålig vid slutet".
