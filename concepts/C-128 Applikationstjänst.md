@@ -32,4 +32,4 @@ En applikationstjänst kan realisera en beslutslogik ([[C-178 Beslutslogik]]). R
 
 Motsvarar ArchiMates Application Service.
 
-Motsvarar UseCase i Unified Modeling Language (UML) när subjektet är en applikation. Användningsfallets namn är tjänsten, och subjektet är applikationen som realiserar den. Händelseflödet är applikationens insida och ritas inte. [[0029-klassen-ar-informationsobjektet-tillstandsmaskinen-ar-tillstandsvyn-anvandningsfallet-ar-tjansten-vardemangd-ar-ett-begrepp-och-uml-tas-in-for-lasarnas-skull-utan-tveksamma-rader|Beslut 29]].
+Motsvarar UseCase i Unified Modeling Language (UML) när subjektet är en applikation. Användningsfallets namn är tjänsten, och subjektet är applikationen som realiserar den. Händelseflödet är applikationens insida och ritas inte.

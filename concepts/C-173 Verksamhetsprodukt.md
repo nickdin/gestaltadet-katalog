@@ -21,7 +21,7 @@ Mottagaren avgör om en produkt är en verksamhetsprodukt. Rapporten om förenin
 
 Bara verksamhetsprodukten bär ett värdeerbjudande ([[C-148 Värdeerbjudande]]), eftersom ett värdeerbjudande riktas till dem organisationen finns till för.
 
-En process eller en handläggning tar fram verksamhetsprodukten, i den lösning ([[C-055 Lösning]]) verksamheten har för den förmåga produkten kräver. Den lösningen använder andra förmågors leveransprodukter som komponenter. Registreras som produkt ([[C-014 Produkt]]). [[0020-forvaltningsobjektet-ar-en-losning-som-realiserar-en-formaga-verksamhetsprodukt-och-leveransprodukt-under-produkt|Beslut 20]]; axeln [[0021-formageprodukt-ar-produkten-sedd-fran-losningen-formagetjanst-ar-verksamhetstjansten-i-den-produkterna-skiljs-pa-vad-de-ar-for-mottagaren|beslut 21]].
+En process eller en handläggning tar fram verksamhetsprodukten, i den lösning ([[C-055 Lösning]]) verksamheten har för den förmåga produkten kräver. Den lösningen använder andra förmågors leveransprodukter som komponenter. Registreras som produkt ([[C-014 Produkt]]).
 
 ## Exempel
 
