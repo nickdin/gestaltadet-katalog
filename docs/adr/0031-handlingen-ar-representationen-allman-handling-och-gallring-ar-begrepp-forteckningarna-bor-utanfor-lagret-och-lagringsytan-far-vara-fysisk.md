@@ -1,5 +1,7 @@
 # Handlingen är representationen, allmän handling och gallring är begrepp, förteckningarna bor utanför lagret, och lagringsytan får vara fysisk
 
+*[[0100-sammanstallningen-ar-en-representation-inget-informationsobjekt-strukturen-ar-informationsagarens-och-listan-linjechefens|Beslut 100]] ändrar en punkt här. Registerutdraget och filen för dataportabilitet är fortfarande sammanställningar, men en Sammanställning (`C-162`) är nu ett slag av Representation (`C-085`) och inget informationsobjekt.*
+
 *[[0058-nulaget-bar-inga-beslut-ur-informationshanteringens-perspektiv-klassen-fasts-pa-objektet-kraven-pa-behandlingen-och-mangden-gor-aldrig-klassen-hogre|Beslut 58]] ändrar en punkt här. Klassen stannar inte i lagret: den står i en klassningsförteckning som pekar på objektet, och lagret bär inga nivåer.*
 
 *[[0062-beteendet-far-ha-atkomst-direkt-till-lagringsytan-och-kartan-visar-da-vilka-beteenden-som-nar-varje-yta|Beslut 62]] lägger till en punkt här. Lagringsytan är ett fjärde mål för har åtkomst till, bredvid representationen: ett beteende får ritas med åtkomst direkt till en lagringsyta.*

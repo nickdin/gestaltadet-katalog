@@ -1,5 +1,7 @@
 # Uppgift, sammanställning och behandling är begrepp, inte elementtyper
 
+*[[0100-sammanstallningen-ar-en-representation-inget-informationsobjekt-strukturen-ar-informationsagarens-och-listan-linjechefens|Beslut 100]] ändrar en punkt här. En Sammanställning (`C-162`) registreras inte längre som informationsobjekt. Den är ett slag av Representation (`C-085`), och relationen aggregerar (`C-100`) är inget tecken på en sammanställning.*
+
 Beslutat av Nicklas 29 oktober 2026, när en ritmall för draw.io med en ruta per elementtyp visade att informationsperspektivet hade typer som inte hörde dit.
 
 [[0031-handlingen-ar-representationen-allman-handling-och-gallring-ar-begrepp-forteckningarna-bor-utanfor-lagret-och-lagringsytan-far-vara-fysisk|Beslut 31]] ersatte meningen om att ändamål och rättslig grund står i beteendets beskrivning: de står i registerförteckningen, och lagret ger ankaret.
