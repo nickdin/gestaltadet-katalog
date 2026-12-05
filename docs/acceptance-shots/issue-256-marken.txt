@@ -129,4 +129,10 @@ FALLER:
 - bilden skiljer sig från facit vid tecken 929
 exit 1
 
-Read back (felkopiorna): alla fem faller med exit 1. typ-med-nummer och text-omärkt faller också på inläsningen, som avslås med exit 2; pil-omvänd ger 7 read och 2 write i stället för 6 och 3; ordbit-märkt läses in som vanligt och fälls bara av märkesdelen; bilden-ändrad fälls bara av bilddelen.
+Read back (felkopia typ-med-nummer): FALLER på b-o-ansokan och på inläsningen, som avslås med exit 2 (typen matchar ingen begreppstyp), exit 1.
+Read back (felkopia pil-omvänd): FALLER på e-access-5 och på relationerna per typ, 7 read och 2 write i stället för 6 och 3, exit 1.
+Read back (felkopia text-omärkt): FALLER på o-beslut-def och på inläsningen, som avslås med exit 2, exit 1.
+Read back (felkopia ordbit-märkt): FALLER på e-access-0-l; inläsningen går igenom som vanligt, så märkesdelen är den som fäller, exit 1.
+Read back (felkopia bilden-ändrad): FALLER på bilden, den skiljer sig från facit vid tecken 929; märkena och inläsningen är som de ska, exit 1.
+
+Ritningens omritning i draw.io (xvfb-run drawio -x -f png), inget prov utan ett mått: kartan före märkena och kartan efter ger samma PNG (md5 f82e3eab8cee33b572d8d1ccc4d39cb5). Samma karta utan `noLabel=1` på rutornas ramar ger en annan (md5 f5490f06cec48d7acd8d6eb41e38fdef), för då ritar draw.io rutans namn över ramens mitt.
