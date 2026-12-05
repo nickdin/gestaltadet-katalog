@@ -74,11 +74,13 @@ Förmågan lämnar produkten, och en annan förmåga kan använda den. Lösninge
 
 En tabell visar vilken förmåga som lämnar och använder vilken produkt:
 
-| Förmåga | Verksamhetsbidrag | Riskindikator per förening |
-|---|---|---|
-| Bidragsprövning | lämnar | |
-| Analys | | lämnar |
-| Tillsyn | | använder |
+```
+Förmåga         | Verksamhetsbidrag | Riskindikator per förening
+----------------|-------------------|---------------------------
+Bidragsprövning | lämnar            |
+Analys          |                   | lämnar
+Tillsyn         |                   | använder
+```
 
 Den som använder en produkt utför inte förmågan som lämnar den. Register- och tillsynsenheten tar emot Riskindikator per förening, och enheten står ändå inte vid Analys på kartan.
 
@@ -86,10 +88,12 @@ En produkt utan delar har exakt en förmåga som lämnar den. Två förmågor so
 
 En andra tabell visar förmågans mål per produkt. Projektbidrag är ett antaget fall: myndigheten har bidragssorten, men exemplet har ingen produkt med det namnet.
 
-| Förmåga | Verksamhetsbidrag | Projektbidrag |
-|---|---|---|
-| Bidragsprövning | ett beslut inom tre månader | ett beslut inom två månader |
-| Beräkning av bidrag | högst ett felräknat belopp på hundra beslut | högst ett felräknat belopp på hundra beslut |
+```
+Förmåga             | Verksamhetsbidrag                           | Projektbidrag
+--------------------|---------------------------------------------|--------------------------------------------
+Bidragsprövning     | ett beslut inom tre månader                 | ett beslut inom två månader
+Beräkning av bidrag | högst ett felräknat belopp på hundra beslut | högst ett felräknat belopp på hundra beslut
+```
 
 Den andra tabellen tar bara med förmågor som lämnar produkterna i kolumnerna. Båda tabellerna är vyer. Katalogen har ingen relation mellan förmågan och produkten, och tabellerna läses ut ur lösningen.
 
