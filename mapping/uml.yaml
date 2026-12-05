@@ -841,3 +841,8 @@ unmapped-concepts:
       skapar joined the catalogue on 2026-12-04 and has not been read against
       this table's source; no row is claimed for it until it has
       (gestaltadet-katalog #279)
+  - id: C-198
+    reason: >-
+      an informationsområde is a grouping of informationsobjekt with no
+      instances of its own; the type has not yet been read against the
+      source, so it stays unmapped until it has

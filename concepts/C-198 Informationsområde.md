@@ -15,6 +15,8 @@ terms:
     source: concept change
     status: admitted
 definition: gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
+kind: element-type
+nesting_relation_type: composed_of
 associative:
   - concept: '[[C-069 Verksamhetsförmåga]]'
     label: hör hemma i

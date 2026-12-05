@@ -9,6 +9,7 @@ definition: "arkitekturperspektiv som avser den information och de data verksamh
 covers:
   - "[[C-060 Informationsobjekt]]"
   - "[[C-085 Representation]]"
+  - "[[C-198 Informationsområde]]"
 generic: "[[C-036 Arkitekturperspektiv]]"
 ---
 # C-066 Informationsperspektiv
