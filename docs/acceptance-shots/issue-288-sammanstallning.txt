@@ -1,0 +1,87 @@
+Ärende #288: Sammanställning (C-162) är en representation, inget informationsobjekt. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-288-sammanstallning.py [rot]
+
+Provet läser fyra saker: definitionen av Sammanställning (C-162) och dess överordnade begrepp, de meningar i concepts/ som ärendets andra ruta förbjuder, texterna om ansvaret i Informationsägare (C-167), Processägare (C-206), Linjechef (C-207), Behandling (C-168) och Sammanställning (C-162), och beslut 100 med noterna på beslut 18, 31 och 35.
+
+Det troligaste misstaget är att ändra Sammanställning (C-162) men lämna ekot i ett annat begrepp, som meningen i Informationsobjekt (C-060) om att en sammanställning registreras som informationsobjekt.
+
+If wrong (en mening i concepts/ gör sammanställningen till ett informationsobjekt eller låter en relation visa den eller ger den en ägare): slutkod 1, raden FALLER och en rad per mening med filens namn och meningen.
+
+Read back (bas 41b18ba): slutkod 1. Rad 2 säger 17 förbjudna meningar, rad 3 säger 0 av 5 begrepp och 4 meningar som ger sammanställningen en ägare.
+1. Definitionen: FALLER
+2. Förbjudna meningar i concepts/: 17 i 212 filer
+3. Ansvaret: 0 av 5 begrepp säger att linjechefen svarar för sammanställningen, 4 meningar ger den en ägare
+4. Beslut 100: 0 fil, 0 av 3 alternativ avvisade, 0 av 3 noter
+FALLER:
+- C-162: definition: i front matter är inte den nya definitionen
+- C-162: raden **Definition:** är inte den nya definitionen
+- C-162: överordnat begrepp är inte Representation (C-085)
+- C-060 Informationsobjekt.md: registreras som informationsobjekt: En sammanställning ([[C-162 Sammanställning]]) registreras som informationsobjekt och aggregerar det den är gjord av.
+- C-060 Informationsobjekt.md: en relation visar sammanställningen: En sammanställning ([[C-162 Sammanställning]]) registreras som informationsobjekt och aggregerar det den är gjord av.
+- C-085 Representation.md: sammanställningen har en representation: Ett registerutdrag eller en fil för dataportabilitet är en representation myndigheten upprättar på begäran, av en sammanställning ([[C-162 Sammanställning]]), m
+- C-162 Sammanställning.md: registreras som informationsobjekt: Ett begrepp, ingen elementtyp: en sammanställning registreras som ett informationsobjekt ([[C-060 Informationsobjekt]]) som aggregerar ([[C-100 aggregerar]]) de
+- C-162 Sammanställning.md: en relation visar sammanställningen: En förteckning över utsatta roller är en sammanställning som aggregerar Yrkesroll eller Utsatt roll.
+- C-162 Sammanställning.md: en relation visar sammanställningen: Ett begrepp, ingen elementtyp: en sammanställning registreras som ett informationsobjekt ([[C-060 Informationsobjekt]]) som aggregerar ([[C-100 aggregerar]]) de
+- C-162 Sammanställning.md: en relation visar sammanställningen: Relationen visar att den är en sammanställning.
+- C-162 Sammanställning.md: sammanställningen har en representation: 6 §, en sammanställning av uppgifter som myndigheten kan göra med rutinbetonade åtgärder, är en sammanställning utan representation ännu.
+- C-162 Sammanställning.md: sammanställningen har en representation: En Excelfil är förteckningens representation ([[C-085 Representation]]): den ger form åt sammanställningen, inte åt Yrkesroll.
+- C-162 Sammanställning.md: sammanställningen har en representation: Samma sammanställning kan ha flera representationer ([[C-085 Representation]]), som en lista i Excel, i diariet och i ett mejl.
+- C-162 Sammanställning.md: sammanställningen har en representation: Sammanställningen är innehållet och finns oavsett var den ligger.
+- C-162 Sammanställning.md: sammanställningen har en representation: Sammanställningen är innehåll satt samman av uppgifter för ett ändamål.
+- C-162 Sammanställning.md: sammanställningen har en representation: Får det som samlats en representation är det en sammanställning ([[0030-informationsomradet-ar-ett-begrepp-utan-elementtyp-ett-informationsobjekt-som-bestar-av-
+- C-198 Informationsområde.md: sammanställningen har en representation: Skillnaden mot sammanställningen ([[C-162 Sammanställning]]): sammanställningen sätts samman av uppgifter ur andra objekt för en behandlings ändamål och har rep
+- C-198 Informationsområde.md: sammanställningen har en representation: Får området en representation har det blivit en sammanställning eller ett vanligt objekt.
+- C-199 Allmän handling.md: sammanställningen har en representation: Den potentiella handlingen är en sammanställning utan representation ännu: en sammanställning av uppgifter ur en upptagning som myndigheten kan göra med rutinbe
+- C-199 Allmän handling.md: sammanställningen har en representation: Det handlingen representerar är ett informationsobjekt ([[C-060 Informationsobjekt]]), och en handling som sätts samman ur flera objekt för ett ändamål represen
+- C-167 Informationsägare.md: ingen mening säger att linjechefen svarar för sammanställningen
+- C-206 Processägare.md: ingen mening säger att linjechefen svarar för sammanställningen
+- C-207 Linjechef.md: ingen mening säger att linjechefen svarar för sammanställningen
+- C-168 Behandling.md: ingen mening säger att linjechefen svarar för sammanställningen
+- C-162 Sammanställning.md: ingen mening säger att linjechefen svarar för sammanställningen
+- C-167 Informationsägare.md: sammanställningen har en ägare: En sammanställning ([[C-162 Sammanställning]]) som gjorts ur en annans informationsobjekt ägs av processägaren för det beteende som upprättade den, om inget ann
+- C-206 Processägare.md: sammanställningen har en ägare: Den som upprättar en sammanställning ([[C-162 Sammanställning]]) äger den.
+- C-162 Sammanställning.md: sammanställningen har en ägare: Informationsägare ([[C-167 Informationsägare]]) till den nya sammanställningen är processägaren ([[C-206 Processägare]]) för det beteende som upprättade den, in
+- C-162 Sammanställning.md: sammanställningen har en ägare: Den processägaren är informationsägare till sammanställningarna och till de nya informationsobjekt som räknas fram ur dem.
+- docs/adr: 0 filer heter 0100-*.md, väntade 1
+- beslut 18: första stycket under rubriken är ingen not som länkar till beslut 100
+- beslut 31: första stycket under rubriken är ingen not som länkar till beslut 100
+- beslut 35: första stycket under rubriken är ingen not som länkar till beslut 100
+
+Read back (grenen vid 50b00cc): slutkod 0. Rad 2 säger 0 förbjudna meningar, rad 3 säger 5 av 5 begrepp och 0 meningar som ger sammanställningen en ägare.
+1. Definitionen: stämmer
+2. Förbjudna meningar i concepts/: 0 i 212 filer
+3. Ansvaret: 5 av 5 begrepp säger att linjechefen svarar för sammanställningen, 0 meningar ger den en ägare
+4. Beslut 100: 1 fil, 3 av 3 alternativ avvisade, 3 av 3 noter
+STÅR: inget av det ärendet förbjuder finns kvar
+
+Tre felaktiga kopior av grenen vid 50b00cc. I varje kopia är en mening bytt mot den som stod på basen.
+
+Kopia 1: i Informationsobjekt (C-060) står åter "En sammanställning ([[C-162 Sammanställning]]) registreras som informationsobjekt och aggregerar det den är gjord av." i stället för meningen att en sammanställning är inget informationsobjekt.
+Read back (felaktig kopia 1): slutkod 1. Provet föll på meningen i C-060 med två träffar.
+1. Definitionen: stämmer
+2. Förbjudna meningar i concepts/: 2 i 212 filer
+3. Ansvaret: 5 av 5 begrepp säger att linjechefen svarar för sammanställningen, 0 meningar ger den en ägare
+4. Beslut 100: 1 fil, 3 av 3 alternativ avvisade, 3 av 3 noter
+FALLER:
+- C-060 Informationsobjekt.md: registreras som informationsobjekt: En sammanställning ([[C-162 Sammanställning]]) registreras som informationsobjekt och aggregerar det den är gjord av.
+- C-060 Informationsobjekt.md: en relation visar sammanställningen: En sammanställning ([[C-162 Sammanställning]]) registreras som informationsobjekt och aggregerar det den är gjord av.
+
+Kopia 2: i Sammanställning (C-162) står den omvända meningen "Relationen visar att den är en sammanställning." i stället för "Ingen av dem är ett tecken på en sammanställning."
+Read back (felaktig kopia 2): slutkod 1. Provet föll på meningen i C-162.
+1. Definitionen: stämmer
+2. Förbjudna meningar i concepts/: 1 i 212 filer
+3. Ansvaret: 5 av 5 begrepp säger att linjechefen svarar för sammanställningen, 0 meningar ger den en ägare
+4. Beslut 100: 1 fil, 3 av 3 alternativ avvisade, 3 av 3 noter
+FALLER:
+- C-162 Sammanställning.md: en relation visar sammanställningen: Relationen visar att den är en sammanställning.
+
+Kopia 3: i Processägare (C-206) står åter "Den som upprättar en sammanställning ([[C-162 Sammanställning]]) äger den." i stället för meningarna om att listan är linjechefens.
+Read back (felaktig kopia 3): slutkod 1. Provet föll på C-206 två gånger: ingen mening om linjechefen och en mening som ger sammanställningen en ägare.
+1. Definitionen: stämmer
+2. Förbjudna meningar i concepts/: 0 i 212 filer
+3. Ansvaret: 4 av 5 begrepp säger att linjechefen svarar för sammanställningen, 1 meningar ger den en ägare
+4. Beslut 100: 1 fil, 3 av 3 alternativ avvisade, 3 av 3 noter
+FALLER:
+- C-206 Processägare.md: ingen mening säger att linjechefen svarar för sammanställningen
+- C-206 Processägare.md: sammanställningen har en ägare: Den som upprättar en sammanställning ([[C-162 Sammanställning]]) äger den.
