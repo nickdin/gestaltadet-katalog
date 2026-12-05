@@ -31,7 +31,7 @@ associative:
 
 ## Anmärkning
 
-Ett informationsområde är en gruppering och inget informationsobjekt ([[C-060 Informationsobjekt]]). Området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Lägenhet och en Hyresgäst, men ingen kan peka på "en Fastighetsinformation". Området har ändå en egen uppgift: det bär ägaren, raden i klassningsförteckningen och hemmet i förmågan.
+Ett informationsområde är en gruppering och inget informationsobjekt ([[C-060 Informationsobjekt]]). Området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Lägenhet och en Hyresgäst, men ingen kan peka på "en Fastighetsinformation". Området gör ändå något eget: det bär ägaren, raden i klassningsförteckningen och hemmet i förmågan.
 
 Varje informationsobjekt ligger direkt i exakt ett område. Ett område får ligga i ett annat område, högst ett. Objektet ligger i området där dess förekomster skapas. Att en annan förmåga använder objektet är ett beroende, inte ett andra hem. Beroendet läses ur lagret: det beteende som har åtkomst till ([[C-101 har åtkomst till]]) objektet, och den lösning ([[C-055 Lösning]]) som aggregerar ([[C-100 aggregerar]]) området som en av sina komponenter.
 

@@ -14,7 +14,7 @@ Underlaget inför grillningen är `docs/research/sammanstallning-eget-objekt-ell
 
 - **Informationsområde (`C-198`) är inget informationsobjekt.** Det är en gruppering, och området har inga förekomster. Hos Brinkstadsbostäder går det att peka på en Lägenhet och en Hyresgäst. Ingen kan peka på "en Fastighetsinformation".
 - **Definitionen är "gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga".** Informationsobjekt (`C-060`) är inte längre överordnat begrepp.
-- **Informationsområde är en egen elementtyp i informationsperspektivet.** Skälet är inte detaljeringsgrad utan att området är ett annat slags sak. Området har en egen uppgift: det bär ägaren, raden i klassningsförteckningen och hemmet i förmågan.
+- **Informationsområde är en egen elementtyp i informationsperspektivet.** Skälet är inte detaljeringsgrad utan att området är ett annat slags sak. Området gör något eget: det bär ägaren, raden i klassningsförteckningen och hemmet i förmågan.
 - **Ett område består av (`C-062`) sina informationsobjekt och får bestå av områden.** Informationsägaren (`C-167`) ansvarar för (`C-208`) området, och en Lösning (`C-055`) aggregerar (`C-100`) det. Området ritas som en ram runt sina informationsobjekt.
 - **Regeln lyder: "Varje informationsobjekt ligger direkt i exakt ett område. Ett område får ligga i ett annat område, högst ett."** Lägenhet ligger så direkt i ett område, och det området får i sin tur ligga i ett annat.
 - **Ett område får stå utan informationsobjekt.** Dag ett kan Fastighetsinformation stå utan informationsobjekt, med teknisk chef som ägare och en rad i klassningsförteckningen. Byggnad och Lägenhet läggs in när de skiljs ut. Modellen får lika gärna börja med ett informationsobjekt.
