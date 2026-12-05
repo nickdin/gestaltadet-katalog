@@ -1,0 +1,23 @@
+Prov för #269, Målstyrning begreppsmodell. Körs från lagrets rot: python3 docs/acceptance-shots/issue-269-malstyrning.py
+
+Körning på basen (627f4cc), före ändringen:
+layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 15 pilar
+  e13: C-172 -> C-024, etikett "är en", ihålig triangel nej
+  FEL: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) har inte den ihåliga triangeln som "Är en typ av" har i teckenförklaringen
+  FEL: pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) bär fortfarande etiketten "är en"
+  definition ur begreppets fil: "verkan hos verksamheten eller styrobjektet som följer av ett val eller en förändring"
+  i modellen: saknas; i bilden: saknas
+  FEL: rutan Effekt (C-024) visar inte begreppets definition i modellen
+  FEL: bilden visar inte begreppets definition i rutan Effekt (C-024)
+  FEL: bilden visar den gamla definitionen av Effekt (C-024)
+  FEL: modellen visar den gamla definitionen av Effekt (C-024)
+  pilar "härleds ur" från Mål (C-017) till Ändamål (C-022): 0
+  FEL: ingen pil "härleds ur" går från Mål (C-017) till Ändamål (C-022)
+  Initiativ (C-012) "åstadkommer" C-172: 1 pil
+  Initiativ (C-012) "utvecklar" C-069: 0 pil
+  FEL: ingen pil från Initiativ (C-012) till C-069 bär lagrets ord "utvecklar"
+  Initiativ (C-012) "prövas mot" C-017: 0 pil
+  FEL: ingen pil från Initiativ (C-012) till C-017 bär lagrets ord "prövas mot"
+  pilar kvar av de 15 som fanns: 15
+FALLER: 9 fel
+slutkod 1
