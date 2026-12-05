@@ -7,7 +7,7 @@ authorship:
 ---
 # Så märks texterna
 
-Varje text på gestaltadet.se har en etikett. Etiketten säger vem som har skrivit orden och om jag har granskat dem. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst. Sidan finns enligt beslut 39.
+Varje text på gestaltadet.se har en etikett. Etiketten säger vem som har skrivit orden och om jag har granskat dem. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.
 
 ## De fyra lägena
 
@@ -40,7 +40,7 @@ Två ändringar tar inte bort godkännandet:
 Märkningen gäller formulerad text:
 
 - På en begreppssida märks definitionen, anmärkningen och exemplen var för sig.
-- Ett beslut, en mappningstabell och en ritning är en text var.
+- En mappningstabell och en ritning är en text var.
 - Startsidan märks per avsnitt.
 
 Termer, relationer och de sidor som byggs ur dem märks inte. De är uppgifter, inte formulerad text.
@@ -49,4 +49,4 @@ En sidas historik visar också när AI var med om en ändring.
 
 ## Hur långt granskningen har kommit
 
-Allt som fanns när märkningen infördes började i läget *inte granskad*. Jag granskar texterna efter hand, definitionerna först och besluten sist. Meningen här under visar hur många texter som var granskade när sajten senast byggdes.
+Allt som fanns när märkningen infördes började i läget *inte granskad*. Jag granskar texterna efter hand, definitionerna först. Meningen här under visar hur många texter som var granskade när sajten senast byggdes.
