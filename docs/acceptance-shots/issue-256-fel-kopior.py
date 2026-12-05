@@ -10,6 +10,10 @@ slarvigt läst ärende ger:
 - text-omärkt: texten i rutan Beslut är inte märkt som utsmyckning.
 - ordbit-märkt: ordet "läser" på pilen till Ansökan är märkt som utsmyckning.
 - bilden-ändrad: en färg i bilden är ändrad, som om någon sparat ritningen om i draw.io.
+- okänd-relationstyp: pilen från Ta fram statistik till Utbetalningar per kommun har typen "förmår", som inte finns som relationstyp.
+- okänt-ord: ordet "aggregerar" på pilen från Utbetalningar per kommun till Utbetalning är "förmår", som inte matchar någon
+  relationstyp. Inläsningen släpper in pilen utan typ, och först `interlingua match` ställer frågan om en okänd relation.
+- okänd-elementtyp: rutan Ansökan har typen "Påhittad", som inte finns som elementtyp.
 
 Provet docs/acceptance-shots/issue-256-marken.py läser sedan var och en med --fil och ska falla på alla.
 """
@@ -28,6 +32,11 @@ ERRORS = {
     'text-omärkt': (f'decoration={Q}true{Q} id={Q}o-beslut-def{Q}', f'id={Q}o-beslut-def{Q}'),
     'ordbit-märkt': (f'&lt;mxCell id={Q}e-access-0-l{Q}', f'&lt;MARKER'),
     'bilden-ändrad': ('stroke="#1a1a1a"', 'stroke="#1a1a1b"'),
+    'okänd-relationstyp': (f'type={Q}har åtkomst till{Q} access={Q}write{Q} id={Q}e-access-5{Q}',
+                           f'type={Q}förmår{Q} access={Q}write{Q} id={Q}e-access-5{Q}'),
+    'okänt-ord': (f'value={Q}aggregerar{Q}', f'value={Q}förmår{Q}'),
+    'okänd-elementtyp': (f'type={Q}Informationsobjekt{Q} id={Q}b-o-ansokan{Q}',
+                         f'type={Q}Påhittad{Q} id={Q}b-o-ansokan{Q}'),
 }
 
 

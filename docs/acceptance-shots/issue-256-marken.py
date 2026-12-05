@@ -176,6 +176,42 @@ def front(path):
     return path.read_text(encoding='utf-8').split('---')[1]
 
 
+def check_queue(store, git):
+    """Kön efter `interlingua match`: inga frågor om en okänd relation eller en okänd form eller typ.
+
+    Inläsningen skriver aldrig i kön; bara `match` gör det. Provet kör därför `match` på kopian efter inläsningen. En okänd
+    relationstyp eller elementtyp i ett märke avvisar inläsningen med exit 2 (det fångas i check_import). En pil med ett ord
+    som inte matchar någon relationstyp kommer in utan typ, och `match` lägger då en fråga `term (unknown relation)`. De nya
+    elementen får var sin fråga `term (candidate)`; de väntas och räknas bara.
+    """
+    run(['git', 'add', '-A'], store)
+    run(git + ['commit', '-qm', 'inläsning'], store)
+    matched = run([INTERLINGUA, 'match', '.'], store)
+    print(f'match: exit {matched.returncode}')
+    if matched.returncode:
+        fail(f'match slutade med {matched.returncode}: {matched.stderr.strip() or matched.stdout.strip()}')
+        return
+    kinds = Counter()
+    for line in matched.stdout.splitlines():
+        found = re.match(r'(Q-\d+) (term|\S+) \(([^)]+)\) (\S+)', line)
+        if found:
+            kinds[found.group(3)] += 1
+            if found.group(3) != 'candidate':
+                fail(f'kön har en fråga som inte är en termkandidat: {line.strip()}')
+    queue = store / 'queue.yaml'
+    text = queue.read_text(encoding='utf-8') if queue.is_file() else ''
+    open_questions = text.count('status: open')
+    about_relation = len(re.findall(r'^\s+relation: ', text, re.M))
+    print(f'kön efter match: {open_questions} öppna frågor, {kinds["candidate"]} termkandidater (väntas, en per nytt element), '
+          f'{sum(n for k, n in kinds.items() if k != "candidate")} andra frågor, {about_relation} frågor om en relation')
+    if about_relation:
+        fail(f'{about_relation} frågor i kön gäller en relation (okänd relation), ska vara 0')
+    if open_questions != kinds['candidate']:
+        fail(f'{open_questions} öppna frågor i kön men {kinds["candidate"]} termkandidater i utskriften från match')
+    if kinds['candidate'] != 15:
+        fail(f'{kinds["candidate"]} termkandidater, ska vara 15 (en per nytt element)')
+
+
 def check_import():
     if not Path(INTERLINGUA).is_file():
         fail(f'interlingua finns inte på {INTERLINGUA}')
@@ -223,10 +259,8 @@ def check_import():
             kind = re.search(r"^type: '\[\[(C-\d+ [^\]]+)\]\]'", head, re.M)
             mode = re.search(r'^access: (\S+)', head, re.M)
             kinds[(kind.group(1) if kind else 'ingen typ') + (f', {mode.group(1)}' if mode else '')] += 1
-        queue = store / 'queue.yaml'
-        open_questions = queue.read_text(encoding='utf-8').count('status: open') if queue.is_file() else 0
         print(f'lagret efter inläsningen: {len(elements)} nya element, {len(relations)} relationer, '
-              f'{len(untyped)} relationer utan typ, {open_questions} öppna frågor i kön')
+              f'{len(untyped)} relationer utan typ')
         for kind, count in sorted(kinds.items()):
             print(f'  {count} {kind}')
         if len(elements) != 15:
@@ -235,8 +269,7 @@ def check_import():
             fail(f'{len(relations)} relationer, ska vara 21')
         if untyped:
             fail(f'{len(untyped)} relationer utan typ: {untyped[:3]}')
-        if open_questions:
-            fail(f'{open_questions} öppna frågor i kön, ska vara 0')
+        check_queue(store, git)
         expected = {'C-095 använder': 1, 'C-099 associeras med': 7, 'C-100 aggregerar': 4,
                     'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 3}
         if dict(kinds) != expected:
