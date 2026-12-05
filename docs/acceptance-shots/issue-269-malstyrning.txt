@@ -1,6 +1,6 @@
 Prov för #269, Målstyrning begreppsmodell. Körs från lagrets rot: python3 docs/acceptance-shots/issue-269-malstyrning.py
 
-If wrong (om pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) vore kvar som association, rutan Effekt (C-024) visade den gamla definitionen, pilen "härleds ur" saknade eller gick från Ändamål (C-022) till sig själv, Initiativ (C-012) bar ordet "påverkar" eller en pil vore borttagen): provet skriver en rad FEL för var och en, slutar med FALLER och slutkod 1.
+If wrong: Om pilen mellan Verksamhetsförändring (C-172) och Effekt (C-024) vore kvar som association, rutan Effekt (C-024) visade den gamla definitionen, pilen "härleds ur" saknade eller gick från Ändamål (C-022) till sig själv, Initiativ (C-012) bar ordet "påverkar" eller en pil vore borttagen, skriver provet en rad FEL för var och en, slutar med FALLER och slutkod 1.
 
 === Körning på basen (627f4cc), en kopia i scratchpad med provet inlagt
 layout/Styrning/Målstyrning begreppsmodell.drawio.svg: 12 rutor, 15 pilar

@@ -1,6 +1,6 @@
 Prov för #270: Mandat och ansvar begreppsmodell, pilen utövas genom går till Styrmedel (C-015), definitionerna är begreppens.
 Kommando: python3 docs/acceptance-shots/issue-270-mandat.py, från roten av lagret. Basens pillista är läst ur commit 41b18ba (issue-270-pilar.golden.txt).
-If wrong (pilen står kvar vid Styrbeslut (C-019), en definition är skriven för hand eller en annan pil är flyttad): provet skriver FEL-rader och FALLER med slutkod 1.
+If wrong: Om pilen stod kvar vid Styrbeslut (C-019), en definition var skriven för hand eller en annan pil var flyttad, skriver provet FEL-rader och FALLER med slutkod 1.
 Vanligaste misstaget: att flytta pilen men låta Ram (C-210), Ansvar (C-209) och Mandat (C-189) stå med de gamla orden, eller att bara byta pilens mål och glömma att rutan Styrmedel (C-015) inte finns i ritningen.
 
 === Basen 627f4cc (kopia av basen) ===
