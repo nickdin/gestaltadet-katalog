@@ -1,0 +1,71 @@
+Ärende #207: artikeln Verksamhetsförmågan och dess grannar, prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-207-artikel.py [lagrets mapp]
+
+Provet publicerar lagret till en tom mapp med interlingua publish och läser sidan publish skrev för
+docs/verksamhetsformagan-och-dess-grannar.md: rubrikerna på andra nivån, tabellerna cell för cell mot ett
+facit i provet, ritningen, länken från en annan publicerad sida och de ord ärendets gränser utesluter.
+
+Publish ritar inga tabeller i ett dokument: en tabell skriven med lodstreck kommer ut som ett stycke löptext.
+Artikelns två tabeller står därför som textblock med fast teckenbredd, och provet räknar ett sådant block
+(pre class="code" med lodstreck mellan cellerna och en rad streck under huvudet) som en tabell. Sidan har
+alltså inget table-element. Ärendet till programmet ligger som utkast hos vågen.
+
+Misstaget en noggrann läsare av ärendet lättast gör: att läsa markdownfilen och räkna rubriker och
+lodstreck där. Filen kan ha åtta avsnitt och två tabeller som sajten aldrig visar, eller som den visar
+som löptext. Provet läser därför den publicerade sidan.
+
+If wrong (sidan publiceras inte eller nås inte från en annan sida eller saknar ett avsnitt eller har en tabell som löptext eller har fel förmåga vid en produkt): slutkod 1, en rad FEL per avvikelse som namnger förmågan och produkten, och raden FALLER.
+
+På grenen (slutkod 0):
+länkad från 1 publicerade sidor, först files/index.html
+avsnitt: 8
+  Vad förmågan är till för
+  Förmågan och lösningen
+  När en förmåga delas
+  Förmågan och produkten
+  Förmågan och värdeströmmen
+  Vem som ansvarar för vad
+  Nuläge och målläge
+  När ett annat begrepp passar bättre
+tabeller: 2
+  | Förmåga | Verksamhetsbidrag | Riskindikator per förening |
+  | Bidragsprövning | lämnar |  |
+  | Analys |  | lämnar |
+  | Tillsyn |  | använder |
+
+  | Förmåga | Verksamhetsbidrag | Projektbidrag |
+  | Bidragsprövning | tre månader | två månader |
+  | Beräkning av bidrag | högst ett på hundra | högst ett på hundra |
+
+ritningen Bidragsprövning förmåga och lösning: visas
+HÅLLER: sidan publiceras med åtta avsnitt och två tabeller som stämmer med facit.
+Read back (grenen): åtta avsnitt i ärendets ordning, två tabeller som stämmer med facit, ritningen visas, slutkod 0.
+
+På basen f02b5d4, en kopia gjord med git clone och git checkout --detach f02b5d4 (slutkod 1):
+FEL: settings.yaml: docs/verksamhetsformagan-och-dess-grannar.md står inte under documents:
+FEL: document/docs/verksamhetsformagan-och-dess-grannar.md/index.html: publish skrev ingen sida för dokumentet
+FALLER: 2 fel.
+Read back (bas f02b5d4): sidan står inte i settings.yaml och publish skrev ingen sida, slutkod 1.
+
+Felaktig kopia 1 av grenen: i den första tabellen har Analys och Tillsyn bytt cell vid Riskindikator per förening, så att Tillsyn lämnar produkten och Analys använder den (slutkod 1):
+avsnitt: 8
+tabeller: 2
+FEL: tabellen över förmåga och produkt: Analys vid Riskindikator per förening säger 'använder', väntat 'lämnar'
+FEL: tabellen över förmåga och produkt: Tillsyn vid Riskindikator per förening säger 'lämnar', väntat 'använder'
+FALLER: 2 fel.
+Read back (felaktig kopia ett): provet namnger båda cellerna med fel förmåga vid produkten, slutkod 1.
+
+Felaktig kopia 2 av grenen: i den andra tabellen har de två förmågorna bytt rad, så att Beräkning av bidrag har målen i månader och Bidragsprövning målet högst ett på hundra (slutkod 1):
+avsnitt: 8
+tabeller: 2
+FEL: tabellen över förmågans mål per produkt: raderna är ['Beräkning av bidrag', 'Bidragsprövning'], väntat ['Bidragsprövning', 'Beräkning av bidrag']
+FALLER: 1 fel.
+Read back (felaktig kopia två): provet säger att raderna står vid fel förmåga, slutkod 1.
+
+Felaktig kopia 3 av grenen: rubriken Nuläge och målläge är borttagen (slutkod 1):
+avsnitt: 7
+tabeller: 2
+FEL: avsnitten är ['Vad förmågan är till för', 'Förmågan och lösningen', 'När en förmåga delas', 'Förmågan och produkten', 'Förmågan och värdeströmmen', 'Vem som ansvarar för vad', 'När ett annat begrepp passar bättre'], väntat ['Vad förmågan är till för', 'Förmågan och lösningen', 'När en förmåga delas', 'Förmågan och produkten', 'Förmågan och värdeströmmen', 'Vem som ansvarar för vad', 'Nuläge och målläge', 'När ett annat begrepp passar bättre']
+FALLER: 1 fel.
+Read back (felaktig kopia tre): provet räknar sju avsnitt och säger vilka, slutkod 1.
