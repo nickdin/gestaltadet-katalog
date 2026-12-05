@@ -1,0 +1,54 @@
+Ärende #242: provet för #190 känner igen en pil "ses från" i en ritning. Prov kört 2026-12-05 från lagrets rot.
+
+Sökningen i docs/acceptance-shots/issue-190-relation.py (rad 122–123) känner igen en sådan pil, så skriptet är oförändrat och ingen kopia av det behövs. Det gamla skriptet och dess utfall, issue-190-relation.txt, är orörda.
+
+Skriptet issue-242-ses-fran-kopia.py gör kopian. Det lägger en ruta och en pil till i en kopia av ritningen Styrning flöde.drawio.svg. Pilen går från rutan för Lösningsstyrning (C-047) till den nya rutan. Kopian ligger i en egen mapp utanför lagret, en git clone av grenen i scratchpad. Ingen fil under layout/ i lagret är ändrad.
+
+Kommando 1, kopian med pilen "ses från" till en ruta Produkt (C-014):
+  python3 docs/acceptance-shots/issue-242-ses-fran-kopia.py "layout/Styrning/Styrning flöde.drawio.svg" "ses från" "Produkt"
+  python3 docs/acceptance-shots/issue-190-relation.py
+If wrong (sökningen känner inte igen pilen, eller kopian blev inte ändrad): raden HÅLLER och "0 som visar relationen", som körningen mot lagrets egna ritningar, och slutkod 0.
+Read back (gren 79326cf, kopia, slutkod 1):
+concepts/C-047 Lösningsstyrning.md: 2 relationer
+  generic: Objektbaserad styrning (C-005)
+  associative: Lösning (C-055), etikett "avgränsas av"
+  anmärkningen länkar till Produkt (C-014) i texten
+  FEL: layout/Styrning/Styrning flöde.drawio.svg: pilen kopia-pil "ses från" mellan "Lösningsstyrning styrobjekt: lösningen" och "Produkt" visar relationen
+layout/: 23 ritningar, 679 pilar, 1 som visar relationen
+FALLER: 1 fel.
+
+Samma kopia på basen af5b81b (skriptet issue-242-ses-fran-kopia.py hämtat från grenen, resten oförändrat), slutkod 1:
+Read back (bas af5b81b, kopia): FEL: ... pilen kopia-pil "ses från" mellan "Lösningsstyrning styrobjekt: lösningen" och "Produkt" visar relationen / layout/: 23 ritningar, 679 pilar, 1 som visar relationen / FALLER: 1 fel.
+Ärendet ändrar inget i lagret, så basen och grenen svarar lika. Provet visar att sökningen fungerar; det visar inte en ändring.
+
+Kommando 2, lagrets egna ritningar på grenen (ingen kopia):
+  python3 docs/acceptance-shots/issue-190-relation.py
+If wrong (en ritning under layout/ visar relationen, eller begreppet C-047 har den kvar): slutkod 1, en rad FEL och raden FALLER.
+Read back (gren 79326cf, slutkod 0):
+concepts/C-047 Lösningsstyrning.md: 2 relationer
+  generic: Objektbaserad styrning (C-005)
+  associative: Lösning (C-055), etikett "avgränsas av"
+  anmärkningen länkar till Produkt (C-014) i texten
+layout/: 23 ritningar, 678 pilar, 0 som visar relationen
+HÅLLER: Lösningsstyrning (C-047) har ingen relation "ses från" Produkt (C-014), och ingen ritning visar den.
+Kopian har en pil mer än ritningarna, 679 mot 678: det är den tillagda pilen.
+
+Tre varianter av kopian visar vad sökningen reagerar på. Varje körning görs i en ny clone av grenen.
+
+Variant A, pilen saknar text men går till Produkt (C-014):
+  python3 docs/acceptance-shots/issue-242-ses-fran-kopia.py "layout/Styrning/Styrning flöde.drawio.svg" "" "Produkt"
+If wrong (sökningen letar bara efter pilens text): HÅLLER.
+Read back (gren 79326cf, slutkod 1): FEL: ... pilen kopia-pil "" mellan "Lösningsstyrning styrobjekt: lösningen" och "Produkt" visar relationen / 1 som visar relationen / FALLER: 1 fel.
+
+Variant B, pilen har texten "ses från" men går till en ruta Process:
+  python3 docs/acceptance-shots/issue-242-ses-fran-kopia.py "layout/Styrning/Styrning flöde.drawio.svg" "ses från" "Process"
+If wrong (sökningen letar bara efter en pil mellan Lösningsstyrning och Produkt): HÅLLER.
+Read back (gren 79326cf, slutkod 1): FEL: ... pilen kopia-pil "ses från" mellan "Lösningsstyrning styrobjekt: lösningen" och "Process" visar relationen / 1 som visar relationen / FALLER: 1 fel.
+
+Kontroll C, pilen saknar text och går till en ruta Produktion, som sökningen medvetet skiljer från Produkt (C-014):
+  python3 docs/acceptance-shots/issue-242-ses-fran-kopia.py "layout/Styrning/Styrning flöde.drawio.svg" "" "Produktion"
+If wrong (sökningen faller på varje ny pil från Lösningsstyrning): FALLER.
+Read back (gren 79326cf, slutkod 0): layout/: 23 ritningar, 679 pilar, 0 som visar relationen / HÅLLER: Lösningsstyrning (C-047) har ingen relation "ses från" Produkt (C-014), och ingen ritning visar den.
+
+Kommando 3: interlingua check .
+Read back (gren, med provets två filer): check: 212 files, no violations
