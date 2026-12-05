@@ -118,6 +118,10 @@ Två vägar går från produkten till förmågan, och de svarar på olika frågo
 
 Katalogen håller vägarna isär genom att sätta ut perspektivet vid varje begrepp. Produkten hör till [[C-109 Verksamhetsperspektiv|verksamhetsperspektivet]]. Förmågan, värdeströmmen, värdeerbjudandet och värdet hör till [[C-108 Strategiperspektiv|strategiperspektivet]].
 
+Ritningen visar de två vägarna och perspektivet vid varje begrepp.
+
+![Två vägar från Produkt till Verksamhetsförmåga](<../layout/Arkitektur/Arkitektur två vägar från produkt till förmåga.drawio.svg>)
+
 ## Vem som ansvarar för vad
 
 Katalogen skiljer det som styrs från det som beskrivs. Lösningen är ett styrobjekt och har en ägare som håller dess ram. Förmågan och värdeströmmen är inga styrobjekt, men någon [[C-209 Ansvar|ansvarar]] för dem.
