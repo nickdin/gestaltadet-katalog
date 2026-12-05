@@ -1,0 +1,12 @@
+Ärendena #300 och #301: provet för ritningen över Bidragsprövning skiljer en romb från en fylld pilspets och skriver typen som är läst i ett beslut på en egen rad. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-300-ritning.py
+If wrong (#301, det troligaste misstaget): provet räknar varje sluten form med fyra hörn som en romb. Då slutar kopian där bilden har en fylld pilspets i stället för rombens form med HÅLLER och slutkod 0.
+If wrong (#300, det troligaste misstaget): typen realiseras av (C-094) står kvar på raden som börjar "i lagret:". Då nämner en sådan rad en typ som är läst i beslut 27 och inte i begreppens filer.
+
+Kopian med fel är en kopia av grenen i en arbetsmapp, med en ändring gjord av ett skript. Provet kördes från kopians rot.
+
+## Det okorrigerade provet (kopia av issue-240-ritning.py under nytt namn) på kopian där bilden har en fylld pilspets i stället för rombens form vid Bidragsprövning i läge a; den inbäddade ritningen är orörd
+HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+slutkod 0
+
