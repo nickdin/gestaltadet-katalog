@@ -1,18 +1,18 @@
-Ansvar | Bedömning | prövas genom
-Ansvar | Mandat | förutsätter
-Ansvar | Roll | bärs av
-Ansvar | Styrobjekt | avser
-Bedömning | Mål | prövar mot
-Bedömning | Styrbeslut | leder till
-Delegation | Mandat | överlämnar
-Delegation | Regel | sker genom
-Koppling | Lösning | råder mellan
-Lösning | Koppling | avgränsas av
-Mandat | Regel | ges som
-Mandat | Roll | bärs av
-Mandat | Styrbeslut | utövas genom
-Mandat | Styrobjekt | avser
-Portfölj | Initiativ | aggregerar
-Portfölj | Ram | väger
-Ram | Mandat | följer
-Ram | Styrobjekt | tilldelas
+Ansvar | Bedömning | prövas genom | ▼ | ingen | 1
+Ansvar | Mandat | förutsätter | ◀ | ingen | 1
+Ansvar | Roll | bärs av | ◀ | ingen | 1
+Ansvar | Styrobjekt | avser | ◀ | ingen | 1
+Bedömning | Mål | prövar mot | ▼ | ingen | 1
+Bedömning | Styrbeslut | leder till | ◀ | ingen | 1
+Delegation | Mandat | överlämnar | ▼ | ingen | 1
+Delegation | Regel | sker genom | ◀ | ingen | 1
+Koppling | Lösning | råder mellan | ▶ | ingen | 1
+Lösning | Koppling | avgränsas av | ◀ | ingen | 1
+Mandat | Regel | ges som | ◀ | ingen | 1
+Mandat | Roll | bärs av | ▲ | ingen | 1
+Mandat | Styrbeslut | utövas genom | ◀ | ingen | 1
+Mandat | Styrobjekt | avser | ▼ | ingen | 1
+Portfölj | Initiativ | aggregerar | ▼ | romb ihålig vid början | 1
+Portfölj | Ram | väger | ▶ | ingen | 1
+Ram | Mandat | följer | ▶ | ingen | 1
+Ram | Styrobjekt | tilldelas | ▶ | ingen | 1

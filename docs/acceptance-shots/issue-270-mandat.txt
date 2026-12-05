@@ -1,62 +1,130 @@
-Prov för #270: Mandat och ansvar begreppsmodell, pilen utövas genom går till Styrmedel (C-015), definitionerna är begreppens.
-Kommando: python3 docs/acceptance-shots/issue-270-mandat.py, från roten av lagret. Basens pillista är läst ur commit 41b18ba (issue-270-pilar.golden.txt).
-If wrong: Om pilen stod kvar vid Styrbeslut (C-019), en definition var skriven för hand eller en annan pil var flyttad, skriver provet FEL-rader och FALLER med slutkod 1.
-Vanligaste misstaget: att flytta pilen men låta Ram (C-210), Ansvar (C-209) och Mandat (C-189) stå med de gamla orden, eller att bara byta pilens mål och glömma att rutan Styrmedel (C-015) inte finns i ritningen.
+Prov för #270: Mandat och ansvar begreppsmodell, pilen utövas genom går till Styrmedel (C-015), definitionerna är begreppens. Provet läser både den inbäddade ritningen (modellen) och bilden som sajten visar.
+Kommando: python3 docs/acceptance-shots/issue-270-mandat.py, från roten av lagret. Basens pillista är läst ur basen 627f4cc (issue-270-pilar.golden.txt) och har sex fält per pil: från, till, text, läsriktning, form och antal.
+If wrong: Om pilen stod kvar vid Styrbeslut (C-019), en definition var skriven för hand eller var gammal i bilden, läsriktningens triangel pekade åt fel håll, en pil fanns två gånger, en pils romb eller pilspets saknades, en pil hade en lös ände, eller bilden och modellen var olika ritningar, skriver provet FEL-rader och FALLER med slutkod 1.
+Vanligaste misstaget: att bara kontrollera den inbäddade ritningen. Sajten visar bilden, och bilden kan vara en äldre än modellen.
 
-=== Basen 627f4cc (kopia av basen) ===
-Ritningen har 14 rutor och 18 pilar.
-Villkor 1: pilen utövas genom
-  FEL: ingen pil "utövas genom" från Mandat (C-189) till Styrmedel (C-015); pilarna med den texten: [('Mandat', 'Styrbeslut', 'utövas genom')]
-  FEL: pilen "utövas genom" går kvar från Mandat (C-189) till Styrbeslut (C-019)
-Villkor 2: definitionerna
-  C-003 Styrobjekt: ordagrant
-  C-011 Portfölj: ordagrant
-  C-012 Initiativ: ordagrant
-  C-017 Mål: ordagrant
-  C-019 Styrbeslut: ordagrant
-  C-020 Regel: ordagrant
-  C-055 Lösning: ordagrant
-  C-074 Roll: ordagrant
-  C-185 Bedömning: ordagrant
-  FEL: C-189 Mandat: ritningen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen", filen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen"
-  FEL: C-209 Ansvar: ritningen säger "skyldighet för en roll att svara för ett styrobjekts utfall eller för ett arkitekturelement, och att stå till svars för det", filen säger "skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det"
-  FEL: C-210 Ram: ritningen säger "resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod", filen säger "styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod"
-  C-211 Koppling: ordagrant
-  C-214 Delegation: ordagrant
-Villkor 3: inga andra pilar
-  basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+=== Basen 627f4cc (kopia av basen med provet och pillistan inlagda) ===
+Ritningen har 14 rutor och 18 pilar i modellen, 18 i bilden.
+Villkor 1 i modellen: pilen utövas genom
+  FEL: i modellen: väntade en pil "utövas genom" från Mandat (C-189) till Styrmedel (C-015); pilarna med den texten: [('Mandat', 'Styrbeslut', 'utövas genom')]
+  FEL: i modellen: pilen "utövas genom" går kvar från Mandat (C-189) till Styrbeslut (C-019)
+Villkor 1 i bilden: pilen utövas genom
+  FEL: i bilden: väntade en pil "utövas genom" från Mandat (C-189) till Styrmedel (C-015); pilarna med den texten: [('Mandat', 'Styrbeslut', 'utövas genom')]
+  FEL: i bilden: pilen "utövas genom" går kvar från Mandat (C-189) till Styrbeslut (C-019)
+Villkor 2: definitionerna, i modellen och i bilden
+  C-003 Styrobjekt: ordagrant i båda
+  C-011 Portfölj: ordagrant i båda
+  C-012 Initiativ: ordagrant i båda
+  C-017 Mål: ordagrant i båda
+  C-019 Styrbeslut: ordagrant i båda
+  C-020 Regel: ordagrant i båda
+  C-055 Lösning: ordagrant i båda
+  C-074 Roll: ordagrant i båda
+  C-185 Bedömning: ordagrant i båda
+  FEL: C-189 Mandat i modellen: ritningen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen", filen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen"
+  FEL: C-189 Mandat i bilden: ritningen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen", filen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen"
+  FEL: C-209 Ansvar i modellen: ritningen säger "skyldighet för en roll att svara för ett styrobjekts utfall eller för ett arkitekturelement, och att stå till svars för det", filen säger "skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det"
+  FEL: C-209 Ansvar i bilden: ritningen säger "skyldighet för en roll att svara för ett styrobjekts utfall eller för ett arkitekturelement, och att stå till svars för det", filen säger "skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det"
+  FEL: C-210 Ram i modellen: ritningen säger "resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod", filen säger "styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod"
+  FEL: C-210 Ram i bilden: ritningen säger "resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod", filen säger "styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod"
+  C-211 Koppling: ordagrant i båda
+  C-214 Delegation: ordagrant i båda
+Villkor 3: inga andra pilar, jämfört med basen
+  i modellen: basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+  i bilden: basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+Villkor 4: läsriktningen följer linjen
+Villkor 5: modellen och bilden är samma ritning
 
-FALLER: 5 fel.
-Read back (bas 627f4cc): slutkod 1, FALLER: 5 fel. Pilen går till Styrbeslut (C-019); Mandat (C-189), Ansvar (C-209) och Ram (C-210) har gamla definitioner.
+FALLER: 10 fel.
+slutkod 1
+Read back (bas 627f4cc): slutkod 1, FALLER: 10 fel. Pilen går till Styrbeslut (C-019) i modellen och i bilden; Mandat (C-189), Ansvar (C-209) och Ram (C-210) har gamla definitioner i båda.
 
 === Grenen ===
-Ritningen har 15 rutor och 18 pilar.
-Villkor 1: pilen utövas genom
+Ritningen har 15 rutor och 18 pilar i modellen, 18 i bilden.
+Villkor 1 i modellen: pilen utövas genom
   Mandat (C-189) -> Styrmedel (C-015): "utövas genom" finns
-Villkor 2: definitionerna
-  C-003 Styrobjekt: ordagrant
-  C-011 Portfölj: ordagrant
-  C-012 Initiativ: ordagrant
-  C-015 Styrmedel: ordagrant
-  C-017 Mål: ordagrant
-  C-019 Styrbeslut: ordagrant
-  C-020 Regel: ordagrant
-  C-055 Lösning: ordagrant
-  C-074 Roll: ordagrant
-  C-185 Bedömning: ordagrant
-  C-189 Mandat: ordagrant
-  C-209 Ansvar: ordagrant
-  C-210 Ram: ordagrant
-  C-211 Koppling: ordagrant
-  C-214 Delegation: ordagrant
-Villkor 3: inga andra pilar
-  basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+Villkor 1 i bilden: pilen utövas genom
+  Mandat (C-189) -> Styrmedel (C-015): "utövas genom" finns
+Villkor 2: definitionerna, i modellen och i bilden
+  C-003 Styrobjekt: ordagrant i båda
+  C-011 Portfölj: ordagrant i båda
+  C-012 Initiativ: ordagrant i båda
+  C-015 Styrmedel: ordagrant i båda
+  C-017 Mål: ordagrant i båda
+  C-019 Styrbeslut: ordagrant i båda
+  C-020 Regel: ordagrant i båda
+  C-055 Lösning: ordagrant i båda
+  C-074 Roll: ordagrant i båda
+  C-185 Bedömning: ordagrant i båda
+  C-189 Mandat: ordagrant i båda
+  C-209 Ansvar: ordagrant i båda
+  C-210 Ram: ordagrant i båda
+  C-211 Koppling: ordagrant i båda
+  C-214 Delegation: ordagrant i båda
+Villkor 3: inga andra pilar, jämfört med basen
+  i modellen: basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+  i bilden: basen har 18 pilar, grenen 18; utan den flyttade pilen 17 och 17
+Villkor 4: läsriktningen följer linjen
+Villkor 5: modellen och bilden är samma ritning
 
-HÅLLER: pilen går till Styrmedel, varje definition är begreppets, och inga andra pilar har ändrats.
-Read back (gren): slutkod 0, HÅLLER. 15 rutor och 18 pilar; 15 av 15 definitioner ordagranna; 17 av 17 övriga pilar lika.
+HÅLLER: pilen går till Styrmedel, varje definition är begreppets, läsriktningen följer linjen, bilden är modellen och inga andra pilar har ändrats.
+slutkod 0
+Read back (gren): slutkod 0, HÅLLER. 15 rutor, 18 pilar i modellen och 18 i bilden; 15 av 15 definitioner ordagranna i båda; 17 av 17 övriga pilar lika i alla sex fält; läsriktningen följer linjen på alla pilar.
+Read back (main 651e14e): slutkod 0, HÅLLER, samma ritning som grenen.
 
-=== Trasiga kopior av grenen ===
-Kopia A: pilens mål är Styrbeslut (C-019) igen. Faller med: ingen pil utövas genom till Styrmedel (C-015), och pilen går kvar till Styrbeslut (C-019). 2 fel, slutkod 1.
-Kopia B: pilen tilldelas från Ram (C-210) slutar vid Bedömning (C-185) i stället för Styrobjekt (C-003). Faller med: pilen (Ram, Styrobjekt, tilldelas) saknas och (Ram, Bedömning, tilldelas) är ny. 2 fel, slutkod 1.
-Kopia C: Ram (C-210) har sin gamla definition. Faller med: C-210 Ram: ritningen säger den gamla texten, filen den nya. 1 fel, slutkod 1.
-Read back (kopior A, B och C): alla tre slutkod 1 och FALLER.
+=== Felaktiga kopior av grenen: grenens ritning med en enda ändring; provet kördes från varje kopias rot ===
+Kopia 1: grenens modell med basens bild (627f4cc). Kopia 2a, 2b, 2c: texten ◀ UTÖVAS GENOM är vänd till UTÖVAS GENOM ▶ i modellen, i båda, i bilden. Kopia 3: en andra pil följer från Ram (C-210) till Mandat (C-189) i modellen. Kopia 4a, 4b, 4c: romben saknas på pilen aggregerar i modellen, i båda, i bilden. Kopia 5: en ny pil följer som bara är fäst i Mandat (C-189).
+=== kopia1-bilden-är-basens: rc=1
+  FEL: rutan sm-b, som pilen e54 (Mandat -> Styrmedel) är fäst i, finns inte i bilden
+  FEL: i bilden: väntade en pil "utövas genom" från Mandat (C-189) till Styrmedel (C-015); pilarna med den texten: [('Mandat', 'Styrbeslut', 'utövas genom')]
+  FEL: i bilden: pilen "utövas genom" går kvar från Mandat (C-189) till Styrbeslut (C-019)
+  FEL: C-015 Styrmedel i bilden: ritningen säger "ingen text, cellen saknas i bilden", filen säger "innehåll som en överordnad styrning producerar för att påverka ett styrobjekt i en avsedd riktning"
+  FEL: C-189 Mandat i bilden: ritningen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen", filen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen"
+  FEL: C-209 Ansvar i bilden: ritningen säger "skyldighet för en roll att svara för ett styrobjekts utfall eller för ett arkitekturelement, och att stå till svars för det", filen säger "skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det"
+  FEL: C-210 Ram i bilden: ritningen säger "resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod", filen säger "styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod"
+  FEL: cellen 10-def: modellen säger "styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod", bilden säger "resurser som en överordnad styrning tilldelar ett styrobjekt för en planeringsperiod"
+  FEL: cellen 14-def: modellen säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen", bilden säger "befogenhet att fastställa styrning för ett styrobjekt, som följer av en position i organisationen"
+  FEL: cellen 18-def: modellen säger "skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det", bilden säger "skyldighet för en roll att svara för ett styrobjekts utfall eller för ett arkitekturelement, och att stå till svars för det"
+  FEL: cellen sm-t med texten "Styrmedel" finns i modellen men inte i bilden
+  FEL: cellen sm-id med texten "C-015" finns i modellen men inte i bilden
+  FEL: cellen sm-def med texten "innehåll som en överordnad styrning producerar för att påverka ett styrobjekt i en avsedd riktning" finns i modellen men inte i bilden
+  FEL: pilen e54: modellen säger ('Mandat', 'Styrmedel', 'utövas genom', '◀', 'ingen'), bilden säger ('Mandat', 'Styrbeslut', 'utövas genom', '◀', 'ingen')
+FALLER: 14 fel.
+=== kopia2a-triangeln-vänd-i-modellen: rc=1
+  FEL: pilen Mandat -> Styrmedel "utövas genom" har triangeln ▶ i modellen och ◀ i bilden
+  FEL: cellen 55: modellen säger "UTÖVAS GENOM ▶", bilden säger "◀ UTÖVAS GENOM"
+FALLER: 2 fel.
+=== kopia2b-triangeln-vänd-i-modellen-och-bilden: rc=1
+  FEL: pilen Mandat -> Styrmedel "utövas genom" har triangeln ▶ i bilden, men linjen går ◀ där texten sitter
+FALLER: 1 fel.
+=== kopia2c-triangeln-vänd-i-bilden: rc=1
+  FEL: pilen Mandat -> Styrmedel "utövas genom" har triangeln ▶ i bilden, men linjen går ◀ där texten sitter
+  FEL: pilen Mandat -> Styrmedel "utövas genom" har triangeln ◀ i modellen och ▶ i bilden
+  FEL: cellen 55: modellen säger "◀ UTÖVAS GENOM", bilden säger "UTÖVAS GENOM ▶"
+FALLER: 3 fel.
+=== kopia3-andra-pilen-följer-i-modellen: rc=1
+  FEL: pilen x90 (Ram -> Mandat) finns inte i bilden
+  FEL: i modellen: pilen ('Ram', 'Mandat', 'följer', '▶', 'ingen') finns på grenen men saknas eller har för många på basen
+  FEL: cellen x91 med texten "FÖLJER ▶" finns i modellen men inte i bilden
+FALLER: 3 fel.
+=== kopia4a-romben-saknas-i-modellen: rc=1
+  FEL: i modellen: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'romb ihålig vid början') finns på basen men saknas eller har för få på grenen
+  FEL: i modellen: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'ingen') finns på grenen men saknas eller har för många på basen
+  FEL: pilen e80: modellen säger ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'ingen'), bilden säger ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'romb ihålig vid början')
+FALLER: 3 fel.
+=== kopia4b-romben-saknas-i-modellen-och-bilden: rc=1
+  FEL: i modellen: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'romb ihålig vid början') finns på basen men saknas eller har för få på grenen
+  FEL: i modellen: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'ingen') finns på grenen men saknas eller har för många på basen
+  FEL: i bilden: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'romb ihålig vid början') finns på basen men saknas eller har för få på grenen
+  FEL: i bilden: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'ingen') finns på grenen men saknas eller har för många på basen
+FALLER: 4 fel.
+=== kopia4c-romben-saknas-i-bilden: rc=1
+  FEL: i bilden: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'romb ihålig vid början') finns på basen men saknas eller har för få på grenen
+  FEL: i bilden: pilen ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'ingen') finns på grenen men saknas eller har för många på basen
+  FEL: pilen e80: modellen säger ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'romb ihålig vid början'), bilden säger ('Portfölj', 'Initiativ', 'aggregerar', '▼', 'ingen')
+FALLER: 3 fel.
+=== kopia5-pil-med-lös-ände: rc=1
+  FEL: pilen x90 i modellen har en lös ände (källa 15, mål None)
+  FEL: cellen x91 med texten "FÖLJER ▶" finns i modellen men inte i bilden
+FALLER: 2 fel.
+Read back (felaktiga kopior): alla nio kopior ger slutkod 1 och FALLER. Kopia 1 på 14 fel (bilden visar pilen till Styrbeslut och de gamla definitionerna, och rutan Styrmedel saknas i bilden), kopia 2 på triangelns håll (mot linjen och mot bilden eller modellen), kopia 3 på den dubblerade pilen, kopia 4 på den saknade romben, kopia 5 på den lösa änden.
