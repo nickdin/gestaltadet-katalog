@@ -1,0 +1,9 @@
+Prov för #326, första delen, 2026-12-05: artikeln Verksamhetsförmågan och dess grannar visar inte längre definitionen av Enhet (C-080) vid ord som betyder organisationsenhet.
+
+Gjort: sajten byggd med interlingua publish i en tillfällig mapp, och sidan document/docs/verksamhetsformagan-och-dess-grannar.md/index.html läst. Räknat: antalet länkar till file/C-080 på sidan.
+
+If wrong (ordet enhet står kvar där artikeln menar en organisationsenhet): sidan har en eller flera rutor med länk till file/C-080.
+Read back (main 3591357): 4 länkar till file/C-080, den första vid "vilken enhet som än prövar".
+Read back (grenen fix-325-on-207): 0 länkar till file/C-080.
+
+Beslut och Bedömning står kvar i #326: de rättas inte i artikeln, eftersom det kräver ett beslut om termerna eller arbete på programmet.

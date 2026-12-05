@@ -10,7 +10,7 @@ Sidan följer ett exempel från början till slut: Myndigheten för föreningsst
 
 Förmågan finns för att verksamheten ska kunna planera sin utveckling. Den säger vad som ska bli bättre och hur man vet att det är nått.
 
-Förmågan står kvar när lösning, [[C-196 Arbetssätt|arbetssätt]] och organisation byts. Bidragsprövning är att avgöra om en förening har rätt till bidrag och hur mycket. Det ska myndigheten kunna vilket system den än har och vilken enhet som än prövar.
+Förmågan står kvar när lösning, [[C-196 Arbetssätt|arbetssätt]] och organisation byts. Bidragsprövning är att avgöra om en förening har rätt till bidrag och hur mycket. Det ska myndigheten kunna vilket system den än har och vilken organisationsenhet som än prövar.
 
 En förmåga skärs därför så att dess mål kan ändras utan att målen för förmågorna bredvid måste ändras. Myndigheten byter från manuell till automatisk beräkning av bidraget. Målet för Beräkning av bidrag står kvar, och planen för Tillsyn rörs inte.
 
@@ -20,7 +20,7 @@ Ordet är planera, inte styra. Förmågan är inget [[C-003 Styrobjekt|styrobjek
 
 Målet sitter på förmågan. Kravet och [[C-210 Ram|ramen]] sitter på lösningen. Lösningen är utformningen som realiserar förmågan. Hos myndigheten realiserar lösningen Ansökningshandläggningen förmågan Bidragsprövning.
 
-Förmågans mål säger vad utformningen ska klara. Bidragsprövning ska klara ett beslut inom tre månader med normal bemanning. Målet nämner varken system, enhet eller arbetssätt.
+Förmågans mål säger vad utformningen ska klara. Bidragsprövning ska klara ett beslut inom tre månader med normal bemanning. Målet nämner varken system, organisationsenhet eller arbetssätt.
 
 Vad som blev gjort är ett annat mål, och det hör till [[C-008 Verksamhetsdomän|verksamhetsdomänen]]. Att nio av tio ansökningar är beslutade inom fyra månader är målet för domänen Bidragsgivning. Chefen för Bidragsenheten kan nå tre månader i år med två handläggare till. Då har domänen nått sitt mål, men förmågan är densamma.
 
@@ -82,7 +82,7 @@ Analys          |                   | lämnar
 Tillsyn         |                   | använder
 ```
 
-Den som använder en produkt utför inte förmågan som lämnar den. Register- och tillsynsenheten tar emot Riskindikator per förening, och enheten står ändå inte vid Analys på kartan.
+Den som använder en produkt utför inte förmågan som lämnar den. Register- och tillsynsenheten tar emot Riskindikator per förening, och den står ändå inte vid Analys på kartan.
 
 En produkt utan delar har exakt en förmåga som lämnar den. Två förmågor som lämnar samma produkt är ett fynd eller en sammansatt produkt. Brinkstadsbostäder har en sammansatt produkt: Boende i en hyrd lägenhet består av Hyresförhållande och Felavhjälpning. Lösningen Hyresadministrationen erbjuder Hyresförhållande, och lösningen Felhanteringen erbjuder Felavhjälpning. Verksamhetsbidrag blandar en prövning och en utbetalning, men produkten har inga delar. Det är en produkt ur en lösning.
 
@@ -154,6 +154,6 @@ Två förändringar syns inte i kartan. De syns i målen och lösningarna.
 Förmågan säger vad verksamheten ska kunna. Fyra andra frågor har egna begrepp.
 
 - **Hur arbetet går till: processen.** Ordningen i arbetet hör hemma i [[C-130 Verksamhetsprocess|processen]]. Att ansökningarna fördelas på handläggare är ett steg i processen Genomföra ansökningsomgången och ingen förmåga.
-- **Vem som gör arbetet: organisationen.** En [[C-121 Organisationsenhet|organisationsenhet]] utför arbete i en förmåga genom ett [[C-157 Verksamhetsbeteende|beteende]] som enheten tilldelas. Analysenheten och Bidragsenheten utför båda arbete i Analys. Förmågan är densamma, vem som än utför den.
+- **Vem som gör arbetet: organisationen.** En [[C-121 Organisationsenhet|organisationsenhet]] utför arbete i en förmåga genom ett [[C-157 Verksamhetsbeteende|beteende]] som organisationsenheten tilldelas. Analysenheten och Bidragsenheten utför båda arbete i Analys. Förmågan är densamma, vem som än utför den.
 - **När och i vilken ordning: portföljen.** Portföljens ägare beslutar vad som startar, i vilken ordning och med vilken ram. Man investerar för förmågan, inte i den: pengarna går till initiativet och till lösningen.
 - **Informationen: informationsområdet.** Ett [[C-198 Informationsområde|informationsområde]] hör hemma i förmågan där förekomsterna av dess [[C-060 Informationsobjekt|informationsobjekt]] skapas. Ansökan, Villkorsbedömning och Beslut om bidrag skapas i Bedömning av rätt till bidrag.
