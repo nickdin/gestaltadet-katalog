@@ -111,3 +111,135 @@ HÅLLER: provet faller på alla 8 felaktiga kopior, var och en i den kontroll so
 Kommando 3: grep -rn Kontonummer docs/exempel concepts
 If wrong (namnet står kvar): minst en rad med fil och radnummer.
 Read back (grenen och slutkod 1 från grep): ingen rad.
+
+Skärpning 2026-12-05 efter fynden #331, #332, #333, #334 och #335. Raderna ovan är utfallet från ärendets första körning och står kvar som de var. Provet är sedan dess skärpt på fem ställen, och exempelfilen om Myndigheten för föreningsstöd och begreppen Informationstillgång (C-166) och Sammanställning (C-162) är rättade.
+
+Det provet nu prövar utöver det förra:
+- #331: kontroll 1 letar efter ordet kontonummer med stor och liten bokstav.
+- #332: kontroll 5 läser hela exemplet i Informationstillgång (C-166). Varje mening efter första stycket ska stå ordagrant i en exempelfil.
+- #333: kontroll 5 prövar varje förteckning och rapport i Sammanställning (C-162) och varje tillgång i Informationstillgång (C-166) mot exempelfilen för den organisation begreppet nämner.
+- #334: kontroll 3 faller när ett klassord står om något annat än ett helt informationsobjekt eller raden för en rapport. Kontroll 2 faller när ordet objekt står i en mening om en rapport eller förteckning.
+- #335: kontroll 5 jämför vilken förmåga varje område i Informationsområde (C-198) hör hemma i.
+
+Kommando 4: python3 docs/acceptance-shots/issue-292-exempel.py [ROT]
+If wrong (ordet kontonummer står kvar med liten bokstav eller exemplet i Informationstillgång (C-166) säger något exempelfilen om Brinkstadsbostäder inte säger): slutkod 1, raden FALLER och en rad per fel med kontrollens nummer inom hakar.
+If wrong (det troligaste misstaget i #331 där bara raden om Föreningsregistret rättas och meningen om Beräkningstjänsten säger kvar kontonummer): kontroll 1 skriver rad 24 i exempelfilen.
+If wrong (det troligaste misstaget i #332 där bara meningen om bovärdens e-post tas bort och driftavtal och säkerhetskopiering står kvar): kontroll 5 skriver meningen om driftavtal och säkerhetskopiering.
+
+Read back (bas 838c3f7 i en egen klon med grenens prov och slutkod 1): kontroll 1 och 5 faller, 5 fel. Två fel är fyndet #331 och tre är fyndet #332. Kontrollerna för #333, #334 och #335 håller på basen. De vaktar det som redan gällde och visas röda på kopiorna under kommando 5.
+1. Namnet: ordet kontonummer står med stor eller liten bokstav på 2 rader i docs/exempel/ och concepts/, Bankkonto är en punkt bland myndighetens informationsobjekt
+2. Listor och rapporter: 0 punkter bland informationsobjekten namnger en förteckning, en rapport eller Personnummer, 0 meningar kallar en förteckning eller en rapport för ett objekt
+3. Delarna: 0 meningar klassar en del för sig, Hyresgäst är Känslig som helhet, Mätvärde är förbrukningen per lägenhet och Känslig
+4. Ärendets meningar: 14 av 14 står en gång i sin exempelfil
+5. Begreppens exempel: 0 ord med stor bokstav saknas i exempelfilerna, 0 fel i Resursdata (C-202), 16 av 16 par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, 5 av 5 områden i Informationsområde (C-198) har exempelfilens objekt, 3 av 3 områden i Informationsområde (C-198) hör hemma i den förmåga exempelfilen säger, 8 av 8 förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i sin organisations exempelfil som det begreppet säger, 1 av 4 meningar i den löpande texten i Informationstillgång (C-166) står ordagrant i en exempelfil
+6. Paret i har åtkomst till (C-101): Personnummer med stor bokstav står i 0 begrepp, paret är "Förening aggregerar Bankkonto" och står i en exempelfil
+   [1] kontonummer står kvar: docs/exempel/myndigheten-for-foreningsstod.md:24
+   [1] kontonummer står kvar: docs/exempel/myndigheten-for-foreningsstod.md:99
+   [5] C-166: meningen står inte i någon exempelfil: Teknisk chef ställer kravet som processägare.
+   [5] C-166: meningen står inte i någon exempelfil: I fastighetssystemet uppfylls kravet av driftavtal och säkerhetskopiering.
+   [5] C-166: meningen står inte i någon exempelfil: I en kopia i en bovärds e-post uppfylls det inte alls.
+
+FALLER: 5 fel, i kontroll 1, 5
+
+Read back (grenen på commit 333055c och slutkod 0): alla sex kontrollerna håller.
+1. Namnet: ordet kontonummer står med stor eller liten bokstav på 0 rader i docs/exempel/ och concepts/, Bankkonto är en punkt bland myndighetens informationsobjekt
+2. Listor och rapporter: 0 punkter bland informationsobjekten namnger en förteckning, en rapport eller Personnummer, 0 meningar kallar en förteckning eller en rapport för ett objekt
+3. Delarna: 0 meningar klassar en del för sig, Hyresgäst är Känslig som helhet, Mätvärde är förbrukningen per lägenhet och Känslig
+4. Ärendets meningar: 14 av 14 står en gång i sin exempelfil
+5. Begreppens exempel: 0 ord med stor bokstav saknas i exempelfilerna, 0 fel i Resursdata (C-202), 16 av 16 par av ägare och objekt i Informationsägare (C-167) står i exempelfilerna, 5 av 5 områden i Informationsområde (C-198) har exempelfilens objekt, 3 av 3 områden i Informationsområde (C-198) hör hemma i den förmåga exempelfilen säger, 8 av 8 förteckningar, rapporter och tillgångar i Sammanställning (C-162) och Informationstillgång (C-166) står i sin organisations exempelfil som det begreppet säger, 3 av 3 meningar i den löpande texten i Informationstillgång (C-166) står ordagrant i en exempelfil
+6. Paret i har åtkomst till (C-101): Personnummer med stor bokstav står i 0 begrepp, paret är "Förening aggregerar Bankkonto" och står i en exempelfil
+
+HÅLLER: ordet kontonummer står inte kvar med stor eller liten bokstav, ingen förteckning eller rapport är ett informationsobjekt, ingen del klassas för sig, ärendets meningar står i exempelfilerna, och begreppens exempel stämmer med dem.
+
+Read back (misstaget i #331 i en kopia av grenen och slutkod 1): 1 fel.
+   [1] kontonummer står kvar: docs/exempel/myndigheten-for-foreningsstod.md:24
+Read back (misstaget i #332 i en kopia av grenen och slutkod 1): 2 fel.
+   [5] C-166: meningen står inte i någon exempelfil: Teknisk chef ställer kravet som processägare.
+   [5] C-166: meningen står inte i någon exempelfil: I fastighetssystemet uppfylls kravet av driftavtal och säkerhetskopiering.
+
+Kommando 5: python3 docs/acceptance-shots/issue-292-exempel.py --kopior
+If wrong (provet går igenom på en felaktig kopia eller faller i en annan kontroll än kopian gäller): slutkod 1 och raden FALLER med antalet kopior som inte föll i sin kontroll.
+If wrong (en skärpt kontroll prövar inget nytt): basens prov faller också på kopian, och raden för kopian under den andra Read back nedan säger FALLER i stället för HÅLLER.
+
+Read back (tjugo felaktiga kopior av grenen på commit 333055c och slutkod 0): varje kopia föll i sin kontroll. Kopia 1 till 8 är de förra. Kopia 3 faller nu i kontroll 2 och 5, eftersom exempelfilen i den kopian inte längre säger det Sammanställning (C-162) säger om rapporten. Kopia 9 gäller #331, kopia 10 #332, kopia 11 till 15 #333, kopia 16 till 19 #334 och kopia 20 #335. Raderna 1 till 6 för varje kopia är utelämnade här, och av kopia 1 till 8 står bara kopia 3.
+
+Kopia 3: Utbetalningar per kommun kallas informationsobjekt (docs/exempel/myndigheten-for-foreningsstod.md)
+   [2] mening: Utbetalningar per kommun är en rapport och ett informationsobjekt.
+   [5] C-162: docs/exempel/myndigheten-for-foreningsstod.md kallar inte rapporten Utbetalningar per kommun för rapport, förteckning eller representation
+   föll i kontroll 2, 5, ska falla i kontroll 2, 5
+
+Kopia 9: raden om Föreningsregistret säger åter kontonummer med liten bokstav (docs/exempel/myndigheten-for-foreningsstod.md)
+   [1] kontonummer står kvar: docs/exempel/myndigheten-for-foreningsstod.md:99
+   föll i kontroll 1, ska falla i kontroll 1
+
+Kopia 10: Informationstillgång (C-166) nämner en kopia i en bovärds e-post, som exempelfilen inte har (concepts/C-166 Informationstillgång.md)
+   [5] C-166: meningen står inte i någon exempelfil: I en kopia i en bovärds e-post uppfylls kravet inte alls.
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 11: Sammanställning (C-162) räknar informationsobjektet Riskindikator per förening som sammanställning (concepts/C-162 Sammanställning.md)
+   [5] C-162: Riskindikator per förening är ett informationsobjekt i docs/exempel/myndigheten-for-foreningsstod.md
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 12: Sammanställning (C-162) lägger rapporten Förbrukning per byggnad hos Myndigheten för föreningsstöd (concepts/C-162 Sammanställning.md)
+   [5] C-162: docs/exempel/myndigheten-for-foreningsstod.md kallar inte rapporten Förbrukning per byggnad för rapport, förteckning eller representation
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 13: Informationstillgång (C-166) räknar informationsobjektet Bankkonto bland tillgångarna i första stycket (concepts/C-166 Informationstillgång.md)
+   [5] C-166: Bankkonto är ett informationsobjekt i docs/exempel/myndigheten-for-foreningsstod.md
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 14: Informationstillgång (C-166) lägger Föreningsregistret och Analysenhetens grupprum hos Brinkstadsbostäder (concepts/C-166 Informationstillgång.md)
+   [5] C-166: Föreningsregistret står inte i docs/exempel/brinkstadsbostader.md
+   [5] C-166: förteckningen över alla föreningars företrädare står inte i docs/exempel/brinkstadsbostader.md
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 15: Informationstillgång (C-166) gör uthyrningschefen till processägare i andra stycket (concepts/C-166 Informationstillgång.md)
+   [5] C-166: meningen står inte i någon exempelfil: Uthyrningschefen ställer båda kraven som processägare.
+   föll i kontroll 5, ska falla i kontroll 5
+
+Kopia 16: personnumret i Företrädare klassas för sig hos myndigheten (docs/exempel/myndigheten-for-foreningsstod.md)
+   [3] docs/exempel/myndigheten-for-foreningsstod.md: klassordet står inte om ett helt informationsobjekt: Personnumret är Känslig, resten av Företrädare är Öppen.
+   föll i kontroll 3, ska falla i kontroll 3
+
+Kopia 17: inkomstuppgifterna i Hyresgäst klassas för sig hos bostadsbolaget (docs/exempel/brinkstadsbostader.md)
+   [3] docs/exempel/brinkstadsbostader.md: klassordet står inte om ett helt informationsobjekt: Inkomstuppgifterna i Hyresgäst är känsliga och resten av Hyresgäst är intern.
+   föll i kontroll 3, ska falla i kontroll 3
+
+Kopia 18: rapporten Utbetalningar per kommun kallas objekt och får en ägare (docs/exempel/myndigheten-for-foreningsstod.md)
+   [2] mening: Utbetalningar per kommun är ett objekt som chefen för Analysenheten äger.
+   föll i kontroll 2, ska falla i kontroll 2
+
+Kopia 19: förteckningen över utsatta roller kallas objektet (docs/exempel/brinkstadsbostader.md)
+   [2] mening: Bolaget klassar objektet Förteckning över utsatta roller för sig.
+   föll i kontroll 2, ska falla i kontroll 2
+
+Kopia 20: Informationsområde (C-198) flyttar Utbetalningsinformation till förmågan Registerhållning (concepts/C-198 Informationsområde.md)
+   [5] C-198: Utbetalningsinformation hör hemma i Registerhållning, exempelfilen säger Utbetalning och återkrav
+   föll i kontroll 5, ska falla i kontroll 5
+
+HÅLLER: provet faller på alla 20 felaktiga kopior, var och en i den kontroll som kopian gäller
+
+Read back (basens prov från 838c3f7 kört på kopia 9 till 20 av grenen): basens prov håller på alla tolv, och grenens prov faller på alla tolv.
+Kopia 9: basens prov HÅLLER; grenens prov faller i 1
+Kopia 10: basens prov HÅLLER; grenens prov faller i 5
+Kopia 11: basens prov HÅLLER; grenens prov faller i 5
+Kopia 12: basens prov HÅLLER; grenens prov faller i 5
+Kopia 13: basens prov HÅLLER; grenens prov faller i 5
+Kopia 14: basens prov HÅLLER; grenens prov faller i 5
+Kopia 15: basens prov HÅLLER; grenens prov faller i 5
+Kopia 16: basens prov HÅLLER; grenens prov faller i 3
+Kopia 17: basens prov HÅLLER; grenens prov faller i 3
+Kopia 18: basens prov HÅLLER; grenens prov faller i 2
+Kopia 19: basens prov HÅLLER; grenens prov faller i 2
+Kopia 20: basens prov HÅLLER; grenens prov faller i 5
+
+Kommando 6: python3 docs/acceptance-shots/issue-264-namn.py
+If wrong (rättningarna i #331 och #332 har ändrat något annat som det äldre provet för #264 vaktar): fler än två fel, eller ett fel på en annan mening än de två som fynden ändrar.
+Read back (grenen på commit 333055c och slutkod 1): 2 fel, och båda är meningar som fynden ändrar. Det äldre provet är ett daterat utfall och rörs inte.
+  [del] concepts/C-166 Informationstillgång.md: meningen om systemet står 0 gånger, inte en: "I fastighetssystemet uppfylls kravet"
+  [del] docs/exempel/myndigheten-for-foreningsstod.md: meningen om applikationen Föreningsregistret står 0 gånger, inte en: "- **Föreningsregistret**: föreningar, företrädare och kontonummer"
+FALLER: 2 fel
+
+Kommando 7: grep -rni kontonummer docs/exempel concepts
+If wrong (ordet står kvar med stor eller liten bokstav): minst en rad med fil och radnummer.
+Read back (grenen på commit 333055c och slutkod 1 från grep): ingen rad.
