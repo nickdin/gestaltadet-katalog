@@ -23,7 +23,7 @@ Referensdata är informationsobjektet vars förekomster är värdena, som Stödf
 
 Värdena får ett informationsobjekt efter samma regel som all annan information. Nivån väljs efter vad verksamheten behöver hålla reda på och hur den hanterar informationen. Stödform har namn, villkor och giltighetstid, och myndigheten hanterar stödformerna för sig. Kommunkoderna räknas bara upp vid en uppgift ([[C-161 Uppgift]]). De förblir text vid uppgiften och är inget informationsobjekt.
 
-Ett begrepp, ingen elementtyp: en datakategori ([[C-201 Datakategori]]) för ett informationsobjekt ([[C-060 Informationsobjekt]]). Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett kodverk med alla tillåtna värden, som andra objekts uppgifter hänvisar till. [[0032-datakategorin-ar-ett-begrepp-resursdata-referensdata-transaktionsdata-och-handelsedata-sitter-pa-informationsobjektet-hogst-en-och-frivillig-och-referensdata-ar-en-vardemangd-organisationen-sjalv-faststaller|Beslut 32]].
+Ett begrepp, ingen elementtyp: en datakategori ([[C-201 Datakategori]]) för ett informationsobjekt ([[C-060 Informationsobjekt]]). Informationsarkitektens bidrag är fastställda standardförekomster och bred användning: ett informationsobjekt vars förekomster ger alla tillåtna värden i en värdemängd ([[C-197 Värdemängd]]), och som andra objekts uppgifter hänvisar till. [[0032-datakategorin-ar-ett-begrepp-resursdata-referensdata-transaktionsdata-och-handelsedata-sitter-pa-informationsobjektet-hogst-en-och-frivillig-och-referensdata-ar-en-vardemangd-organisationen-sjalv-faststaller|Beslut 32]].
 
 ## Exempel
 
