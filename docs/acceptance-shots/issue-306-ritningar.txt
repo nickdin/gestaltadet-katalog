@@ -1,0 +1,25 @@
+Ärende #306: de tre ritningarna i ärende #293 har rätt text i rutorna, rätt synligt namn, rätt läsriktning och rätt multiplicitet. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-306-ritningar.py [--karta FIL] [--fynd FIL] [--modell FIL]
+
+Provet kompletterar issue-293-karta.py, issue-293-karta-med-fynd.py och issue-293-begreppsmodell.py. Det läser det de tre inte läser: texten under linjen i varje ruta på de två kartorna (cellen <grupp>-def), det synliga namnet (cellen t-<grupp>) mot namnet på rutans ram, triangeln vid pilens ord på modellen mot rutornas plats och mot vilket begrepp som har relationen, och multipliciteten på pilen "består av" från Informationsområde (C-198) till Informationsobjekt (C-060) mot regeln i begreppet. Ritningarna på 187020c är rätta, så provet håller på basen och på grenen: det är en vakt över det som redan gäller, och det faller på de sex felaktiga kopiorna.
+
+If wrong (en av de sex ändringarna nedan, eller en likadan): slutkod 1 och raden FALLER, med en rad om det som skiljer.
+
+Read back (bas 187020c och gren fix-305-on-293-244): slutkod 0.
+karta: 15 rutor, 0 fel i det synliga namnet, märket eller texten under linjen
+karta med fynd: 15 rutor, 0 fel i det synliga namnet, märket eller texten under linjen
+modellen: 18 pilar, 17 med läsriktning läst mot ritningens rutor och begreppen, 0 fel
+modellen: multipliciteten på pilen e19: 1 vid Informationsområde (C-198), 0..* vid Informationsobjekt (C-060)
+HÅLLER
+
+Read back (de sex felaktiga kopiorna från ärendet, varje kopia grenens ritning med ett fel, ritad om med draw.io så att bilden stämmer med den inbäddade ritningen, och provet kört med växeln för ritningen; alla sex med slutkod 1, en felrad var):
+1. karta, --karta: rutan Utbetalningar per kommun säger "Informationsägare (C-167): chefen för Analysenheten" i stället för "Linjechef (C-207): ..." - texten under linjen, cellen o-per-kommun-def, är fel
+2. karta med fynd, --fynd: samma fel - samma felrad
+3. karta med fynd, --fynd: orden "Sammanställning (C-162)." borta ur rutan - texten under linjen är "Öppen. Linjechef (C-207): chefen för Analysenheten."
+4. karta, --karta: det synliga namnet säger "Riskindikator per kommun" och det dolda märket "Riskindikator per förening" - rutans synliga namn, cellen t-o-risk, är fel
+5. modell, --modell: triangeln på "sätter samman" pekar nedåt - pilen e4 läses "Uppgift (C-161) sätter samman Sammanställning (C-162)", och begreppet Uppgift (C-161) har ingen sådan relation
+6. modell, --modell: multipliciteterna på "består av" har bytt ände - multipliciteten på pilen e19 är 0..* vid Informationsområde (C-198) och 1 vid Informationsobjekt (C-060), ska vara 1 vid området och 0..* vid objektet
+
+Så gjordes kopiorna: texten byttes i den inbäddade ritningen (1: "Linjechef (C-207): chefen för Analysenheten" mot "Informationsägare (C-167): chefen för Analysenheten"; 3: "Sammanställning (C-162). Öppen." mot "Öppen."; 4: etiketten på cellen t-o-risk; 5: "sätter samman ▲" mot "sätter samman ▼"; 6: värdena i cellerna m19a och m19b bytte plats), och draw.io ritade om bilden under xvfb-run som i diagram-editable.
+Samma sex kopior på de tre äldre proven (ärendets egen tabell): slutkod 0 och HÅLLER, alla sex.
