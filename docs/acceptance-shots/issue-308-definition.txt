@@ -1,0 +1,20 @@
+Ärende #308: Verksamhetsinformation begreppsmodell visar definitionen av Behandlingsändamål (C-163) som begreppet har. Prov kört 2026-12-05 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-308-definition.py [--fil RITNING]
+
+If wrong (en ruta har en annan definition än sitt begrepp, i den inbäddade ritningen eller i bilden): slutkod 1 och raden FALLER, med en rad per definition som skiljer sig, och sist `ritningen:` eller `bilden:` före rutans nummer. Provet jämför alla 14 rutorna, inte bara de två som ärende #293 gällde.
+
+Read back (bas 187020c, före ändringen): slutkod 1; 14 rutor, 2 felrader.
+- ritningen: rutan C-163 säger "särskilt och uttryckligt syfte som den personuppgiftsansvarige har bestämt för en behandling av personuppgifter", begreppet säger "särskilt och uttryckligt angivet syfte med en behandling av personuppgifter"
+- bilden: definitionen av C-163, "särskilt och uttryckligt angivet syfte med en behandling av personuppgifter", står inte i bilden
+
+Read back (gren fix-305-on-293-244, efter ändringen): slutkod 0; 14 rutor, 0 definitioner som inte stämmer.
+HÅLLER: varje ruta har definitionen som begreppet har, i den inbäddade ritningen och i bilden.
+
+Read back (felaktiga kopior av grenens ritning, båda med slutkod 1):
+- inbaddad: den gamla definitionen bara i den inbäddade ritningen, bilden rätt: 1 felrad, `ritningen:`
+- bilden: den gamla definitionen bara i bilden, den inbäddade ritningen rätt: 1 felrad, `bilden:`
+
+Kommando 2: python3 docs/acceptance-shots/issue-293-begreppsmodell.py
+If wrong (rutan visar fortfarande en annan definition än begreppet): en rad `ärvd avvikelse, inte ärendets` och `1 som inte stämmer med sitt begrepp`.
+Read back (gren fix-305-on-293-244): `14 rutor, 0 som inte stämmer med sitt begrepp`, ingen rad om ärvd avvikelse, slutkod 0 och raden HÅLLER.
