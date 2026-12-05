@@ -16,8 +16,8 @@ Det faller (slutkod 1) om något av detta inte stämmer:
    Representation, inte Informationsobjekt (C-060).
 3. Begreppen. Utbetalningar per kommun är Sammanställning (C-162), och begreppet har Representation (C-085) som överordnat.
    Varje pil "ger form åt" går från en representation till ett informationsobjekt, och Representation (C-085) har den
-   relationen i `concepts/`. Rutan ger form åt Utbetalning och Förening och har ingen pil "aggregerar". Funktionen skapar
-   Riskindikator per förening (C-223) och har ingen pil "skriver" dit, och en pil "skapar" bär inget åtkomstläge.
+   relationen i `concepts/`. Rutan ger form åt Utbetalning och Förening och har ingen pil "aggregerar". Funktionen skapar (C-223)
+   Riskindikator per förening och har ingen pil "skriver" dit, och en pil "skapar" bär inget åtkomstläge.
    Rutan står i raden för representationer.
 4. Inläsningen. `interlingua import drawio` läser kartan in i en föreslagen beskrivning på en kopia av lagret: 15 nya
    element, 21 relationer och ingen utan typ, och en kö utan frågor om en okänd relation.
@@ -181,7 +181,7 @@ def check_marks():
                       'pil med typ och åtkomst' if 'access' in v else 'pil med typ') for v in wanted.values())
     print(f'2. Märkena: {len(wanted)} märkta celler väntas, {wrong} med fel märken, {len(missing)} saknas; '
           + ', '.join(f'{n} {name}' for name, n in sorted(counts.items())))
-    # Ordbitarna och linjerna är inte märkta (de fångas ovan), och kartan med fynd är orörd.
+    # Ordbitarna och linjerna är inte märkta (de fångas ovan). Ärende #293 har ändrat kartan med fynd; provet läser bara att den inte har några dolda märken.
     _, findings = split_content(MAP_FINDINGS)
     marked_findings = len(re.findall(r'<object|decoration=', findings))
     print(f'2. Kartan med fynd: {marked_findings} märken')

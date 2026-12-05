@@ -12,7 +12,7 @@ Provet faller (slutkod 1) om
 
 - interlinguas läsning av visade id (`shown_ids` i intake/drawio.py) inte ger exakt C-055 och C-069 för ritningen,
 - en ruta saknar store_id, eller bär ett annat än rutans slag kräver. Slaget läses ur rutans egen rubrik (FÖRMÅGA och DEL
-  är Verksamhetsförmåga C-069, LÖSNING och MINDRE LÖSNING är Lösning C-055) och ur dess id-rad, inte ur en tabell,
+  är Verksamhetsförmåga C-069, LÖSNING och MINDRE LÖSNING är Lösning C-055) och ur dess id-rad. Tabellen KIND_OF_CAPTION säger vilket begrepp varje rubrik ger, men ingen tabell säger vilket slag en enskild ruta har,
 - ett läge har fler eller färre rutor än rubrikerna säger (fyra i läge a, fem i läge b),
 - filen, när den inbäddade ritningen (svg-rotens content-attribut) tagits bort, inte är byte för byte lika med basens
   fil, så att bilden på sajten har ändrats,

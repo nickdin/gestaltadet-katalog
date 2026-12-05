@@ -15,8 +15,8 @@ Kartan med fynd har inga dolda märken och ska inte få några. Provet läser de
    Representation (C-085), och begreppet Sammanställning (C-162) har Representation (C-085) som överordnat.
 4. Utbetalningar per kommun står i raden för representationer, och fyndmärket 4 sitter kvar på rutans övre högra hörn.
 5. Pilarna. Varje pil "ger form åt" går från en representation till ett informationsobjekt, och Representation (C-085) har den
-   relationen i `concepts/`. Rutan ger form åt Utbetalning och Förening och har ingen pil "aggregerar". Funktionen skapar
-   Riskindikator per förening (C-223) och har ingen pil "skriver" dit.
+   relationen i `concepts/`. Rutan ger form åt Utbetalning och Förening och har ingen pil "aggregerar". Funktionen skapar (C-223)
+   Riskindikator per förening och har ingen pil "skriver" dit.
 6. Teckenförklaringen har raden "skapar (C-223)", och raden om aggregerar säger inte längre "satt samman av".
 """
 import html

@@ -9,8 +9,8 @@ Provet jämför ritningen med begreppen i `concepts/` och faller (slutkod 1) om 
 
 1. Bilden är den som den inbäddade ritningen ger. Provet exporterar den inbäddade ritningen med draw.io (under xvfb-run)
    och jämför med filen tecken för tecken. En ritning som ändrats utan att bilden ritats om, eller tvärtom, faller här.
-2. Varje ruta bär begreppets nummer, termen och definitionen som begreppet har i `concepts/`. Rutan Sammanställning (C-162)
-   och rutan Informationsområde (C-198) måste finnas.
+2. Rutorna för Sammanställning (C-162) och Informationsområde (C-198) måste finnas och bära begreppets nummer, termen och
+   definitionen som begreppet har i `concepts/`. En avvikelse i en annan ruta skrivs ut som en ärvd avvikelse och fäller inte.
 3. Varje pil med en ofylld triangel, "är en typ av", är en relation `generic` i `concepts/`, från det smalare begreppet till
    det vidare. Sammanställning (C-162) har pilen till Representation (C-085) och ingen pil till Informationsobjekt (C-060).
    Informationsområde (C-198) har ingen sådan pil alls.
@@ -237,7 +237,7 @@ def main():
         print('\nFALLER:')
         print('\n'.join(f'- {f}' for f in failures[:12]) + (f'\n- ... och {len(failures) - 12} till' if len(failures) > 12 else ''))
         sys.exit(1)
-    print('\nHÅLLER: bilden är den inbäddade ritningens, rutorna stämmer med begreppen och pilarna med deras relationer, '
+    print('\nHÅLLER: bilden är den inbäddade ritningens, rutorna för Sammanställning (C-162) och Informationsområde (C-198) stämmer med begreppen och pilarna med deras relationer, '
           'Sammanställning (C-162) är en typ av Representation (C-085) och Informationsområde (C-198) består av Informationsobjekt (C-060).')
 
 
