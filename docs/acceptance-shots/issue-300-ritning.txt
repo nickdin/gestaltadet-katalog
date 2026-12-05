@@ -1,12 +1,111 @@
 Ärendena #300 och #301: provet för ritningen över Bidragsprövning skiljer en romb från en fylld pilspets och skriver typen som är läst i ett beslut på en egen rad. Prov kört 2026-12-05 från lagrets rot.
 
 Kommando: python3 docs/acceptance-shots/issue-300-ritning.py
-If wrong (#301, det troligaste misstaget): provet räknar varje sluten form med fyra hörn som en romb. Då slutar kopian där bilden har en fylld pilspets i stället för rombens form med HÅLLER och slutkod 0.
-If wrong (#300, det troligaste misstaget): typen realiseras av (C-094) står kvar på raden som börjar "i lagret:". Då nämner en sådan rad en typ som är läst i beslut 27 och inte i begreppens filer.
+If wrong (#301, det troligaste misstaget): provet räknar varje sluten form med fyra hörn som en romb. Då slutar kopian där bilden har en fylld pilspets i stället för rombens form med HÅLLER och slutkod 0, som körningen av det okorrigerade provet längst ner gör.
+If wrong (#300, det troligaste misstaget): typen realiseras av (C-094) står kvar på raden som börjar "i lagret:". Då nämner en sådan rad en typ som är läst i beslut 27 och inte i begreppens filer, och en räkning av raderna som börjar "i lagret:" och nämner realiseras av (C-094) ger 3, inte 0.
 
-Kopian med fel är en kopia av grenen i en arbetsmapp, med en ändring gjord av ett skript. Provet kördes från kopians rot.
+Kopiorna med fel är kopior av grenen i en arbetsmapp, med en ändring gjord av ett skript. Provet kördes från kopians rot. Rombens form och pilspetsens form är hämtade ur bilden: romben är M 209.5 220.99 L 213.32 227.49 L 209.5 233.99 L 205.68 227.49 Z, den fyllda pilspetsen M 209.5 220.99 L 213 227.99 L 209.5 226.24 L 206 227.99 Z.
 
-## Det okorrigerade provet (kopia av issue-240-ritning.py under nytt namn) på kopian där bilden har en fylld pilspets i stället för rombens form vid Bidragsprövning i läge a; den inbäddade ritningen är orörd
+## På grenen (slutkod 0)
+Läge a: Lösningen är skuren på helheten
+Rutor: 4
+  LÖSNING: Ansökningshandläggningen, Lösning (C-055)
+  DEL: Bedömning av rätt till bidrag, Verksamhetsförmåga (C-069)
+  DEL: Beräkning av bidrag, Verksamhetsförmåga (C-069)
+  FÖRMÅGA: Bidragsprövning, Verksamhetsförmåga (C-069)
+Pilar: 3
+  Ansökningshandläggningen --[realiserar]--> Bidragsprövning
+    ritningen: startArrow=none, startFill=saknas, endArrow=open
+    bilden: öppen pilspets vid Bidragsprövning
+    i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069)
+    i beslut 27: relationstyp realiseras av (C-094): "Sambanden delivers och implements är realiseras av (C-094)."
+  Bidragsprövning --[består av]--> Bedömning av rätt till bidrag
+    ritningen: startArrow=diamondThin, startFill=1, endArrow=none
+    bilden: fylld romb vid Bidragsprövning
+    i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069); relationstyp består av (C-062), läst i anmärkningen i Verksamhetsförmåga (C-069): "En förmåga kan bestå av (består av (C-062)) förmågor."
+  Bidragsprövning --[består av]--> Beräkning av bidrag
+    ritningen: startArrow=diamondThin, startFill=1, endArrow=none
+    bilden: fylld romb vid Bidragsprövning
+    i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069); relationstyp består av (C-062), läst i anmärkningen i Verksamhetsförmåga (C-069): "En förmåga kan bestå av (består av (C-062)) förmågor."
+Läge b: Beräkningstjänsten är utskuren som en mindre lösning
+Rutor: 5
+  LÖSNING: Ansökningshandläggningen, Lösning (C-055)
+  MINDRE LÖSNING: Beräkningstjänsten, Lösning (C-055)
+  DEL: Bedömning av rätt till bidrag, Verksamhetsförmåga (C-069)
+  DEL: Beräkning av bidrag, Verksamhetsförmåga (C-069)
+  FÖRMÅGA: Bidragsprövning, Verksamhetsförmåga (C-069)
+Pilar: 5
+  Ansökningshandläggningen --[realiserar]--> Bidragsprövning
+    ritningen: startArrow=none, startFill=saknas, endArrow=open
+    bilden: öppen pilspets vid Bidragsprövning
+    i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069)
+    i beslut 27: relationstyp realiseras av (C-094): "Sambanden delivers och implements är realiseras av (C-094)."
+  Beräkningstjänsten --[ingår i]--> Ansökningshandläggningen
+    ritningen: startArrow=none, startFill=saknas, endArrow=open
+    bilden: öppen pilspets vid Ansökningshandläggningen
+    i lagret: Lösning (C-055) kan ingå i Lösning (C-055)
+  Beräkningstjänsten --[realiserar]--> Beräkning av bidrag
+    ritningen: startArrow=none, startFill=saknas, endArrow=open
+    bilden: öppen pilspets vid Beräkning av bidrag
+    i lagret: Lösning (C-055) realiserar Verksamhetsförmåga (C-069)
+    i beslut 27: relationstyp realiseras av (C-094): "Sambanden delivers och implements är realiseras av (C-094)."
+  Bidragsprövning --[består av]--> Bedömning av rätt till bidrag
+    ritningen: startArrow=diamondThin, startFill=1, endArrow=none
+    bilden: fylld romb vid Bidragsprövning
+    i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069); relationstyp består av (C-062), läst i anmärkningen i Verksamhetsförmåga (C-069): "En förmåga kan bestå av (består av (C-062)) förmågor."
+  Bidragsprövning --[består av]--> Beräkning av bidrag
+    ritningen: startArrow=diamondThin, startFill=1, endArrow=none
+    bilden: fylld romb vid Bidragsprövning
+    i lagret: Verksamhetsförmåga (C-069) kan bestå av Verksamhetsförmåga (C-069); relationstyp består av (C-062), läst i anmärkningen i Verksamhetsförmåga (C-069): "En förmåga kan bestå av (består av (C-062)) förmågor."
 HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
 slutkod 0
 
+## Kopia: bilden har en fylld pilspets i stället för rombens form vid Bidragsprövning i läge a (#301); den inbäddade ritningen är orörd
+FALLER:
+- pilen Bidragsprövning --[består av]--> Bedömning av rätt till bidrag: bilden har en fylld pilspets, men relationen kräver en fylld romb
+slutkod 1
+
+## Kopia: samma byte i läge b (#301); den inbäddade ritningen är orörd
+FALLER:
+- pilen Bidragsprövning --[består av]--> Bedömning av rätt till bidrag: bilden har en fylld pilspets, men relationen kräver en fylld romb
+slutkod 1
+
+## Kopia: en romb är ofylld bara i bilden (#240, ska fortfarande falla)
+FALLER:
+- pilen Bidragsprövning --[består av]--> Beräkning av bidrag: rombens fyllning i bilden är inte fylld, och en ofylld romb betyder aggregerar (C-100), inte består av (C-062)
+slutkod 1
+
+## Kopia: beslut 27 säger inte att implements är realiseras av (C-094) (#300, ska fortfarande falla)
+FALLER:
+- pilen Ansökningshandläggningen --[realiserar]--> Bidragsprövning: beslut 27 säger inte att relationstypen är realiseras av (C-094), så provet påstår ingen typ
+- pilen Ansökningshandläggningen --[realiserar]--> Bidragsprövning: beslut 27 säger inte att relationstypen är realiseras av (C-094), så provet påstår ingen typ
+- pilen Beräkningstjänsten --[realiserar]--> Beräkning av bidrag: beslut 27 säger inte att relationstypen är realiseras av (C-094), så provet påstår ingen typ
+slutkod 1
+
+## Kopia: anmärkningen i Verksamhetsförmåga (C-069) har inte meningen om består av (C-062) (#241, ska fortfarande falla)
+FALLER:
+- pilen Bidragsprövning --[består av]--> Bedömning av rätt till bidrag: anmärkningen i Verksamhetsförmåga (C-069) säger inte att relationstypen är består av (C-062), så provet påstår ingen typ
+- pilen Bidragsprövning --[består av]--> Beräkning av bidrag: anmärkningen i Verksamhetsförmåga (C-069) säger inte att relationstypen är består av (C-062), så provet påstår ingen typ
+- pilen Bidragsprövning --[består av]--> Bedömning av rätt till bidrag: anmärkningen i Verksamhetsförmåga (C-069) säger inte att relationstypen är består av (C-062), så provet påstår ingen typ
+- pilen Bidragsprövning --[består av]--> Beräkning av bidrag: anmärkningen i Verksamhetsförmåga (C-069) säger inte att relationstypen är består av (C-062), så provet påstår ingen typ
+slutkod 1
+
+## Samma kopia med provets misstag satt tillbaka (varje sluten form med fyra hörn räknas som en romb; kopian med den fyllda pilspetsen i läge a)
+HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+slutkod 0
+
+## Provet med typen från beslut 27 satt tillbaka på raden "i lagret:" (räkning av raderna som börjar "i lagret:" och nämner realiseras av (C-094))
+3
+
+## Det okorrigerade provet (issue-240-ritning.py) på kopian med den fyllda pilspetsen i läge a
+HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+slutkod 0
+
+Read back (grenen): slutkod 0, HÅLLER, 9 rutor och 8 pilar i två lägen. På raderna "i lagret:" står ingen relationstyp som är läst i ett beslut; realiseras av (C-094) står på en egen rad "i beslut 27:".
+Read back (kopian med den fyllda pilspetsen, läge a): slutkod 1, FALLER, en rad: bilden har en fylld pilspets, men relationen kräver en fylld romb.
+Read back (kopian med den fyllda pilspetsen, läge b): slutkod 1, FALLER, samma rad.
+Read back (kopian med en ofylld romb i bilden): slutkod 1, FALLER, rombens fyllning.
+Read back (kopian där beslut 27 saknar realiseras av (C-094)): slutkod 1, FALLER, tre rader; provet faller fortfarande.
+Read back (kopian där anmärkningen saknar består av (C-062)): slutkod 1, FALLER, fyra rader.
+Read back (misstaget satt tillbaka): slutkod 0, HÅLLER på kopian med den fyllda pilspetsen; det är svaret som ärendet #301 beskriver.
+Read back (typen från beslut 27 tillbaka på raden "i lagret:"): 3 rader nämner realiseras av (C-094), mot 0 på grenen.

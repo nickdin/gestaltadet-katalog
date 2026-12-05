@@ -14,10 +14,12 @@ Provet faller (slutkod 1) om
 - pilens form i den inbäddade ritningen inte är den som relationen kräver: fylld romb vid
   helheten (startArrow, startFill=1) för består av (C-062), annars öppen pilspets vid målet,
 - pilens form i bilden inte är densamma: rombens fyllning, rombens ände och pilspetsens ände
-  läses ur bildens former, inte ur den inbäddade ritningen,
+  läses ur bildens former, inte ur den inbäddade ritningen, och en sluten form med fyra hörn är
+  en romb bara när hörnen bildar ett parallellogram (en fylld pilspets är ingen romb),
 - relationen inte står under associative: i begreppets fil,
 - en relationstyp inte har en läst källa: för består av (C-062) meningen i anmärkningen i
-  Verksamhetsförmåga (C-069), för realiseras av (C-094) beslut 27,
+  Verksamhetsförmåga (C-069), för realiseras av (C-094) beslut 27, som står på en egen rad
+  "i beslut 27:" och inte på raden "i lagret:",
 - teckenförklaringen inte nämner en pils text eller dess relationstyp,
 - ett läge har andra rutor eller andra pilar än ärendet säger, tabellen EXPECTED,
 - en rutas namn inte står i exemplet docs/exempel/myndigheten-for-foreningsstod.md.
@@ -34,6 +36,7 @@ EXAMPLE = 'docs/exempel/myndigheten-for-foreningsstod.md'
 CAPABILITY = 'Verksamhetsförmåga (C-069)'
 SOLUTION = 'Lösning (C-055)'
 DIAMONDS = ('diamond', 'diamondThin')
+PARALLELOGRAM = 0.5  # största skillnad i bildens enheter mellan de två diagonalernas mittpunkter hos en romb
 NEAR = 25  # största avstånd i bildens enheter mellan en pilspets och rutan den sitter vid
 
 # Pilens text -> slaget pilen går från och till, begreppet som bär relationen i lagret (från, text, till),
@@ -196,9 +199,12 @@ def distance_to_box(picture, cell_id, x, y):
 def heads_in_picture(picture, cell_id):
     """Pilspetsarna som bilden ritar för pilen: (sort, fylld, mitt) per form som markören ritar.
 
-    Linjen har pointer-events="stroke" och markörerna "all". En sluten form med fyra hörn är en romb,
-    en öppen form med tre punkter är en öppen pilspets, och dess spets är den mittersta punkten.
-    Rombens mitt är medelvärdet av hörnen; pilspetsens spets är dess mittpunkt.
+    Linjen har pointer-events="stroke" och markörerna "all". En sluten form med fyra hörn är en romb
+    bara när den är ett parallellogram: mitten av de två hörnen på linjen är också mitten av de två
+    hörnen vid sidan. En fylld pilspets av sorten classic har också fyra hörn, men dess inskärning
+    ligger mellan spetsen och de bakre hörnen, så hörnen bildar inget parallellogram och formen blir
+    en fylld pilspets. En öppen form med tre punkter är en öppen pilspets, och dess spets är den
+    mittersta punkten. Rombens mitt är medelvärdet av hörnen; pilspetsens spets är dess mittpunkt.
     """
     heads = []
     for d, rest in re.findall(r'<path d="([^"]+)"([^>]*)>', shapes_of(picture, cell_id) or ''):
@@ -209,7 +215,10 @@ def heads_in_picture(picture, cell_id):
         stroke = re.search(r'\bstroke="([^"]*)"', rest)
         fill, stroke = (fill.group(1) if fill else 'saknas'), (stroke.group(1) if stroke else 'saknas')
         if d.strip().endswith('Z') and len(points) == 8:
-            heads.append(('romb', fill == stroke, (sum(points[0::2]) / 4, sum(points[1::2]) / 4)))
+            centre = (sum(points[0::2]) / 4, sum(points[1::2]) / 4)
+            across = (points[0] + points[4] - points[2] - points[6], points[1] + points[5] - points[3] - points[7])
+            is_diamond = abs(across[0]) < PARALLELOGRAM and abs(across[1]) < PARALLELOGRAM
+            heads.append(('romb' if is_diamond else 'fylld pilspets', fill == stroke, centre))
         elif not d.strip().endswith('Z') and len(points) == 6 and fill == 'none':
             heads.append(('öppen pilspets', False, (points[2], points[3])))
         else:
@@ -333,7 +342,7 @@ def main():
         if relation is None:
             fail(f'pilen {line}: concepts/ har inte relationen {named(carrier[0])} {carrier[1]} {named(carrier[2])} under associative:')
             continue
-        of_type = ''
+        of_type, from_decision = '', None
         if rel_type:
             type_name = f'{rel_type[1]} ({rel_type[0]})'
             if not relation_type_exists(*rel_type):
@@ -345,10 +354,14 @@ def main():
                 continue
             if label not in legend or type_name not in legend:
                 fail(f'pilen {line}: teckenförklaringen nämner inte pilens text eller dess relationstyp')
-            of_type = f'; relationstyp {type_name}, läst i {where}: "{with_terms(sentence)}"'
+            if where.startswith('beslut'):
+                # Typen är inte läst i ett begrepps fil, så raden "i lagret" skriver den inte.
+                from_decision = f'i {where}: relationstyp {type_name}: "{with_terms(sentence)}"'
+            else:
+                of_type = f'; relationstyp {type_name}, läst i {where}: "{with_terms(sentence)}"'
         elif label not in legend:
             fail(f'pilen {line}: teckenförklaringen nämner inte pilens text')
-        shown[state].append((line, details, f'i lagret: {relation}{of_type}'))
+        shown[state].append((line, details + [f'i lagret: {relation}{of_type}'] + ([from_decision] if from_decision else [])))
 
     for state, (expected_boxes, expected_arrows) in EXPECTED.items():
         if sorted(boxes[state]) != sorted(expected_boxes):
@@ -360,11 +373,10 @@ def main():
         for caption, kind, name in sorted(boxes[state], key=lambda b: (b[1], b[0], b[2])):
             print(f'  {caption}: {name}, {kind}')
         print(f'Pilar: {len(shown[state])}')
-        for line, details, in_store in sorted(shown[state]):
+        for line, details in sorted(shown[state]):
             print(f'  {line}')
             for detail in details:
                 print(f'    {detail}')
-            print(f'    {in_store}')
 
 
 main()
