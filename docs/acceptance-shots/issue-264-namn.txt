@@ -1,0 +1,112 @@
+Ärende #264: sex lösningar och fyra produkter i exemplen byter namn efter namnreglerna för Lösning (C-055) och Produkt (C-014). Prov kört 2026-12-05 från lagrets rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-264-namn.py
+
+Provet har ett facit över varje mening där ett gammalt ord får stå kvar: informationsobjektet Felanmälan, modulen Hyra, processen Hyra ut en lägenhet, fastighetssystemet som system och applikationen Beräkningstjänsten. Det har också ett facit över varje mening som ärendet ändrade, som den ska lyda. Ritningen jämförs med basens ritning med de fyra texterna bytta.
+
+Det troligaste misstaget är att byta Felanmälan mot Felhanteringen överallt, också där meningen gäller informationsobjektet. Då saknas en mening i facit över delarna.
+
+If wrong (en lösning bär ett gammalt namn): slutkod 1 och en rad som börjar [lösning] med filen och meningen.
+If wrong (en del har bytt namn): slutkod 1 och en rad som börjar [del] och säger att meningen om informationsobjektet eller modulen eller applikationen står 0 gånger.
+If wrong (en produkt står i bestämd form): slutkod 1 och en rad som börjar [produkt].
+If wrong (ritningen bär ett gammalt namn eller har ändrats på annat sätt): slutkod 1 och en rad som börjar [ritning].
+If wrong (en godkänd text är ändrad): slutkod 1 och en rad som börjar [godkänd]. Den kontrollen håller också på basen och är en vakt.
+
+Read back (bas f02b5d4): slutkod 1. Sista raden: FALLER: 176 fel
+Hela utskriften på basen:
+Lästa filer: 257. Meningar i facit över delarna: 39. Meningar i facit över de nya namnen: 74.
+ritningen, a-provning: Bidragsprövning, store_id C-069, 5 celler i rutan
+ritningen, a-bedomning: Bedömning av rätt till bidrag, store_id C-069, 5 celler i rutan
+ritningen, a-berakning: Beräkning av bidrag, store_id C-069, 5 celler i rutan
+ritningen, a-handlaggning: Ansökningshandläggningen, store_id C-055, 5 celler i rutan
+ritningen, b-provning: Bidragsprövning, store_id C-069, 5 celler i rutan
+ritningen, b-bedomning: Bedömning av rätt till bidrag, store_id C-069, 5 celler i rutan
+ritningen, b-berakning: Beräkning av bidrag, store_id C-069, 5 celler i rutan
+ritningen, b-handlaggning: Ansökningshandläggningen, store_id C-055, 5 celler i rutan
+ritningen, b-tjanst: Beräkningstjänsten, store_id C-055, 5 celler i rutan
+[produkt] 35 fel
+  [produkt] concepts/C-014 Produkt.md:33: Verksamhetsbidraget: produkten står i bestämd form: …n överenskommelse. Föreningen Ekbacken ansöker om Verksamhetsbidraget utan att något är avtalat med just den, och löfte…
+  [produkt] concepts/C-014 Produkt.md:41: Verksamhetsbidraget: produkten står i bestämd form: …r vara eller tjänst, för en produkt blandar ofta. Verksamhetsbidraget aggregerar verksamhetstjänsten Pröva ansökan, ver…
+  [produkt] concepts/C-014 Produkt.md:43: Hyresförhållandet: produkten står i bestämd form: …ggregerar ett verksamhetsobjekt och ingen tjänst. Hyresförhållandet hos Brinkstadsbostäder aggregerar verksamhetstjän…
+  [produkt] concepts/C-014 Produkt.md:45: Verksamhetsbidraget: produkten står i bestämd form: …rodukten till arbetet bakom går genom innehållet. Verksamhetsbidraget aggregerar verksamhetstjänsten Pröva ansökan, som…
+  … och 31 till
+[lösning] 63 fel
+  [lösning] concepts/C-014 Produkt.md:51: Felanmälan: meningen står inte i facit över delarna: …l hyresgästerna. Anmälan i appen är hur lösningen Felanmälan är utformad. Mot en mottagare inom organisationen…
+  [lösning] concepts/C-014 Produkt.md:59: Hyra: meningen står inte i facit över delarna: …städer består av Hyresförhållandet, som lösningen Hyra erbjuder, och Felavhjälpningen, som lösningen Fel…
+  [lösning] concepts/C-014 Produkt.md:59: Felanmälan: meningen står inte i facit över delarna: …yra erbjuder, och Felavhjälpningen, som lösningen Felanmälan erbjuder. Uthyrningschefen svarar för den ena del…
+  [lösning] concepts/C-014 Produkt.md:59: Felanmälan: meningen står inte i facit över delarna: …et begrepp för den. Helheten ses från mottagaren. Felanmälan lagar en droppande kran utan att Hyra gör något d…
+  … och 59 till
+[del] 2 fel
+  [del] docs/exempel/myndigheten-for-foreningsstod.md: meningen om applikationen står 0 gånger, inte en: "Chefen kan skära ut Beräkningstjänsten med sina rutiner som en mindre lösning."
+  [del] layout/Exempel/Bidragsprövning förmåga och lösning.drawio.svg: meningen om applikationen står 0 gånger, inte en: "Beräkningstjänsten med sina rutiner. Lösningen håller Beräkningsinformation."
+[nytt namn] 74 fel
+  [nytt namn] docs/exempel/brinkstadsbostader.md: meningen står 0 gånger, inte en: "Boende i en hyrd lägenhet är bolagets produkt mot hyresgästen."
+  [nytt namn] docs/exempel/brinkstadsbostader.md: meningen står 0 gånger, inte en: "Boende i en hyrd lägenhet består av två produkter. Hyresförhållande erbjuds av lösningen Hyresadministrationen"
+  [nytt namn] docs/exempel/brinkstadsbostader.md: meningen står 0 gånger, inte en: "För Boende i en hyrd lägenhet som helhet ansvarar vd"
+  [nytt namn] docs/exempel/brinkstadsbostader.md: meningen står 0 gånger, inte en: "Hyresgäst skapas i uthyrningschefens lösning, och Felhanteringen får objektet därifrån."
+  … och 70 till
+[ritning] 2 fel
+  [ritning] den inbäddade ritningen är inte basens med de fyra texterna bytta: ett namn står kvar, eller en ruta, en pil eller ett store_id har ändrats
+  [ritning] bilden är inte basens med de fyra texterna bytta: ett namn står kvar i bilden, eller en form har flyttats
+FALLER: 176 fel
+
+Read back (grenen): slutkod 0. Sista raden: HÅLLER: varje lösning och produkt bär sitt nya namn, varje del heter som förut, ritningen är basens med de fyra texterna bytta, och de tre godkända texterna är orörda.
+Hela utskriften på grenen:
+Lästa filer: 257. Meningar i facit över delarna: 39. Meningar i facit över de nya namnen: 74.
+ritningen, a-provning: Bidragsprövning, store_id C-069, 5 celler i rutan
+ritningen, a-bedomning: Bedömning av rätt till bidrag, store_id C-069, 5 celler i rutan
+ritningen, a-berakning: Beräkning av bidrag, store_id C-069, 5 celler i rutan
+ritningen, a-handlaggning: Ansökningshandläggningen, store_id C-055, 5 celler i rutan
+ritningen, b-provning: Bidragsprövning, store_id C-069, 5 celler i rutan
+ritningen, b-bedomning: Bedömning av rätt till bidrag, store_id C-069, 5 celler i rutan
+ritningen, b-berakning: Beräkning av bidrag, store_id C-069, 5 celler i rutan
+ritningen, b-handlaggning: Ansökningshandläggningen, store_id C-055, 5 celler i rutan
+ritningen, b-tjanst: Beloppsuträkningen, store_id C-055, 5 celler i rutan
+HÅLLER: varje lösning och produkt bär sitt nya namn, varje del heter som förut, ritningen är basens med de fyra texterna bytta, och de tre godkända texterna är orörda.
+
+Kommando 2: python3 docs/acceptance-shots/issue-264-namn.py --kopior
+
+Provet gör tio felaktiga kopior av grenen i en tillfällig mapp och kör sig självt på var och en. Varje kopia har ett fel, och raden under kopian är den rad provet föll med.
+
+If wrong (provet släpper igenom en felaktig kopia): slutkod 1 och raden FALLER med antalet kopior som gick igenom.
+Read back (tio felaktiga kopior av grenen): slutkod 0. Sista raden: HÅLLER: provet faller på alla 10 felaktiga kopior, vart och ett i den kontroll som kopian gäller
+Hela utskriften:
+kopia 1 (en lösning heter Felanmälan igen, i Värdeström (C-190)): slutkod 1; FALLER: 2 fel
+  [lösning] concepts/C-190 Värdeström.md:41: Felanmälan: meningen står inte i facit över delarna: …för värdet Lagat fel och ligger också i lösningen Felanmälan, som teknisk chef äger. Teknisk chef svarar inte…
+kopia 2 (lösningen Hyra står kvar på sidan om lagarna): slutkod 1; FALLER: 2 fel
+  [lösning] docs/lagar.md:63: Hyra: meningen står inte i facit över delarna: …ystemet delar grunddata och release. En ändring i Hyra tvingar fram en ändring i lösningen Felhanteringe…
+kopia 3 (informationsobjektet Felanmälan har bytt namn till Felhanteringen i exemplet): slutkod 1; FALLER: 1 fel
+  [del] docs/exempel/brinkstadsbostader.md: meningen om informationsobjektet står 0 gånger, inte en: "- **Felanmälan** och dess **arbetsorder**"
+kopia 4 (modulen Hyra har bytt namn till Hyresadministrationen på sidan om lagarna): slutkod 1; FALLER: 2 fel
+  [del] docs/lagar.md: meningen om systemet och modulen står 0 gånger, inte en: "fastighetssystemets moduler Hyra och Teknisk förvaltning"
+kopia 5 (applikationen Beräkningstjänsten har bytt namn till Beloppsuträkningen i Applikationstjänst (C-128)): slutkod 1; FALLER: 1 fel
+  [del] concepts/C-128 Applikationstjänst.md: meningen om applikationen står 0 gånger, inte en: "applikationen Beräkningstjänsten ger"
+kopia 6 (produkten står i bestämd form, Boendet i en hyrd lägenhet, i Extern produkt (C-119)): slutkod 1; FALLER: 2 fel
+  [produkt] concepts/C-119 Extern produkt.md:17: Boendet: produkten står i bestämd form: …Verksamhetsbidrag till föreningarna; Boendet i en hyrd lägenhet; årsredovisningen till ägaren.…
+kopia 7 (lösningen i domänen Uppföljning står utan sitt namn i avsnittet Livskraft): slutkod 1; FALLER: 2 fel
+  [lösning] docs/exempel/myndigheten-for-foreningsstod.md:161: lösningen i domänen Uppföljning står utan sitt namn
+kopia 8 (bilden bär det nya namnet men den inbäddade ritningen det gamla): slutkod 1; FALLER: 2 fel
+  [ritning] den inbäddade ritningen är inte basens med de fyra texterna bytta: ett namn står kvar, eller en ruta, en pil eller ett store_id har ändrats
+kopia 9 (den inbäddade ritningen bär det nya namnet men bilden det gamla): slutkod 1; FALLER: 2 fel
+  [ritning] bilden är inte basens med de fyra texterna bytta: ett namn står kvar i bilden, eller en form har flyttats
+kopia 10 (rutan för den mindre lösningen har tappat sitt store_id): slutkod 1; FALLER: 1 fel
+  [ritning] den inbäddade ritningen är inte basens med de fyra texterna bytta: ett namn står kvar, eller en ruta, en pil eller ett store_id har ändrats
+HÅLLER: provet faller på alla 10 felaktiga kopior, vart och ett i den kontroll som kopian gäller
+
+Kommando 3: de äldre proven som läser ritningen
+
+Tre äldre prov bär namnet Beräkningstjänsten på rutan för den mindre lösningen: issue-215-ritning.py, issue-240-ritning.py och issue-300-ritning.py. Två prov kör dem: issue-244-ritning-215.py och issue-309-ritning.py. issue-244-store-id.py jämför ritningen med commit 241bce5. Alla sex faller därför på grenen. De är daterade utfall och är inte ändrade.
+
+Samma prov går igenom på en kopia av grenens ritning där bara rutans namn är satt tillbaka till Beräkningstjänsten, i den inbäddade ritningen och i bilden. Pilarna och formerna är alltså de proven kräver, och bara namnet skiljer.
+
+If wrong (en pil eller en form har ändrats tillsammans med namnet): raden FALLER också på kopian med rutans namn satt tillbaka.
+Read back (grenen): slutkod 1. Sista raden: FALLER: 3 av 3 gamla prov faller på den uppackade kopian
+Read back (grenens ritning med rutans namn satt tillbaka): slutkod 0. Utskriften:
+docs/acceptance-shots/issue-215-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har en relation i lagret, och båda lägena har rutorna och pilarna ärendet säger.
+docs/acceptance-shots/issue-240-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+docs/acceptance-shots/issue-300-ritning.py: slutkod 0; sista raden: HÅLLER: varje pil har rätt form i ritningen och i bilden, en relation i lagret och bara de relationstyper provet har läst, och båda lägena har rutorna och pilarna ärendet säger.
+HÅLLER: alla 3 gamla proven håller på den uppackade kopian
+
+Kommando 4: python3 docs/acceptance-shots/issue-260-hanvisningar.py
+If wrong (en ändrad mening hänvisar till ett beslut): slutkod 1 och raden FALLER.
+Read back (grenen): slutkod 0. Sista raden: HÅLLER: ingen fil i concepts/, mapping/ eller dokumenten hänvisar till ett beslut.
