@@ -1,11 +1,11 @@
-# SDMN 1.0 type-mapping table (beslut 24).
+# SDMN 1.0 type-mapping table.
 #
 # One row per SDMN building block the store meets, in `archimate.yaml`'s
 # format; `check` does not validate this table yet (interlingua #901). SDMN
 # (Shared Data Model and Notation) is the data model BPMN, CMMN and DMN
 # share: one DataItem that is at once BPMN's Data Object, CMMN's Case File
 # Item and DMN's Input Data, with its structure in an ItemDefinition. The
-# store is that shared data model (beslut 24): a DataItem is an
+# store is that shared data model: a DataItem is an
 # informationsobjekt, and a BPM+ tool that is taken in gets its data elements
 # from the store's informationsobjekt, not the other way round. SDMN has no
 # notion of state; a verksamhetsobjekt's tillstånd (C-182) is the behaviour
@@ -129,7 +129,7 @@ unmapped-concepts:
     reason: >-
       SDMN has no state; BPMN's dataState and CMMN's Case File Item lifecycle
       stay on the behaviour side, which is why the tillstånd is the
-      verksamhetsobjekt's ([[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]])
+      verksamhetsobjekt's
   - id: C-161
     reason: >-
       an uppgift is a concept and no element; it is reached through the

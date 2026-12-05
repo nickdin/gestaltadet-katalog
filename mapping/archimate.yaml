@@ -30,7 +30,7 @@
 # An aspect is no element's type, so no aspect is named here.
 #
 # Association has two concepts: associeras med (C-099) and ansvarar för
-# (C-208, beslut 35). Both export as Association. An Association from another
+# (C-208). Both export as Association. An Association from another
 # tool becomes C-099, the first listed, because the file holds neither
 # direction nor meaning. One that carries interlingua's own id, written as
 # REL-responsible_for-<from>-<to> for the same two ends, comes back as
@@ -42,7 +42,7 @@ elements:
     concepts: [C-073]
   # An informationsägare (C-167) and a processägare (C-206) are rolls with a
   # particular responsibility; both are written out as a Business Role, and a
-  # Business Role read in is a roll, the row's first concept (beslut 35).
+  # Business Role read in is a roll, the row's first concept.
   - name: Business Role
     concepts: [C-074, C-167, C-206]
     doubtful: true
@@ -50,7 +50,7 @@ elements:
     concepts: [C-141]
   - name: Business Interface
     concepts: [C-138]
-  # A handläggning (C-160, beslut 17) and a verksamhetsaktivitet (C-175, beslut
+  # A handläggning (C-160) and a verksamhetsaktivitet (C-175, beslut
   # 22) have no ArchiMate element of their own: each is written out as a
   # Business Process so that it shows in ArchiMate drawings, the distinction
   # lost on the way out, and a Business Process read in is a
@@ -94,7 +94,7 @@ elements:
       interaktion (C-083) is a plain concept with no types: the behaviour a
       collaboration performs together is described as a process, or for an
       application or a technical resource as a function
-  # An applikationsaktivitet (C-176, beslut 22) is written out as an
+  # An applikationsaktivitet (C-176) is written out as an
   # Application Process, as the verksamhetsaktivitet is above.
   - name: Application Process
     concepts: [C-131, C-176]
@@ -124,7 +124,7 @@ elements:
     concepts: [C-088]
   - name: Technology Function
     concepts: [C-134]
-  # A teknikaktivitet (C-177, beslut 22) is written out as a Technology
+  # A teknikaktivitet (C-177) is written out as a Technology
   # Process, as the verksamhetsaktivitet is above.
   - name: Technology Process
     concepts: [C-132, C-177]
@@ -165,7 +165,7 @@ elements:
     # ArchiMate's Outcome is the measurable end result; the catalogue registers
     # it as a mål of the kind effektmål (C-170), which refines its
     # verksamhetsmål (C-169, ArchiMate's Goal). One concept for two rows: an
-    # import cannot tell them apart and takes C-017 either way (beslut 19).
+    # import cannot tell them apart and takes C-017 either way.
     doubtful: true
   - name: Requirement
     concepts: [C-021]
@@ -174,11 +174,11 @@ elements:
     # styrobjekt is tested against.
     doubtful: true
   # ArchiMate's Driver is BMM's Influencer: a påverkan (C-184), external or
-  # internal by where it comes from, never a styrmedel (beslut 25).
+  # internal by where it comes from, never a styrmedel.
   - name: Driver
     concepts: [C-184]
   # ArchiMate's Assessment is BMM's: the judgement of a driver against the
-  # goals and means, a bedömning (C-185) (beslut 25).
+  # goals and means, a bedömning (C-185).
   - name: Assessment
     concepts: [C-185]
 
@@ -201,7 +201,7 @@ relationships:
     concepts: [C-098]
   # With a free-text label. A Flow whose label is an element of the layer
   # is the writer's and the reader's Access instead, and the arrow is
-  # derived (beslut 14, beslut 33).
+  # derived.
   - name: Flow
     concepts: [C-097]
   - name: Specialization
@@ -217,12 +217,12 @@ relationships:
 unmapped-concepts:
   - id: C-182
     reason: >-
-      tillstånd ([[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]]) is the state a verksamhetsobjekt is in, drawn in a
+      tillstånd is the state a verksamhetsobjekt is in, drawn in a
       state view; ArchiMate has no state element, the state goes into a
       Business Object's name or a Business Event
   - id: C-178
     reason: >-
-      beslutslogik ([[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]]) is DMN's Decision, the reusable rule by which
+      beslutslogik is DMN's Decision, the reusable rule by which
       an outcome is determined from inputs; ArchiMate has no element for
       decision logic, and the logic is drawn in DMN, not exported
   - id: C-165
@@ -256,7 +256,7 @@ unmapped-concepts:
     reason: >-
       a portfölj is a set of initiatives and products prioritised and funded
       together; ArchiMate has no portfolio element, Grouping comes nearest and
-      is a composite, not a type ([[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|beslut 19]])
+      is a composite, not a type
   - id: C-016
     reason: >-
       a document or artefact that carries styrmedel or ändamål; ArchiMate's
@@ -277,7 +277,6 @@ unmapped-concepts:
       outliving the management; it is not a Goal, which is a state the
       management chose for the styrobjekt to reach or hold (C-017), and not a
       Driver, which is the påverkan (C-184) the purpose is read out of
-      ([[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]])
   - id: C-064
     reason: >-
       provenance relation for governance objects (a decision derived from
@@ -366,18 +365,18 @@ unmapped-concepts:
       by hand
   - id: C-183
     reason: >-
-      fastställs av ([[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]]) says who decided or adopted a bärare or a
+      fastställs av says who decided or adopted a bärare or a
       styrmedel, SBVR's business jurisdiction; no ArchiMate core or motivation
       relationship says who decided a motivation element, and Association
       already holds associeras med (C-099) and ansvarar för (C-208)
   - id: C-190
     reason: >-
-      värdeström ([[0027-vardestrom-ar-en-elementtyp-i-strategiperspektivet-utfallet-ar-tillstandet-losningen-ar-formagans-implementation-och-bacm-tas-in-med-hinder-vinst-och-svar-som-begrepp-i-texten|beslut 27]]) is the set of stages that build up the value a
+      värdeström is the set of stages that build up the value a
       värdeerbjudande promises, BACM's ValueStream; ArchiMate's Value Stream
       lies in the strategy layer outside the core this table covers
   - id: C-195
     reason: >-
-      värde ([[0028-varde-ar-en-elementtyp-i-strategiperspektivet-dit-vardeerbjudandet-flyttar-arbetssatt-ar-ett-begrepp-svaret-heter-hjalp-och-vdml-tas-in-med-rakneverket-omappat|beslut 28]]) is the measurable benefit a product's delivery gives
+      värde is the measurable benefit a product's delivery gives
       its recipient, part of the värdeerbjudande and realised by a värdeström's
       stages, VDML's ValueDefinition, ValuePropositionComponent and ValueAdd;
       ArchiMate's Value lies in the motivation layer outside the core this

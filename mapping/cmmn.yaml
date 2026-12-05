@@ -1,4 +1,4 @@
-# CMMN 1.1 type-mapping table (beslut 22).
+# CMMN 1.1 type-mapping table.
 #
 # One row per CMMN building block the store meets, in `archimate.yaml`'s
 # format; `check` does not validate this table yet (interlingua issue). CMMN
@@ -54,7 +54,7 @@ elements:
     doubtful: true  # the ärende as a whole, the verksamhetsobjekt the handläggning has access to
   - name: Case File Item
     concepts: [C-159]
-    doubtful: true  # the information side is an informationsobjekt (C-060) that realiserar it; SDMN's DataItem is that side (sdmn.yaml); the item's lifecycle is a tillstånd (C-182, beslut 24)
+    doubtful: true  # the information side is an informationsobjekt (C-060) that realiserar it; SDMN's DataItem is that side (sdmn.yaml); the item's lifecycle is a tillstånd (C-182)
   - name: Case Role
     concepts: [C-074]
   - name: Sentry
@@ -62,13 +62,13 @@ elements:
     reason: >-
       an entry criterion is the utlöser (C-098) relation into the step, with
       the condition in the relation's description; an exit criterion is the
-      verksamhetshändelse (C-135) the step utlöser when done ([[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]])
+      verksamhetshändelse (C-135) the step utlöser when done
   - name: Planning Table
     unmapped: true
     reason: >-
       the set of steps the case worker may choose: in the store, every
       activity the handläggning aggregerar (C-100) that no utlöser relation
-      points at is discretionary ([[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]])
+      points at is discretionary
   - name: Discretionary Item
     unmapped: true
     reason: as Planning Table

@@ -1,4 +1,4 @@
-# SBVR 1.5 type-mapping table (beslut 23).
+# SBVR 1.5 type-mapping table.
 #
 # One row per SBVR building block the store meets, in `archimate.yaml`'s
 # format; `check` does not validate this table yet (interlingua #901). SBVR
@@ -16,8 +16,8 @@ elements:
     unmapped: true
     reason: >-
       a concept of the catalogue, a file under `concepts/` with a `C-nnn` id,
-      of any kind or none; the catalogue is the organisation's own vocabulary
-      ([[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]]), so a business concept such as ärende is a general concept
+      of any kind or none; the catalogue is the organisation's own vocabulary,
+      so a business concept such as ärende is a general concept
       here too
   # The named individual in the architecture's universe: there is one
   # informationsobjekt Ärende, one applikation Ärendehanteringen. The
@@ -76,7 +76,7 @@ elements:
   # transition; a property no behaviour changes, "beslutet är gynnande", is an
   # uppgift (C-161) with the value yes or no; one that brings its own rules,
   # "ärendet är ett omprövningsärende", is a specialisation, the `generic`
-  # link (beslut 24).
+  # link.
   - name: characteristic
     concepts: [C-182, C-161]
   # How an instance is identified, the ärendenummer: the identifying uppgift
@@ -135,7 +135,7 @@ elements:
     doubtful: true
   - name: business rule
     concepts: [C-020]
-  # A regel requires a state of affairs and takes no action (beslut 23); krav
+  # A regel requires a state of affairs and takes no action; krav
   # (C-021) is a kind of regel whose state is a property of the styrobjekt,
   # a split SBVR does not make.
   - name: behavioral business rule
@@ -217,9 +217,9 @@ unmapped-concepts:
   - id: C-017
     reason: >-
       mål is Business Motivation Model territory, not SBVR's; SBVR shares only
-      business policy and business rule with BMM (bmm.yaml, [[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]])
+      business policy and business rule with BMM (bmm.yaml)
   - id: C-022
-    reason: as C-017; ändamål is the catalogue's addition to BMM ([[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]])
+    reason: as C-017; ändamål is the catalogue's addition to BMM
   - id: C-021
     reason: >-
       krav is a kind of regel (C-020) since [[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]] and is reached through

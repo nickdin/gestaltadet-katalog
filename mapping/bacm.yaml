@@ -1,4 +1,4 @@
-# Business Architecture Core Metamodel 1.0 type-mapping table (beslut 27).
+# Business Architecture Core Metamodel 1.0 type-mapping table.
 #
 # One row per BACM metaclass and association the store meets, in
 # `archimate.yaml`'s format; `check` does not validate this table yet
@@ -24,11 +24,11 @@
 # experience perspective: Customer is målgrupp (C-145), the journey resa
 # (C-147), its stages behov (C-146). On the business perspective: the
 # touchpoint is verksamhetsgränssnitt (C-138). On the strategy perspective:
-# ValueProposition is värdeerbjudande (C-148) (beslut 28). ValueItem, the
+# ValueProposition is värdeerbjudande (C-148). ValueItem, the
 # offer's answer per need, is svar (C-194), a concept without a type that
 # lives in the värdeerbjudande's text beside hinder (C-192) and vinst
 # (C-193) in the behov's; the fit (ValueCharacteristic) is a measure and
-# waits for a measure concept (beslut 26). The product package is produkt
+# waits for a measure concept. The product package is produkt
 # (C-014), with goods as vara (C-191) and services as verksamhetstjänst
 # (C-127), and what the business buys in as överenskommelse (C-084). The
 # strategy package is BMM's Means and Ends plus Initiative and Change,
@@ -38,8 +38,7 @@
 
 elements:
   # BACM_Model package: the metamodel's own scaffolding, so that it hangs
-  # together in UML and XMI. The program's concern, never the catalogue's
-  # (beslut 26).
+  # together in UML and XMI. The program's concern, never the catalogue's.
   - name: BACMElement
     unmapped: true
     reason: metamodel scaffolding, the program's concern
@@ -104,7 +103,7 @@ elements:
   - name: CapabilityBehavior
     concepts: [C-157]
   # The collection of resources and performers that implements a
-  # capability; the store's lösning, which realises exactly one (beslut 20).
+  # capability; the store's lösning, which realises exactly one.
   - name: CapabilityImplementation
     concepts: [C-055]
   # The line between the two is drawn by role here, by tangibility in
@@ -117,7 +116,7 @@ elements:
     concepts: [C-060]
   # The state of an object a capability produces or needs, held outside the
   # object so capabilities can point at it: the store's tillståndsvy
-  # (beslut 24). The triggering event, an outcome nothing produces, is the
+  #. The triggering event, an outcome nothing produces, is the
   # verksamhetshändelse (C-135) that marks the state reached.
   - name: Outcome
     concepts: [C-182]
@@ -158,7 +157,7 @@ elements:
     unmapped: true
     reason: >-
       the fit between offer and need is a measure, and a measure concept
-      waits for SMM ([[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]]); a behov without a svar is the fit made
+      waits for SMM; a behov without a svar is the fit made
       visible without one
   # The business's belief that the customer values an outcome: the offer's
   # answer per need, in the värdeerbjudande's text.
@@ -198,7 +197,7 @@ elements:
   - name: LegalEntity
     concepts: [C-073]
   # The authority that issues the law. The law itself is a bärare (C-016)
-  # fastställd av that aktör (beslut 25).
+  # fastställd av that aktör.
   - name: Jurisdiction
     concepts: [C-073]
   - name: Resource
@@ -283,7 +282,7 @@ elements:
   # SMM import
   - name: MeasureLibrary
     unmapped: true
-    reason: measures; a measure concept waits for SMM ([[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]])
+    reason: measures; a measure concept waits for SMM
 
 relationships:
   # Realisation: the more concrete realises the more abstract.
@@ -313,8 +312,7 @@ relationships:
     concepts: [C-096]
   # An outcome between activities is a verksamhetsobjekt in a state, and a
   # state is an element: the pair of accesses, the first behaviour writing
-  # the object and the next reading it, never flödar till (beslut 33,
-  # beslut 89).
+  # the object and the next reading it, never flödar till.
   - name: Outcome output of AbstractProcess
     concepts: [C-101]
   - name: Outcome input to AbstractProcess
@@ -353,7 +351,7 @@ relationships:
     concepts: [C-152]
   - name: Customer accepts ProductOffering
     concepts: [C-154]
-  # Influence, as BMM's expects and channels (beslut 25)
+  # Influence, as BMM's expects and channels
   - name: Means expects Ends
     concepts: [C-102]
   - name: Initiative expects Change
@@ -368,7 +366,7 @@ relationships:
     reason: >-
       the transitions stand in the verksamhetsobjekt's tillståndsvy, driven
       by the behaviour that realises the capability; no arrow from the
-      förmåga to the state ([[0024-tillstand-ar-en-elementtyp-uppgiften-ar-informationsmodellens-attribut-och-lagret-ar-den-delade-datamodell-sdmn-beskriver|beslut 24]])
+      förmåga to the state
   - name: Capability needs Outcome
     unmapped: true
     reason: as Capability produces Outcome
@@ -412,7 +410,7 @@ relationships:
     unmapped: true
     reason: >-
       the law is a bärare (C-016) fastställd av (C-183) the aktör who decided
-      it ([[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]]); the jurisdiction as such is not drawn
+      it; the jurisdiction as such is not drawn
   - name: OrgUnit Responsible OrgUnit
     unmapped: true
     reason: as the Responsible element
@@ -429,14 +427,14 @@ relationships:
     unmapped: true
     reason: >-
       the initiative is the work that carries the styrbeslut out and the
-      process realises it ([[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]]); the initiative påverkar (C-102) the
+      process realises it; the initiative påverkar (C-102) the
       mål the styrbeslut aims at
   - name: Change implements Ends
     unmapped: true
     reason: >-
       the verksamhetsförändring is what ersätter (C-104) and the gap
       analysis compute between two descriptions, and is prövad mot the
-      effektmål ([[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|beslut 19]]); nothing is drawn between them
+      effektmål; nothing is drawn between them
   - name: Ends baseline AbstractOperatingModel
     unmapped: true
     reason: the baseline is the nulägesbeskrivning; ersätter (C-104) carries the difference
@@ -451,7 +449,7 @@ relationships:
     reason: text in the element
   - name: BACM_Model measure_library
     unmapped: true
-    reason: measures wait for SMM ([[0026-omgs-ovriga-specifikationer-sorteras-i-tre-fack-bacm-vdml-och-uml-tas-in-sysml-ar-utanfor-och-utbytesspecifikationerna-ar-programmets-sak|beslut 26]])
+    reason: measures wait for SMM
 
 unmapped-concepts:
   - id: C-135
@@ -470,18 +468,18 @@ unmapped-concepts:
       has no row
   - id: C-160
     reason: >-
-      handläggning, the case-driven behaviour that CMMN describes ([[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]]),
+      handläggning, the case-driven behaviour that CMMN describes,
       is in BACM a CapabilityBehavior like any other
   - id: C-178
-    reason: beslutslogik ([[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]]) is in BACM at most an InformationItem that informs a capability
+    reason: beslutslogik is in BACM at most an InformationItem that informs a capability
   - id: C-020
     reason: >-
       BACM lets CapabilityBehavior carry rules and policies; the store keeps
-      the regel as a styrmedel ([[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]]), never as behaviour
+      the regel as a styrmedel, never as behaviour
   - id: C-022
     reason: >-
       the end that comes with the uppdrag and outlives the management; BACM's
-      Ends are what the strategy chooses ([[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]])
+      Ends are what the strategy chooses
   - id: C-149
     reason: BACM has no mission; the ongoing activity the business exists for is nowhere in it
   - id: C-016

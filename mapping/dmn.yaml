@@ -1,4 +1,4 @@
-# DMN 1.7 type-mapping table (beslut 22).
+# DMN 1.7 type-mapping table.
 #
 # One row per DMN building block the store meets, in `archimate.yaml`'s
 # format; `check` does not validate this table yet (interlingua issue). DMN
