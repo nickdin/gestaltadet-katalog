@@ -6,8 +6,6 @@ theme: docs/grafisk-profil.css
 base_address: https://gestaltadet.se/katalog
 nesting_relation_type: aggregates
 documents:
-  - folder: docs/adr
-    introduction: docs/besluten-bakom-katalogen.md
   - docs/lagar.md
   - docs/informationskartlaggning.md
   - docs/formbibliotek.md
