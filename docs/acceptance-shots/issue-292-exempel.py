@@ -6,8 +6,8 @@
 Provet läser de två exempelfilerna i docs/exempel/ och begreppen i concepts/. Det slutar med slutkod 1 och raden
 FALLER om något av detta inte stämmer:
 
-1. Namnet. Ordet Kontonummer med stor bokstav står inte i docs/exempel/ eller concepts/, och Bankkonto står som
-   informationsobjekt i listan hos Myndigheten för föreningsstöd.
+1. Namnet. Ordet kontonummer står inte i docs/exempel/ eller concepts/, varken med stor eller liten bokstav, och
+   Bankkonto står som informationsobjekt i listan hos Myndigheten för föreningsstöd.
 2. Listor och rapporter. Ingen punkt i listan under rubriken Informationsobjekt i en exempelfil namnger en förteckning
    eller en rapport, och Personnummer är ingen punkt där. Ingen mening kallar en förteckning eller en rapport för ett
    informationsobjekt, och ingen säger att funktionen upprättar objekt i flertal.
@@ -90,6 +90,8 @@ COPIES = (
     ("har åtkomst till (C-101) säger åter att Företrädare aggregerar Personnummer", C101,
      "Åtkomst till Förening hos Myndigheten för föreningsstöd ger ingen åtkomst till Bankkonto, som Förening aggregerar",
      "Åtkomst till Företrädare ger ingen åtkomst till Personnummer, som Företrädare aggregerar", "6"),
+    ("raden om Föreningsregistret säger åter kontonummer med liten bokstav", MYND,
+     "föreningar, företrädare och bankkonton;", "föreningar, företrädare och kontonummer;", "1"),
 )
 
 
@@ -140,11 +142,11 @@ def check(root: pathlib.Path) -> dict[str, list[str]]:
 
     # 1. Namnet.
     hits = [f"{path}:{n}" for path, text in [(MYND, mynd), (BRINK, brink)] + [(f"concepts/{p.name}", t) for p, t in concepts.items()]
-            for n, line in enumerate(text.splitlines(), 1) if re.search(r"\bKontonummer\b", line)]
+            for n, line in enumerate(text.splitlines(), 1) if re.search(r"\bkontonummer", line, re.I)]
     bank = "Bankkonto" in bullet_names(mynd)
-    print(f"1. Namnet: Kontonummer står på {len(hits)} rader i docs/exempel/ och concepts/, "
+    print(f"1. Namnet: ordet kontonummer står med stor eller liten bokstav på {len(hits)} rader i docs/exempel/ och concepts/, "
           f"Bankkonto är {'en punkt' if bank else 'ingen punkt'} bland myndighetens informationsobjekt")
-    fails["1"] += [f"Kontonummer står kvar: {hit}" for hit in hits]
+    fails["1"] += [f"kontonummer står kvar: {hit}" for hit in hits]
     if not bank:
         fails["1"].append("Bankkonto är ingen punkt under Informationsobjekt hos myndigheten")
 
@@ -254,7 +256,7 @@ def report(fails: dict[str, list[str]]) -> int:
     if total:
         print(f"\nFALLER: {total} fel, i kontroll {', '.join(n for n, v in fails.items() if v)}")
         return 1
-    print("\nHÅLLER: Kontonummer är borta, ingen förteckning eller rapport är ett informationsobjekt, ingen del klassas för sig, "
+    print("\nHÅLLER: ordet kontonummer står inte kvar med stor eller liten bokstav, ingen förteckning eller rapport är ett informationsobjekt, ingen del klassas för sig, "
           "ärendets meningar står i exempelfilerna, och begreppens exempel stämmer med dem.")
     return 0
 
