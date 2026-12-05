@@ -54,7 +54,7 @@ Read back (bas b4cb242 i en egen klon och slutkod 1): alla sex kontrollerna fall
 
 FALLER: 40 fel, i kontroll 1, 2, 3, 4, 5, 6
 
-Read back (grenen på commit 80a2867 och slutkod 0): alla sex kontrollerna håller.
+Read back (grenen på commit 51dc340 och slutkod 0): alla sex kontrollerna håller.
 1. Namnet: Kontonummer står på 0 rader i docs/exempel/ och concepts/, Bankkonto är en punkt bland myndighetens informationsobjekt
 2. Listor och rapporter: 0 punkter bland informationsobjekten namnger en förteckning, en rapport eller Personnummer, 0 meningar kallar en förteckning eller en rapport för ett objekt
 3. Delarna: 0 meningar klassar en del för sig, Hyresgäst är Känslig som helhet, Mätvärde är förbrukningen per lägenhet och Känslig
