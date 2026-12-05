@@ -76,7 +76,12 @@ def fail(message):
 
 
 def text_of(fragment):
-    """Texten läsaren ser i en bit HTML: taggarna bort, tecknen avkodade, blanktecknen samlade."""
+    """Texten läsaren ser i en bit HTML: taggarna bort, tecknen avkodade, blanktecknen samlade.
+
+    Publish lägger en ruta med begreppets definition vid varje term, <span class="term-box">.
+    Rutan visas först när läsaren pekar på termen och hör inte till texten, så den tas bort.
+    """
+    fragment = re.sub(r'<span class="term-box".*?</span>\s*</span>', "", fragment, flags=re.S)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
 
 
