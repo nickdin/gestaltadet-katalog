@@ -1,0 +1,105 @@
+Prov för ärende #234: ritningen Informationskartläggning steg har sidans huvudfrågor.
+
+Provet är docs/acceptance-shots/issue-234-huvudfragor.py. Det körs från lagrets rot:
+
+    python3 docs/acceptance-shots/issue-234-huvudfragor.py [lagret]
+
+If wrong (rutorna har inte sidans huvudfrågor): provet skriver FALLER på jämförelse 1 eller 2 för rutan och slutar med slutkod 1. Det troligaste misstaget är att texten ändras i den inbäddade ritningen men att bilden inte skrivs om. Då skriver provet HÅLLER på jämförelse 1 och FALLER på jämförelse 2. Det näst troligaste är att frågan får plats i den inbäddade ritningen men klipps i bilden. Då skriver provet FALLER på jämförelse 3.
+
+== Basen, commit 627f4cc, 2026-12-05 ==
+
+Rutan Informationssäkerhet (cell p1-def)
+  Sidan, huvudfrågan:       Har informationsägaren tagit ställning till varje objekt på kartan, själv eller genom området, och klarar varje lagringsyta det som klassningen och kraven på behandlingarna kräver?
+  Sidan, vem som går igenom: Informationsägaren går igenom.
+  Den inbäddade ritningen:  Har informationsägaren tagit ställning till varje objekt på kartan, och klarar varje lagringsyta det som klassningen och kraven på behandlingarna kräver? Informationsägaren (C-167) går igenom.
+  Bilden:                   Har informationsägaren tagit ställning till varje objekt på kartan, och klarar varje lagringsyta det som klassningen och kraven på behandlingarna kräver? Informationsägaren (C-167) går igenom.
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: FALLER
+  2. Bilden har sidans huvudfråga och vem som går igenom: FALLER
+  3. Bilden visar hela texten, textens höjd 45.25 mot fältets höjd 51: HÅLLER
+Rutan Dataskydd (cell p2-def)
+  Sidan, huvudfrågan:       Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling?
+  Sidan, vem som går igenom: Processägaren går igenom.
+  Den inbäddade ritningen:  Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+  Bilden:                   Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: HÅLLER
+  2. Bilden har sidans huvudfråga och vem som går igenom: HÅLLER
+  3. Bilden visar hela texten, textens höjd 34.25 mot fältets höjd 51: HÅLLER
+Rutan Offentlighet och arkiv (cell p3-def)
+  Sidan, huvudfrågan:       Har varje handlingsslag och varje handlingstyp ett beslut om bevarande eller gallring i informationshanteringsplanen?
+  Sidan, vem som går igenom: Processägaren går igenom.
+  Den inbäddade ritningen:  Har varje handlingstyp per process ett beslut om bevarande eller gallring i informationshanteringsplanen? Processägaren går igenom.
+  Bilden:                   Har varje handlingstyp per process ett beslut om bevarande eller gallring i informationshanteringsplanen? Processägaren går igenom.
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: FALLER
+  2. Bilden har sidans huvudfråga och vem som går igenom: FALLER
+  3. Bilden visar hela texten, textens höjd 45.25 mot fältets höjd 51: HÅLLER
+5 av 9 jämförelser håller, 4 faller
+slutkod 1
+
+Read back (bas 627f4cc): 5 av 9 jämförelser håller, 4 faller, slutkod 1. Rutan Informationssäkerhet saknar "själv eller genom området", och rutan Offentlighet och arkiv frågar efter "varje handlingstyp per process", i båda formerna. Rutan Dataskydd håller.
+
+== Grenen issue-234-ritningen-huvudfragorna, commit 502d011, 2026-12-05 ==
+
+Rutan Informationssäkerhet (cell p1-def)
+  Sidan, huvudfrågan:       Har informationsägaren tagit ställning till varje objekt på kartan, själv eller genom området, och klarar varje lagringsyta det som klassningen och kraven på behandlingarna kräver?
+  Sidan, vem som går igenom: Informationsägaren går igenom.
+  Den inbäddade ritningen:  Har informationsägaren tagit ställning till varje objekt på kartan, själv eller genom området, och klarar varje lagringsyta det som klassningen och kraven på behandlingarna kräver? Informationsägaren (C-167) går igenom.
+  Bilden:                   Har informationsägaren tagit ställning till varje objekt på kartan, själv eller genom området, och klarar varje lagringsyta det som klassningen och kraven på behandlingarna kräver? Informationsägaren (C-167) går igenom.
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: HÅLLER
+  2. Bilden har sidans huvudfråga och vem som går igenom: HÅLLER
+  3. Bilden visar hela texten, textens höjd 56.25 mot fältets höjd 63: HÅLLER
+Rutan Dataskydd (cell p2-def)
+  Sidan, huvudfrågan:       Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling?
+  Sidan, vem som går igenom: Processägaren går igenom.
+  Den inbäddade ritningen:  Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+  Bilden:                   Har varje behandling av personuppgifter ett ändamål och en rättslig grund i registret över behandling? Processägaren går igenom.
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: HÅLLER
+  2. Bilden har sidans huvudfråga och vem som går igenom: HÅLLER
+  3. Bilden visar hela texten, textens höjd 34.25 mot fältets höjd 51: HÅLLER
+Rutan Offentlighet och arkiv (cell p3-def)
+  Sidan, huvudfrågan:       Har varje handlingsslag och varje handlingstyp ett beslut om bevarande eller gallring i informationshanteringsplanen?
+  Sidan, vem som går igenom: Processägaren går igenom.
+  Den inbäddade ritningen:  Har varje handlingsslag och varje handlingstyp ett beslut om bevarande eller gallring i informationshanteringsplanen? Processägaren går igenom.
+  Bilden:                   Har varje handlingsslag och varje handlingstyp ett beslut om bevarande eller gallring i informationshanteringsplanen? Processägaren går igenom.
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: HÅLLER
+  2. Bilden har sidans huvudfråga och vem som går igenom: HÅLLER
+  3. Bilden visar hela texten, textens höjd 45.25 mot fältets höjd 51: HÅLLER
+9 av 9 jämförelser håller, 0 faller
+slutkod 0
+
+Read back (gren 502d011): 9 av 9 jämförelser håller, 0 faller, slutkod 0. Rutan Informationssäkerhet har "själv eller genom området" och rutan Offentlighet och arkiv har "varje handlingsslag och varje handlingstyp", i båda formerna. Textens höjd i rutan Informationssäkerhet är 56.25 mot fältets höjd 63.
+
+== Fyra felaktiga kopior av grenen, 2026-12-05 ==
+
+Varje kopia har grenens sida och en felaktig ritning. Raderna nedan är de rader där provet skrev FALLER, och provets sista rad.
+
+Kopia A. Den inbäddade ritningen är grenens, bilden är basens. Det är misstaget att ändra texten utan att skriva om bilden.
+Rutan Informationssäkerhet (cell p1-def)
+  2. Bilden har sidans huvudfråga och vem som går igenom: FALLER
+Rutan Offentlighet och arkiv (cell p3-def)
+  2. Bilden har sidans huvudfråga och vem som går igenom: FALLER
+7 av 9 jämförelser håller, 2 faller
+slutkod 1
+
+Kopia B. Den inbäddade ritningen är basens, bilden är grenens.
+Rutan Informationssäkerhet (cell p1-def)
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: FALLER
+Rutan Offentlighet och arkiv (cell p3-def)
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: FALLER
+7 av 9 jämförelser håller, 2 faller
+slutkod 1
+
+Kopia C. Grenens ritning, men rutan Informationssäkerhet saknar "själv eller genom området" i båda formerna. Ritningen är exporterad på nytt med draw.io.
+Rutan Informationssäkerhet (cell p1-def)
+  1. Den inbäddade ritningen har sidans huvudfråga och vem som går igenom: FALLER
+Rutan Informationssäkerhet (cell p1-def)
+  2. Bilden har sidans huvudfråga och vem som går igenom: FALLER
+7 av 9 jämförelser håller, 2 faller
+slutkod 1
+
+Kopia D. Grenens text, men rutan Informationssäkerhet har basens höjd. Ritningen är exporterad på nytt med draw.io. Bilden klipper då frågans femte rad.
+Rutan Informationssäkerhet (cell p1-def)
+  3. Bilden visar hela texten, textens höjd 56.25 mot fältets höjd 51: FALLER
+8 av 9 jämförelser håller, 1 faller
+slutkod 1
+
+Read back (felaktiga kopior): provet slutar med slutkod 1 på alla fyra. Kopia A faller på jämförelse 2 i två rutor, kopia B på jämförelse 1 i två rutor, kopia C på jämförelse 1 och 2 i rutan Informationssäkerhet och kopia D på jämförelse 3 i samma ruta.
