@@ -35,3 +35,66 @@ Read back (kopia där raden följer färst texter): FALLER:
 Felaktig kopia 3 av grenen, där läge 4 heter Skriven av AI, inte läst (slutkod 1):
 Read back (kopia med ändrat läge 4): FALLER:
 - de fyra lägena: punkten har 5 rader och skiljer sig från issue-250-golden.txt (5 rader)
+
+Tillägg för #342, 2026-12-06: provet läser nu den byggda sajten. Det publicerar en kopia av lagret till en tillfällig mapp utanför lagret och läser raden (authorship-line) och märkena (authorship-mark) ur sidornas HTML. Märkena är inte längre en lista i provet. Det som står ovan är utfallen från #250, då provet jämförde beslut 39 med en lista skriven för hand.
+
+Gjort: i kopian, och bara där, skriver provet åtta godkännanden med interlingua text record. Sajten får då en sida för varje fall i beslut 39: startsidan där ett avsnitt avviker, tre begreppssidor med var sitt av de andra märkena, en sida där alla texter är godkända samma dag, en sida med två godkännandedatum, en sida där två lägen har lika många texter, en mappningstabell, ritningssidan och Så märks texterna. Provet jämför exemplen i beslut 39 med det sidorna visar. Ett datum skrivs som ÅÅÅÅ-MM-DD och ägarens namn som orden ägarens namn på båda sidor.
+
+If wrong (ett märke eller en form av raden eller spannet eller meningen på Så märks texterna står på ett sätt i beslut 39 och på ett annat på den byggda sajten): slutkod 1 och raden FALLER, med beslutets ord och sajtens ord bredvid varandra.
+
+Det troligaste misstaget är att samma felaktiga märke skrivs in i både beslutet och provet, så att de två stämmer med varandra men inte med sajten. Kopia 1 nedan har det felet i beslutet. Det gamla provet från #250 höll på den kopian när dess lista fick samma fel: det skrev HÅLLER med slutkod 0. Det nya provet har ingen lista att skriva felet i, och faller.
+
+På grenen fix-342-on-250-326, commit 943ab57 (slutkod 0):
+Read back (gren 943ab57): HÅLLER. Raderna före visar vad provet läste på sajten.
+
+    authorship/index.html: märke: Utan AI
+    authorship/index.html: märke: AI-redigerad · godkänd ÅÅÅÅ-MM-DD
+    authorship/index.html: märke: AI · godkänd ÅÅÅÅ-MM-DD
+    authorship/index.html: märke: AI · inte granskad
+    drawings/index.html: rad: Alla ritningar på sidan: skrivna av AI · inte granskade
+    file/C-001/index.html: rad: Alla avsnitt på sidan: skrivna av AI · granskade och godkända av Nicklas Grandin 2026-11-24
+    file/C-002/index.html: rad: Alla avsnitt på sidan: skrivna av Nicklas Grandin, redigerade av AI · godkända 2026-11-20 – 2026-11-24
+    file/C-003/index.html: rad: Övriga avsnitt på sidan: skrivna av AI · inte granskade
+    file/C-003/index.html: märke: Utan AI
+    file/C-006/index.html: rad: Övriga avsnitt på sidan: skrivna av AI · inte granskade
+    file/C-006/index.html: märke: AI-redigerad · godkänd 2026-11-24
+    file/C-007/index.html: märke: AI · godkänd 2026-11-24
+    file/C-007/index.html: märke: AI · inte granskad
+    file/C-008/index.html: rad: Övriga avsnitt på sidan: skrivna av AI · inte granskade
+    file/C-008/index.html: märke: AI · godkänd 2026-11-24
+    index.html: rad: Övriga avsnitt på sidan: skrivna av AI · granskade och godkända av Nicklas Grandin 2026-11-24
+    index.html: märke: AI · inte granskad
+    mapping/archimate/index.html: rad: Skriven av AI · inte granskad
+    authorship/index.html: märket «Utan AI» står bredvid meningen «Skriven av ägarens namn»
+    authorship/index.html: märket «AI-redigerad · godkänd ÅÅÅÅ-MM-DD» står bredvid meningen «Skriven av ägarens namn, redigerad av AI · godkänd ÅÅÅÅ-MM-DD»
+    authorship/index.html: märket «AI · godkänd ÅÅÅÅ-MM-DD» står bredvid meningen «Skriven av AI · granskad och godkänd av ägarens namn ÅÅÅÅ-MM-DD»
+    authorship/index.html: märket «AI · inte granskad» står bredvid meningen «Skriven av AI · inte granskad»
+    HÅLLER: beslut 39 säger raden med tre former, spannet, 4 märken, lika många texter i två lägen, Så märks texterna och startsidan så som den byggda sajten visar dem; de fyra lägena är 5 rader lika med issue-250-golden.txt
+
+På basen cd5bfa2 med provet från grenen (slutkod 0):
+Read back (bas cd5bfa2): HÅLLER, med samma rader från sajten som på grenen. Beslut 39 hade redan rätt märken och former på basen, så provet vaktar här det som gäller och visar ingen ändring. Fyndet #342 gällde provet, och det visas av kopiorna nedan.
+
+Sex felaktiga kopior av grenen vid bb86cf1, var och en en klon med en enda ändring i beslut 39. Provet föll på alla sex.
+
+Read back (kopia 1 där det tredje märket är AI · granskad 2026-11-24 medan sajten visar AI · godkänd): slutkod 1, FALLER.
+    FALLER:
+    - märket, de fyra märkena: beslutet räknar upp ['Utan AI', 'AI-redigerad · godkänd ÅÅÅÅ-MM-DD', 'AI · granskad ÅÅÅÅ-MM-DD', 'AI · inte granskad'], sajten visar ['Utan AI', 'AI-redigerad · godkänd ÅÅÅÅ-MM-DD', 'AI · godkänd ÅÅÅÅ-MM-DD', 'AI · inte granskad']
+    - Så märks texterna: sidan räknar upp märkena ['Utan AI', 'AI-redigerad · godkänd ÅÅÅÅ-MM-DD', 'AI · godkänd ÅÅÅÅ-MM-DD', 'AI · inte granskad'], beslutet ['Utan AI', 'AI-redigerad · godkänd ÅÅÅÅ-MM-DD', 'AI · granskad ÅÅÅÅ-MM-DD', 'AI · inte granskad']
+Read back (kopia 2 där raden sägs tala för det läge som färst texter på sidan har): slutkod 1, FALLER.
+    FALLER:
+    - raden, vilket läge den talar för: orden «det läge som flest texter på sidan har» saknas
+    - raden, vilket läge den talar för: orden «färst» står i punkten
+Read back (kopia 3 där läge 4 heter Skriven av AI och inte läst): slutkod 1, FALLER.
+    FALLER:
+    - de fyra lägena: punkten har 5 rader och skiljer sig från issue-250-golden.txt (5 rader)
+Read back (kopia 4 där radens andra form börjar Resten av avsnitten på sidan): slutkod 1, FALLER.
+    FALLER:
+    - raden, de tre formerna: beslutet har exemplen ['Alla avsnitt på sidan: skrivna av AI · granskade och godkända av ägarens namn ÅÅÅÅ-MM-DD', 'Resten av avsnitten på sidan: skrivna av AI · granskade och godkända av ägarens namn ÅÅÅÅ-MM-DD', 'Skriven av AI · inte granskad'], sajten visar ['Alla avsnitt på sidan: skrivna av AI · granskade och godkända av ägarens namn ÅÅÅÅ-MM-DD', 'Övriga avsnitt på sidan: skrivna av AI · granskade och godkända av ägarens namn ÅÅÅÅ-MM-DD', 'Skriven av AI · inte granskad'] på file/C-001/index.html, index.html och mapping/archimate/index.html
+Read back (kopia 5 där spannet skrivs med ordet till i stället för tankstreck): slutkod 1, FALLER.
+    FALLER:
+    - spannet: beslutet har exemplen ['godkända ÅÅÅÅ-MM-DD till ÅÅÅÅ-MM-DD'], sajten visar «Alla avsnitt på sidan: skrivna av ägarens namn, redigerade av AI · godkända ÅÅÅÅ-MM-DD – ÅÅÅÅ-MM-DD» på file/C-002/index.html
+Read back (kopia 6 där meningen bredvid märket på Så märks texterna säger läst och godkänd): slutkod 1, FALLER.
+    FALLER:
+    - Så märks texterna: beslutet har märket och meningen ['AI · godkänd ÅÅÅÅ-MM-DD', 'Skriven av AI · läst och godkänd av ägarens namn ÅÅÅÅ-MM-DD'], sajten visar [('Utan AI', 'Skriven av ägarens namn'), ('AI-redigerad · godkänd ÅÅÅÅ-MM-DD', 'Skriven av ägarens namn, redigerad av AI · godkänd ÅÅÅÅ-MM-DD'), ('AI · godkänd ÅÅÅÅ-MM-DD', 'Skriven av AI · granskad och godkänd av ägarens namn ÅÅÅÅ-MM-DD'), ('AI · inte granskad', 'Skriven av AI · inte granskad')]
+
+Det provet inte läser på sajten: att raden står direkt efter sidans sista märkta text, och att den talar för det läge som flest texter har. De två sakerna kräver provet som ord i beslutet, som förut. Jämförelsen av de fyra lägena med issue-250-golden.txt står också kvar.
