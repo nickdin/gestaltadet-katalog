@@ -1,5 +1,7 @@
 # Sammanställningen är en representation, inget informationsobjekt, strukturen är informationsägarens och listan linjechefens
 
+*Den sista punkten under Konsekvenser gäller inte längre. Mappningen i `mapping/sdmn.yaml` och meningen under Motsvarigheter i Sammanställning (`C-162`) är ändrade: SDMN:s isCollection motsvarar en Representation (`C-085`). Fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.*
+
 Beslutat av Nicklas 5 december 2026, i grillningen av #67, när två fynd visade att texterna om Sammanställning (`C-162`) sa emot varandra: registerutdraget kallades sammanställning i ett begrepp och representation i ett annat, och relationen aggregerar (`C-100`) användes både för ett vanligt informationsobjekt och som tecknet på en sammanställning.
 
 ## Sammanhang
