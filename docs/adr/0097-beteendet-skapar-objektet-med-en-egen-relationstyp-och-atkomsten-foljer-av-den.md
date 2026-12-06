@@ -36,6 +36,6 @@ En begreppsmodell visar dessutom bara typerna. Där stod har åtkomst till utan 
 - Anmärkningarna är ändrade i Verksamhetsbeteende (`C-157`), Verksamhetsobjekt (`C-159`), har åtkomst till (`C-101`) och Produkt (`C-014`).
 - Beslut 45 och 90 har fått var sin not.
 - Mappningstabellerna mot ArchiMate, ARIS och UML säger att skapar (`C-223`) är omappad, eftersom den inte är läst mot källorna. Hur den läses där har ärende #279.
-- Programmet räknar ännu inte skapar som skriver när det härleder flöden. Den som vill ha flödet härlett ritar tills vidare också åtkomsten. Ändringen har ärende #1516 hos interlingua.
+- Programmet räknar ännu inte skapar som skriver när det härleder flöden. Den som vill ha flödet härlett ritar tills vidare också åtkomsten. Ändringen har ärende #1516 hos interlingua. *Not 6 december 2026:* Programmet räknar nu skapar (`C-223`) som skriver när det härleder flöden. Det känner igen typen på markeringen `creation: true` i begreppet. Åtkomsten behöver inte längre ritas dessutom.
 - Informationsägare (`C-167`), Processägare (`C-206`) och Resursdata (`C-202`) skriver fortfarande ut beteendet där förekomsterna skapas, utan länk till relationen. Det har ärende #280.
 - #277 stängs.
