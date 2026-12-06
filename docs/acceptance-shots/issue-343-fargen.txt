@@ -54,3 +54,6 @@ Read back (kopia där beslutet säger samma färg som raden): FALLER med en rad.
     AI · inte granskad: ['rgb(112, 112, 112)']; de tre andra lägena: ['rgb(94, 93, 91)']; Så märks texterna, märkena utan länk: ['rgb(94, 93, 91)']
     FALLER:
     - beslut 39: sidan ger AI · inte granskad en egen färg, men beslutet säger «i samma dämpade textfärg som raden»
+
+Kört om på grenen efter att tre meningar i beslut 39, 97 och 24 ändrats (slutkod 0):
+Read back (gren 943ab57): samma färger som vid 46a410e, och sista raden är HÅLLER.

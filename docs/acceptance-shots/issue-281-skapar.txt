@@ -10,3 +10,6 @@ Read back (felaktig kopia av grenen där C-223 säger creation: false): "concept
 Read back (felaktig kopia av grenen där noten är borttagen ur beslut 97): flödet och den överflödiga åtkomsten skrivs som på grenen; 3. noten: raden slutar "Ändringen har ärende #1516 hos interlingua."; "FALLER: konsekvensen i beslut 97 har ingen not om att programmet nu räknar skapar som skriver", slutkod 1.
 
 check på lagret (inte fixturen): basen f1ca9e0 "check: 212 files, no violations"; grenen "check: 212 files, no violations".
+
+Tillägg för #343, 2026-12-06: noten i beslut 97 säger nu att åtkomsten inte ska ritas dessutom, och provets kommentarer är på svenska. Provet är kört om på grenen fix-342-on-250-326.
+Read back (gren 943ab57): flödet och den överflödiga åtkomsten skrivs som ovan; 3. noten: raden slutar "*Not 6 december 2026:* Programmet räknar nu skapar (`C-223`) som skriver när det härleder flöden. Det känner igen typen på markeringen `creation: true` i begreppet. Åtkomsten ska inte längre ritas dessutom. Kontrollen i interlingua rapporterar en ritad åtkomst med läget skriver bredvid skapar (`C-223`) som överflödig."; slutrad "OK: programmet räknar skapandet som att skriva, och beslut 97 har noten", slutkod 0.
