@@ -83,3 +83,20 @@ Read back (kopia D där ordet beslut i steget få beslut på rad 104 är länkat
 Basen är också läst i en egen klon, utcheckad vid f1ca9e0, med provet från grenen: slutkod 1 och samma antal som ovan, 13 och 3.
 
 Provet docs/acceptance-shots/issue-207-artikel.py kräver två meningar med ordet beslut som artikeln nu skriver med ärendebeslut. Det provet är ett daterat utfall från #207 och är inte kört om.
+
+Tillägg för #344, 2026-12-06: provet räknar också de märkta orden och länkarna för Enhet (C-080), och väntar sig noll märkta ord. Artikeln menar en organisationsenhet varje gång, så inget ord ska visa definitionen av Enhet (C-080).
+
+If wrong (ordet enhet står kvar i artikeln där en organisationsenhet menas): raden Enhet (C-080) visar minst 1 märkt ord, och provet slutar med slutkod 1 och raden FALLER med ordet och meningen omkring det.
+
+Read back (grenen fix-342-on-250-326 vid 047a160): slutkod 0, HÅLLER. 0 märkta ord och 0 länkar för Enhet. De andra raderna är som vid 79e58ae ovan.
+
+    Enhet (C-080): 0 märkta ord, 0 länkar
+
+Read back (basen cd5bfa2 med provet från grenen): slutkod 0, HÅLLER, och samma rad om Enhet. Artikeln rättades redan i #326, så den här delen av provet vaktar det som gäller och visar ingen ändring.
+
+Read back (kopia E av grenen där rad 13 åter säger vilken enhet som än prövar): slutkod 1, FALLER. 1 märkt ord för Enhet.
+
+    Enhet (C-080): 1 märkta ord, 0 länkar
+      märkt: …unna vilket system den än har och vilken [enhet] som än prövar. En förmåga skär…
+    FALLER:
+    - ordet 'enhet' är märkt som Enhet (C-080): …unna vilket system den än har och vilken [enhet] som än prövar. En förmåga skär…
