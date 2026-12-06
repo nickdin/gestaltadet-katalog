@@ -29,11 +29,12 @@ Nästan all text på sajten är skriven av AI. Katalogens ägare bestämmer inne
 
   På ritningssidan står ordet ritningar där de andra sidorna har ordet avsnitt.
 - **Godkända texter med olika datum hör ihop.** Texter i samma läge räknas ihop även när ägaren har godkänt dem olika dagar. Raden visar då spannet från den första dagen till den sista: *godkända 2026-11-20 – 2026-11-24*.
-- **En text som avviker får ett kort märke.** En text avviker när den har ett annat läge än det raden talar för. Märket står till höger på textens rubrikrad, i samma dämpade textfärg som raden, och länkar till Så märks texterna. Märket nämner inte ägarens namn. Definitionen har ingen egen rubrik, så dess märke står till höger på definitionens första rad. Varje läge har sitt märke:
+- **En text som avviker får ett kort märke.** En text avviker när den har ett annat läge än det raden talar för. Märket står till höger på textens rubrikrad och länkar till Så märks texterna. Märket nämner inte ägarens namn. Definitionen har ingen egen rubrik, så dess märke står till höger på definitionens första rad. Varje läge har sitt märke:
   1. *Utan AI*
   2. *AI-redigerad · godkänd 2026-11-24*
   3. *AI · godkänd 2026-11-24*
   4. *AI · inte granskad*
+- **Raden och märkena står i dämpade färger.** Raden och märket för läget AI · inte granskad har en egen dämpad färg: den grå färg som sajten har för förklaringar. Raden och märkena för de tre andra lägena står i sidans textfärg, blandad med lite av bakgrundens färg. Ingen av färgerna är en varningsfärg. På sidan Så märks texterna har alla fyra märkena samma färg, den som de tre andra lägena har.
 - **Lika många texter i två lägen ger ingen rad.** Inget läge har då flest texter. Varje text på sidan får i stället ett märke.
 - **Så märks texterna visar varje märke bredvid hela meningen.** Hela meningen nämner ägarens namn. Märket *AI · godkänd 2026-11-24* står till exempel bredvid meningen *Skriven av AI · granskad och godkänd av ägarens namn 2026-11-24*.
 - **Startsidan har raden.** Startsidan märks per avsnitt, och raden står efter dess sista märkta avsnitt.
