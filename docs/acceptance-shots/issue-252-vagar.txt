@@ -1,14 +1,10 @@
-Ärende #252: ritningen med de två vägarna från Produkt (C-014) till Verksamhetsförmåga (C-069), prov kört 2026-12-05 från lagrets rot.
+Ärende #252 med #336, #329, #330 och #337: ritningen med de två vägarna från Produkt (C-014) till Verksamhetsförmåga (C-069), prov kört 2026-12-06 från lagrets rot, andra omgången: provet räknar nu ut åt vilket håll lästriangeln ska peka och jämför bilden med draw.io:s export av modellen.
 
 Kommando: python3 docs/acceptance-shots/issue-252-vagar.py [ritning]
-If wrong (en väg går till fel begrepp, en pil saknar relation i begreppets front matter, en ruta ligger i fel perspektiv eller ritningen saknas i mappen eller artikeln): slutkod 1 och raden FALLER.
+Provet läser modellen i ritningen (det draw.io redigerar), bilden i samma fil (det gestaltadet.se visar) och låter draw.io exportera modellen för att se att bilden är den exporten, listan drawings: i settings.yaml, begreppens front matter i concepts/ och två sidor ur sajten, som provet bygger med interlingua publish till en egen tillfällig mapp utanför lagret. Varje trasig kopia nedan är en klon av grenen där en enda sak är ändrad; provet körs i klonen utan argument. En kopia där bara modellen är ändrad har en bild som inte längre är draw.io:s export av modellen, och faller därför också på raden om exporten; raderna som bär beviset är de andra.
+If wrong (en association ritas med pilen för Är en typ av, en pilspets sitter i någon ände, texten saknar lästriangeln, lästriangeln pekar åt fel håll, en pil ligger i en grupp eller ett andra lager och räknas inte, en pil saknar relation i begreppets front matter, en väg går till fel begrepp, en ruta ligger i fel perspektiv, mappen är struken ur drawings:, bilden är tom, säger något annat än modellen eller har en linje flyttad mot det draw.io exporterar, eller artikelsidan visar en annan ritning): slutkod 1 och raden FALLER med en rad per fel.
 
-På basen b4cb242, före ändringen (slutkod 1):
-FALLER:
-- layout/Arkitektur/Arkitektur två vägar från produkt till förmåga.drawio.svg: går inte att läsa som redigerbar ritning (FileNotFoundError)
-Read back (bas b4cb242): ritningen finns inte, provet föll med slutkod 1.
-
-Efter ändringen, på grenen (slutkod 0):
+På basen 77d3494 (ritningen med sex pilar som har ofylld triangel), samma prov (slutkod 1):
 Pilar i layout/Arkitektur/Arkitektur två vägar från produkt till förmåga.drawio.svg: 6
 Produkt (C-014) --[erbjuds av]--> Lösning (C-055)   bärs av concepts/C-014: associative erbjuds av -> C-055: ja
 Lösning (C-055) --[realiserar]--> Verksamhetsförmåga (C-069)   bärs av concepts/C-055: associative realiserar -> C-069: ja
@@ -18,21 +14,145 @@ Värdeström (C-190) --[använder]--> Verksamhetsförmåga (C-069)   bärs av co
 Värdeström (C-190) --[använder]--> Värde (C-195)   bärs av concepts/C-190: associative använder -> C-195: ja
 Väg 1: Produkt (C-014) -> Lösning (C-055) -> Verksamhetsförmåga (C-069): ritad
 Väg 2: Värdeerbjudande (C-148) -> Produkt (C-014); Värdeström (C-190) -> Värdeerbjudande (C-148), -> Verksamhetsförmåga (C-069): ritad
-Artikeln bäddar in ritningen i "Förmågan och värdeströmmen": ja
-Provet håller.
-Read back (gren issue-252-tva-vagar): sex pilar, alla bärda av en relation i lagret, båda vägarna ritade, artikeln bäddar in ritningen; slutkod 0.
+Teckenförklaringen har raderna Är en typ av och Association: nej
+Bilden i filen visar modellens texter och inga pilspetsar: nej
+Bilden i filen är den som draw.io ger för den inbäddade ritningen: ja
+Ritningssidan drawings/index.html visar ritningen: ja
+Artikelsidan visar ritningen i "Förmågan och värdeströmmen": ja
+FALLER:
+- pilen e-erbjuds (C-014 -> C-055): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- pilen e-erbjuds (C-014 -> C-055): texten 'ERBJUDS AV' saknar lästriangeln (▶ ◀ ▲ ▼)
+- pilen e-realiserar-los (C-055 -> C-069): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- pilen e-realiserar-los (C-055 -> C-069): texten 'REALISERAR' saknar lästriangeln (▶ ◀ ▲ ▼)
+- pilen e-bygger (C-148 -> C-014): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- pilen e-bygger (C-148 -> C-014): texten 'BYGGER PÅ' saknar lästriangeln (▶ ◀ ▲ ▼)
+- pilen e-realiserar-strom (C-190 -> C-148): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- pilen e-realiserar-strom (C-190 -> C-148): texten 'REALISERAR' saknar lästriangeln (▶ ◀ ▲ ▼)
+- pilen e-anvander-forman (C-190 -> C-069): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- pilen e-anvander-forman (C-190 -> C-069): texten 'ANVÄNDER' saknar lästriangeln (▶ ◀ ▲ ▼)
+- pilen e-anvander-varde (C-190 -> C-195): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- pilen e-anvander-varde (C-190 -> C-195): texten 'ANVÄNDER' saknar lästriangeln (▶ ◀ ▲ ▼)
+- teckenförklaringen saknar raden "Är en typ av" med sin glyf
+- teckenförklaringen saknar raden "Association - läses åt triangelns håll" med sin glyf
+- bilden: pilen e-erbjuds visar en pilspets
+- bilden: pilen e-realiserar-los visar en pilspets
+- bilden: pilen e-bygger visar en pilspets
+- bilden: pilen e-realiserar-strom visar en pilspets
+- bilden: pilen e-anvander-forman visar en pilspets
+- bilden: pilen e-anvander-varde visar en pilspets
+Read back (bas 77d3494): sex pilar med ofylld triangel i spetsen och texter utan lästriangel, teckenförklaring utan raderna Är en typ av och Association, och bilden visar pilspetsar; provet föll med slutkod 1. Bilden är där den som draw.io exporterar, så bara de äldre raderna faller på basen.
 
-Trasig kopia 1: pilen Värdeerbjudande (C-148) -> Produkt (C-014) pekar på Lösning (C-055) (slutkod 1):
+På grenen fix-336-on-252, med ritningen utan pilspetsar (slutkod 0):
+Pilar i layout/Arkitektur/Arkitektur två vägar från produkt till förmåga.drawio.svg: 6
+Produkt (C-014) --[erbjuds av]--> Lösning (C-055)   bärs av concepts/C-014: associative erbjuds av -> C-055: ja
+Lösning (C-055) --[realiserar]--> Verksamhetsförmåga (C-069)   bärs av concepts/C-055: associative realiserar -> C-069: ja
+Värdeerbjudande (C-148) --[bygger på]--> Produkt (C-014)   bärs av concepts/C-148: associative bygger på -> C-014: ja
+Värdeström (C-190) --[realiserar]--> Värdeerbjudande (C-148)   bärs av concepts/C-190: associative realiserar -> C-148: ja
+Värdeström (C-190) --[använder]--> Verksamhetsförmåga (C-069)   bärs av concepts/C-190: associative använder -> C-069: ja
+Värdeström (C-190) --[använder]--> Värde (C-195)   bärs av concepts/C-190: associative använder -> C-195: ja
+Väg 1: Produkt (C-014) -> Lösning (C-055) -> Verksamhetsförmåga (C-069): ritad
+Väg 2: Värdeerbjudande (C-148) -> Produkt (C-014); Värdeström (C-190) -> Värdeerbjudande (C-148), -> Verksamhetsförmåga (C-069): ritad
+Teckenförklaringen har raderna Är en typ av och Association: ja
+Bilden i filen visar modellens texter och inga pilspetsar: ja
+Bilden i filen är den som draw.io ger för den inbäddade ritningen: ja
+Ritningssidan drawings/index.html visar ritningen: ja
+Artikelsidan visar ritningen i "Förmågan och värdeströmmen": ja
+Provet håller.
+Read back (gren fix-336-on-252): sex pilar utan spets med lästriangeln i texten, alla bärda av en relation i lagret, båda vägarna ritade, teckenförklaringen har raderna Är en typ av och Association, bilden visar modellens texter och inga pilspetsar och är den som draw.io exporterar ur modellen, lästrianglarna pekar åt de håll linjerna går, ritningssidan och artikelsidan på den byggda sajten visar ritningen; slutkod 0.
+
+Trasig kopia 1: Värdeerbjudande (C-148) -> Produkt (C-014) pekar på Lösning (C-055) (slutkod 1):
+Pilar i layout/Arkitektur/Arkitektur två vägar från produkt till förmåga.drawio.svg: 6
+Produkt (C-014) --[erbjuds av]--> Lösning (C-055)   bärs av concepts/C-014: associative erbjuds av -> C-055: ja
+Lösning (C-055) --[realiserar]--> Verksamhetsförmåga (C-069)   bärs av concepts/C-055: associative realiserar -> C-069: ja
+Värdeerbjudande (C-148) --[bygger på]--> Lösning (C-055)   bärs av concepts/C-148: associative bygger på -> C-055: NEJ
+Värdeström (C-190) --[realiserar]--> Värdeerbjudande (C-148)   bärs av concepts/C-190: associative realiserar -> C-148: ja
+Värdeström (C-190) --[använder]--> Verksamhetsförmåga (C-069)   bärs av concepts/C-190: associative använder -> C-069: ja
+Värdeström (C-190) --[använder]--> Värde (C-195)   bärs av concepts/C-190: associative använder -> C-195: ja
+Väg 1: Produkt (C-014) -> Lösning (C-055) -> Verksamhetsförmåga (C-069): ritad
+Väg 2: Värdeerbjudande (C-148) -> Produkt (C-014); Värdeström (C-190) -> Värdeerbjudande (C-148), -> Verksamhetsförmåga (C-069): SAKNAS
+Teckenförklaringen har raderna Är en typ av och Association: ja
+Bilden i filen visar modellens texter och inga pilspetsar: ja
+Bilden i filen är den som draw.io ger för den inbäddade ritningen: nej
+Ritningssidan drawings/index.html visar ritningen: ja
+Artikelsidan visar ritningen i "Förmågan och värdeströmmen": ja
 FALLER:
 - pilen C-148 --[bygger på]--> C-055: ingen relation med den texten och det målet i concepts/C-148
-- pilen C-148 --[bygger på]--> C-014 saknas
+- pilen C-148 --[bygger på]--> C-014 finns 0 gånger, ska finnas en
 - pilen C-148 --[bygger på]--> C-055 ska inte finnas
-Read back (trasig kopia 1, väg 2 till fel begrepp): provet föll med slutkod 1 på de tre raderna ovan.
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 477)
+Read back (trasig kopia 1): provet föll på de tre raderna om pilen och på raden om bilden, och raden Väg 2 skriver SAKNAS.
 
 Trasig kopia 2: Produkt (C-014) flyttad ut ur Verksamhetsperspektivet (C-109) (slutkod 1):
 FALLER:
 - VERKSAMHETSPERSPEKTIV (C-109): innehåller [], ska innehålla ['C-014']
-Read back (trasig kopia 2, ruta i fel perspektiv): provet föll med slutkod 1.
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 398)
+Read back (trasig kopia 2): provet föll på raden om perspektivet och på raden om bilden.
 
-Ritningssidan, byggd med interlingua publish in i en egen mapp utanför lagret:
-Read back (publish): drawings/index.html innehåller namnet 'Arkitektur två vägar från produkt till förmåga'.
+Trasig kopia 3: en association (BYGGER PÅ) ritad med pilen för Är en typ av, ofylld triangel i slutänden (#336) (slutkod 1):
+FALLER:
+- pilen e-bygger (C-148 -> C-014): har en pilspets med ofylld triangel, som betyder Är en typ av, specialiserar (C-063); en association ritas utan spets
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 477)
+Read back (trasig kopia 3): provet föll på raden om pilspetsen med ofylld triangel och på raden om bilden.
+
+Trasig kopia 4: alla sex pilspetsar flyttade till källänden, så att varje pil pekar baklänges (#337) (slutkod 1):
+FALLER:
+- pilen e-erbjuds (C-014 -> C-055): har en pilspets; en association ritas utan spets
+- pilen e-realiserar-los (C-055 -> C-069): har en pilspets; en association ritas utan spets
+- pilen e-bygger (C-148 -> C-014): har en pilspets; en association ritas utan spets
+- pilen e-realiserar-strom (C-190 -> C-148): har en pilspets; en association ritas utan spets
+- pilen e-anvander-forman (C-190 -> C-069): har en pilspets; en association ritas utan spets
+- pilen e-anvander-varde (C-190 -> C-195): har en pilspets; en association ritas utan spets
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 477)
+Read back (trasig kopia 4): provet föll på sex rader, en per pil, och på raden om bilden.
+
+Trasig kopia 5: layout/Arkitektur struken ur drawings: men kvar i en kommentar (#329) (slutkod 1):
+FALLER:
+- settings.yaml: layout/Arkitektur står inte under drawings:
+- drawings/index.html på den byggda sajten visar inte Arkitektur två vägar från produkt till förmåga.drawio.svg
+- artikelsidan visar inte Arkitektur två vägar från produkt till förmåga.drawio.svg i avsnittet Förmågan och värdeströmmen
+Read back (trasig kopia 5): provet föll på de tre raderna ovan: listan, ritningssidan och artikelsidan på den byggda sajten.
+
+Trasig kopia 6: en sjunde pil, ERBJUDS AV ▲ från Produkt (C-014) till Verksamhetsförmåga (C-069), inne i rutans grupp (#330) (slutkod 1):
+FALLER:
+- pilen C-014 --[erbjuds av]--> C-069: ingen relation med den texten och det målet i concepts/C-014
+- pilen C-014 --[erbjuds av]--> C-069 ska inte finnas
+- bilden: cellen e-extra-t visar None, modellen säger 'ERBJUDS AV ▲'
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 477)
+Read back (trasig kopia 6): provet räknade sju pilar och föll på de två raderna om pilen (ingen relation med den texten och det målet, och pilen ska inte finnas). De två sista raderna beror på att kopian inte har någon ny bild.
+
+Trasig kopia 7: en sjunde pil, ERBJUDS AV ▲ från Produkt (C-014) till Verksamhetsförmåga (C-069), i ett andra lager (#330) (slutkod 1):
+FALLER:
+- pilen C-014 --[erbjuds av]--> C-069: ingen relation med den texten och det målet i concepts/C-014
+- pilen C-014 --[erbjuds av]--> C-069 ska inte finnas
+- bilden: cellen e-extra-t visar None, modellen säger 'ERBJUDS AV ▲'
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 477)
+Read back (trasig kopia 7): provet räknade sju pilar och föll på samma rader som för kopia 6.
+
+Trasig kopia 8: bilden i filen tömd, modellen orörd (#337) (slutkod 1):
+FALLER:
+- bilden i filen är tom: den innehåller ingen cell
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 32343)
+Read back (trasig kopia 8): provet föll på raden om den tomma bilden och på raden om draw.io:s export.
+
+Trasig kopia 9: bilden säger BYGGER PÅ som ÄR EN TYP AV och kallar rutan Produkt för Lösning, modellen orörd (#337) (slutkod 1):
+FALLER:
+- bilden: cellen t-g-prod visar 'Lösning', modellen säger 'Produkt'
+- bilden: cellen n-e-bygger visar 'ÄR EN TYP AV ▼', modellen säger 'BYGGER PÅ ▼'
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 342484)
+Read back (trasig kopia 9): provet föll på de två raderna om bildens texter och på raden om draw.io:s export.
+
+Trasig kopia 10: artikelns bildrad pekar på ritningen Produkt begreppsmodell (#337) (slutkod 1):
+FALLER:
+- artikelsidan visar inte Arkitektur två vägar från produkt till förmåga.drawio.svg i avsnittet Förmågan och värdeströmmen
+Read back (trasig kopia 10): provet föll på raden ovan; ritningssidan visar fortfarande ritningen.
+
+Trasig kopia 11: lästriangeln i BYGGER PÅ vänd från ▼ till ▲ i både modellen och bilden (#337) (slutkod 1):
+FALLER:
+- pilen e-bygger (C-148 -> C-014): lästriangeln ▲ pekar åt fel håll; på det stycke av linjen där texten sitter går linjen från källan mot målet åt ▼
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 462819)
+Read back (trasig kopia 11): provet föll på raden om att triangeln pekar åt fel håll, och på raden om att bilden inte är draw.io:s export.
+
+Trasig kopia 12: en enda linje flyttad i bilden, 20 enheter i sidled på pilen ERBJUDS AV, modellen och alla texter orörda (#337) (slutkod 1):
+FALLER:
+- bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken 448768)
+Read back (trasig kopia 12): provet föll på den enda raden ovan: bildens text och pilspetsar är rätta, så bara jämförelsen med draw.io:s export såg skillnaden.
