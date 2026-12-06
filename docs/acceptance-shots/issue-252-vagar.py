@@ -4,7 +4,8 @@ Läser ritningen med de två vägarna från Produkt (C-014) till Verksamhetsför
 modellen (det draw.io redigerar) och bilden i samma fil (det gestaltadet.se visar), och skriver ut varje pil som
 'från --[text]--> till', med relationen i begreppets front matter som bär den. Provet bygger också sajten med
 interlingua publish in i en egen tillfällig mapp och läser ritningssidan och artikelsidan där.
-Valfritt argument: en annan ritning att pröva i stället (en trasig kopia).
+Valfritt argument: en annan ritning att pröva i stället (en trasig kopia). Raderna om sajten och om settings.yaml
+gäller ändå alltid lagrets egen ritning.
 Provet faller (slutkod 1) om
 
 - ritningens mapp inte står under drawings: i settings.yaml (en rad i en kommentar eller under documents: räknas inte),
@@ -22,7 +23,9 @@ Provet faller (slutkod 1) om
   ▶ ▲ ▼ står efter ordet,
 - lästriangeln pekar åt ett annat håll än pilen går. Provet räknar ut hållet ur rutornas lägen: från källans
   fästpunkt till målets längs linjen, och det stycke av linjen som texten sitter på. Där ska triangeln peka,
-- teckenförklaringen saknar raderna Är en typ av och Association, eller Association har en pilspets,
+- ett av de sex strecken har strokeColor=none och därför inte syns,
+- teckenförklaringen inte är den i ritningen Produkt begreppsmodell: samma rader i samma ordning, var och en med
+  samma glyf på samma plats vid texten,
 - bilden i filen inte är den som draw.io ger när det exporterar den inbäddade ritningen (som issue-293-karta.py),
   eller inte visar samma text som modellen, eller visar en pilspets på någon av de sex pilarna,
 - ritningssidan på den byggda sajten inte visar ritningen, eller artikelsidan inte visar just denna ritning i
@@ -57,7 +60,7 @@ ARROWS = [
     ('C-148', 'C-014', 'bygger på'), ('C-190', 'C-148', 'realiserar'),
     ('C-190', 'C-069', 'använder'), ('C-190', 'C-195', 'använder'),
 ]
-LEGEND_ROWS = {'Är en typ av': 'hollow', 'Association - läses åt triangelns håll': 'none'}
+LEGEND_SOURCE = 'layout/Arkitektur/Produkt begreppsmodell.drawio.svg'
 
 failures = []
 
@@ -97,6 +100,50 @@ def reading(label):
     if len(label) > 2 and label[-2] == ' ' and label[-1] in '▶▲▼':
         return label[:-2], label[-1]
     return label.strip(TRIANGLES + ' '), None
+
+
+def model_cells(raw):
+    """{id: cell} för varje cell i den inbäddade modellen."""
+    root = ET.fromstring(html.unescape(re.search(r'content="([^"]+)"', raw).group(1)))
+    return {c.get('id'): c for c in root.iter('mxCell')}
+
+
+def position(element):
+    return float(element.get('x', '0')), float(element.get('y', '0'))
+
+
+def line_of(edge, origin):
+    """Linjens stil och punkter, räknade från origin, så att två ritningars teckenförklaringar går att jämföra."""
+    points = tuple((p.get('as'), round(position(p)[0] - origin[0], 1), round(position(p)[1] - origin[1], 1))
+                   for p in edge.iter('mxPoint') if p.get('as') != 'offset')
+    return tuple(sorted(style_of(edge).items())), points
+
+
+def legend_rows(cells):
+    """[(radens text, glyfens linje räknad från texten)] uppifrån och ned. Glyfen är None när den saknas."""
+    texts = [(position(c.find('mxGeometry')), i, c) for i, c in cells.items() if i.startswith('leg-x')]
+    rows = []
+    for origin, cid, cell in sorted(texts, key=lambda t: t[0][1]):
+        glyph = cells.get(cid.replace('leg-x', 'leg-g'))
+        rows.append((plain(cell.get('value')), None if glyph is None else line_of(glyph, origin)))
+    return rows
+
+
+def check_legend(cells):
+    """Teckenförklaringen ska vara den i Produkt begreppsmodell, rad för rad med glyf."""
+    expected = legend_rows(model_cells(open(LEGEND_SOURCE, encoding='utf-8').read()))
+    if not expected:
+        fail(f'teckenförklaringen kan inte prövas: {LEGEND_SOURCE} har inga rader')
+        return
+    shown = legend_rows(cells)
+    glyphs = dict(shown)
+    for text, glyph in expected:
+        if glyphs.get(text) is None:
+            fail(f'teckenförklaringen saknar raden "{text}" med sin glyf')
+        elif glyphs[text] != glyph:
+            fail(f'teckenförklaringen: glyfen vid "{text}" är inte den i Produkt begreppsmodell')
+    if [t for t, _ in shown] != [t for t, _ in expected]:
+        fail(f'teckenförklaringens rader är {[t for t, _ in shown]}, i Produkt begreppsmodell {[t for t, _ in expected]}')
 
 
 def listed_drawings():
@@ -309,7 +356,7 @@ def main():
 
     # pilar: varje kant i modellen, i vilket lager eller vilken grupp som helst. En kant utan källa och mål är
     # bara tillåten som skiljelinje i en ruta (r-…) eller i teckenförklaringen (leg-…).
-    found = []
+    found, unseen = [], []
     for cid, cell in cells.items():
         if cell.get('edge') != '1':
             continue
@@ -330,6 +377,9 @@ def main():
             fail(f'pilen {cid} ({src} -> {dst}): har en pilspets' +
                  (' med ofylld triangel, som betyder Är en typ av, specialiserar (C-063)' if hollow else '') +
                  '; en association ritas utan spets')
+        unseen_line = style.get('strokeColor') == 'none'
+        if unseen_line:
+            fail(f'pilen {cid} ({src} -> {dst}): strecket syns inte (strokeColor=none)')
         name, triangle = reading(label)
         if label and triangle is None:
             fail(f'pilen {cid} ({src} -> {dst}): texten {label!r} saknar lästriangeln på rätt sida (◀ före ordet, ▶ ▲ ▼ efter)')
@@ -344,6 +394,8 @@ def main():
                     fail(f'pilen {cid} ({src} -> {dst}): lästriangeln {triangle} pekar åt fel håll; på det stycke av linjen '
                          f'där texten sitter går linjen från källan mot målet åt {expected}')
         found.append((src, dst, name.lower()))
+        if unseen_line:
+            unseen.append(found[-1])
     print(f'Pilar i {path}: {len(found)}')
     for src, dst, label in found:
         carried = (dst, label) in associative(src)
@@ -356,24 +408,15 @@ def main():
     for arrow in found:
         if arrow not in ARROWS:
             fail(f'pilen {arrow[0]} --[{arrow[2]}]--> {arrow[1]} ska inte finnas')
+    seen = [a for a in found if a not in unseen]
     print('Väg 1: Produkt (C-014) -> Lösning (C-055) -> Verksamhetsförmåga (C-069):',
-          'ritad' if all(a in found for a in ARROWS[:2]) else 'SAKNAS')
+          'ritad' if all(a in seen for a in ARROWS[:2]) else 'SAKNAS')
     print('Väg 2: Värdeerbjudande (C-148) -> Produkt (C-014); Värdeström (C-190) -> Värdeerbjudande (C-148), -> Verksamhetsförmåga (C-069):',
-          'ritad' if all(a in found for a in ARROWS[2:5]) else 'SAKNAS')
+          'ritad' if all(a in seen for a in ARROWS[2:5]) else 'SAKNAS')
 
-    # teckenförklaringen: raderna Är en typ av och Association, och glyfen vid var och en
-    for text, form in LEGEND_ROWS.items():
-        row = next((i for i, c in cells.items() if i.startswith('leg-x') and plain(c.get('value')) == text), None)
-        glyph = cells.get(row.replace('leg-x', 'leg-g')) if row else None
-        if row is None or glyph is None:
-            fail(f'teckenförklaringen saknar raden "{text}" med sin glyf')
-            continue
-        style = style_of(glyph)
-        if form == 'hollow' and not (style.get('endArrow') == 'block' and style.get('endFill') == '0'):
-            fail(f'teckenförklaringen: glyfen vid "{text}" är inte den ofyllda triangeln')
-        if form == 'none' and has_head(style):
-            fail(f'teckenförklaringen: glyfen vid "{text}" har en pilspets')
-    print('Teckenförklaringen har raderna Är en typ av och Association:', 'ja' if not any('teckenförklaringen' in f for f in failures) else 'nej')
+    # teckenförklaringen
+    check_legend(cells)
+    print('Teckenförklaringen är den i Produkt begreppsmodell:', 'ja' if not any('teckenförklaringen' in f for f in failures) else 'nej')
 
     # bilden i filen
     check_image(raw, cells)
