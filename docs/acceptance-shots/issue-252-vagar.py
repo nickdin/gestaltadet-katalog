@@ -190,6 +190,8 @@ def image_texts(raw):
 
     def walk(element, current):
         tag = element.tag.rsplit('}', 1)[-1]
+        if tag == 'title':  # draw.io:s tips för en cell: syns bara när läsaren håller pekaren över den
+            return
         if tag == 'g' and element.get('data-cell-id'):
             current = element.get('data-cell-id')
             texts.setdefault(current, [])
@@ -385,7 +387,7 @@ def main():
         if cell.get('edge') != '1':
             continue
         # pilens texter: i celler under pilen och i pilen själv
-        labels = [k for k in list(cells.values()) + [cell] if (k is cell or k.get('parent') == cid) and plain(k.get('value'))]
+        labels = [k for k in [c for c in cells.values() if c.get('parent') == cid] + [cell] if plain(k.get('value'))]
         if cell.get('source') is None and cell.get('target') is None:
             in_box = cell.get('parent') in group_of and divider(cell, geom(cells[cell.get('parent')]))
             in_legend = legend_origin is not None and line_of(cell, legend_origin) in reference_lines
