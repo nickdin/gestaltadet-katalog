@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ticket #338: varje prov som startar draw.io skickar med --password-store=basic.
+"""Ticket #338: de prov som startar draw.io skickar med --password-store=basic.
 
 Kör från lagrets rot: python3 docs/acceptance-shots/issue-338-flaggan.py
 
@@ -8,9 +8,14 @@ En sådan lista har 'drawio' som sin första textpost, eller direkt efter de oms
 ('xvfb-run', '-a', 'timeout', '180'). En lista som bara nämner ordet, som ['import', 'drawio', ...] för
 interlingua import drawio, startar inte programmet och räknas inte.
 
-Provet skriver ut hur många skript och hur många argumentlistor det hittade, och faller på en lista där flaggan saknas
-(med skriptets namn och radnummer) och på att inget skript hittades alls. Det kräver inte något visst antal skript:
-en annan gren kan lägga till eller ta bort ett prov som startar draw.io.
+Provet känner bara igen de listorna. Ett skript som startar draw.io på ett annat sätt hittas därför inte. De åtta
+skript som ärende #338 namnger (NAMNGIVNA) måste finnas bland de hittade. Ett annat skript som startar draw.io på ett
+annat sätt går provet förbi.
+
+Provet skriver ut hur många skript och hur många argumentlistor det hittade. Det faller
+
+- på en lista där flaggan saknas, med skriptets namn och radnummer,
+- på ett av de åtta namngivna skripten som det inte hittar, med skriptets namn.
 """
 import ast
 import sys
@@ -19,6 +24,10 @@ from pathlib import Path
 FLAGGA = '--password-store=basic'
 OMSLAG = {'xvfb-run', '-a', 'timeout', '180'}
 MAPP = Path('docs/acceptance-shots')
+NAMNGIVNA = (
+    'issue-160-domaner.py', 'issue-160-kopior.py', 'issue-198-kopior.py', 'issue-256-proven-198-kopior.py',
+    'issue-293-begreppsmodell.py', 'issue-293-felkopior.py', 'issue-293-karta-med-fynd.py', 'issue-293-karta.py',
+)
 
 
 def textposter(lista):
@@ -59,12 +68,12 @@ def main():
     print(f'hittade {len(skript)} skript med {listor} argumentlistor som startar draw.io')
     for namn in sorted(skript):
         print(f'  {namn}')
-    if not skript:
-        print('FALLER: inget skript startar draw.io, så provet har inget att läsa')
-        return 1
-    if saknas:
-        for plats in saknas:
-            print(f'FALLER: {FLAGGA} saknas i {plats}')
+    ohittade = [namn for namn in NAMNGIVNA if namn not in skript]
+    for namn in ohittade:
+        print(f'FALLER: {namn} finns inte bland de hittade skripten, så provet kan inte se om flaggan finns där')
+    for plats in saknas:
+        print(f'FALLER: {FLAGGA} saknas i {plats}')
+    if ohittade or saknas:
         return 1
     print(f'HÅLLER: flaggan {FLAGGA} finns i alla {listor} argumentlistor')
     return 0
