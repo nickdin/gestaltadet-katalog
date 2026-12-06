@@ -2,7 +2,7 @@
 
 *Meningen i Beslut att det är första gången ett elements inre ritas i lagret stämmer inte. Processens aktiviteter ritas som element sedan [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]], och tillstånden ritas på samma sätt.*
 
-*Två led gäller inte längre: punkten om isCollection under Beslut och det avvisade alternativet "isCollection omappad". SDMN:s isCollection pekar inte på Sammanställning (`C-162`). Det motsvarar en Representation (`C-085`): fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.*
+*Punkten om isCollection under Beslut gäller inte längre. Alternativet "isCollection omappad" är fortfarande avvisat, men skälet som står vid det gäller inte längre. SDMN:s isCollection pekar inte på Sammanställning (`C-162`). Det motsvarar en Representation (`C-085`): fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.*
 
 Beslutat av Nicklas 30 oktober 2026, när katalogen ställdes mot Shared Data Model and Notation (SDMN), den datamodell som BPMN, CMMN och DMN delar. Beslutet avgör det [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]] sköt upp om tillståndet och det [[0023-regeln-anger-vad-som-ska-galla-kravet-ar-en-sorts-regel-katalogen-ar-organisationens-ordlista-och-sbvr-tas-in-med-faststalls-av-som-relationstyp|beslut 23]] lämnade med tvivel om SBVR:s characteristic.
 
