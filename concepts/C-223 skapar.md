@@ -9,6 +9,7 @@ terms:
 definition: relationstyp som anger att ett arkitekturelement skapar förekomsterna av ett annat arkitekturelement
 kind: relation-type
 key: creates
+creation: true
 ---
 # C-223 skapar
 
