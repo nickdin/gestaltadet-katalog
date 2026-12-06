@@ -1,0 +1,56 @@
+Ärende #343: beslut 39 och docs/grafisk-profil.css säger samma sak om märkningens färger, och det stämmer med den byggda sidan. Prov kört 2026-12-06 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-343-fargen.py [rot]
+
+Gjort: provet kopierar lagret till en tillfällig mapp och skriver tre godkännanden i kopian, så att sajten visar ett märke för vart och ett av de fyra lägena. Det publicerar kopian med interlingua publish och öppnar sex byggda sidor i /usr/bin/chromium --headless, i ljust läge. Där läser det den färg webbläsaren räknat fram för raden och för varje märke. Inget godkännande skrivs i lagret självt.
+
+If wrong (beslut 39 säger att märket har samma färg som raden fast AI · inte granskad har en egen färg på sidan eller beslutet talar om en egen färg som sidan inte visar eller kommentaren i stilmallen talar kvar om etiketten och länkfärgen eller regeln i stilmallen saknas eller en färg är en varningsfärg): slutkod 1 och raden FALLER med en rad per fel.
+
+Det troligaste misstaget är att rätta beslutet efter stilmallarnas text i stället för efter sidan, eller att ta bort regeln i stilmallen så att sajten byter färg. Provet läser därför färgerna i webbläsaren, och kopia 1 nedan visar vad det skriver när regeln är borta.
+
+På grenen, commit 46a410e (slutkod 0):
+Read back (gren 46a410e): raden och märket för AI · inte granskad har rgb(112, 112, 112), raden och märkena för de tre andra lägena rgb(94, 93, 91), och de fyra märkena på Så märks texterna rgb(94, 93, 91). Sista raden är HÅLLER.
+
+    index.html: märke AI · inte granskad, länk: rgb(112, 112, 112)
+    index.html: rad AI · godkänd, länk: rgb(94, 93, 91)
+    file/C-001/index.html: rad AI · inte granskad, länk: rgb(112, 112, 112)
+    file/C-003/index.html: märke Utan AI, länk: rgb(94, 93, 91)
+    file/C-003/index.html: rad AI · inte granskad, länk: rgb(112, 112, 112)
+    file/C-006/index.html: märke AI-redigerad, länk: rgb(94, 93, 91)
+    file/C-006/index.html: rad AI · inte granskad, länk: rgb(112, 112, 112)
+    file/C-007/index.html: märke AI · godkänd, länk: rgb(94, 93, 91)
+    file/C-007/index.html: märke AI · inte granskad, länk: rgb(112, 112, 112)
+    authorship/index.html: märke Utan AI, utan länk: rgb(94, 93, 91)
+    authorship/index.html: märke AI-redigerad, utan länk: rgb(94, 93, 91)
+    authorship/index.html: märke AI · godkänd, utan länk: rgb(94, 93, 91)
+    authorship/index.html: märke AI · inte granskad, utan länk: rgb(94, 93, 91)
+    sidans textfärg rgb(44, 44, 44), sidans bakgrund rgb(245, 239, 230)
+    AI · inte granskad: ['rgb(112, 112, 112)']; de tre andra lägena: ['rgb(94, 93, 91)']; Så märks texterna, märkena utan länk: ['rgb(94, 93, 91)']
+    HÅLLER: beslut 39 och stilmallen säger samma sak om färgerna som den byggda sidan visar
+
+På basen cd5bfa2, före ändringen, med provet från grenen (slutkod 1). Färgerna är desamma som på grenen: sajtens utseende är inte ändrat.
+Read back (bas cd5bfa2): FALLER med sju rader. Beslutet säger att märket har samma dämpade textfärg som raden, och kommentaren i stilmallen talar om etiketten och länkfärgen.
+
+    AI · inte granskad: ['rgb(112, 112, 112)']; de tre andra lägena: ['rgb(94, 93, 91)']; Så märks texterna, märkena utan länk: ['rgb(94, 93, 91)']
+    FALLER:
+    - beslut 39: sidan ger AI · inte granskad en egen färg, men orden «har en egen dämpad färg» saknas
+    - beslut 39: sidan ger AI · inte granskad en egen färg, men beslutet säger «i samma dämpade textfärg som raden»
+    - stilmallen: kommentaren ovanför regeln saknar orden «Raden och märket»
+    - stilmallen: kommentaren ovanför regeln saknar orden «egen dämpad färg»
+    - stilmallen: kommentaren ovanför regeln säger «Etiketten», som inte stämmer med beslut 39
+    - stilmallen: kommentaren ovanför regeln säger «länkfärgen», som inte stämmer med beslut 39
+    - beslut 39: orden «På sidan Så märks texterna har alla fyra märkena samma färg» saknas, men på sidan Så märks texterna har märkena 1 färger
+
+Felaktig kopia 1 av grenen, där regeln .authorship-ai-unreviewed a är borttagen ur docs/grafisk-profil.css (slutkod 1):
+Read back (kopia utan regeln i stilmallen): FALLER. Alla fyra lägena har då rgb(94, 93, 91) på sidan, och beslutet talar om en egen färg som sidan inte visar.
+
+    AI · inte granskad: ['rgb(94, 93, 91)']; de tre andra lägena: ['rgb(94, 93, 91)']; Så märks texterna, märkena utan länk: ['rgb(94, 93, 91)']
+    FALLER:
+    - beslut 39: beslutet säger «har en egen dämpad färg», men på sidan har alla fyra lägena samma färg
+
+Felaktig kopia 2 av grenen, där beslut 39 åter säger att märket står i samma dämpade textfärg som raden (slutkod 1):
+Read back (kopia där beslutet säger samma färg som raden): FALLER med en rad.
+
+    AI · inte granskad: ['rgb(112, 112, 112)']; de tre andra lägena: ['rgb(94, 93, 91)']; Så märks texterna, märkena utan länk: ['rgb(94, 93, 91)']
+    FALLER:
+    - beslut 39: sidan ger AI · inte granskad en egen färg, men beslutet säger «i samma dämpade textfärg som raden»
