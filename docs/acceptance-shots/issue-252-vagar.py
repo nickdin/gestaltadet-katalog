@@ -13,8 +13,11 @@ Provet faller (slutkod 1) om
 - en av de sex rutorna saknas eller har fel id eller term,
 - Strategiperspektivet (C-108) inte innehåller förmågan, värdeströmmen, värdeerbjudandet och värdet,
   Verksamhetsperspektivet (C-109) inte innehåller produkten, eller lösningen ligger i något perspektiv,
-- någon pil i modellen, i vilket lager eller vilken grupp som helst, saknar text, har lös ände, eller saknar relation
-  i begreppets front matter (relation, text och mål ska stämma),
+- någon pil i modellen, i vilket lager eller vilken grupp som helst, och också i ett <object> eller <UserObject>,
+  saknar text, har mer än en text (pilens egen räknas), har lös ände, eller saknar relation i begreppets front matter
+  (relation, text och mål ska stämma). En kant utan källa och mål hoppas över bara när den saknar text och dessutom
+  är en skiljelinje inne i en ruta eller en av linjerna i teckenförklaringen, sådan den ser ut i Produkt
+  begreppsmodell,
 - väg 1 (produkt -> lösning -> förmåga) eller väg 2 (värdeerbjudande -> produkt, värdeström -> värdeerbjudande,
   värdeström -> förmåga) inte är ritad med exakt de pilarna, eller en pil ritas utöver dem; den sjätte pilen,
   värdeström -> värde, hör till ingen väg och prövas som en pil för sig,
@@ -103,8 +106,13 @@ def reading(label):
 
 
 def model_cells(raw):
-    """{id: cell} för varje cell i den inbäddade modellen."""
+    """{id: cell} för varje cell i den inbäddade modellen. draw.io lägger en cell med länk, tips eller egen egenskap
+    i ett <object> eller <UserObject>: då står id och text där, och de flyttas till cellen."""
     root = ET.fromstring(html.unescape(re.search(r'content="([^"]+)"', raw).group(1)))
+    for wrapper in [e for e in root.iter() if e.tag in ('object', 'UserObject')]:
+        cell = wrapper.find('mxCell')
+        cell.set('id', wrapper.get('id'))
+        cell.set('value', wrapper.get('label', ''))
     return {c.get('id'): c for c in root.iter('mxCell')}
 
 
@@ -127,6 +135,21 @@ def legend_rows(cells):
         glyph = cells.get(cid.replace('leg-x', 'leg-g'))
         rows.append((plain(cell.get('value')), None if glyph is None else line_of(glyph, origin)))
     return rows
+
+
+def legend_lines(cells):
+    """Varje lös linje i teckenförklaringen (glyferna och skiljestrecket), räknad från rubriken leg-t."""
+    if 'leg-t' not in cells:
+        return set()
+    origin = position(cells['leg-t'].find('mxGeometry'))
+    return {line_of(c, origin) for c in cells.values()
+            if c.get('edge') == '1' and c.get('source') is None and c.get('target') is None}
+
+
+def divider(edge, box):
+    """Sant när linjen ligger inne i sin ruta: båda ändarna inom rutans bredd och höjd."""
+    width, height = float(box.get('width')), float(box.get('height'))
+    return all(0 <= x <= width and 0 <= y <= height for x, y in (position(p) for p in edge.iter('mxPoint')))
 
 
 def check_legend(cells):
@@ -309,12 +332,10 @@ def main():
         fail(f'settings.yaml: {FOLDER} står inte under drawings:')
     try:
         raw = open(path, encoding='utf-8').read()
-        content = re.search(r'content="([^"]+)"', raw).group(1)
-        root = ET.fromstring(html.unescape(content))
+        cells = model_cells(raw)
     except (OSError, AttributeError, ET.ParseError) as error:
         print(f'FALLER:\n- {path}: går inte att läsa som redigerbar ritning ({type(error).__name__})')
         return 1
-    cells = {c.get('id'): c for c in root.iter('mxCell')}
     geom = lambda c: c.find('mxGeometry')
 
     # rutor: gruppens id-cell och termcell
@@ -355,22 +376,31 @@ def main():
         return group_of.get(cells[cell_id].get('parent')) if cell_id in cells else None
 
     # pilar: varje kant i modellen, i vilket lager eller vilken grupp som helst. En kant utan källa och mål är
-    # bara tillåten som skiljelinje i en ruta (r-…) eller i teckenförklaringen (leg-…).
+    # bara tillåten utan text, som skiljelinje inne i en ruta eller som en linje i teckenförklaringen.
+    source_cells = model_cells(open(LEGEND_SOURCE, encoding='utf-8').read())
+    reference_lines = legend_lines(source_cells)
+    legend_origin = position(geom(cells['leg-t'])) if 'leg-t' in cells else None
     found, unseen = [], []
     for cid, cell in cells.items():
         if cell.get('edge') != '1':
             continue
+        # pilens texter: i celler under pilen och i pilen själv
+        labels = [k for k in list(cells.values()) + [cell] if (k is cell or k.get('parent') == cid) and plain(k.get('value'))]
         if cell.get('source') is None and cell.get('target') is None:
-            if not cid.startswith(('r-', 'leg-')):
+            in_box = cell.get('parent') in group_of and divider(cell, geom(cells[cell.get('parent')]))
+            in_legend = legend_origin is not None and line_of(cell, legend_origin) in reference_lines
+            if labels or not (in_box or in_legend):
                 fail(f'pilen {cid}: har en lös ände')
             continue
         src, dst = box_of(cell.get('source')), box_of(cell.get('target'))
-        label = next((plain(k.get('value')) for k in cells.values() if k.get('parent') == cid and k.get('value')), '')
+        label = plain(labels[0].get('value')) if labels else ''
         if src is None or dst is None:
             fail(f'pilen {cid}: har en lös ände')
             continue
         if not label:
             fail(f'pilen {cid} ({src} -> {dst}): saknar text')
+        if len(labels) > 1:
+            fail(f'pilen {cid} ({src} -> {dst}): har {len(labels)} texter ({", ".join(repr(plain(k.get("value"))) for k in labels)}), ska ha en')
         style = style_of(cell)
         if has_head(style):
             hollow = style.get('endArrow') == 'block' and style.get('endFill') == '0'
@@ -383,13 +413,12 @@ def main():
         name, triangle = reading(label)
         if label and triangle is None:
             fail(f'pilen {cid} ({src} -> {dst}): texten {label!r} saknar lästriangeln på rätt sida (◀ före ordet, ▶ ▲ ▼ efter)')
-        label_cell = next((k for k in cells.values() if k.get('parent') == cid and k.get('value')), None)
         if triangle:
             points = route(cell, abs_pos, src, dst)
             if points is None:
                 fail(f'pilen {cid} ({src} -> {dst}): saknar exitX/exitY/entryX/entryY, så hållet för lästriangeln kan inte räknas ut')
             else:
-                expected = direction_at(points, label_fraction(label_cell))
+                expected = direction_at(points, label_fraction(labels[0]))
                 if triangle != expected:
                     fail(f'pilen {cid} ({src} -> {dst}): lästriangeln {triangle} pekar åt fel håll; på det stycke av linjen '
                          f'där texten sitter går linjen från källan mot målet åt {expected}')
