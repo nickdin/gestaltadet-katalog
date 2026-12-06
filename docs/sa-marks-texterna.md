@@ -7,11 +7,11 @@ authorship:
 ---
 # Så märks texterna
 
-Varje text på gestaltadet.se har en etikett. Etiketten säger vem som har skrivit orden och om jag har granskat dem. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.
+En sida på gestaltadet.se har en rad efter sin sista text. Raden säger vem som har skrivit sidans texter och om jag har granskat dem. En text som avviker från raden har ett kort märke. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.
 
 ## De fyra lägena
 
-En text har alltid ett av fyra lägen. På etiketten står mitt namn, Nicklas Grandin.
+En text har alltid ett av fyra lägen. Raden skriver ut läget i en hel mening. I de tre första lägena står mitt namn, Nicklas Grandin, i hela meningen. I det fjärde läget nämner meningen inget namn. Märket nämner aldrig mitt namn. Sist på den här sidan står varje märke bredvid sin hela mening.
 
 - **Skriven av mig.** Jag har skrivit orden själv.
 - **Skriven av mig, redigerad av AI och godkänd.** Jag har skrivit texten, AI har ändrat i den och jag har godkänt ändringarna.
