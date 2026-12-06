@@ -77,12 +77,11 @@ elements:
   - name: ItemKind Unspecified
     unmapped: true
     reason: as Unknown
-  # Many of the same: a sammanställning only when the business handles the
-  # collection as a unit for a purpose (the list of everyone in an exposed
-  # role); otherwise the many end of the relation between informationsobjekt
-  # (interlingua #904).
+  # Shown as a collection: the field says that the uppgifter are shown as a
+  # collection, which is a representation (C-085), for example the list of
+  # every association's representatives.
   - name: isCollection
-    concepts: [C-162]
+    concepts: [C-085]
   - name: multiplicityKind
     unmapped: true
     reason: multiplicity stands on the relation between informationsobjekt, per end (interlingua #904), not on the element
