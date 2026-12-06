@@ -1,0 +1,37 @@
+Ärende #250: beslut 39 säger hur märkningen visas, en rad per sida och korta märken. Prov kört 2026-12-06 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-250-markningen.py [rot]
+If wrong (beslutet talar kvar om en etikett vid varje text eller saknar raden eller någon av dess tre former eller spannet eller något av de fyra märkena eller platsen för definitionens märke eller regeln om lika många texter i två lägen eller Så märks texterna eller startsidan eller så har ett av de fyra lägena ändrats): slutkod 1 och raden FALLER med en rad per fel.
+
+Det troligaste misstaget är att skriva märkena ur minnet, till exempel AI · granskad i stället för AI · godkänd, eller att låta raden följa fel grupp av texter. Provet jämför därför de fyra märkena ord för ord med dem som den byggda sidan Så märks texterna visar, och kräver orden om det läge som flest texter på sidan har. De två felaktiga kopiorna nedan visar vad provet skriver då.
+
+De fyra märkena i provet är lästa ur sajten byggd ur basen f1ca9e0 med interlingua publish, sidan authorship/index.html: Utan AI, AI-redigerad · godkänd ÅÅÅÅ-MM-DD, AI · godkänd ÅÅÅÅ-MM-DD, AI · inte granskad.
+
+På basen f1ca9e0, före ändringen (slutkod 1):
+Read back (bas f1ca9e0): FALLER:
+- punkten «Läsaren ser en etikett vid varje text» står kvar
+- anmärkningen överst: ingen kursiv rad nämner raden, märket och 1 december 2026
+- punkten «Läsaren ser en rad för hela sidan» saknas
+- punkten «Godkända texter med olika datum hör ihop» saknas
+- punkten «En text som avviker får ett kort märke» saknas
+- punkten «Lika många texter i två lägen ger ingen rad» saknas
+- punkten «Så märks texterna visar varje märke bredvid hela meningen» saknas
+- punkten «Startsidan har raden» saknas
+
+Jämförelsen av de fyra lägena med issue-250-golden.txt ger inget fel på basen. Den delen av provet vaktar det som står kvar och visar ingen ändring.
+
+På grenen, commit 40f6673 (slutkod 0):
+Read back (gren 40f6673): HÅLLER: beslut 39 säger raden med tre former, spannet, 4 märken, lika många texter i två lägen, Så märks texterna och startsidan; de fyra lägena är 5 rader lika med issue-250-golden.txt
+
+Felaktig kopia 1 av grenen, där det tredje märket är AI · granskad 2026-11-24 i stället för AI · godkänd 2026-11-24 (slutkod 1):
+Read back (kopia med fel märke): FALLER:
+- märket, de fyra märkena: beslutet räknar upp ['*Utan AI*', '*AI-redigerad · godkänd 2026-11-24*', '*AI · granskad 2026-11-24*', '*AI · inte granskad*'], sajten visar ['*Utan AI*', '*AI-redigerad · godkänd 2026-11-24*', '*AI · godkänd 2026-11-24*', '*AI · inte granskad*']
+
+Felaktig kopia 2 av grenen, där raden sägs tala för det läge som färst texter på sidan har (slutkod 1):
+Read back (kopia där raden följer färst texter): FALLER:
+- raden, vilket läge den talar för: orden «det läge som flest texter på sidan har» saknas
+- raden, vilket läge den talar för: orden «färst» står i punkten
+
+Felaktig kopia 3 av grenen, där läge 4 heter Skriven av AI, inte läst (slutkod 1):
+Read back (kopia med ändrat läge 4): FALLER:
+- de fyra lägena: punkten har 5 rader och skiljer sig från issue-250-golden.txt (5 rader)
