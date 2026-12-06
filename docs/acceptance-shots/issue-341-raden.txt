@@ -1,14 +1,16 @@
-Prov för #341, 2026-12-06: sidan Så märks texterna säger att en sida har en rad och att en text som avviker har ett kort märke, och att namnet står i hela meningen i de tre första lägena men aldrig i märket.
+Prov för #341, 2026-12-06: sidan Så märks texterna säger att en rad för hela sidan visar vem som har skrivit texterna, att en text som avviker har ett kort märke, och att namnet står i hela meningen i de tre första lägena men aldrig i märket.
 
-Gjort: sajten byggd med interlingua publish i en tillfällig mapp, och sidan authorship/index.html läst som besökaren får den. Läst: ordet etikett i alla böjningar, inledningen, stycket under De fyra lägena och listan som programmet lägger till sist på sidan, där varje märke står bredvid sin hela mening. Läst i markdownfilen: filhuvudets authorship, och ett kontrolltal över alla rader utom de två styckena. Kört: interlingua text unapproved, som ska räkna upp sidan som ändrad sedan godkännandet.
+Gjort: sajten byggd med interlingua publish i en tillfällig mapp, och sidan authorship/index.html läst som besökaren får den. Jämfört: inledningen och stycket under De fyra lägena, mening för mening, med den kontrollerade ordalydelsen i provet. Läst på hela den byggda sajten: varje rad och varje märke, och om ägarens namn står i dem. Läst sist på sidan: listan som programmet lägger till, där varje märke står bredvid hela meningen. Läst i markdownfilen: filhuvudets authorship, och ett kontrolltal över alla rader utom de två styckena. Kört: interlingua text unapproved, som ska räkna upp sidan som ändrad sedan godkännandet.
 
 Kommando: python3 docs/acceptance-shots/issue-341-raden.py [lagrets mapp]
-If wrong (ordet etikett står kvar, texten säger att märket eller det fjärde läget nämner namnet, texten säger emot programmets lista, en annan rad på sidan är ändrad, eller godkännandet är ändrat): slutkod 1 och raden FALLER, följd av en rad per fel.
+If wrong (ordet etikett står kvar, en mening i de två styckena är en annan än den kontrollerade, sajten visar något annat än meningarna påstår, en annan rad på sidan är ändrad, eller godkännandet är ändrat): slutkod 1 och raden FALLER, följd av en rad per fel.
 
 Read back (basen 6dc1731 före ändringen): slutkod 1, FALLER. Ordet etikett står tre gånger.
 
     övriga rader i docs/sa-marks-texterna.md: sha256 23085cdb1d8fd182f5e72f16985777f018f387b9572428de21be3f34e7ca79b6
     text unapproved: docs/sa-marks-texterna.md  changed since it was recorded as ai-approved on 2026-11-23 (docs/sa-marks-texterna.md)
+    sidor med märkta texter: 231, varav 230 har en rad; 230 rader och 5 märken lästa
+    artikelns egen sida: raden står sist, efter texterna
     ordet etikett på sidan: 3 gånger ['etikett', 'Etiketten', 'etiketten']
     inledningen: Varje text på gestaltadet.se har en etikett. Etiketten säger vem som har skrivit orden och om jag har granskat dem. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.
     stycket under De fyra lägena: En text har alltid ett av fyra lägen. På etiketten står mitt namn, Nicklas Grandin.
@@ -18,48 +20,55 @@ Read back (basen 6dc1731 före ändringen): slutkod 1, FALLER. Ordet etikett st�
     läge 4 (ai-unreviewed): märket [AI · inte granskad], hela meningen [Skriven av AI · inte granskad]
     FALLER:
     - ordet etikett står kvar på sidan: ['etikett', 'Etiketten', 'etiketten']
-    - inledningen säger inte ordet 'rad'
-    - inledningen säger inte ordet 'märke'
-    - inledningen säger inte ordet 'avviker'
-    - inledningen säger inte i en och samma mening att sidan har en rad
-    - inledningen säger inte i en och samma mening att en text som avviker har ett märke
-    - meningen med namnet säger inte att det står i hela meningen i de tre första lägena: 'På etiketten står mitt namn, Nicklas Grandin.'
-    - stycket säger inte att det fjärde läget saknar namn
-    - ingen mening säger att märket saknar namn
+    - inledningen har en mening som inte är kontrollerad: 'Varje text på gestaltadet.se har en etikett.'
+    - inledningen har en mening som inte är kontrollerad: 'Etiketten säger vem som har skrivit orden och om jag har granskat dem.'
+    - inledningen saknar meningen 'Gestaltadet.se visar vem som har skrivit en text och om jag har granskat den.'
+    - inledningen saknar meningen 'Oftast står det på en rad för hela sidan, efter sidans texter.'
+    - inledningen saknar meningen 'En text som avviker från raden har ett kort märke, som säger detsamma om just den texten.'
+    - stycket under De fyra lägena har en mening som inte är kontrollerad: 'På etiketten står mitt namn, Nicklas Grandin.'
+    - stycket under De fyra lägena saknar meningen 'Raden säger i en hel mening vilket läge sidans texter har.'
+    - stycket under De fyra lägena saknar meningen 'I de tre första lägena står mitt namn, Nicklas Grandin, i hela meningen.'
+    - stycket under De fyra lägena saknar meningen 'I det fjärde läget nämner hela meningen inget namn.'
+    - stycket under De fyra lägena saknar meningen 'Märket är kortare och nämner aldrig mitt namn.'
+    - stycket under De fyra lägena saknar meningen 'Sist på den här sidan står varje märke bredvid hela meningen.'
 
-Read back (main efter ändringen): slutkod 0, HÅLLER.
+Read back (main efter ändringen): slutkod 0, HÅLLER. 230 av 231 sidor med märkta texter har en rad. Sidan utan rad är Så märks texterna själv, därav ordet oftast.
 
     övriga rader i docs/sa-marks-texterna.md: sha256 23085cdb1d8fd182f5e72f16985777f018f387b9572428de21be3f34e7ca79b6
     text unapproved: docs/sa-marks-texterna.md  changed since it was recorded as ai-approved on 2026-11-23 (docs/sa-marks-texterna.md)
+    sidor med märkta texter: 231, varav 230 har en rad; 230 rader och 5 märken lästa
+    artikelns egen sida: raden står sist, efter texterna
     ordet etikett på sidan: 0 gånger
-    inledningen: En sida på gestaltadet.se har en rad efter sin sista text. Raden säger vem som har skrivit sidans texter och om jag har granskat dem. En text som avviker från raden har ett kort märke. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.
-    stycket under De fyra lägena: En text har alltid ett av fyra lägen. Raden skriver ut läget i en hel mening. I de tre första lägena står mitt namn, Nicklas Grandin, i hela meningen. I det fjärde läget nämner meningen inget namn. Märket nämner aldrig mitt namn. Sist på den här sidan står varje märke bredvid sin hela mening.
+    inledningen: Gestaltadet.se visar vem som har skrivit en text och om jag har granskat den. Oftast står det på en rad för hela sidan, efter sidans texter. En text som avviker från raden har ett kort märke, som säger detsamma om just den texten. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.
+    stycket under De fyra lägena: En text har alltid ett av fyra lägen. Raden säger i en hel mening vilket läge sidans texter har. I de tre första lägena står mitt namn, Nicklas Grandin, i hela meningen. I det fjärde läget nämner hela meningen inget namn. Märket är kortare och nämner aldrig mitt namn. Sist på den här sidan står varje märke bredvid hela meningen.
     läge 1 (owner): märket [Utan AI], hela meningen [Skriven av Nicklas Grandin]
     läge 2 (owner-ai-edited): märket [AI-redigerad · godkänd ÅÅÅÅ-MM-DD], hela meningen [Skriven av Nicklas Grandin, redigerad av AI · godkänd ÅÅÅÅ-MM-DD]
     läge 3 (ai-approved): märket [AI · godkänd ÅÅÅÅ-MM-DD], hela meningen [Skriven av AI · granskad och godkänd av Nicklas Grandin ÅÅÅÅ-MM-DD]
     läge 4 (ai-unreviewed): märket [AI · inte granskad], hela meningen [Skriven av AI · inte granskad]
     HÅLLER
 
-Felaktiga kopior av lagret efter ändringen. Varje kopia har ett fel i docs/sa-marks-texterna.md, och provet föll på alla fem med slutkod 1.
+Felaktiga kopior av lagret efter ändringen. Varje kopia har ett fel i docs/sa-marks-texterna.md, och provet föll på alla åtta med slutkod 1.
 
-Kopia a: meningen "Märket nämner aldrig mitt namn." är omvänd till "Märket nämner också mitt namn."
+Kopia a: meningen om märket är omvänd till "Märket är kortare och nämner också mitt namn."
 
     FALLER:
-    - en mening säger att märket nämner namnet: 'Märket nämner också mitt namn.'
-    - ingen mening säger att märket saknar namn
+    - stycket under De fyra lägena har en mening som inte är kontrollerad: 'Märket är kortare och nämner också mitt namn.'
+    - stycket under De fyra lägena saknar meningen 'Märket är kortare och nämner aldrig mitt namn.'
 
-Kopia b: ordet Raden är bytt mot Etiketten i meningen "Raden skriver ut läget i en hel mening."
+Kopia b: ordet Raden är bytt mot Etiketten i meningen "Raden säger i en hel mening vilket läge sidans texter har."
 
     FALLER:
     - ordet etikett står kvar på sidan: ['Etiketten']
+    - stycket under De fyra lägena har en mening som inte är kontrollerad: 'Etiketten säger i en hel mening vilket läge sidans texter har.'
+    - stycket under De fyra lägena saknar meningen 'Raden säger i en hel mening vilket läge sidans texter har.'
 
-Kopia c: meningen om det fjärde läget är omvänd till "I det fjärde läget nämner meningen också mitt namn."
+Kopia c: meningen om det fjärde läget är ändrad till "I det fjärde läget nämner hela meningen inte bara mitt namn." Meningen har kvar ett nekande ord men säger motsatsen.
 
     FALLER:
-    - stycket säger inte att det fjärde läget saknar namn
-    - en mening säger att det fjärde läget nämner ett namn: 'I det fjärde läget nämner meningen också mitt namn.'
+    - stycket under De fyra lägena har en mening som inte är kontrollerad: 'I det fjärde läget nämner hela meningen inte bara mitt namn.'
+    - stycket under De fyra lägena saknar meningen 'I det fjärde läget nämner hela meningen inget namn.'
 
-Kopia d: filhuvudets datum för godkännandet är ändrat från 2026-11-23 till 2026-12-06, som om sidan hade godkänts på nytt.
+Kopia d: filhuvudets datum för godkännandet är ändrat för hand från 2026-11-23 till 2026-12-06.
 
     FALLER:
     - docs/sa-marks-texterna.md: filhuvudets authorship är ändrat: ['authorship:', '  document:', '    state: ai-approved', '    approved: 2026-12-06', '    wording: 07d8c2bb69005fa2e53e5aa22671948a7771c6b6dd35fc351aa3dd0c22f89bb6']
@@ -70,4 +79,23 @@ Kopia e: en mening utanför de två styckena är ändrad: "Bara jag godkänner e
     FALLER:
     - docs/sa-marks-texterna.md: en annan rad än de två styckena är ändrad sedan basen
 
-Inte prövat: ingen kopia har ett godkännande inskrivet med ny ordalydelse, så raden om interlingua text unapproved har inte visats falla. Kopia d faller på filhuvudet i stället.
+Kopia f: meningen om märket har fått ett undantag: "Märket är kortare och nämner aldrig mitt namn utom i de tre första lägena."
+
+    FALLER:
+    - stycket under De fyra lägena har en mening som inte är kontrollerad: 'Märket är kortare och nämner aldrig mitt namn utom i de tre första lägena.'
+    - stycket under De fyra lägena saknar meningen 'Märket är kortare och nämner aldrig mitt namn.'
+
+Kopia g: meningen om märket i inledningen är omvänd: "En text som inte avviker från raden har ett kort märke".
+
+    FALLER:
+    - inledningen har en mening som inte är kontrollerad: 'En text som inte avviker från raden har ett kort märke, som säger detsamma om just den texten.'
+    - inledningen saknar meningen 'En text som avviker från raden har ett kort märke, som säger detsamma om just den texten.'
+
+Kopia h: godkännandet är inskrivet på nytt i kopian med interlingua text record --state ai-approved, så att filhuvudet får dagens datum och den nya ordalydelsens kontrolltal. Det är den enda kopian där interlingua text unapproved slutar räkna upp sidan.
+
+    FALLER:
+    - docs/sa-marks-texterna.md: filhuvudets authorship är ändrat: ['authorship:', '  document:', '    state: ai-approved', '    approved: 2026-12-06', '    wording: ba1222292ebeee1b20b90f36371b30e981688ccdc3cea2d6bf45c778bea023b8']
+    - docs/sa-marks-texterna.md: en annan rad än de två styckena är ändrad sedan basen
+    - interlingua text unapproved räknar inte upp sidan: ett godkännande är inskrivet
+
+Ett första prov, i b520847, letade efter ord i meningarna i stället för att jämföra dem. Granskningen visade att det släppte igenom felaktiga meningar med rätt ord, som i kopiorna c, f och g. Utfallen här ovan är från det skärpta provet.

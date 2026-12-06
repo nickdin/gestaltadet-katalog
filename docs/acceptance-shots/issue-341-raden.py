@@ -5,28 +5,32 @@ kort märke vid en text som avviker från raden. Namnet står i hela meningen i 
 första lägena och aldrig i märket.
 
 Provet publicerar lagret till en tom mapp med `interlingua publish` och läser sidan
-som besökaren får, authorship/index.html. Sist på den sidan lägger programmet själv
-till en lista där varje märke står bredvid sin hela mening. Provet jämför det texten
-säger med den listan. Det läser också markdownfilen, för att se att inget annat än de
-två ställena är ändrat.
+som besökaren får, authorship/index.html. Det gör två saker med de två omskrivna
+styckena.
+
+Först jämför det styckena mening för mening med ordalydelsen här nedanför. En mening
+som är ändrad, tillagd eller borttagen fäller provet. Provet tolkar alltså inte
+texten; det känner bara igen de meningar som är kontrollerade.
+
+Sedan kontrollerar det mot den byggda sajten det som meningarna påstår:
+
+- Raden står för det mesta på en sida med märkta texter, och efter sidans texter.
+- Raden nämner ägarens namn i de tre första lägena och inte i det fjärde.
+- Inget märke på sajten nämner ägarens namn.
+- Sist på sidan står fyra märken bredvid var sin hela mening, och hela meningen
+  nämner namnet i de tre första lägena och inte i det fjärde.
 
 Provet faller (slutkod 1) om
 
-- publish inte skrev sidan,
+- publish inte skrev sidan, eller sidan saknar sin huvuddel,
 - ordet etikett står kvar på sidan i någon böjning,
-- inledningen inte säger rad, märke och avviker, eller har tappat sina två sista
-  meningar, som ärendet lämnar orörda,
-- stycket under De fyra lägena saknar meningen om att det finns fyra lägen, inte
-  säger att mitt namn står i hela meningen i de tre första lägena, inte säger att
-  det fjärde läget saknar namn, eller inte säger att märket saknar namn,
-- någon mening i de två styckena säger emot det: ett märke med namn, eller ett
-  fjärde läge med namn,
-- programmets lista säger något annat än texten: ett märke som nämner ägarens
-  namn, en hel mening utan namnet i något av de tre första lägena, eller en hel
-  mening med namnet i det fjärde,
+- inledningen eller stycket under De fyra lägena har en annan mening än de
+  kontrollerade,
+- sajten visar något annat än meningarna påstår, enligt listan ovan,
 - någon annan rad i markdownfilen än de två styckena är ändrad sedan basen,
-- filhuvudets authorship är ändrat, eller `interlingua text unapproved` inte längre
-  räknar upp sidan som ändrad sedan godkännandet.
+- filhuvudets authorship är ändrat,
+- `interlingua text unapproved` inte går att köra, eller inte längre räknar upp
+  sidan som ändrad sedan godkännandet.
 
 Körning: python3 docs/acceptance-shots/issue-341-raden.py [lagrets mapp]
 """
@@ -58,20 +62,34 @@ STATES_LINE = 13
 # SHA-256 över filens övriga rader på basen 6dc1731.
 REST_SHA256 = "23085cdb1d8fd182f5e72f16985777f018f387b9572428de21be3f34e7ca79b6"
 
-# Inledningens två sista meningar, som ärendet lämnar orörda.
-INTRO_TAIL = (
-    "Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. "
-    "Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst."
-)
-# Styckets första mening under De fyra lägena, som ärendet lämnar orörd.
-STATES_HEAD = "En text har alltid ett av fyra lägen."
+# De kontrollerade meningarna i inledningen. De två sista lämnar ärendet orörda.
+INTRO = [
+    "Gestaltadet.se visar vem som har skrivit en text och om jag har granskat den.",
+    "Oftast står det på en rad för hela sidan, efter sidans texter.",
+    "En text som avviker från raden har ett kort märke, som säger detsamma om just den texten.",
+    "Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det.",
+    "Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.",
+]
+# De kontrollerade meningarna under De fyra lägena. Den första lämnar ärendet orörd.
+STATES = [
+    "En text har alltid ett av fyra lägen.",
+    "Raden säger i en hel mening vilket läge sidans texter har.",
+    "I de tre första lägena står mitt namn, {owner}, i hela meningen.",
+    "I det fjärde läget nämner hela meningen inget namn.",
+    "Märket är kortare och nämner aldrig mitt namn.",
+    "Sist på den här sidan står varje märke bredvid hela meningen.",
+]
 
-DENIALS = ("inget", "aldrig", "inte")
+# Klassen som programmet ger raden och märket i det fjärde läget, skriven av AI och inte granskad.
+UNREVIEWED = "authorship-ai-unreviewed"
 
 BOX = re.compile(r'<span class="term-box".*?</span>\s*</span>', flags=re.S)
 STATE_ITEM = re.compile(
     r'<li><span class="authorship authorship-mark authorship-([a-z-]+)">(.*?)</span>(.*?)</li>', flags=re.S
 )
+
+LINE = re.compile(r'<p class="authorship authorship-line ([a-z-]+)">(.*?)</p>', flags=re.S)
+MARK = re.compile(r'<span class="authorship authorship-mark ([a-z-]+)">(.*?)</span>', flags=re.S)
 
 failures = []
 
@@ -91,10 +109,6 @@ def sentences_of(text):
     return [part.strip() for part in re.split(r"(?<=[.!?])\s+", text) if part.strip()]
 
 
-def denies(sentence):
-    return any(re.search(rf"(?<!\w){word}(?!\w)", sentence.lower()) for word in DENIALS)
-
-
 def check_source(store):
     """Markdownfilen: filhuvudet och alla rader utom de två styckena är som på basen."""
     lines = (store / SOURCE).read_text(encoding="utf-8").split("\n")
@@ -107,7 +121,7 @@ def check_source(store):
         fail(f"{SOURCE}: en annan rad än de två styckena är ändrad sedan basen")
 
     listed = subprocess.run(
-        [INTERLINGUA, "text", "unapproved", str(store)], capture_output=True, text=True
+        [INTERLINGUA, "text", "unapproved", str(store)], check=True, stdout=subprocess.PIPE, text=True
     ).stdout.splitlines()
     mine = [line for line in listed if line.startswith(SOURCE)]
     print(f"text unapproved: {mine[0] if mine else 'sidan räknas inte upp'}")
@@ -115,58 +129,62 @@ def check_source(store):
         fail("interlingua text unapproved räknar inte upp sidan: ett godkännande är inskrivet")
 
 
-def check_intro(intro):
-    print(f"inledningen: {intro}")
-    if not intro.endswith(INTRO_TAIL):
-        fail("inledningen har tappat eller ändrat sina två sista meningar")
-    written = intro[: -len(INTRO_TAIL)] if intro.endswith(INTRO_TAIL) else intro
-    lowered = written.lower()
-    for word in ("rad", "märke", "avviker"):
-        if not re.search(rf"(?<!\w){word}(?!\w)", lowered):
-            fail(f"inledningen säger inte ordet {word!r}")
-    if not any("rad" in s.lower() and "sida" in s.lower() for s in sentences_of(written)):
-        fail("inledningen säger inte i en och samma mening att sidan har en rad")
-    if not any("märke" in s.lower() and "avviker" in s.lower() for s in sentences_of(written)):
-        fail("inledningen säger inte i en och samma mening att en text som avviker har ett märke")
-    return sentences_of(written)
+def check_wording(name, paragraph, expected):
+    """Stycket har de kontrollerade meningarna, i samma ordning, och inga andra."""
+    print(f"{name}: {paragraph}")
+    found = sentences_of(paragraph)
+    for sentence in found:
+        if sentence not in expected:
+            fail(f"{name} har en mening som inte är kontrollerad: {sentence!r}")
+    for sentence in expected:
+        if sentence not in found:
+            fail(f"{name} saknar meningen {sentence!r}")
+    if sorted(found) == sorted(expected) and found != expected:
+        fail(f"{name} har meningarna i en annan ordning än den kontrollerade")
 
 
-def check_states(paragraph, owner):
-    print(f"stycket under De fyra lägena: {paragraph}")
-    sentences = sentences_of(paragraph)
-    if not sentences or sentences[0] != STATES_HEAD:
-        fail(f"stycket under De fyra lägena börjar inte med meningen {STATES_HEAD!r}")
-
-    named = [s for s in sentences if owner in s]
-    if len(named) != 1:
-        fail(f"namnet {owner} står i {len(named)} meningar i stycket under De fyra lägena, väntat 1")
-    for sentence in named:
-        lowered = sentence.lower()
-        if "hela meningen" not in lowered or "tre första lägena" not in lowered or denies(sentence):
-            fail(f"meningen med namnet säger inte att det står i hela meningen i de tre första lägena: {sentence!r}")
-        if "märke" in lowered:
-            fail(f"meningen med namnet nämner märket: {sentence!r}")
-
-    fourth = [s for s in sentences if "fjärde läget" in s.lower()]
-    if not any("namn" in s.lower() and denies(s) for s in fourth):
-        fail("stycket säger inte att det fjärde läget saknar namn")
-    return sentences
+def main_of(page_file):
+    """Sidans huvuddel, eller None med ett fel när sidan saknar den."""
+    part = re.search(r"<main\b.*?</main>", page_file.read_text(encoding="utf-8"), flags=re.S)
+    if not part:
+        fail(f"{page_file.name} i {page_file.parent.name}: sidan saknar sin huvuddel <main>")
+        return None
+    return part.group(0)
 
 
-def check_no_contradiction(sentences):
-    """Ingen mening i de två styckena ger märket eller det fjärde läget ett namn."""
-    mark_denied = False
-    for sentence in sentences:
-        lowered = sentence.lower()
-        if re.search(r"(?<!\w)märke[nt]?(?!\w)", lowered) and "namn" in lowered:
-            if denies(sentence):
-                mark_denied = True
-            else:
-                fail(f"en mening säger att märket nämner namnet: {sentence!r}")
-        if "fjärde läget" in lowered and "namn" in lowered and not denies(sentence):
-            fail(f"en mening säger att det fjärde läget nämner ett namn: {sentence!r}")
-    if not mark_denied:
-        fail("ingen mening säger att märket saknar namn")
+def check_site(folder, owner):
+    """Raderna och märkena på hela den byggda sajten, mot det meningarna påstår."""
+    with_texts = with_line = lines = marks = 0
+    for page_file in sorted(folder.rglob("index.html")):
+        page = page_file.read_text(encoding="utf-8")
+        page_lines, page_marks = LINE.findall(page), MARK.findall(page)
+        if not page_lines and not page_marks:
+            continue
+        where = page_file.parent.relative_to(folder)
+        with_texts += 1
+        with_line += bool(page_lines)
+        lines += len(page_lines)
+        marks += len(page_marks)
+        for state, line in page_lines:
+            line = text_of(line)
+            if state == UNREVIEWED and owner in line:
+                fail(f"{where}: raden i det fjärde läget nämner namnet: {line!r}")
+            if state != UNREVIEWED and owner not in line:
+                fail(f"{where}: raden i ett av de tre första lägena nämner inte namnet: {line!r}")
+        for state, mark in page_marks:
+            if owner in text_of(mark):
+                fail(f"{where}: ett märke nämner namnet: {text_of(mark)!r}")
+    print(f"sidor med märkta texter: {with_texts}, varav {with_line} har en rad; {lines} rader och {marks} märken lästa")
+    if not 2 * with_line > with_texts:
+        fail(f"raden står inte oftast på en sida med märkta texter: {with_line} av {with_texts} sidor")
+
+    document = main_of(folder / "document" / SOURCE / "index.html")
+    if document is not None:
+        tail = LINE.search(document)
+        after = text_of(document[tail.end() :]) if tail else None
+        print(f"artikelns egen sida: raden {'står sist, efter texterna' if after == '' else 'står inte sist'}")
+        if after != "":
+            fail("på artikelns egen sida står raden inte efter sidans texter")
 
 
 def check_list(body, owner):
@@ -199,14 +217,13 @@ def main():
     with tempfile.TemporaryDirectory(prefix="issue-341-") as scratch:
         folder = Path(scratch) / "site"
         subprocess.run([INTERLINGUA, "publish", str(store), str(folder)], check=True, stdout=subprocess.DEVNULL)
-        page_file = folder / PAGE
-        if not page_file.exists():
+        if not (folder / PAGE).exists():
             fail(f"{PAGE}: publish skrev ingen sida")
             return
-        page = page_file.read_text(encoding="utf-8")
-
-    main_part = re.search(r"<main\b.*?</main>", page, flags=re.S)
-    body = main_part.group(0) if main_part else page
+        body = main_of(folder / PAGE)
+        if body is None:
+            return
+        check_site(folder, owner)
 
     labels = re.findall(r"\w*etikett\w*", text_of(body), flags=re.I)
     print(f"ordet etikett på sidan: {len(labels)} gånger {labels if labels else ''}".rstrip())
@@ -218,8 +235,8 @@ def main():
     if not intro or not states:
         fail("sidan saknar inledningen eller stycket under De fyra lägena")
         return
-    sentences = check_intro(text_of(intro.group(1))) + check_states(text_of(states.group(1)), owner)
-    check_no_contradiction(sentences)
+    check_wording("inledningen", text_of(intro.group(1)), INTRO)
+    check_wording("stycket under De fyra lägena", text_of(states.group(1)), [s.format(owner=owner) for s in STATES])
     check_list(body, owner)
 
 
