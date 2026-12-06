@@ -73,7 +73,7 @@ Interlinguas skrivande kommandon vägrar köra när arbetskopian har ändringar 
 
 Git, remote `nickdin/gestaltadet-katalog`. Commit och push utan att fråga; `main` är enda grenen tills Nicklas säger annat.
 
-Varje push till `main` publicerar. Arbetsflödet `Publicera katalogen` (`.github/workflows/publicera.yml`) bygger då om gestaltadet.se, och bygget tar flera minuter. Kontrollera det efter push med `gh run list --workflow publicera.yml -L 1`, och säg i svaret om sajten är uppdaterad. Sajten publicerar bara det `settings.yaml` räknar upp under `documents` och `drawings`; `docs/exempel/` och `docs/research/` når den inte, så en ändring där gör inte sajten uppdaterad.
+Varje push till `main` publicerar. Arbetsflödet `Publicera katalogen` (`.github/workflows/publicera.yml`) bygger då om gestaltadet.se, och bygget tar flera minuter. Kontrollera det efter push med `gh run list --workflow publicera.yml -L 1`, och säg i svaret om sajten är uppdaterad. Sajtens sidor ligger under https://gestaltadet.se/katalog/; utan `katalog/` svarar de 404. Sajten publicerar bara det `settings.yaml` räknar upp under `documents` och `drawings`; `docs/exempel/` och `docs/research/` når den inte, så en ändring där gör inte sajten uppdaterad.
 
 ## Agent skills
 
