@@ -174,7 +174,7 @@ def exported_again(path, text):
     with tempfile.TemporaryDirectory() as folder:
         source, target = Path(folder) / 'ritning.drawio', Path(folder) / 'ritning.svg'
         source.write_text(content, encoding='utf-8')
-        subprocess.run(['xvfb-run', '-a', 'drawio', '--no-sandbox', '--disable-gpu', '--export', '--format', 'svg',
+        subprocess.run(['xvfb-run', '-a', 'drawio', '--no-sandbox', '--disable-gpu', '--password-store=basic', '--export', '--format', 'svg',
                         '--embed-diagram', '--svg-theme', 'light', '--output', str(target), str(source)],
                        capture_output=True, timeout=300)
         if not target.exists():

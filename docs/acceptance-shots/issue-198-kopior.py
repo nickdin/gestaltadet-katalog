@@ -70,7 +70,7 @@ def export(tree, original, target):
     """Skriver ritningen som en bild med ritningen inbäddad, med samma växlar och samma huvud som originalet."""
     source = target.with_suffix('').with_suffix('.drawio')
     source.write_text(ET.tostring(tree, encoding='unicode'), encoding='utf-8')
-    command = ['drawio', '--no-sandbox', '--disable-gpu', '--export', '--format', 'svg', '--embed-diagram',
+    command = ['drawio', '--no-sandbox', '--disable-gpu', '--password-store=basic', '--export', '--format', 'svg', '--embed-diagram',
                '--svg-theme', 'light', '--output', str(target), str(source)]
     if not os.environ.get('DISPLAY'):
         command = ['xvfb-run', '-a'] + command

@@ -47,7 +47,7 @@ def redraw(drawing, target):
         source = Path(scratch) / 'ritning.drawio'
         out = Path(scratch) / 'ritning.svg'
         source.write_text(drawing + '\n', encoding='utf-8')
-        subprocess.run(['xvfb-run', '-a', 'timeout', '180', 'drawio', '--no-sandbox', '--disable-gpu', '--export', '--format',
+        subprocess.run(['xvfb-run', '-a', 'timeout', '180', 'drawio', '--no-sandbox', '--disable-gpu', '--password-store=basic', '--export', '--format',
                         'svg', '--embed-diagram', '--svg-theme', 'light', '--output', str(out), str(source)],
                        capture_output=True, text=True, check=True)
         text = re.sub(r'(<svg [^>]*)style="[^"]*"', lambda m: m.group(1) + HEADER, out.read_text(encoding='utf-8'), count=1)

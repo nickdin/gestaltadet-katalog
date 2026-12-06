@@ -80,7 +80,7 @@ def check_picture(svg, drawing):
         source = Path(scratch) / 'ritning.drawio'
         target = Path(scratch) / 'ritning.svg'
         source.write_text(drawing + '\n', encoding='utf-8')
-        done = subprocess.run(['xvfb-run', '-a', 'timeout', '180', 'drawio', '--no-sandbox', '--disable-gpu', '--export',
+        done = subprocess.run(['xvfb-run', '-a', 'timeout', '180', 'drawio', '--no-sandbox', '--disable-gpu', '--password-store=basic', '--export',
                                '--format', 'svg', '--embed-diagram', '--svg-theme', 'light', '--output', str(target),
                                str(source)], capture_output=True, text=True)
         if done.returncode or not target.is_file():

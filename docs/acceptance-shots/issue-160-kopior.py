@@ -38,7 +38,7 @@ def once(text, old, new):
 def export(drawing, target):
     source = target.with_suffix('.drawio')
     source.write_text(drawing, encoding='utf-8')
-    subprocess.run(['xvfb-run', '-a', 'drawio', '--no-sandbox', '--disable-gpu', '--export', '--format', 'svg',
+    subprocess.run(['xvfb-run', '-a', 'drawio', '--no-sandbox', '--disable-gpu', '--password-store=basic', '--export', '--format', 'svg',
                     '--embed-diagram', '--svg-theme', 'light', '--output', str(target), str(source)],
                    capture_output=True, timeout=300, check=True)
     source.unlink()
