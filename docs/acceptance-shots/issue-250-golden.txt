@@ -1,0 +1,5 @@
+- **Varje text har ett av fyra lägen.**
+  1. Skriven av ägaren.
+  2. Skriven av ägaren, redigerad av AI, godkänd av ägaren.
+  3. Skriven av AI, granskad och godkänd av ägaren.
+  4. Skriven av AI, inte granskad.
