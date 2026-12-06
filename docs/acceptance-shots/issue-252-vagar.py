@@ -18,7 +18,8 @@ Provet faller (slutkod 1) om
   värdeström -> förmåga) inte är ritad med exakt de pilarna, eller en pil ritas utöver dem; den sjätte pilen,
   värdeström -> värde, hör till ingen väg och prövas som en pil för sig,
 - en pil är ritad som något annat än en association: en pilspets i någon ände (den ofyllda triangeln betyder
-  Är en typ av, specialiserar (C-063)), eller en text som saknar lästriangeln (▶ ◀ ▲ ▼),
+  Är en typ av, specialiserar (C-063)), eller en text som saknar lästriangeln. Triangeln ◀ står före ordet,
+  ▶ ▲ ▼ står efter ordet,
 - lästriangeln pekar åt ett annat håll än pilen går. Provet räknar ut hållet ur rutornas lägen: från källans
   fästpunkt till målets längs linjen, och det stycke av linjen som texten sitter på. Där ska triangeln peka,
 - teckenförklaringen saknar raderna Är en typ av och Association, eller Association har en pilspets,
@@ -86,6 +87,16 @@ def associative(concept_id):
     text = open(files[0], encoding='utf-8').read().split('\n---\n')[0]
     pairs = re.findall(r"concept: [\"']?\[\[(C-\d+)[^\n]*\n\s+label: ([^\n]+)", text)
     return [(c, label.strip()) for c, label in pairs]
+
+
+def reading(label):
+    """(namnet, lästriangeln) ur en pils text. ◀ står före ordet, ▶ ▲ ▼ efter. Triangeln är None när den saknas
+    eller står på fel sida."""
+    if len(label) > 2 and label.startswith('◀ '):
+        return label[2:], '◀'
+    if len(label) > 2 and label[-2] == ' ' and label[-1] in '▶▲▼':
+        return label[:-2], label[-1]
+    return label.strip(TRIANGLES + ' '), None
 
 
 def listed_drawings():
@@ -319,19 +330,20 @@ def main():
             fail(f'pilen {cid} ({src} -> {dst}): har en pilspets' +
                  (' med ofylld triangel, som betyder Är en typ av, specialiserar (C-063)' if hollow else '') +
                  '; en association ritas utan spets')
-        if label and not (len(label) > 2 and label[-1] in TRIANGLES and label[-2] == ' '):
-            fail(f'pilen {cid} ({src} -> {dst}): texten {label!r} saknar lästriangeln ({" ".join(TRIANGLES)})')
+        name, triangle = reading(label)
+        if label and triangle is None:
+            fail(f'pilen {cid} ({src} -> {dst}): texten {label!r} saknar lästriangeln på rätt sida (◀ före ordet, ▶ ▲ ▼ efter)')
         label_cell = next((k for k in cells.values() if k.get('parent') == cid and k.get('value')), None)
-        if label and label[-1] in TRIANGLES:
+        if triangle:
             points = route(cell, abs_pos, src, dst)
             if points is None:
                 fail(f'pilen {cid} ({src} -> {dst}): saknar exitX/exitY/entryX/entryY, så hållet för lästriangeln kan inte räknas ut')
             else:
                 expected = direction_at(points, label_fraction(label_cell))
-                if label[-1] != expected:
-                    fail(f'pilen {cid} ({src} -> {dst}): lästriangeln {label[-1]} pekar åt fel håll; på det stycke av linjen '
+                if triangle != expected:
+                    fail(f'pilen {cid} ({src} -> {dst}): lästriangeln {triangle} pekar åt fel håll; på det stycke av linjen '
                          f'där texten sitter går linjen från källan mot målet åt {expected}')
-        found.append((src, dst, label.rstrip(TRIANGLES).strip().lower()))
+        found.append((src, dst, name.lower()))
     print(f'Pilar i {path}: {len(found)}')
     for src, dst, label in found:
         carried = (dst, label) in associative(src)
