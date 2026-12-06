@@ -1,0 +1,32 @@
+Ärende #338: Proven som startar draw.io skickar med --password-store=basic. Prov kört 2026-12-06 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-338-flaggan.py
+Provet läser varje .py-fil i docs/acceptance-shots/, hittar argumentlistorna som startar programmet drawio (först i listan, eller efter xvfb-run, -a, timeout och 180) och faller med skriptets namn och radnummer där flaggan saknas. Det skriver ut hur många skript det hittade och kräver inget visst antal. En lista som bara nämner ordet, som interlingua import drawio i issue-144-ram.py och issue-256-marken.py, startar inte programmet och räknas inte.
+
+If wrong (flaggan står i en kommentar eller i en annan lista än den som startar drawio, eller saknas i ett skript): slutkod 1 och raden FALLER med skriptets namn och radnummer. Provet läser listans poster och inte filens text, så en flagga i en kommentar räknas inte.
+
+Read back (bas 77d3494 med provet): slutkod 1; hittade 8 skript med 8 argumentlistor som startar draw.io (issue-160-domaner.py, issue-160-kopior.py, issue-198-kopior.py, issue-256-proven-198-kopior.py, issue-293-begreppsmodell.py, issue-293-felkopior.py, issue-293-karta-med-fynd.py, issue-293-karta.py); åtta rader FALLER, en per skript.
+Read back (gren issue-338-drawio-flaggan, commit 658bbb2): slutkod 0; hittade 8 skript med 8 argumentlistor som startar draw.io; HÅLLER: flaggan --password-store=basic finns i alla 8 argumentlistor
+Read back (felaktig kopia 1 av grenen, flaggan borttagen ur issue-293-karta.py): slutkod 1; FALLER: --password-store=basic saknas i issue-293-karta.py:118
+Read back (felaktig kopia 2 av grenen, flaggan borttagen ur issue-293-karta-med-fynd.py och skriven som kommentar efter listan): slutkod 1; FALLER: --password-store=basic saknas i issue-293-karta-med-fynd.py:83
+
+De fyra äldre proven som ärendets andra ruta namnger, körda på grenen med flaggan i skripten. Utfallet jämförs med den sparade raden i protokollet:
+
+Kommando: python3 docs/acceptance-shots/issue-293-begreppsmodell.py
+Read back (gren, commit 658bbb2): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, rutorna för Sammanställning (C-162) och Informationsområde (C-198) stämmer med begreppen och pilarna med deras relationer, Sammanställning (C-162) är en typ av Representation (C-085) och Informationsområde (C-198) består av Informationsobjekt (C-060).
+Read back (sparat i issue-293-begreppsmodell.txt): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, rutorna stämmer med begreppen och pilarna med deras relationer, Sammanställning (C-162) är en typ av Representation (C-085) och Informationsområde (C-198) består av Informationsobjekt (C-060).
+Skillnaden är ordvalet "rutorna för Sammanställning (C-162) och Informationsområde (C-198) stämmer" mot "rutorna stämmer": samma utfall, som ärendets brief säger.
+
+Kommando: python3 docs/acceptance-shots/issue-293-karta.py
+Read back (gren, commit 658bbb2): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, märkena stämmer med typraderna och begreppen, Utbetalningar per kommun är en Representation (C-085) som ger form åt Utbetalning och Förening, funktionen skapar Riskindikator per förening, och kartan läses in som 15 element och 21 relationer.
+Read back (sparat i issue-293-karta.txt): slutkod 0; samma rad, ord för ord.
+
+Kommando: python3 docs/acceptance-shots/issue-293-karta-med-fynd.py
+Read back (gren, commit 658bbb2): slutkod 0; HÅLLER: bilden är den inbäddade ritningens, kartan har inga märken, Utbetalningar per kommun är en Representation (C-085) i raden för representationer som ger form åt Utbetalning och Förening, och funktionen skapar Riskindikator per förening.
+Read back (sparat i issue-293-karta-med-fynd.txt): slutkod 0; samma rad, ord för ord.
+
+Kommando: python3 docs/acceptance-shots/issue-293-felkopior.py
+Read back (gren, commit 658bbb2): slutkod 0; ALLA FELAKTIGA KOPIOR FÄLLDES.
+Read back (sparat i issue-293-begreppsmodell.txt, issue-293-karta.txt och issue-293-karta-med-fynd.txt): raden ALLA FELAKTIGA KOPIOR FÄLLDES. Provet har ingen egen .txt.
+
+Ingen av de fyra äldre protokollraderna föll på Sammanställning (C-162) efter våg 1.
