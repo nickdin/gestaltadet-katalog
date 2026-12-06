@@ -19,8 +19,11 @@ Provet faller (slutkod 1) om
   värdeström -> värde, hör till ingen väg och prövas som en pil för sig,
 - en pil är ritad som något annat än en association: en pilspets i någon ände (den ofyllda triangeln betyder
   Är en typ av, specialiserar (C-063)), eller en text som saknar lästriangeln (▶ ◀ ▲ ▼),
+- lästriangeln pekar åt ett annat håll än pilen går. Provet räknar ut hållet ur rutornas lägen: från källans
+  fästpunkt till målets längs linjen, och det stycke av linjen som texten sitter på. Där ska triangeln peka,
 - teckenförklaringen saknar raderna Är en typ av och Association, eller Association har en pilspets,
-- bilden i filen inte visar samma text som modellen, eller visar en pilspets på någon av de sex pilarna,
+- bilden i filen inte är den som draw.io ger när det exporterar den inbäddade ritningen (som issue-293-karta.py),
+  eller inte visar samma text som modellen, eller visar en pilspets på någon av de sex pilarna,
 - ritningssidan på den byggda sajten inte visar ritningen, eller artikelsidan inte visar just denna ritning i
   avsnittet Förmågan och värdeströmmen.
 """
@@ -40,6 +43,7 @@ ARTICLE = 'docs/verksamhetsformagan-och-dess-grannar.md'
 SECTION = '## Förmågan och värdeströmmen'
 INTERLINGUA = os.environ.get('INTERLINGUA', os.path.expanduser('~/Devbox/interlingua/.venv/bin/interlingua'))
 TRIANGLES = '▶◀▲▼'
+HEADER = 'style="background: #f5f5f5; background-color: #f5f5f5; color-scheme: light;"'
 
 BOXES = {'C-069': 'Verksamhetsförmåga', 'C-190': 'Värdeström', 'C-148': 'Värdeerbjudande',
          'C-195': 'Värde', 'C-055': 'Lösning', 'C-014': 'Produkt'}
@@ -172,6 +176,75 @@ def check_site(name):
             fail(f'artikelsidan visar inte {name} i avsnittet {SECTION[3:]}')
 
 
+def route(cell, abs_pos, src, dst):
+    """Linjens punkter från källans fästpunkt till målets, för en ortogonal pil: [(x, y), ...]."""
+    style = style_of(cell)
+    needed = ('exitX', 'exitY', 'entryX', 'entryY')
+    if any(k not in style for k in needed):
+        return None
+    points = []
+    for concept, kx, ky in ((src, 'exitX', 'exitY'), (dst, 'entryX', 'entryY')):
+        x, y, w, h = abs_pos[concept]
+        points.append((x + float(style[kx]) * w, y + float(style[ky]) * h))
+    start, end = points
+    bends = [(float(p.get('x')), float(p.get('y'))) for p in cell.iter('mxPoint') if p.get('as') is None and p.get('x')]
+    side = lambda fx, fy: 'v' if float(fy) in (0.0, 1.0) else 'h'
+    leaves = side(style['exitX'], style['exitY'])
+    arrives = side(style['entryX'], style['entryY'])
+    if start[0] == end[0] or start[1] == end[1]:
+        return [start, end]
+    if leaves != arrives:
+        corner = (start[0], end[1]) if leaves == 'v' else (end[0], start[1])
+        return [start, corner, end]
+    # samma axel i båda ändar men sidled emellan: en vägpunkt, annars mitt emellan
+    if leaves == 'v':
+        y = bends[0][1] if bends else (start[1] + end[1]) / 2
+        return [start, (start[0], y), (end[0], y), end]
+    x = bends[0][0] if bends else (start[0] + end[0]) / 2
+    return [start, (x, start[1]), (x, end[1]), end]
+
+
+def direction_at(points, fraction):
+    """Hållet (▶ ◀ ▲ ▼) på det stycke av linjen som ligger på fraction (0 vid källan, 1 vid målet) av längden."""
+    lengths = [abs(b[0] - a[0]) + abs(b[1] - a[1]) for a, b in zip(points, points[1:])]
+    at = fraction * sum(lengths)
+    for (a, b), length in zip(zip(points, points[1:]), lengths):
+        if at <= length or (a, b) == (points[-2], points[-1]):
+            dx, dy = b[0] - a[0], b[1] - a[1]
+            if dx:
+                return '▶' if dx > 0 else '◀'
+            return '▼' if dy > 0 else '▲'
+        at -= length
+    return None
+
+
+def label_fraction(label_cell):
+    """Var på linjen texten sitter: draw.io:s x för en kantetikett går från -1 vid källan till 1 vid målet."""
+    geometry = label_cell.find('mxGeometry')
+    return (float(geometry.get('x', '0')) + 1) / 2
+
+
+def check_export(path, raw):
+    """Bilden är den som draw.io ger när det exporterar den inbäddade ritningen (som issue-293-karta.py)."""
+    content = html.unescape(re.search(r'content="([^"]+)"', raw).group(1))
+    with tempfile.TemporaryDirectory(prefix='issue-252-export-') as scratch:
+        source, target = os.path.join(scratch, 'ritning.drawio'), os.path.join(scratch, 'ritning.svg')
+        open(source, 'w', encoding='utf-8').write(content + '\n')
+        done = subprocess.run(['xvfb-run', '-a', 'timeout', '180', 'drawio', '--no-sandbox', '--disable-gpu',
+                               '--password-store=basic', '--export', '--format', 'svg', '--embed-diagram',
+                               '--svg-theme', 'light', '--output', target, source], capture_output=True, text=True)
+        if done.returncode or not os.path.isfile(target):
+            fail(f'draw.io kunde inte exportera ritningen: {(done.stderr or done.stdout).strip()[-200:]}')
+            return None
+        exported = re.sub(r'(<svg [^>]*)style="[^"]*"', lambda m: m.group(1) + HEADER,
+                          open(target, encoding='utf-8').read(), count=1)
+    same = exported == raw
+    if not same:
+        position = next((i for i, (a, b) in enumerate(zip(exported, raw)) if a != b), min(len(exported), len(raw)))
+        fail(f'bilden är inte den som draw.io ger för den inbäddade ritningen (första skillnaden vid tecken {position})')
+    return same
+
+
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else DRAWING
     if FOLDER not in listed_drawings():
@@ -248,6 +321,16 @@ def main():
                  '; en association ritas utan spets')
         if label and not (len(label) > 2 and label[-1] in TRIANGLES and label[-2] == ' '):
             fail(f'pilen {cid} ({src} -> {dst}): texten {label!r} saknar lästriangeln ({" ".join(TRIANGLES)})')
+        label_cell = next((k for k in cells.values() if k.get('parent') == cid and k.get('value')), None)
+        if label and label[-1] in TRIANGLES:
+            points = route(cell, abs_pos, src, dst)
+            if points is None:
+                fail(f'pilen {cid} ({src} -> {dst}): saknar exitX/exitY/entryX/entryY, så hållet för lästriangeln kan inte räknas ut')
+            else:
+                expected = direction_at(points, label_fraction(label_cell))
+                if label[-1] != expected:
+                    fail(f'pilen {cid} ({src} -> {dst}): lästriangeln {label[-1]} pekar åt fel håll; på det stycke av linjen '
+                         f'där texten sitter går linjen från källan mot målet åt {expected}')
         found.append((src, dst, label.rstrip(TRIANGLES).strip().lower()))
     print(f'Pilar i {path}: {len(found)}')
     for src, dst, label in found:
@@ -283,6 +366,8 @@ def main():
     # bilden i filen
     check_image(raw, cells)
     print('Bilden i filen visar modellens texter och inga pilspetsar:', 'ja' if not any(f.startswith('bilden') for f in failures) else 'nej')
+    same = check_export(path, raw)
+    print('Bilden i filen är den som draw.io ger för den inbäddade ritningen:', 'ja' if same else 'nej')
 
     # sajten
     check_site(DRAWING.split('/')[-1])
