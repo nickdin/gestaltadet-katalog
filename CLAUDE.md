@@ -65,6 +65,8 @@ En session här får bocka av och skriva i valvanteckningen `2. Områden/Gestalt
 
 `check` går igenom även före en ändring. Den bevisar därför aldrig ensam att en ruta om något som ändrats är uppfylld. En sådan ruta får ett prov som ger ett annat svar på basen än på grenen, sparat under `docs/acceptance-shots/`. Provet ska också falla på en felaktig kopia av grenen: gör minst en kopia där det rutan handlar om är fel – en omvänd mening, en länk till fel ritning, en felritad romb – och skriv i provets .txt hur provet föll på den.
 
+Ett prov under `docs/acceptance-shots/` är ett daterat utfall: det visar vad som gällde när ärendet stängdes. Att det faller efter ett senare ärende är inget fynd, om katalogen är rätt. Ett äldre prov körs om bara när ett ärendes ruta namnger det.
+
 Interlinguas skrivande kommandon vägrar köra när arbetskopian har ändringar som inte är committade. Committa därför varje steg innan nästa kommando (sett i tre sessioner, 2026-11-02 till 2026-11-05).
 
 ## Synk och publicering
