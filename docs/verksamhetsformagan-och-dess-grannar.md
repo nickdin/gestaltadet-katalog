@@ -20,17 +20,17 @@ Ordet är planera, inte styra. Förmågan är inget [[C-003 Styrobjekt|styrobjek
 
 Målet sitter på förmågan. Kravet och [[C-210 Ram|ramen]] sitter på lösningen. Lösningen är utformningen som realiserar förmågan. Hos myndigheten realiserar lösningen Ansökningshandläggningen förmågan Bidragsprövning.
 
-Förmågans mål säger vad utformningen ska klara. Bidragsprövning ska klara ett beslut inom tre månader med normal bemanning. Målet nämner varken system, organisationsenhet eller arbetssätt.
+Förmågans mål säger vad utformningen ska klara. Bidragsprövning ska klara ett ärendebeslut inom tre månader med normal bemanning. Målet nämner varken system, organisationsenhet eller arbetssätt.
 
 Vad som blev gjort är ett annat mål, och det hör till [[C-008 Verksamhetsdomän|verksamhetsdomänen]]. Att nio av tio ansökningar är beslutade inom fyra månader är målet för domänen Bidragsgivning. Chefen för Bidragsenheten kan nå tre månader i år med två handläggare till. Då har domänen nått sitt mål, men förmågan är densamma.
 
 Förmågan blir bättre först när utformningen ändras. Automatisk beräkning av bidraget ändrar utformningen. Ändringen görs av ett [[C-012 Initiativ|initiativ]] eller inom lösningens ram.
 
-Ett krav är något annat än ett mål. Varje beslut om bidrag ska ha en motivering, enligt förvaltningslagen. Ingen chef kan välja en lägre nivå, och kravet prövas med ja eller nej. Kravet gäller lösningen Ansökningshandläggningen, för ett krav anger en egenskap som ett styrobjekt ska ha. Får myndigheten en andra lösning för projektbidragen gäller kravet den också.
+Ett krav är något annat än ett mål. Varje ärendebeslut om bidrag ska ha en motivering, enligt förvaltningslagen. Ingen chef kan välja en lägre nivå, och kravet prövas med ja eller nej. Kravet gäller lösningen Ansökningshandläggningen, för ett krav anger en egenskap som ett styrobjekt ska ha. Får myndigheten en andra lösning för projektbidragen gäller kravet den också.
 
 En fråga visar om en mening hör till förmågan eller till lösningen: stämmer meningen när lösningen byts helt? Stämmer den hör den till förmågan. Annars hör den till lösningen. Två meningar visar skillnaden:
 
-- Ett beslut inom tre månader med normal bemanning. Meningen stämmer när myndigheten byter till automatisk beräkning, och den hör till förmågan.
+- Ett ärendebeslut inom tre månader med normal bemanning. Meningen stämmer när myndigheten byter till automatisk beräkning, och den hör till förmågan.
 - Beräkningstjänsten räknar ut beloppet ur medlemstalet. Meningen stämmer inte längre efter bytet, och den hör till lösningen.
 
 En förmåga står kvar när en leverantör utför arbetet. Brinkstadsbostäder visar det. Bovärden reparerar själv eller beställer en entreprenör. Anta att bolaget lägger alla reparationer på en entreprenör. Bolaget ska fortfarande kunna få en droppande kran lagad, och förmågan Reparation står kvar på kartan. Lösningen ändras: entreprenören blir leverantör till lösningen Felhanteringen. Teknisk chef sätter fortfarande målet om fem arbetsdagar, och hyresgästen vänder sig till bolaget.
@@ -39,22 +39,22 @@ Förmågan upphör först när verksamheten inte längre ska kunna saken. Anta a
 
 ## När en förmåga delas
 
-En förmåga kan bestå av förmågor. Bidragsprövning består av Bedömning av rätt till bidrag och Beräkning av bidrag. Uppföljning och rapportering består av Dataharmonisering och Analys.
+En förmåga kan bestå av förmågor. Bidragsprövning består av [[C-069 Verksamhetsförmåga|Bedömning av rätt till bidrag]] och Beräkning av bidrag. Uppföljning och rapportering består av Dataharmonisering och Analys.
 
 Två krav avgör tillsammans om en förmåga delas:
 
 - Någon vill sätta ett eget mål för delen.
 - Delen står kvar när bidragssorten, kundgruppen eller kanalen försvinner.
 
-Det första kravet säger när förmågan delas, det andra längs vad. Chefen för Bidragsenheten kräver högst ett felräknat belopp på hundra beslut. Beräkning av bidrag står kvar vilka bidrag myndigheten än lämnar. Båda kraven är uppfyllda, och Bidragsprövning delas.
+Det första kravet säger när förmågan delas, det andra längs vad. Chefen för Bidragsenheten kräver högst ett felräknat belopp på hundra ärendebeslut. Beräkning av bidrag står kvar vilka bidrag myndigheten än lämnar. Båda kraven är uppfyllda, och Bidragsprövning delas.
 
-Ett eget mål räcker inte ensamt. Anta att chefen för Bidragsenheten vill ha beslut om projektbidrag inom två månader, medan verksamhetsbidragen får ta tre. Hen sätter då två mål på Bidragsprövning, ett per bidragssort. Prövning av projektbidrag blir ingen del, för den försvinner den dag förordningen om projektbidrag upphävs. En karta som följde bidragssorterna skulle ritas om utan att myndigheten kan något nytt.
+Ett eget mål räcker inte ensamt. Anta att chefen för Bidragsenheten vill ha ärendebeslut om projektbidrag inom två månader, medan verksamhetsbidragen får ta tre. Hen sätter då två mål på Bidragsprövning, ett per bidragssort. Prövning av projektbidrag blir ingen del, för den försvinner den dag förordningen om projektbidrag upphävs. En karta som följde bidragssorterna skulle ritas om utan att myndigheten kan något nytt.
 
 Analys visar samma sak för en kundgrupp. Anta att myndigheten varje år publicerar statistik över bidragen för allmänheten, med en beskrivning av kvaliteten. Publicering för allmänheten är ingen del, för den följer en kundgrupp. Kvalitetssäkring av statistik står kvar även om publiceringen upphör. Vill chefen för Analysenheten sätta ett eget mål för den blir den en del av Analys. Resten av Analys får då också ett namn.
 
 Brinkstadsbostäder visar motsatsen. Underhåll rymmer både det planerade underhållet av byggnaden och lägenhetsunderhållet. Förmågan är ändå inte delad, för ingen har velat sätta ett eget mål för lägenhetsunderhållet.
 
-Delarna överlappar inte, och tillsammans täcker de allt helheten kan. Den som tar ut Beräkning av bidrag ur Bidragsprövning måste också namnge resten: Bedömning av rätt till bidrag. Varje del har en enda helhet. Ett mål får stå kvar på helheten: ett beslut inom tre månader är målet för Bidragsprövning, och ingen behöver fördela det på delarna.
+Delarna överlappar inte, och tillsammans täcker de allt helheten kan. Den som tar ut Beräkning av bidrag ur Bidragsprövning måste också namnge resten: [[C-069 Verksamhetsförmåga|Bedömning av rätt till bidrag]]. Varje del har en enda helhet. Ett mål får stå kvar på helheten: ett ärendebeslut inom tre månader är målet för Bidragsprövning, och ingen behöver fördela det på delarna.
 
 Tre tecken visar att en del kanske inte är en förmåga:
 
@@ -86,7 +86,7 @@ Den som använder en produkt utför inte förmågan som lämnar den. Register- o
 
 En produkt utan delar har exakt en förmåga som lämnar den. Två förmågor som lämnar samma produkt är ett fynd eller en sammansatt produkt. Brinkstadsbostäder har en sammansatt produkt: Boende i en hyrd lägenhet består av Hyresförhållande och Felavhjälpning. Lösningen Hyresadministrationen erbjuder Hyresförhållande, och lösningen Felhanteringen erbjuder Felavhjälpning. Verksamhetsbidrag blandar en prövning och en utbetalning, men produkten har inga delar. Det är en produkt ur en lösning.
 
-En andra tabell visar förmågans mål per produkt. Målet för Bidragsprövning är tiden till ett beslut. Målet för Beräkning av bidrag är högst ett felräknat belopp på hundra beslut. Projektbidrag är ett antaget fall: myndigheten har bidragssorten, men exemplet har ingen produkt med det namnet.
+En andra tabell visar förmågans mål per produkt. Målet för Bidragsprövning är tiden till ett ärendebeslut. Målet för Beräkning av bidrag är högst ett felräknat belopp på hundra ärendebeslut. Projektbidrag är ett antaget fall: myndigheten har bidragssorten, men exemplet har ingen produkt med det namnet.
 
 ```
 Förmåga             | Verksamhetsbidrag   | Projektbidrag
@@ -99,9 +99,9 @@ Den andra tabellen tar bara med förmågor som lämnar produkterna i kolumnerna.
 
 ## Förmågan och värdeströmmen
 
-Värdeerbjudandet är det myndigheten lovar föreningarna: ett bidrag som går att söka på en kväll och som betalas ut i tid. Erbjudandet bygger på produkten Verksamhetsbidrag. Det har en värdeström, Att få stöd, med stegen ansöka, få beslut och få utbetalning.
+Värdeerbjudandet är det myndigheten lovar föreningarna: ett bidrag som går att söka på en kväll och som betalas ut i tid. Erbjudandet bygger på produkten Verksamhetsbidrag. Det har en värdeström, Att få stöd, med stegen ansöka, få [[C-181 Ärendebeslut|beslut]] och få utbetalning.
 
-Mellan två steg står ett [[C-195 Värde|värde]]. Steget få beslut ger värdet Besked om stödet, och steget få utbetalning förutsätter det. Ordningen mellan stegen säger just det: ett steg förutsätter det värde ett tidigare steg har gett. Ordningen i en [[C-130 Verksamhetsprocess|process]] säger något annat, nämligen vilket arbete som följer på vilket.
+Mellan två steg står ett [[C-195 Värde|värde]]. Steget få [[C-181 Ärendebeslut|beslut]] ger värdet Besked om stödet, och steget få utbetalning förutsätter det. Ordningen mellan stegen säger just det: ett steg förutsätter det värde ett tidigare steg har gett. Ordningen i en [[C-130 Verksamhetsprocess|process]] säger något annat, nämligen vilket arbete som följer på vilket.
 
 Löftet är värdet med en utlovad nivå. Pengar på kontot är värdet. Att pengarna kommer inom fyra månader från ansökan är nivån myndigheten lovar. Löftet är alltså inget mål. Tre saker har var sin plats:
 
@@ -109,7 +109,7 @@ Löftet är värdet med en utlovad nivå. Pengar på kontot är värdet. Att pen
 - Domänens mål är vad som ska bli gjort.
 - Förmågans mål är vad utformningen ska klara.
 
-Värdeströmmen visar var det skaver, och förmågan visar vad som ska åtgärdas. Ett steg använder en förmåga, på vilken nivå som helst. Anta att steget få beslut tar för lång tid, och att uträkningen dröjer. Steget pekar då på Beräkning av bidrag och inte bara på Bidragsprövning. Den som ansvarar för förmågan ser vilket mål som ska höjas.
+Värdeströmmen visar var det skaver, och förmågan visar vad som ska åtgärdas. Ett steg använder en förmåga, på vilken nivå som helst. Anta att steget få [[C-181 Ärendebeslut|beslut]] tar för lång tid, och att uträkningen dröjer. Steget pekar då på Beräkning av bidrag och inte bara på Bidragsprövning. Den som ansvarar för förmågan ser vilket mål som ska höjas.
 
 Två vägar går från produkten till förmågan, och de svarar på olika frågor:
 
@@ -160,4 +160,4 @@ Förmågan säger vad verksamheten ska kunna. Fyra andra frågor har egna begrep
 - **Hur arbetet går till: processen.** Ordningen i arbetet hör hemma i [[C-130 Verksamhetsprocess|processen]]. Att ansökningarna fördelas på handläggare är ett steg i processen Genomföra ansökningsomgången och ingen förmåga.
 - **Vem som gör arbetet: organisationen.** En [[C-121 Organisationsenhet|organisationsenhet]] utför arbete i en förmåga genom ett [[C-157 Verksamhetsbeteende|beteende]] som organisationsenheten tilldelas. Analysenheten och Bidragsenheten utför båda arbete i Analys. Förmågan är densamma, vem som än utför den.
 - **När och i vilken ordning: portföljen.** Portföljens ägare beslutar vad som startar, i vilken ordning och med vilken ram. Man investerar för förmågan, inte i den: pengarna går till initiativet och till lösningen.
-- **Informationen: informationsområdet.** Ett [[C-198 Informationsområde|informationsområde]] hör hemma i förmågan där förekomsterna av dess [[C-060 Informationsobjekt|informationsobjekt]] skapas. Ansökan, Villkorsbedömning och Beslut om bidrag skapas i Bedömning av rätt till bidrag.
+- **Informationen: informationsområdet.** Ett [[C-198 Informationsområde|informationsområde]] hör hemma i förmågan där förekomsterna av dess [[C-060 Informationsobjekt|informationsobjekt]] skapas. Ansökan, Villkorsbedömning och [[C-181 Ärendebeslut|Beslut]] om bidrag skapas i [[C-069 Verksamhetsförmåga|Bedömning av rätt till bidrag]].
