@@ -1,4 +1,4 @@
-#281 — skapar (C-223) markeras creation: true, och beslut 97 får en not om det. Kört av våg 1, 2026-12-06.
+#281 — skapar (C-223) markeras creation: true, och beslut 97 får en not om det. Prov kört 2026-12-06 från lagrets rot.
 
 Fixtur: provet kopierar lagret till en tillfällig mapp och skriver ett fall ur Myndigheten för föreningsstöd med interlingua. Handläggningen E-0161 Pröva en ansökan skapar (C-223) verksamhetsobjektet E-0163 Ärendebeslutet (R-0023). Verksamhetsaktiviteten E-0162 Betala ut bidrag läser Ärendebeslutet (R-0024). En lagrad relation flödar till (C-097) går från Pröva en ansökan till Betala ut bidrag (R-0025). Ingen åtkomst med läget skriver är ritad när provet läser flödet. Sedan ritar provet också en åtkomst med läget skriver från Pröva en ansökan till Ärendebeslutet (R-0026) och läser vad check säger om den. Sist läser provet raden i beslut 97 med konsekvensen om programmet.
 Kommando: python3 docs/acceptance-shots/issue-281-skapar.py

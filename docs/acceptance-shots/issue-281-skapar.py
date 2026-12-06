@@ -75,7 +75,7 @@ def new_relation(store: Path, source: str, target: str, relation_type: str, desc
 
 
 def copy_store(scratch: Path) -> Path:
-    """Copy the store as it stands here, without its documents and drawings, into a git repo of its own."""
+    """Kopian av lagret så som det står här, utan dokument och ritningar, i ett eget git-repo."""
     store = scratch / "lager"
     shutil.copytree(ROOT, store, ignore=shutil.ignore_patterns(".git", "docs", "layout"))
     (store / "docs").mkdir()
@@ -86,7 +86,7 @@ def copy_store(scratch: Path) -> Path:
 
 
 def check_lines(store: Path, relation: str) -> list[str]:
-    """The lines `check` prints about one stored relation, without the scratch folder's path."""
+    """Raderna som `check` skriver om en lagrad relation, utan den tillfälliga mappens sökväg."""
     result = subprocess.run([INTERLINGUA, "check", str(store)], capture_output=True, text=True)
     lines = (result.stdout + result.stderr).replace(f"{store}/", "").splitlines()
     return [line for line in lines if relation in line.split(":")[0]]
@@ -97,13 +97,13 @@ def show(lines: list[str], nothing: str) -> None:
 
 
 def marking() -> str:
-    """The line of C-223's front matter that carries `creation`, or 'ingen rad'."""
+    """Raden i huvudet på C-223 som bär `creation`, eller 'ingen rad'."""
     front_matter = (ROOT / CREATION_CONCEPT).read_text(encoding="utf-8").split("---\n", 2)[1]
     return next((line for line in front_matter.splitlines() if line.startswith("creation:")), "ingen rad")
 
 
 def consequence() -> str:
-    """The line of beslut 97 that holds the consequence about the program, or '' when it is gone."""
+    """Raden i beslut 97 med konsekvensen om programmet, eller '' när den är borta."""
     decision = next((ROOT / "docs" / "adr").glob("0097-*.md"))
     return next((line for line in decision.read_text(encoding="utf-8").splitlines() if OLD_CONSEQUENCE in line), "")
 
