@@ -1,0 +1,62 @@
+Ärende #298: SDMN:s isCollection motsvarar en Representation (C-085) i Sammanställning (C-162) och i mappningen mot SDMN. Prov kört 2026-12-06.
+
+Kommando: python3 docs/acceptance-shots/issue-298-iscollection.py <rot>
+Provet hittar stycket om isCollection under Motsvarigheter i concepts/C-162 Sammanställning.md och raden isCollection i mapping/sdmn.yaml på innehållet, inte på radnumret.
+
+If wrong (bara det ena stället är rättat eller den gamla prövningen står kvar i stycket eller i kommentaren): slutkod 1 och raden FALLER med det ställe som är fel.
+
+Det troligaste misstaget är att rätta bara det ena stället: att byta concepts i mappningen och lämna stycket i begreppet, eller tvärtom. De två felaktiga kopiorna nedan är de misstagen.
+
+På basen f1ca9e0, före ändringen:
+concepts/C-162 Sammanställning.md, stycket om isCollection under Motsvarigheter:
+  SDMN:s isCollection, flera av samma, är en sammanställning först när verksamheten hanterar samlingen som en enhet för ett ändamål, som förteckningen över alla föreningars företrädare; annars är "flera" bara många-änden på relationen mellan informationsobjekten.
+mapping/sdmn.yaml, raden isCollection:
+  concepts: [C-162]
+  kommentar: Many of the same: a sammanställning only when the business handles the collection as a unit for a purpose (the list of everyone in an exposed role); otherwise the many end of the relation between informationsobjekt (interlingua #904).
+FALLER:
+- concepts/C-162 Sammanställning.md: stycket nämner inte Representation (C-085)
+- concepts/C-162 Sammanställning.md: stycket bär den gamla prövningen, "hanterar samlingen som en enhet"
+- concepts/C-162 Sammanställning.md: stycket säger fortfarande att isCollection kan vara många-änden på en relation
+- mapping/sdmn.yaml: isCollection pekar på [C-162], väntat [C-085], Representation
+- mapping/sdmn.yaml: kommentaren bär den gamla prövningen, "as a unit"
+- mapping/sdmn.yaml: kommentaren säger fortfarande att isCollection kan vara många-änden på en relation, "many end"
+- mapping/sdmn.yaml: kommentaren nämner inte Representation (C-085)
+exit 1
+Read back (bas f1ca9e0): FALLER med sju fel, tre i begreppet och fyra i mappningen, slutkod 1.
+
+På grenen issue-298-iscollection, commit 21c4bdc, efter ändringen:
+concepts/C-162 Sammanställning.md, stycket om isCollection under Motsvarigheter:
+  SDMN:s isCollection motsvarar en representation ([[C-085 Representation]]). Fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.
+mapping/sdmn.yaml, raden isCollection:
+  concepts: [C-085]
+  kommentar: Shown as a collection: the field says that the uppgifter are shown as a collection, which is a representation (C-085), for example the list of every association's representatives.
+HÅLLER: isCollection motsvarar en Representation (C-085) både i Sammanställning (C-162) och i mappningen mot SDMN, och den gamla prövningen är borta.
+exit 0
+Read back (gren 21c4bdc): HÅLLER, slutkod 0.
+
+Felaktig kopia 1, bara begreppet rättat: grenen 21c4bdc med mapping/sdmn.yaml hämtad från basen f1ca9e0.
+concepts/C-162 Sammanställning.md, stycket om isCollection under Motsvarigheter:
+  SDMN:s isCollection motsvarar en representation ([[C-085 Representation]]). Fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.
+mapping/sdmn.yaml, raden isCollection:
+  concepts: [C-162]
+  kommentar: Many of the same: a sammanställning only when the business handles the collection as a unit for a purpose (the list of everyone in an exposed role); otherwise the many end of the relation between informationsobjekt (interlingua #904).
+FALLER:
+- mapping/sdmn.yaml: isCollection pekar på [C-162], väntat [C-085], Representation
+- mapping/sdmn.yaml: kommentaren bär den gamla prövningen, "as a unit"
+- mapping/sdmn.yaml: kommentaren säger fortfarande att isCollection kan vara många-änden på en relation, "many end"
+- mapping/sdmn.yaml: kommentaren nämner inte Representation (C-085)
+exit 1
+Read back (kopia där bara begreppet är rättat): FALLER med fyra fel, alla i mapping/sdmn.yaml, slutkod 1.
+
+Felaktig kopia 2, bara mappningen rättad: grenen 21c4bdc med concepts/C-162 Sammanställning.md hämtad från basen f1ca9e0.
+concepts/C-162 Sammanställning.md, stycket om isCollection under Motsvarigheter:
+  SDMN:s isCollection, flera av samma, är en sammanställning först när verksamheten hanterar samlingen som en enhet för ett ändamål, som förteckningen över alla föreningars företrädare; annars är "flera" bara många-änden på relationen mellan informationsobjekten.
+mapping/sdmn.yaml, raden isCollection:
+  concepts: [C-085]
+  kommentar: Shown as a collection: the field says that the uppgifter are shown as a collection, which is a representation (C-085), for example the list of every association's representatives.
+FALLER:
+- concepts/C-162 Sammanställning.md: stycket nämner inte Representation (C-085)
+- concepts/C-162 Sammanställning.md: stycket bär den gamla prövningen, "hanterar samlingen som en enhet"
+- concepts/C-162 Sammanställning.md: stycket säger fortfarande att isCollection kan vara många-änden på en relation
+exit 1
+Read back (kopia där bara mappningen är rättad): FALLER med tre fel, alla i concepts/C-162 Sammanställning.md, slutkod 1.
