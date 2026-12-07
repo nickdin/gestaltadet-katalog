@@ -10,6 +10,8 @@ definition: arbete med en lösning som finns, som ändrar vad den ska göra elle
 associative:
   - concept: '[[C-055 Lösning]]'
     label: ändrar
+  - concept: '[[C-012 Initiativ]]'
+    label: görs som
 ---
 # C-225 Vidareutveckling
 
