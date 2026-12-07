@@ -11,6 +11,8 @@ generic: "[[C-075 Tjänst]]"
 associative:
   - concept: '[[C-071 Applikation]]'
     label: realiseras av
+  - concept: '[[C-139 Applikationsgränssnitt]]'
+    label: nås genom
 ---
 # C-128 Applikationstjänst
 
