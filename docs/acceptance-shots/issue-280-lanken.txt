@@ -1,0 +1,36 @@
+Ärende #280: anmärkningarna i Informationsägare (C-167), Processägare (C-206), Resursdata (C-202) och ansvarar för (C-208) länkar till skapar (C-223), och Informationsägare (C-167) säger ordningen mellan de tre reglerna om ägaren. Prov kört 2026-12-07 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-280-lanken.py [rot]
+
+Gjort: provet läser de fyra begreppsfilerna. Det letar upp stycket där uttrycket om skapandet står och ser efter att länken [[C-223 skapar]] står i samma stycke. I Informationsägare (C-167) ser det efter att de tre reglerna står i ordningen den utsedda, områdets ägare, utgångsläget, och att texten säger fallet med olika processägare och vem ägaren svarar inför vid två lösningar.
+
+If wrong (en av de fyra texterna saknar länken, länken pekar på en annan relation, eller ordningen saknas eller är omvänd): slutkod 1 och raden FALLER med en rad per fel.
+
+På basen, commit ca6e8b6 (slutkod 1):
+    C-167 Informationsägare.md: stycket med ”det beteende där objektets förekomster skapas” länkar inte till [[C-223 skapar]]
+    C-206 Processägare.md: stycket med ”det beteende där objektets förekomster skapas” länkar inte till [[C-223 skapar]]
+    C-202 Resursdata.md: stycket med ”det beteende där förekomsterna skapas” länkar inte till [[C-223 skapar]]
+    C-208 ansvarar för.md: stycket med ”lösningen där objektet skapas” länkar inte till [[C-223 skapar]]
+    C-167 Informationsägare.md: ordningen mellan de tre reglerna saknas
+    C-167 Informationsägare.md: säger inte fallet med olika processägare
+    C-167 Informationsägare.md: säger inte vem ägaren svarar inför vid två lösningar
+    FALLER
+
+På grenen, commit 351135b (slutkod 0):
+    C-167 Informationsägare.md: stycket med ”det beteende där objektets förekomster skapas” länkar till [[C-223 skapar]]
+    C-206 Processägare.md: stycket med ”det beteende där objektets förekomster skapas” länkar till [[C-223 skapar]]
+    C-202 Resursdata.md: stycket med ”det beteende där förekomsterna skapas” länkar till [[C-223 skapar]]
+    C-208 ansvarar för.md: stycket med ”lösningen där objektet skapas” länkar till [[C-223 skapar]]
+    C-167 Informationsägare.md: ordningen är den utsedda, områdets ägare, utgångsläget
+    C-167 Informationsägare.md: säger fallet med olika processägare
+    C-167 Informationsägare.md: säger vem ägaren svarar inför vid två lösningar
+    HÅLLER
+
+Felaktig kopia 1, en länk till fel relation: i en kopia av grenen byttes länken i Processägare (C-206) mot [[C-101 har åtkomst till]]. Slutkod 1:
+    C-206 Processägare.md: stycket med ”det beteende där objektets förekomster skapas” länkar inte till [[C-223 skapar]]
+    FALLER
+
+Felaktig kopia 2, omvänd ordning: i en kopia av grenen skrevs ordningen i Informationsägare (C-167) om till utgångsläget först och den utsedda sist. Slutkod 1:
+    C-167 Informationsägare.md: ordningen mellan de tre reglerna saknas
+    FALLER
+Provet säger saknas och inte fel ordning, eftersom det letar efter de tre meningarna ordagrant och den omvända texten har andra meningar.
