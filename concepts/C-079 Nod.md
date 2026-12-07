@@ -8,6 +8,9 @@ terms:
 definition: "teknisk resurs som kör eller är värd för mjukvara och annan teknik"
 kind: element-type
 generic: "[[C-122 Resurs]]"
+associative:
+  - concept: '[[C-140 Teknikgränssnitt]]'
+    label: består av
 ---
 # C-079 Nod
 
