@@ -1,2 +1,5 @@
 # Källor som inte får delas. Mappen finns bara på disk och når aldrig GitHub eller gestaltadet.se.
 docs/kallor/ej-delbara/
+
+# Pythons mellanfiler från proven under docs/acceptance-shots/. De uppstår när ett prov körs och hör inte till katalogen.
+__pycache__/
