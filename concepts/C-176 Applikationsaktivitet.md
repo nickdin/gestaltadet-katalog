@@ -6,14 +6,14 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: avgränsat stycke arbete som en applikation utför som ett steg i ett applikationsbeteende
+definition: odelat stycke arbete som en applikation utför som ett steg i ett applikationsbeteende
 kind: element-type
 generic: '[[C-126 Aktivitet]]'
 partitive: '[[C-179 Applikationsbeteende]]'
 ---
 # C-176 Applikationsaktivitet
 
-**Definition:** avgränsat stycke arbete som en applikation utför som ett steg i ett applikationsbeteende
+**Definition:** odelat stycke arbete som en applikation utför som ett steg i ett applikationsbeteende
 
 ## Anmärkning
 
