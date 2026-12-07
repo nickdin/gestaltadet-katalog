@@ -28,6 +28,8 @@ Två slags element använder ([[C-095 använder]]) en applikationstjänst. Det e
 
 Applikationstjänsten realiserar inte arbetet. Ingen handläggare gör något i steget Räkna ut bidraget, men steget är ändå verksamhetens. Av samma skäl har verksamhetstjänsten ([[C-127 Verksamhetstjänst]]) ingen relation till applikationstjänsten.
 
+Tjänsten nås genom ([[C-230 nås genom]]) ett eller flera applikationsgränssnitt ([[C-139 Applikationsgränssnitt]]). Har den flera får den som använder tjänsten också använda ett av gränssnitten.
+
 En applikationstjänst kan realisera en beslutslogik ([[C-178 Beslutslogik]]). Regeln för hur verksamhetsbidraget räknas ut är en beslutslogik, och Beräkna verksamhetsbidrag kör den.
 
 ## Motsvarigheter

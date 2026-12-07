@@ -22,6 +22,8 @@ En applikation ([[C-071 Applikation]]) använder ([[C-095 använder]]) noden den
 
 Teknisk infrastruktur som flera lösningar ([[C-055 Lösning]]) körs på är en plattform ([[C-072 Plattform]]).
 
+En nod består av ([[C-062 består av]]) sina teknikgränssnitt ([[C-140 Teknikgränssnitt]]), när någon har nytta av att rita dem.
+
 ## Motsvarigheter
 
 Motsvarar ArchiMates Node, delat med [[C-072 Plattform]]; raden är markerad som tveksam i mappningstabellen för ArchiMate.

@@ -23,6 +23,8 @@ En aktör kan vara den som fastställer styrning ([[C-183 fastställs av]]): en 
 
 Aktören har tre slag i lagret: organisationsenheten ([[C-121 Organisationsenhet]]), teamet ([[C-123 Team]]) och befattningen. Befattningen är katalogens sätt att visa personer, för lagret ritar inga enskilda personer.
 
+En aktör består av ([[C-062 består av]]) sina kanaler ([[C-138 Verksamhetsgränssnitt]]). En kanal som flera enheter delar hör till den aktör som rymmer dem alla.
+
 En person är både aktör och resurs ([[C-122 Resurs]]). Det är två sätt att se samma person. Hen är aktör när katalogen säger vem som agerar, och resurs när katalogen säger vad produktionen har att bemanna med.
 
 ## Motsvarigheter

@@ -24,6 +24,8 @@ En applikation ([[C-071 Applikation]]) använder ([[C-095 använder]]) plattform
 
 Relationen skiljer inte på att köras på plattformen och att bara nyttja den. Anta att Föreningsportalen körs hos leverantören men sparar sina bilagor på myndighetens plattform. Både portalen och Ekonomisystemet använder då plattformen. Läggs datahallen ned måste Ekonomisystemet flytta, men portalen behöver bara en ny plats för bilagorna. Den som vill visa skillnaden namnger tekniktjänsterna: Ekonomisystemet använder Applikationsdrift, och portalen använder Databaslagring.
 
+En plattform består av ([[C-062 består av]]) sina teknikgränssnitt ([[C-140 Teknikgränssnitt]]), när någon har nytta av att rita dem.
+
 ## Motsvarigheter
 
 Delar ArchiMates Node med [[C-079 Nod]]; raden är markerad som tveksam i mappningstabellen för ArchiMate.

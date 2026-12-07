@@ -25,6 +25,14 @@ associative:
 
 Kallas också kanal: där verksamheten gör sina tjänster tillgängliga är också det människor använder för att nå den, samma sak sedd från två håll. Resor går genom kanaler ([[C-147 Resa]]).
 
+En aktör ([[C-073 Aktör]]) består av ([[C-062 består av]]) sina kanaler. Anta att hyresgästen hos Brinkstadsbostäder kan anmäla ett fel i appen, på telefon eller på områdeskontorets besökstid. Områdeskontoret består av kanalen besökstiden. Appen delas av flera enheter och hör därför till den aktör som rymmer dem alla, bolaget.
+
+En verksamhetstjänst ([[C-127 Verksamhetstjänst]]) nås genom ([[C-230 nås genom]]) kanalerna. Avhjälpa fel nås genom appen, telefonen och besökstiden. Vill bolaget stänga telefonen visar lagret vilka tjänster som bara nås den vägen.
+
+En kanal som finns i ett system realiseras av ([[C-094 realiseras av]]) systemets applikationsgränssnitt ([[C-139 Applikationsgränssnitt]]) när det är namngivet, annars av applikationen ([[C-071 Applikation]]). Kanalen appen realiseras av fastighetssystemet. Stannar fastighetssystemet faller appen, men besökstiden finns kvar.
+
+Kanalen är frivillig att rita.
+
 ## Motsvarigheter
 
 Motsvarar ArchiMates Business Interface.

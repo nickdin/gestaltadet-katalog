@@ -30,6 +30,8 @@ Flera beteenden får realisera samma tjänst, och ett beteende får realisera fl
 
 En tjänst behöver inget beteende i lagret. Brinkstadsbostäder köper störningsjouren utifrån. Bolaget känner tjänsten, inte arbetet bakom den, och tjänsten står utan beteende.
 
+Tjänsten nås genom ([[C-230 nås genom]]) de kanaler där mottagaren möter verksamheten ([[C-138 Verksamhetsgränssnitt]]).
+
 Tjänsten och beteendet får heta lika. Beteendet namnges efter arbetet. Ofta blir namnen olika, som Avhjälpa fel och Åtgärda en felanmälan. Ser mottagaren hela arbetet blir namnen nästan lika, som Pröva ansökan och Pröva en ansökan. Elementtypen skiljer dem åt.
 
 ## Motsvarigheter
