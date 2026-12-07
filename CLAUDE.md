@@ -22,6 +22,8 @@ Ett id säger Nicklas ingenting ensamt: skriv alltid termen vid det, "Uppdrag (C
 
 All text som skrivs här, anmärkningar, beslut, exempel och ordlistan, skrivs i klarspråk med `klarsprak`-skillen: det viktigaste först, ett ämne per stycke, en tanke per mening, aktören utsatt, samma ord för samma sak. Nivån är Lösning (C-055) efter #42. En text som skrivs under en grillning skrivs om innan den checkas in; definitionerna rörs inte utan egen grillning.
 
+En definition står på egna ben: den som har något framför sig ska kunna sortera det med bara definitionen. En regel i anmärkningen eller en sorteringsfråga får hjälpa, men den ersätter aldrig det definitionen ska säga (Nicklas, 2026-12-07, i grillningen av #66).
+
 ## Vem som skrivit texten
 
 Varje text på gestaltadet.se har ett av fyra lägen (ADR 0039): skriven av Nicklas; skriven av Nicklas, redigerad av AI och godkänd; skriven av AI, granskad och godkänd av Nicklas; skriven av AI, inte granskad.
