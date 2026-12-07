@@ -9,8 +9,6 @@ terms:
 definition: läge ett verksamhetsobjekt befinner sig i under sin livstid
 kind: element-type
 associative:
-  - concept: '[[C-159 Verksamhetsobjekt]]'
-    label: gäller ett
   - concept: '[[C-135 Verksamhetshändelse]]'
     label: nås genom en
 ---
