@@ -15,6 +15,8 @@ associative:
     label: använder
   - concept: '[[C-071 Applikation]]'
     label: använder
+  - concept: '[[C-139 Applikationsgränssnitt]]'
+    label: använder
 ---
 # C-175 Verksamhetsaktivitet
 
