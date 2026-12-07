@@ -71,6 +71,8 @@ Beslutslogiken är de regler som ger utfallet ur indata. Verksamhetsbidragets st
 
 Chefen för Bidragsenheten är informationsägare för Ansökan, Villkorsbedömning, Bidragsberäkning, Beslut om bidrag, Utbetalning, Återkrav, Beslut om återkrav och Redovisning. Chefen för Register- och tillsynsenheten är det för Förening, Företrädare, Bankkonto och Tillsynsärende. Chefen för Analysenheten är det för Riskindikator per förening. Informationsägaren beslutar klassningen och vad som får göras med informationen. Klassen är konfidentialitet och riktighet, och den står i myndighetens klassningsförteckning.
 
+Förening och Företrädare är resursdata. Ansökningarna hänvisar till dem, och de ligger kvar mellan ansökningarna. Bidragsenheten använder dem i Pröva en ansökan men håller dem inte rätt. Myndigheten har därför funktionen Hålla föreningsregistret aktuellt. Företrädare skapas där, och chefen för Register- och tillsynsenheten blir informationsägare för Företrädare utan att någon behöver utse hen.
+
 Förteckningen över alla föreningars företrädare är en representation av Företrädare och Förening: en Excelfil med uppgifter ur de två. Den är inget informationsobjekt. Förteckningen visar varken mindre eller mer än Företrädare. Den har därför samma konfidentialitet som Företrädare och ingen egen rad i klassningsförteckningen. Att uppgifterna är många höjer kravet på lagringsytan där förteckningen ligger.
 
 Objekten ligger i informationsområden, och varje område hör hemma i förmågan där dess förekomster skapas. Bidragsprövning har två delar, och därför består Bidragsinformation av två områden:
