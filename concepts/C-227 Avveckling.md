@@ -1,0 +1,13 @@
+---
+id: C-227
+term: Avveckling
+terms:
+  - term: Avveckling
+    language: sv
+    status: preferred
+    source: concept new
+definition: arbete som lägger ned en lösning, så att den inte längre erbjuder någon produkt
+---
+# C-227 Avveckling
+
+**Definition:** arbete som lägger ned en lösning, så att den inte längre erbjuder någon produkt
