@@ -27,5 +27,5 @@ Länken visade två fall utan svar. Det första: beslut 97 låter flera beteende
 
 - Anmärkningarna i Informationsägare (`C-167`), Processägare (`C-206`), Resursdata (`C-202`) och ansvarar för (`C-208`) länkar till skapar (`C-223`). Informationsägare (`C-167`) säger också ordningen och de två fallen.
 - Beslut 35 och 90 har fått var sin not.
-- Resursdata (`C-202`) säger att resursdata vanligen har en utsedd informationsägare, skild från processägaren. I exemplen har Företrädare och Hyresgäst samma person i båda rollerna. Om texten eller exemplen ska ändras har ett eget ärende.
+- Resursdata (`C-202`) säger att resursdata vanligen har en utsedd informationsägare, skild från processägaren. I exemplen har Företrädare och Hyresgäst samma person i båda rollerna. Om texten eller exemplen ska ändras har ärende #352.
 - #280 stängs.
