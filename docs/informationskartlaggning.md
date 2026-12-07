@@ -4,13 +4,13 @@ Metoden börjar i en karta och slutar i beslut.
 
 Informationskartläggning är ett [[C-196 Arbetssätt|arbetssätt]] för den som vill förbättra hur en verksamhet hanterar sin information. Verksamheten kartläggs en gång. Sedan går tre perspektiv igenom samma karta: informationssäkerhet, dataskydd, och offentlighet och arkiv. Varje brist som ett perspektiv hittar blir ett fynd, och varje fynd får ett beslut.
 
-Ett varv gäller ett beteende och har sju steg. Steg 1 till 3 är en [[C-107 Kartläggning|kartläggning]]. Steg 4 till 7 går igenom kartan och slutar i beslut. Sidan följer ett exempel genom alla steg: funktionen Ta fram statistik hos Myndigheten för föreningsstöd, en påhittad myndighet som fördelar statsbidrag till ideella föreningar.
+Ett varv gäller ett beteende och har sju steg. Steg 1 till 3 är en [[C-107 Kartläggning|kartläggning]]. Steg 4 till 7 går igenom kartan och slutar i beslut. Sidan följer ett exempel genom alla steg: processen Ta fram statistik hos Myndigheten för föreningsstöd, en påhittad myndighet som fördelar statsbidrag till ideella föreningar.
 
 ## Steg 1: välj ett beteende
 
 Ett varv gäller ett [[C-157 Verksamhetsbeteende|beteende]]: en [[C-130 Verksamhetsprocess|process]], en [[C-160 Handläggning|handläggning]] eller en [[C-158 Verksamhetsfunktion|funktion]]. Välj ett beteende i taget. Kartan byggs på för varje varv. Ett objekt som flera beteenden använder kommer upp i flera varv.
 
-Exempel: Myndigheten för föreningsstöd väljer funktionen Ta fram statistik. Handläggningen Pröva en ansökan är ett annat varv.
+Exempel: Myndigheten för föreningsstöd väljer processen Ta fram statistik. Handläggningen Pröva en ansökan är ett annat varv.
 
 ## Steg 2: intervjua dem som utför beteendet
 

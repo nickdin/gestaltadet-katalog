@@ -58,8 +58,11 @@ elements:
   - name: Business Process
     concepts: [C-130, C-160, C-175]
     doubtful: true
+  # ArchiMate groups behaviour by competence or resource; the catalogue says
+  # what the verksamhetsfunktion keeps in order (C-158, anmärkning).
   - name: Business Function
     concepts: [C-158]
+    doubtful: true
   - name: Business Interaction
     unmapped: true
     reason: >-

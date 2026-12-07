@@ -13,4 +13,4 @@ definition: "det beteende en samverkan utför gemensamt"
 
 ## Anmärkning
 
-Interaktion är ingen typ. Beteendet beskrivs som en process, eller som en funktion när det är en applikation eller en teknisk resurs som beter sig.
+Interaktion är ingen typ. Det en samverkan utför gemensamt ritas som det beteende det är, i sitt perspektiv.

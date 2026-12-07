@@ -17,7 +17,7 @@ Familjebegrepp; typerna är verksamhetsaktivitet ([[C-175 Verksamhetsaktivitet]]
 
 Ett steg utlöser ([[C-098 utlöser]]) nästa. Ett meddelande mellan två parter flödar till ([[C-097 flödar till]]). Ett vägskäl är ingen egen sak utan en aktivitet som använder ([[C-095 använder]]) en beslutslogik ([[C-178 Beslutslogik]]) och utlöser flera steg, med villkoret i relationens beskrivning. En parallell förgrening är flera utlöser från samma steg.
 
-Sorten av steg är ingen typ utan läses ur aktivitetens relationer: tilldelas ([[C-096 tilldelas]]) en roll, använder en applikationstjänst utan att någon roll tilldelas, använder en beslutslogik, utlöser en process eller en handläggning.
+Sorten av steg är ingen typ utan läses ur aktivitetens relationer: en roll tilldelas ([[C-096 tilldelas]]) den, den använder en applikationstjänst utan att någon roll tilldelas, den använder en beslutslogik, eller den utlöser en process eller en handläggning.
 
 ## Motsvarigheter
 

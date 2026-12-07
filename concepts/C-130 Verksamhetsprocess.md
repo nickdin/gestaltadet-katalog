@@ -15,9 +15,9 @@ generic: "[[C-070 Process]]"
 
 ## Anmärkning
 
-En verksamhetsprocess har en början och ett slut, och namnet säger vad processen åstadkommer. Den namnges med ett verb i infinitiv följt av objektet: Ta fram årsredovisningen, Producera statistik, Göra dataskyddsbedömning. Det som inte går att namnge så är ingen process. Arbete som pågår löpande, utan början och slut, är en verksamhetsfunktion ([[C-158 Verksamhetsfunktion]]), som namnges på samma sätt; typen bär skillnaden.
+En verksamhetsprocess har en början och ett slut, och namnet säger vad processen åstadkommer. Den namnges med ett verb i infinitiv följt av objektet: Ta fram årsredovisningen, Producera statistik, Göra dataskyddsbedömning. Det som inte går att namnge så är ingen process. Arbete som håller något i ett önskat skick och aldrig blir färdigt är en verksamhetsfunktion ([[C-158 Verksamhetsfunktion]]), som namnges på samma sätt; typen bär skillnaden.
 
-En process är ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]): den har en egen start, en händelse som sätter igång den, och ett eget resultat som någon utanför kedjan tar emot. Det som saknar endera är en verksamhetsaktivitet ([[C-175 Verksamhetsaktivitet]]) i någon annan process.
+En process är ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]). Den startar med en händelse och slutar i ett resultat, och stegens ordning är bestämd i förväg. Stegen är verksamhetsaktiviteter ([[C-175 Verksamhetsaktivitet]]), odelade stycken arbete. Hos Myndigheten för föreningsstöd är Fördela ansökningarna på handläggare ett steg i processen Genomföra ansökningsomgången. En process som saknar egen start, eller vars resultat ingen utanför tar emot, ritas på processkartan inuti det beteende som rymmer den.
 
 Resultatet är det verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]) processen lämnar ifrån sig. Den som tar emot det finns utanför processen själv. Resultat är inget eget begrepp och får ingen egen relation: det läses ur att processen skriver objektet ([[C-101 har åtkomst till]]). Ett resultat kan höra till en produkt ([[C-014 Produkt]]) eller sakna produkt.
 
