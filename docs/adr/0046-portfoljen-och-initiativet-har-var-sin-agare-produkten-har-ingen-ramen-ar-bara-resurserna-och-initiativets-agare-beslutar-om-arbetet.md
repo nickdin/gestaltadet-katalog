@@ -2,6 +2,8 @@
 
 *Ram (`C-210`) har fått en ny definition: styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod. Att ramen bara gäller resurserna står kvar ([[0093-nio-fynd-om-ansvar-mandat-ram-och-agande-avgors-arkitekturansvaret-ar-inget-mandat-och-ramen-ar-ett-styrmedel-om-resurser|beslut 93]]).*
 
+*Vidmakthållande, vidareutveckling, nyutveckling, avveckling och innovation är egna begrepp sedan [[0107-arbetet-med-en-losning-ar-av-fem-slag-som-skiljs-pa-vad-arbetet-gor-med-losningen-ett-byte-av-uttjant-teknik-ar-vidmakthallande-och-losningen-har-fyra-faser|beslut 107]]. Ett byte av uttjänt teknik är vidmakthållande och ingen vidareutveckling, och vidmakthållande kan göras som ett initiativ.*
+
 Beslutat av Nicklas 12 november 2026, när katalogen kallade portföljen, initiativet och produkten styrobjekt utan att säga vem som äger dem.
 
 [[0047-en-sorts-verksamhetsdoman-med-utformning-och-produktion-losningen-innehaller-utformningen-allt-utforande-ar-produktion-och-leveransprodukten-ar-det-mottagaren-producerar-med|Beslut 47]] ändrar tre punkter här: produktslaget avgör inte var lösningen hör hemma, portföljen ställer lösningarnas ramar för ändring mot initiativ, och löftet till mottagaren delas mellan lösningsägaren och linjechefen.

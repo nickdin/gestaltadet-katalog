@@ -40,7 +40,7 @@ Objektforumet är två olika saker, och snittet avgör vilken. Äger var sida en
 
 ## Motsvarigheter
 
-Förvaltningsobjektet i en förvaltningsmodell byggd på pm3 är en lösning, inte en produkt. Det pm3 kallar förvaltning är vidmakthållande och vidareutveckling inom lösningens ram. Orden förklaras i Initiativ ([[C-012 Initiativ]]).
+Förvaltningsobjektet i en förvaltningsmodell byggd på pm3 är en lösning, inte en produkt. Det pm3 kallar förvaltning är vidmakthållande och vidareutveckling inom lösningens ram. Orden förklaras i Vidmakthållande ([[C-224 Vidmakthållande]]) och Vidareutveckling ([[C-225 Vidareutveckling]]).
 
 I pm3 har förvaltningsobjektet två objektägare. Katalogens lösning har en ägare, lösningsägaren, som har mandatet över lösningen. pm3 delar ägandet längs komponentaxeln. En objektägare från verksamheten äger beteende och information, en från IT äger tekniken, och objektet är ett överlapp mellan dem. Då äger var och en sina komponenter. Men det enda som gör komponenterna till en lösning är att de hänger ihop, och det äger ingen. Överlappet är ett forum ([[C-156 Forum]]). Ett forum kan komma överens men inte besluta, och styrning förutsätter mandat ([[C-002 Styrning]]). Delat arbete inuti lösningen är inget problem. Delat mandat över lösningen gör den ostyrbar. Därför står en lösningsägare över processägaren, informationsägaren och systemägaren.
 

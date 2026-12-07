@@ -1,5 +1,7 @@
 # Ett regeringsuppdrag är ett initiativ när det förändrar verksamheten och annars ett ärende, slaget följer mottagaren och inte beställaren, och avveckling är ett initiativ
 
+*De fem orden är egna begrepp sedan [[0107-arbetet-med-en-losning-ar-av-fem-slag-som-skiljs-pa-vad-arbetet-gor-med-losningen-ett-byte-av-uttjant-teknik-ar-vidmakthallande-och-losningen-har-fyra-faser|beslut 107]]. De är slag av arbete med en lösning, inte slag av initiativ.*
+
 Beslutat av Nicklas 5 december 2026, när anmärkningen till Initiativ (`C-012`) kallade utredningen av ett regeringsuppdrag en verksamhetsprodukt, fast [[0086-produkt-har-ett-tredje-slag-bedomningsunderlag-verksamhetsprodukten-gar-till-dem-organisationen-finns-till-for-och-en-intern-produkt-ar-leveransprodukt-eller-bedomningsunderlag|beslut 86]] hade gjort rapporten till regeringen till ett bedömningsunderlag.
 
 ## Sammanhang

@@ -94,22 +94,28 @@ Hur en målarkitektur säger att en sak blir en annan sak: ett nytt element som 
 
 ### Förvaltning och förändring
 
-Fem vanliga ord som inte är begrepp i katalogen. De förklaras tillsammans i Initiativ (C-012), där gränserna mellan dem står (beslut 46 och 99).
+Fem slag av arbete med en lösning, och lösningens faser. Slagen skiljs på vad arbetet gör med lösningen (beslut 107).
 
-**Vidmakthållande**:
-Att hålla en lösning i det skick den har: drift, support och rättningar. Produkterna består så länge lösningen erbjuder dem (beslut 94). Det har inget slut och är inget initiativ. Drift och support är produktion. Rättningar av lösningen ändrar utformningen, och lösningens ram betalar dem (beslut 47).
+**Vidmakthållande (C-224)**:
+Arbete som håller en lösning i det skick den ska ha: drift, support, rättningar och byte av uttjänt teknik. Oftast löpande, ibland ett initiativ. Drift och support är produktion. Rättningar och teknikbyten ändrar utformningen, och lösningens ram betalar dem (beslut 47). Ingen vidmakthåller en produkt (beslut 94).
 
-**Vidareutveckling**:
-Ett initiativ som ändrar en lösning som finns. Byte av uttjänt teknik hör hit, för lösningen är densamma efteråt.
+**Vidareutveckling (C-225)**:
+Arbete som ändrar vad en lösning som finns ska göra eller hur väl. Alltid ett initiativ, också när det är litet.
 
-**Nyutveckling**:
-Ett initiativ som lämnar en lösning som inte fanns. Den blivande lösningsägaren utses när initiativet startar.
+**Nyutveckling (C-226)**:
+Arbete som skapar en lösning som inte fanns. Alltid ett initiativ. Den blivande lösningsägaren utses när initiativet startar.
 
-**Avveckling**:
-Ett initiativ som lämnar en lösning som inte längre finns. Att ta bort en produkt ur en lösning som står kvar är vidareutveckling.
+**Avveckling (C-227)**:
+Arbete som lägger ned en lösning. Alltid ett initiativ. Att ta bort en produkt ur en lösning som står kvar är vidareutveckling.
 
-**Innovation**:
-Ett initiativ som prövar en idé och lämnar kunskap: en bedömning som leder till ett styrbeslut om att gå vidare eller låta bli. Försöket gör det nya i liten skala. En analys på beställning beskriver bara och är ett ärende i en handläggning, inget initiativ.
+**Innovation (C-228)**:
+Arbete som prövar en idé om en lösning i liten skala och lämnar en bedömning av om idén ska genomföras. Alltid ett initiativ. En analys på beställning beskriver bara och är ett ärende i en handläggning.
+
+**Fas (C-229)**:
+Skede i en lösnings liv: under uppbyggnad, i förvaltning, under avveckling eller avvecklad. Bara en lösning har fas. Fasen säger något om lösningen, och slaget säger något om arbetet.
+
+**Arbete med en lösning**:
+Det de fem slagen är slag av. Inget eget begrepp. Uppräkningen står i Fas (C-229).
 
 ### Utformning och produktion
 
