@@ -5,11 +5,11 @@ terms:
   - term: Funktion
     language: sv
     source: catalogue
-definition: "gruppering av det en aktör, en applikation eller en teknisk resurs gör, efter ett valt kriterium"
+definition: beteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
 ---
 # C-077 Funktion
 
-**Definition:** gruppering av det en aktör, en applikation eller en teknisk resurs gör, efter ett valt kriterium
+**Definition:** beteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
 
 ## Anmärkning
 
