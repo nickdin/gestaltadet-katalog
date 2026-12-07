@@ -30,8 +30,8 @@
 # (C-139, C-140), and the deployment chapter follows `archimate.yaml`: Node,
 # Device, ExecutionEnvironment, Artifact. Generalization, Realization,
 # Composition, Aggregation and Association land on their relation types;
-# Usage is använder (C-095), «refine» förfinar (C-103), «derive» härleds ur
-# (C-064). Interactions, packages, profiles, templates, instances and
+# Usage is använder (C-095), «create» from an Activity to a Class skapar
+# (C-223), «refine» förfinar (C-103), «derive» härleds ur (C-064). Interactions, packages, profiles, templates, instances and
 # operations are the inside, unmapped with that reason.
 
 elements:
@@ -604,7 +604,16 @@ relationships:
   - name: Usage «call»
     unmapped: true
     reason: one operation calls another, the inside
-  - name: Usage «create»
+  # skapar (C-223): UML's standard profile defines «Create» on a Usage as
+  # "the client classifier creates instances of the supplier classifier"
+  # (22.3), the catalogue's own definition. The client is the Activity, the
+  # behaviour, and the supplier the Class whose instances it creates.
+  # ObjectFlow stays har åtkomst till (C-101) alone, so one relation has one
+  # row. What is lost: an activity diagram shows no flow to the object the
+  # activity creates; the creating is read in the class diagram.
+  - name: Usage «create» from an Activity to a Class
+    concepts: [C-223]
+  - name: Usage «create» between other classifiers
     unmapped: true
     reason: as Usage «call»
   - name: Usage «instantiate»
@@ -844,11 +853,6 @@ unmapped-concepts:
       UML holds no relationship from a service to its interface: the services
       are the Interface's operations, and the component that provides the
       interface består av (C-062) it
-  - id: C-223
-    reason: >-
-      skapar joined the catalogue on 2026-12-04 and has not been read against
-      this table's source; no row is claimed for it until it has
-      (gestaltadet-katalog #279)
   - id: C-198
     reason: >-
       an informationsområde is a grouping of informationsobjekt with no

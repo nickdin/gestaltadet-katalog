@@ -225,3 +225,9 @@ unmapped-concepts:
       krav is a kind of regel (C-020) and is reached through
       the business rule rows; SBVR has no concept of its own for a rule on
       the styrobjekt's properties
+  - id: C-223
+    reason: >-
+      skapar goes from a behaviour to the object it creates. SBVR describes
+      what is known, not what is done (24.2.1.2), and has no behaviour; that a
+      behaviour creates an object can only be said as a verb concept in a
+      vocabulary of one's own

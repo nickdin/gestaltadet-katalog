@@ -317,8 +317,15 @@ relationships:
   # it is the provider's writing and the recipient's reading access to the
   # item; the arrow is the program's conclusion from the two, never a stored
   # flödar till (C-097), which carries only what is no element.
+  # The activity-to-activity flow has two concepts: har åtkomst till (C-101)
+  # and skapar (C-223). VDML says activities "produce or modify" what flows
+  # (7.2.1.2), one arrow for both, so skapar is drawn as the provider's side
+  # of the flow. Two things are lost: a VDML reader cannot tell the item an
+  # activity creates from one it only changes, and an item that never leaves
+  # the behaviour that creates it cannot be shown, because a flow needs a
+  # recipient. A flow from another tool becomes C-101, the first listed.
   - name: DeliverableFlow from Activity to Activity
-    concepts: [C-101]
+    concepts: [C-101, C-223]
   - name: DeliverableFlow between Parties
     concepts: [C-101]
   - name: DeliverableFlow carries BusinessItem

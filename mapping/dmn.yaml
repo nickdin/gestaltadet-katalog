@@ -54,4 +54,9 @@ relationships:
   - name: Association
     concepts: [C-099]
 
-unmapped-concepts: []
+unmapped-concepts:
+  - id: C-223
+    reason: >-
+      skapar says that a behaviour creates the instances of an object. A DMN
+      decision is free of side effects (5.2.2): it works out a value and writes
+      nothing, and no requirement runs from a decision to data

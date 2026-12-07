@@ -133,3 +133,7 @@ unmapped-concepts:
     reason: >-
       an uppgift is a concept and no element; it is reached through the
       ItemComponent row
+  - id: C-223
+    reason: >-
+      skapar goes from a behaviour to the object it creates. SDMN has no
+      behaviour: every connector runs from one DataItem to another (10.3.1)

@@ -352,9 +352,12 @@ unmapped-concepts:
       against this table's source; no row is claimed for it until it has
   - id: C-223
     reason: >-
-      skapar joined the catalogue on 2026-12-04 and has not been read against
-      this table's source; no row is claimed for it until it has
-      (gestaltadet-katalog #279)
+      skapar says that a behaviour creates the instances of an object. The
+      ARIS Method Manual connects a function to data with has as output and
+      creates output to, which say that the function hands something over,
+      not that it creates the instances; and this table has no row for the
+      verksamhetsobjekt (C-159) or the informationsobjekt (C-060) the
+      relation would end on, until a real export has been read
   - id: C-198
     reason: >-
       an informationsområde is a grouping of informationsobjekt with no

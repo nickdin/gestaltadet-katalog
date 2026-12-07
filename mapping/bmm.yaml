@@ -242,3 +242,9 @@ unmapped-concepts:
       the document a styrmedel or an ändamål stands in; BMM has no carrier,
       and its Regulation row names the bärare only as the law of a higher
       level
+  - id: C-223
+    reason: >-
+      skapar ends on a verksamhetsobjekt (C-159) or an informationsobjekt
+      (C-060), and BMM has neither. Its business process delivers offering
+      (8.6.3) ends on the offering, a produkt (C-014), and says that the
+      process delivers it, not that it creates an object

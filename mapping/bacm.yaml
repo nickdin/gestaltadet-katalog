@@ -312,8 +312,14 @@ relationships:
   # An outcome between activities is a verksamhetsobjekt in a state, and a
   # state is an element: the pair of accesses, the first behaviour writing
   # the object and the next reading it, never flödar till.
+  # The output row has two concepts: har åtkomst till (C-101) and skapar
+  # (C-223). BACM lets a process point at an outcome, a state of an object,
+  # never at the object (7.3.2.12.1), and its own examples are changes to
+  # objects that already exist. What is lost: an outcome that says the
+  # object now exists looks like any other outcome. An output from another
+  # tool becomes C-101, the first listed.
   - name: Outcome output of AbstractProcess
-    concepts: [C-101]
+    concepts: [C-101, C-223]
   - name: Outcome input to AbstractProcess
     concepts: [C-101]
   - name: InformationItem informs AbstractCapability

@@ -88,4 +88,11 @@ relationships:
   - name: Association
     concepts: [C-099]
 
-unmapped-concepts: []
+unmapped-concepts:
+  - id: C-223
+    reason: >-
+      skapar says which behaviour creates the instances of an object. CMMN's
+      create is an event on the case file item (5.4.6.2): an on-part runs from
+      the item to the task its creation triggers, never from the task that
+      created it. A task's output parameter has no symbol and does not say
+      whether the task creates the item or changes it (5.4.10)

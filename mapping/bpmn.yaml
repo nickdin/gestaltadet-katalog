@@ -101,8 +101,15 @@ relationships:
   # an element of the layer, the pair of accesses instead.
   - name: Message Flow
     concepts: [C-097]
+  # Data Association has two concepts: har åtkomst till (C-101) and skapar
+  # (C-223). BPMN only says that an activity's output is copied into the
+  # data object (10.4.1); nothing separates creating from changing, so both
+  # are drawn as a Data Output Association, skapar as a writing one. What is
+  # lost: a BPMN reader cannot tell the object a behaviour creates from one
+  # it only changes. A Data Association from another tool becomes C-101, the
+  # first listed.
   - name: Data Association
-    concepts: [C-101]
+    concepts: [C-101, C-223]
   - name: Association
     concepts: [C-099]
 
