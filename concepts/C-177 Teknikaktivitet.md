@@ -6,14 +6,14 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: avgränsat stycke arbete som en teknisk resurs utför som ett steg i ett teknikbeteende
+definition: odelat stycke arbete som en teknisk resurs utför som ett steg i ett teknikbeteende
 kind: element-type
 generic: '[[C-126 Aktivitet]]'
 partitive: '[[C-180 Teknikbeteende]]'
 ---
 # C-177 Teknikaktivitet
 
-**Definition:** avgränsat stycke arbete som en teknisk resurs utför som ett steg i ett teknikbeteende
+**Definition:** odelat stycke arbete som en teknisk resurs utför som ett steg i ett teknikbeteende
 
 ## Anmärkning
 
