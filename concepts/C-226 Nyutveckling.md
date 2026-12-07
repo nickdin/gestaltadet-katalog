@@ -7,6 +7,9 @@ terms:
     status: preferred
     source: concept new
 definition: arbete som skapar en lösning som inte fanns
+associative:
+  - concept: '[[C-055 Lösning]]'
+    label: skapar
 ---
 # C-226 Nyutveckling
 
