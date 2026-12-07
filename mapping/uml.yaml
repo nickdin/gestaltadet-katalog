@@ -115,7 +115,8 @@ elements:
   # lollipop: the gränssnitt where its services are made available.
   # Applikationsgränssnitt when a Component gives it, teknikgränssnitt when
   # a Node or ExecutionEnvironment does. Its operations are the services the
-  # gränssnitt makes available, text.
+  # gränssnitt makes available: a tjänst with its own element nås genom
+  # (C-230) the gränssnitt, the rest are text.
   - name: Interface
     concepts: [C-139, C-140]
   - name: Signal
@@ -583,8 +584,9 @@ relationships:
   - name: ComponentRealization
     concepts: [C-094]
   # A component or node provides an interface: the gränssnitt is a part
-  # of it, as ArchiMate composes the interface into the component; the
-  # services the interface declares are the gränssnitt's text.
+  # of it, as ArchiMate composes the interface into the component; a
+  # service the interface declares nås genom (C-230) the gränssnitt when the
+  # tjänst is an element, and is the gränssnitt's text otherwise.
   - name: InterfaceRealization
     concepts: [C-062]
   - name: Component or Node owns Port
@@ -643,7 +645,9 @@ relationships:
     unmapped: true
     reason: an uppgift (C-161) with that format or värdemängd (C-197), no relation
   # The assembly connector between a required and a provided interface:
-  # the requiring applikation använder the gränssnitt.
+  # the requiring applikation använder the gränssnitt. The store draws that
+  # only beside the named tjänst, when the tjänst has several gränssnitt
+  # (beslut 109).
   - name: Connector
     concepts: [C-095]
   - name: Connector of kind delegation
@@ -835,6 +839,11 @@ unmapped-concepts:
     reason: UML has no styrmedel
   - id: C-208
     reason: UML has no ownership relationship; ansvarar för is the store's own
+  - id: C-230
+    reason: >-
+      UML holds no relationship from a service to its interface: the services
+      are the Interface's operations, and the component that provides the
+      interface består av (C-062) it
   - id: C-223
     reason: >-
       skapar joined the catalogue on 2026-12-04 and has not been read against

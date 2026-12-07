@@ -392,6 +392,12 @@ unmapped-concepts:
       stages, VDML's ValueDefinition, ValuePropositionComponent and ValueAdd;
       ArchiMate's Value lies in the motivation layer outside the core this
       table covers and gets its row when the table is reviewed
+  - id: C-230
+    reason: >-
+      nås genom goes from the tjänst to the gränssnitt that makes it
+      available; ArchiMate says the same with Assignment from the interface to
+      the service, the opposite direction, and an export turns no relation
+      round, so no row is claimed
   - id: C-223
     reason: >-
       skapar joined the catalogue on 2026-12-04 and has not been read against
