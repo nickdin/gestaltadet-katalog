@@ -24,7 +24,7 @@ En tekniktjänst realiseras av ([[C-094 realiseras av]]) den plattform ([[C-072 
 
 En tekniktjänst behöver ingen plattform eller nod i lagret. Anta att myndigheten känner Webbhotell ur avtalet och inte ritar leverantörens nod. Tjänsten står då utan nod.
 
-En applikation ([[C-071 Applikation]]) använder ([[C-095 använder]]) tekniktjänsten. Föreningsregistret använder Databaslagring, och Föreningsportalen använder Webbhotell. Anta att IT byter databasprodukt. Lagret visar då vilka applikationer som berörs. Ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]) använder ingen tekniktjänst: en handläggare möter tekniken genom en applikation.
+En applikation ([[C-071 Applikation]]) använder ([[C-095 använder]]) tekniktjänsten. Föreningsregistret använder Databaslagring, och Föreningsportalen använder Webbhotell. Anta att IT byter databasprodukt. Lagret visar då vilka applikationer som berörs. Är ingen tekniktjänst namngiven använder applikationen plattformen eller noden direkt, som Ekonomisystemet använder plattformen i datahallen. Ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]) använder ingen tekniktjänst: en handläggare möter tekniken genom en applikation.
 
 ## Motsvarigheter
 

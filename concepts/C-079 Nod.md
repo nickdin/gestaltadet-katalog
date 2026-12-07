@@ -15,6 +15,10 @@ generic: "[[C-122 Resurs]]"
 
 ## Anmärkning
 
+En applikation ([[C-071 Applikation]]) använder ([[C-095 använder]]) noden den körs på, när ingen tekniktjänst ([[C-129 Tekniktjänst]]) är namngiven. Styr- och övervakningssystemet hos Brinkstadsbostäder körs lokalt i varje undercentral. Undercentralen är utrustning ([[C-090 Utrustning]]), och datorn i den är en nod. Systemet använder noden i varje undercentral.
+
+Teknisk infrastruktur som flera lösningar ([[C-055 Lösning]]) körs på är en plattform ([[C-072 Plattform]]).
+
 ## Motsvarigheter
 
 Motsvarar ArchiMates Node, delat med [[C-072 Plattform]]; raden är markerad som tveksam i mappningstabellen för ArchiMate.
