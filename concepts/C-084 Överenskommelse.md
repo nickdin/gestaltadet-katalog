@@ -28,4 +28,4 @@ Parterna i en överenskommelse är namngivna. En målgrupp ([[C-145 Målgrupp]])
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Contract.
+Motsvarar ArchiMate 3.2:s Contract.
