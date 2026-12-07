@@ -5,11 +5,11 @@ terms:
   - term: Aktivitet
     language: sv
     source: catalogue
-definition: avgränsat stycke arbete som utförs som ett steg i ett beteende
+definition: odelat stycke arbete som utförs som ett steg i ett beteende
 ---
 # C-126 Aktivitet
 
-**Definition:** avgränsat stycke arbete som utförs som ett steg i ett beteende
+**Definition:** odelat stycke arbete som utförs som ett steg i ett beteende
 
 ## Anmärkning
 
