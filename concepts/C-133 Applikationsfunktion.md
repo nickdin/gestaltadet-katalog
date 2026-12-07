@@ -5,13 +5,13 @@ terms:
   - term: Applikationsfunktion
     language: sv
     source: catalogue
-definition: "funktion som grupperar det en applikation gör"
+definition: funktion som en applikation utför
 kind: element-type
 generic: "[[C-077 Funktion]]"
 ---
 # C-133 Applikationsfunktion
 
-**Definition:** funktion som grupperar det en applikation gör
+**Definition:** funktion som en applikation utför
 
 ## Anmärkning
 
