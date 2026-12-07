@@ -11,6 +11,7 @@ kind: element-type
 associative:
   - concept: '[[C-135 Verksamhetshändelse]]'
     label: nås genom en
+partitive: '[[C-159 Verksamhetsobjekt]]'
 ---
 # C-182 Tillstånd
 
