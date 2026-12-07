@@ -11,6 +11,8 @@ generic: "[[C-075 Tjänst]]"
 associative:
   - concept: '[[C-157 Verksamhetsbeteende]]'
     label: realiseras av
+  - concept: '[[C-138 Verksamhetsgränssnitt]]'
+    label: nås genom
 ---
 # C-127 Verksamhetstjänst
 
