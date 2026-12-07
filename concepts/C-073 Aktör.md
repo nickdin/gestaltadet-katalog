@@ -10,6 +10,8 @@ kind: element-type
 associative:
   - concept: "[[C-032 Arkitekturobjekt]]"
     label: är leverantör till
+  - concept: '[[C-138 Verksamhetsgränssnitt]]'
+    label: består av
 ---
 # C-073 Aktör
 
