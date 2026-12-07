@@ -12,6 +12,7 @@ Innan en källa läggs in läser vi dess villkor. Säger villkoren inget om deln
 |---|---|---|---|---|
 | ArchiMate 4 Specification, dokumentnummer C260 | april 2026 | The Open Group | `ej-delbara/ArchiMate-4-Specification.pdf` | Bara The Open Group får sprida den. |
 | ArchiMate 3.2 Specification, dokumentnummer C226 | oktober 2022 | The Open Group | `ej-delbara/ArchiMate-3.2-Specification.pdf` | Ingen del får återges utan The Open Groups tillstånd. Utskriven till PDF från webbutgåvan på pubs.opengroup.org den 5 december 2026. |
+| Artiklarna i kategorin Informationsarkitektur på irm.se, 135 artiklar med bilder, bland dem Kategorisering av data för Data Management (2023-12-14) | hämtade 7 december 2026 | IRM AB | `ej-delbara/irm/` | Sidfoten säger att alla rättigheter förbehålls. Sidorna säger inget om delning. |
 
 ## Får delas
 
