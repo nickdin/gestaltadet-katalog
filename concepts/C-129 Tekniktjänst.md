@@ -13,6 +13,8 @@ associative:
     label: realiseras av
   - concept: '[[C-079 Nod]]'
     label: realiseras av
+  - concept: '[[C-140 Teknikgränssnitt]]'
+    label: nås genom
 ---
 # C-129 Tekniktjänst
 
