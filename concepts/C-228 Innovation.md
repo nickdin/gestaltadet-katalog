@@ -12,6 +12,8 @@ associative:
     label: prövar en idé om
   - concept: '[[C-012 Initiativ]]'
     label: görs som
+  - concept: '[[C-185 Bedömning]]'
+    label: lämnar
 ---
 # C-228 Innovation
 
