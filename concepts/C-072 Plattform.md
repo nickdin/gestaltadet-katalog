@@ -8,6 +8,9 @@ terms:
 definition: teknisk infrastruktur som flera lösningar körs på
 kind: element-type
 generic: "[[C-122 Resurs]]"
+associative:
+  - concept: '[[C-140 Teknikgränssnitt]]'
+    label: består av
 ---
 # C-072 Plattform
 
