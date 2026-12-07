@@ -6,13 +6,13 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: verksamhetsbeteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
+definition: funktion som aktörer i verksamheten utför
 kind: element-type
 generic: "[[C-077 Funktion]]"
 ---
 # C-158 Verksamhetsfunktion
 
-**Definition:** verksamhetsbeteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
+**Definition:** funktion som aktörer i verksamheten utför
 
 ## Anmärkning
 
