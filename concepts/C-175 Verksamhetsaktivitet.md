@@ -6,7 +6,7 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: avgränsat stycke arbete som en aktör i verksamheten utför som ett steg i ett verksamhetsbeteende
+definition: odelat stycke arbete som en aktör i verksamheten utför som ett steg i ett verksamhetsbeteende
 kind: element-type
 generic: '[[C-126 Aktivitet]]'
 partitive: '[[C-157 Verksamhetsbeteende]]'
@@ -18,7 +18,7 @@ associative:
 ---
 # C-175 Verksamhetsaktivitet
 
-**Definition:** avgränsat stycke arbete som en aktör i verksamheten utför som ett steg i ett verksamhetsbeteende
+**Definition:** odelat stycke arbete som en aktör i verksamheten utför som ett steg i ett verksamhetsbeteende
 
 ## Anmärkning
 
