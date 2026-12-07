@@ -11,6 +11,9 @@ terms:
 definition: "gränssnitt där en aktör gör verksamhetstjänster tillgängliga"
 kind: element-type
 generic: "[[C-076 Gränssnitt]]"
+associative:
+  - concept: '[[C-139 Applikationsgränssnitt]]'
+    label: realiseras av
 ---
 # C-138 Verksamhetsgränssnitt
 
