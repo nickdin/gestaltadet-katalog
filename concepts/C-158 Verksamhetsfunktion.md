@@ -6,13 +6,13 @@ terms:
     language: sv
     status: preferred
     source: concept new
-definition: gruppering av det aktörer i verksamheten gör, efter kompetens eller resurs, utan början och slut
+definition: verksamhetsbeteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
 kind: element-type
 generic: "[[C-077 Funktion]]"
 ---
 # C-158 Verksamhetsfunktion
 
-**Definition:** gruppering av det aktörer i verksamheten gör, efter kompetens eller resurs, utan början och slut
+**Definition:** verksamhetsbeteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
 
 ## Anmärkning
 
