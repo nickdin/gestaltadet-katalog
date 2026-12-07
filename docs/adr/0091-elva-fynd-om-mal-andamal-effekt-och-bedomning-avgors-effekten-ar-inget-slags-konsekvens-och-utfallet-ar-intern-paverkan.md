@@ -2,6 +2,8 @@
 
 Beslutat av Nicklas 4 december 2026, när granskningen i #43 hade hittat elva ställen där texterna om mål, ändamål, effekt och bedömning sade emot varandra eller emot begreppens relationer.
 
+*En lösnings ändamål får härledas också ur ändamål hos det som domänen ingår i, och relationen härleds ur från Ändamål (`C-022`) till sig självt har fått sina gränser ([[0106-andamal-harleds-bara-ur-andamal-hogre-upp-far-hoppa-over-led-och-har-alltid-minst-ett-ursprung|beslut 106]]).*
+
 ## Sammanhang
 
 Ärende #63 samlade tolv fynd ur granskningen. Ett av dem, att Princip (`C-018`) saknade relation till Konsekvens (`C-023`), avgjordes redan i [[0038-styrobjektet-tjanar-andamalet-kravet-arver-sitt-ursprung-fran-regeln-principen-anger-sina-konsekvenser-och-ritningarna-far-visa-arvda-relationer|beslut 38]]. Samma beslut lät frågan om Effekt (`C-024`) är ett slags Konsekvens vänta hit.
