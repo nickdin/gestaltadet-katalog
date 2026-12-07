@@ -2,6 +2,8 @@
 
 *Meningen att funktionen har varken start eller slut gäller inte längre. Verksamhetsfunktion (`C-158`) håller något i ett önskat skick och blir aldrig färdig, och arbetet i den börjar och slutar ([[0104-verksamhetsfunktionen-haller-nagot-i-skick-steget-ar-odelat-och-far-delas-och-processagaren-arvs-langs-aggregerar|beslut 104]]).*
 
+*Funktion (`C-077`) är inte längre en gruppering efter kompetens eller resurs. En funktion håller något i ett önskat skick, i alla tre perspektiv ([[0105-funktion-haller-nagot-i-skick-i-alla-tre-perspektiv-och-modulen-ar-applikationens-insida|beslut 105]]).*
+
 Beslutat av Nicklas 19 oktober 2026, när han frågade om process, ärende och funktion är tre företeelser av samma rang. Beslutet kom i samma samtal som [[0014-processerna-ar-organisationens-och-kartan-delas-per-process|beslut 14]] och ändrar [[0012-processer-namnges-med-verb-i-infinitiv-och-objekt|beslut 12]]:s led om löpande ansvar: ett löpande ansvar är ingen förmåga.
 
 ## Sammanhang

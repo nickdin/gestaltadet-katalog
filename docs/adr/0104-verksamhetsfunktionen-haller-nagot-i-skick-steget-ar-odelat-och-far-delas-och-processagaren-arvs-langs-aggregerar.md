@@ -2,6 +2,8 @@
 
 Beslutat av Nicklas 7 december 2026, i grillningen av #66, när elva fynd om verksamhetsbeteendet visade att definitionerna inte räckte för att skilja en funktion från en process och ett steg från ett beteende.
 
+*Definitionen av Verksamhetsfunktion (`C-158`) står inte längre i begreppet självt. Funktion (`C-077`) bär skicket, och `C-158` säger "funktion som aktörer i verksamheten utför". Punkten under Konsekvenser om att Funktion (`C-077`) inte är ändrad gäller inte längre ([[0105-funktion-haller-nagot-i-skick-i-alla-tre-perspektiv-och-modulen-ar-applikationens-insida|beslut 105]]).*
+
 ## Sammanhang
 
 Granskningen i #43 gav elva fynd om Verksamhetsbeteende (`C-157`) och dess grannar. Fynden gällde tre saker. Det första var hur ett beteende rymmer sina steg och andra beteenden, och vad det gör med regeln att processägaren ärvs. Det andra var regeln ur [[0014-processerna-ar-organisationens-och-kartan-delas-per-process|beslut 14]] att det som saknar egen start eller eget resultat är en aktivitet, fast Verksamhetsfunktion (`C-158`) saknar båda. Det tredje var enskilda ord och exempel.
