@@ -7,6 +7,9 @@ terms:
     status: preferred
     source: concept new
 definition: arbete som lägger ned en lösning, så att den inte längre erbjuder någon produkt
+associative:
+  - concept: '[[C-055 Lösning]]'
+    label: lägger ned
 ---
 # C-227 Avveckling
 
