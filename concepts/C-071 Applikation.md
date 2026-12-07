@@ -17,6 +17,8 @@ associative:
     label: använder
   - concept: '[[C-072 Plattform]]'
     label: använder
+  - concept: '[[C-079 Nod]]'
+    label: använder
 ---
 # C-071 Applikation
 
