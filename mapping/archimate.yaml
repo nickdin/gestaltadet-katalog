@@ -67,8 +67,8 @@ elements:
     unmapped: true
     reason: >-
       interaktion (C-083) is a plain concept with no types: the behaviour a
-      collaboration performs together is described as a process, or for an
-      application or a technical resource as a function
+      collaboration performs together is drawn as the behaviour it is, in
+      its own perspective
   - name: Business Event
     concepts: [C-135]
   - name: Business Service
@@ -89,14 +89,18 @@ elements:
     concepts: [C-142]
   - name: Application Interface
     concepts: [C-139]
+  # ArchiMate says only that the function is automated behaviour an
+  # application component performs; the catalogue says what the
+  # applikationsfunktion keeps in order (C-133, anmärkning).
   - name: Application Function
     concepts: [C-133]
+    doubtful: true
   - name: Application Interaction
     unmapped: true
     reason: >-
       interaktion (C-083) is a plain concept with no types: the behaviour a
-      collaboration performs together is described as a process, or for an
-      application or a technical resource as a function
+      collaboration performs together is drawn as the behaviour it is, in
+      its own perspective
   # An applikationsaktivitet (C-176) is written out as an
   # Application Process, as the verksamhetsaktivitet is above.
   - name: Application Process
@@ -125,8 +129,12 @@ elements:
     concepts: [C-089]
   - name: Communication Network
     concepts: [C-088]
+  # ArchiMate calls the function a collection of technology behaviour; the
+  # catalogue says what the teknikfunktion keeps in order (C-134,
+  # anmärkning).
   - name: Technology Function
     concepts: [C-134]
+    doubtful: true
   # A teknikaktivitet (C-177) is written out as a Technology
   # Process, as the verksamhetsaktivitet is above.
   - name: Technology Process
@@ -136,8 +144,8 @@ elements:
     unmapped: true
     reason: >-
       interaktion (C-083) is a plain concept with no types: the behaviour a
-      collaboration performs together is described as a process, or for an
-      application or a technical resource as a function
+      collaboration performs together is drawn as the behaviour it is, in
+      its own perspective
   - name: Technology Event
     concepts: [C-137]
   - name: Technology Service

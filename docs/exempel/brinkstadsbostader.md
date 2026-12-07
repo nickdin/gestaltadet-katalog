@@ -178,7 +178,7 @@ Bolaget står för det fysiska, kunden och tekniken. Hämta härifrån exempel p
 - delegation (C-214) i ett aktiebolag, med vd-instruktionen och attestordningen som bärare
 - anläggning (C-091), utrustning (C-090), nod (C-079) och kommunikationsnätverk (C-088)
 - teknikfunktion (C-134) och tekniktjänst (C-129)
-- applikation (C-071) med fastighetssystemet och applikationsfunktion (C-133) med dess moduler
+- applikation (C-071) med fastighetssystemet och applikationsfunktion (C-133) med Bevaka förbrukningen i modulen Energiuppföljning
 - verksamhetstjänst köpt utifrån (C-127, C-155 är leverantör till) med störningsjouren
 - verksamhetsprocess (C-130) med Åtgärda en felanmälan, processägare (C-206) med teknisk chef för den och linjechef (C-207) med områdeskontorets chef som utför den
 - lösning (C-055) med Felhanteringen och dess lösningsägare, som håller ramen (C-210) och svarar för att utformningen klarar målet (C-209)

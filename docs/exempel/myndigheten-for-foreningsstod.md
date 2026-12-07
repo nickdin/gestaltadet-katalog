@@ -95,12 +95,12 @@ Tillgängligheten är ett krav på behandlingen, och processägaren ställer det
 ## System
 
 - **Föreningsportalen**: e-tjänsten där föreningen ansöker och kompletterar, med inloggning för företrädaren. Redovisningen lämnar föreningen i dag på blankett.
-- **Ärendesystemet**: handläggarens arbetsyta och myndighetens diarium.
+- **Ärendesystemet**: handläggarens arbetsyta och myndighetens diarium. Det diarieför inkommande handlingar och bevakar fristen i varje öppet ärende.
 - **Föreningsregistret**: föreningar, företrädare och bankkonton; hämtar folkbokföringsuppgifter från Skatteverket.
 - **Ekonomisystemet**: utbetalningar, återkrav och bokföring.
 - **Beräkningstjänsten**: räknar ut verksamhetsbidraget när Ärendesystemet anropar den. Handläggaren matar i dag in föreningens uppgifter ur registret för hand.
 
-Alla fem körs på en gemensam plattform i myndighetens datahall, utom Föreningsportalen som en leverantör driftar.
+Alla fem körs på en gemensam plattform i myndighetens datahall, utom Föreningsportalen som en leverantör driftar. Plattformen tar en säkerhetskopia varje natt.
 
 Ansökningshandläggningen är en lösning: processen Genomföra ansökningsomgången med handläggningen Pröva en ansökan, rollen Handläggare, informationsområdet Bidragsinformation och Ärendesystemet. Utbetalning ingår inte. Lösningen är beroende av den, och den ligger i lösningen Betalningshanteringen. Chefen kan skära ut Beräkningstjänsten med sina rutiner som en mindre lösning. Den heter då Beloppsuträkningen och håller Beräkningsinformation. Det är utformningen. Handläggarna själva ingår inte. Befattningen handläggare fyller rollen Handläggare, och befattningen hör till organisationen, inte till lösningen. Bidragsenhetens chef är lösningsägare och håller lösningens ram. Lösningen använder leveransprodukten Registeruppgifter om föreningar och får informationsobjektet Förening genom den. Registerförvaltningen tar fram och vidmakthåller registret, Ansökningshandläggningen ställer krav på det, och de två kan ändras var för sig. Kopplingen är lös. Myndighetens referensarkitektur antar provet för ett snitt som arkitekturprincip: en lösning har en ägare med ram, och det två lösningar delar bryts ut som en egen lösning. Referensarkitekturen antar också Gemensamt före eget: en lösning använder det som redan finns gemensamt hellre än att bygga eget. Chefen för Bidragsenheten fattar som lösningsägare valen i sin lösning och väger principerna mot varandra. Vill chefen bygga ett eget register över kontaktpersoner för att hinna före årets bidragsomgång, och ingen annan princip bär valet, är det en avvikelse. Arkitekturrådet bedömer saken och lämnar ett råd, men beslutar inte. Avvikelsen avgör generaldirektören, som gav både lösningsägaren och arkitekturstyrningen deras mandat.
 
@@ -255,6 +255,7 @@ Myndigheten står för förvaltningens mekanik. Hämta härifrån exempel på:
 - avvikelse (C-213) med det egna registret över kontaktpersoner, med ordningen i Verksamhetsstöd vid 300 anställda och med Excelfilen i grupprummet
 - bedömning (C-185) och risk (C-186) med tre fynd i Ta fram statistik
 - informationstillgång (C-166), applikation (C-071) och plattform (C-072)
+- applikationsfunktion (C-133) med Bevaka frister, applikationsprocess (C-131) med Diarieföra en inkommen handling, teknikfunktion (C-134) med Hålla data återställbara och teknikprocess (C-132) med Ta nattlig säkerhetskopia
 - målgrupp (C-145), behov (C-146), resa (C-147) och värdeerbjudande (C-148)
 
 Det fysiska, kunden i vardagen och tekniken i husen hämtas från bostadsbolaget.
