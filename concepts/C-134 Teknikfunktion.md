@@ -5,13 +5,13 @@ terms:
   - term: Teknikfunktion
     language: sv
     source: catalogue
-definition: "funktion som grupperar det en teknisk resurs gör"
+definition: funktion som en teknisk resurs utför
 kind: element-type
 generic: "[[C-077 Funktion]]"
 ---
 # C-134 Teknikfunktion
 
-**Definition:** funktion som grupperar det en teknisk resurs gör
+**Definition:** funktion som en teknisk resurs utför
 
 ## Anmärkning
 
