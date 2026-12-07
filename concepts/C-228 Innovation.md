@@ -7,6 +7,9 @@ terms:
     status: preferred
     source: concept new
 definition: arbete som prövar en idé om en lösning i liten skala och lämnar en bedömning av om idén ska genomföras
+associative:
+  - concept: '[[C-055 Lösning]]'
+    label: prövar en idé om
 ---
 # C-228 Innovation
 
