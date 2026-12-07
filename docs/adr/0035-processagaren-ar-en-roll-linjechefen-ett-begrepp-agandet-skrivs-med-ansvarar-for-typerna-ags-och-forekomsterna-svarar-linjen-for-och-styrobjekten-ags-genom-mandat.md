@@ -1,5 +1,7 @@
 # Processägaren är en roll, linjechefen ett begrepp, ägandet skrivs med ansvarar för, typerna ägs och förekomsterna svarar linjen för, och styrobjekten ägs genom mandat
 
+*Punkten "Ägaren ärvs nedåt" säger längs består av (`C-062`). Processägaren ärvs längs aggregerar (`C-100`), den relation ett beteende rymmer steg och andra beteenden med. Det som delas av beteenden med olika processägare är ett eget beteende med egen processägare ([[0104-verksamhetsfunktionen-haller-nagot-i-skick-steget-ar-odelat-och-far-delas-och-processagaren-arvs-langs-aggregerar|beslut 104]]).*
+
 *[[0100-sammanstallningen-ar-en-representation-inget-informationsobjekt-strukturen-ar-informationsagarens-och-listan-linjechefens|Beslut 100]] ändrar en punkt här. Den som upprättar en Sammanställning (`C-162`) blir inte längre dess informationsägare. Informationsägaren (`C-167`) har strukturansvaret, och Linjechefen (`C-207`) för den enhet som tar fram en lista eller rapport svarar för den.*
 
 *Två meningar gäller inte längre som de står. Lösningsägaren äger inte allt som behövs för att leverera: hen svarar för hela utformningen, och processägaren och informationsägaren svarar inför hen. Ordet systemägare står kvar i Lösning (`C-055`), och systemägaren har inget mandat över applikationen utan ansvarar för den inför lösningens ägare ([[0093-nio-fynd-om-ansvar-mandat-ram-och-agande-avgors-arkitekturansvaret-ar-inget-mandat-och-ramen-ar-ett-styrmedel-om-resurser|beslut 93]]).*

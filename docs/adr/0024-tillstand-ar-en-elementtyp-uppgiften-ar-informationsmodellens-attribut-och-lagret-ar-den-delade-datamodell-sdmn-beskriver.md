@@ -1,5 +1,7 @@
 # Tillstånd är en elementtyp, uppgiften är informationsmodellens attribut, och lagret är den delade datamodell SDMN beskriver
 
+*Jämförelsen "exklusiva delar, som processens aktiviteter" stämmer inte. Tillstånden är verksamhetsobjektets exklusiva delar. Ett steg får däremot ingå i flera beteenden, som rymmer det med aggregerar (`C-100`) ([[0104-verksamhetsfunktionen-haller-nagot-i-skick-steget-ar-odelat-och-far-delas-och-processagaren-arvs-langs-aggregerar|beslut 104]]).*
+
 *Meningen i Beslut att det är första gången ett elements inre ritas i lagret stämmer inte. Processens aktiviteter ritas som element sedan [[0022-aktivitet-och-beslutslogik-ar-elementtyper-bpmn-cmmn-och-dmn-tas-in-som-bestandsdelar-i-beteendet-med-egna-mappningstabeller|beslut 22]], och tillstånden ritas på samma sätt.*
 
 *Punkten om isCollection under Beslut gäller inte längre. Alternativet "isCollection omappad" är fortfarande avvisat, men skälet som står vid det gäller inte längre. SDMN:s isCollection pekar inte på Sammanställning (`C-162`). Det motsvarar en Representation (`C-085`): fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.*

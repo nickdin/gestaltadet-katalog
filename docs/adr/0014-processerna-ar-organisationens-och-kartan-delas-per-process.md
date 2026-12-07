@@ -1,5 +1,7 @@
 # Processerna är organisationens, och kartan delas i en översikt och en bild per process
 
+*Regeln i första punkten under Beslut, att det som saknar egen start eller eget resultat är en verksamhetsaktivitet, gäller inte längre. Ett steg är ett odelat stycke arbete. En process som saknar egen start, eller vars resultat ingen utanför tar emot, ritas inuti det beteende som rymmer den ([[0104-verksamhetsfunktionen-haller-nagot-i-skick-steget-ar-odelat-och-far-delas-och-processagaren-arvs-langs-aggregerar|beslut 104]]).*
+
 *Två förtydliganden, gjorda 12 november 2026. Avdelningens roll läses fortfarande ur relationerna, som i [[0013-processkartan-delas-in-efter-ansvarsnivaer|beslut 13]]: markeringen i översikten ritar det relationerna säger. En process där avdelningen bara deltar får en egen bild med ramen, och en rad i översikten.*
 
 Beslutat av Nicklas 19 oktober 2026, efter ett samtal om varför en avdelnings processkarta hade blivit för mastig och vad på den som var process och vad som var aktivitet. Beslutet ersätter [[0013-processkartan-delas-in-efter-ansvarsnivaer|beslut 13]] i det som rör banden.

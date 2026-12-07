@@ -1,5 +1,7 @@
 # Verksamhetsobjekt är en elementtyp, och informationsobjektet är dess informationssida
 
+*Två exempel i Beslut gäller inte längre som de står. Ett initiativ är inget verksamhetsobjekt: det en process hanterar är initiativförslaget. Verksamhetsplanen är ett verksamhetsobjekt i processen som tar fram den och en Bärare (`C-016`) när den är fastställd ([[0104-verksamhetsfunktionen-haller-nagot-i-skick-steget-ar-odelat-och-far-delas-och-processagaren-arvs-langs-aggregerar|beslut 104]]).*
+
 Beslutat av Nicklas 19 oktober 2026, när det som kom ut ur processerna på en avdelnings processkarta var ritat som produkter, fast mycket var dokument och underlag. Beslutet kom i samma samtal som [[0014-processerna-ar-organisationens-och-kartan-delas-per-process|beslut 14]] och [[0015-process-arende-och-funktion-ar-tre-verksamhetsbeteenden-av-samma-rang|15]].
 
 ## Sammanhang

@@ -1,5 +1,7 @@
 # En enhet utför arbete i en förmåga genom ett beteende och får ingen egen relation, kartan visar genvägen, och den som använder en produkt utför inte förmågan
 
+*Ta fram statistik är en verksamhetsprocess, ingen funktion. Det som räcker för kartan är ett grovt verksamhetsbeteende (`C-157`) ([[0104-verksamhetsfunktionen-haller-nagot-i-skick-steget-ar-odelat-och-far-delas-och-processagaren-arvs-langs-aggregerar|beslut 104]]).*
+
 Beslutat av Nicklas 25 november 2026, när en förmågekarta skulle visa vilka enheter som arbetar i varje förmåga innan lösningarna var kända, och lagret bara kopplade förmågan till lösningen.
 
 *Provet för när en förmåga har två lösningar är skrivet ut. En lösning sträcker sig så långt som den är utformad för att användas, och ändamålet som prövas är lösningens, inte leveransens ([[0080-tva-alternativ-fore-ett-val-ar-tva-beskrivningar-av-samma-losning-och-en-losning-stracker-sig-sa-langt-som-den-ar-utformad-for-att-anvandas|beslut 80]]).*
