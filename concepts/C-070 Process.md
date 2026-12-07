@@ -5,11 +5,11 @@ terms:
   - term: Process
     language: sv
     source: catalogue
-definition: "sekvens av aktiviteter som tillsammans åstadkommer ett resultat"
+definition: beteende med start och slut, vars steg följer en ordning som är bestämd i förväg och tillsammans ger ett resultat
 ---
 # C-070 Process
 
-**Definition:** sekvens av aktiviteter som tillsammans åstadkommer ett resultat
+**Definition:** beteende med start och slut, vars steg följer en ordning som är bestämd i förväg och tillsammans ger ett resultat
 
 ## Anmärkning
 
