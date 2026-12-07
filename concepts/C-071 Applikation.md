@@ -19,6 +19,8 @@ associative:
     label: använder
   - concept: '[[C-079 Nod]]'
     label: använder
+  - concept: '[[C-139 Applikationsgränssnitt]]'
+    label: består av
 ---
 # C-071 Applikation
 
