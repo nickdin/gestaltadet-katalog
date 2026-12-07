@@ -14,6 +14,8 @@ generic: "[[C-076 Gränssnitt]]"
 associative:
   - concept: '[[C-139 Applikationsgränssnitt]]'
     label: realiseras av
+  - concept: '[[C-071 Applikation]]'
+    label: realiseras av
 ---
 # C-138 Verksamhetsgränssnitt
 
