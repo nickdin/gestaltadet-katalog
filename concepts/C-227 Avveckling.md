@@ -10,6 +10,8 @@ definition: arbete som lägger ned en lösning, så att den inte längre erbjude
 associative:
   - concept: '[[C-055 Lösning]]'
     label: lägger ned
+  - concept: '[[C-012 Initiativ]]'
+    label: görs som
 ---
 # C-227 Avveckling
 
