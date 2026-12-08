@@ -25,7 +25,7 @@ Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
 
 | Nr  | Fråga                                                   | Huvudbegrepp               | Övriga som passar                                                           |
 | --- | ------------------------------------------------------- | -------------------------- | --------------------------------------------------------------------------- |
-| 1   | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Verksamhetstjänst (C-127)  | Applikationsgränssnitt (C-139), Applikationstjänst (C-128), Produkt (C-014) |
+| 1 | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Applikationstjänst (C-128) | Applikationsgränssnitt (C-139), Applikation (C-071), Verksamhetstjänst (C-127) |
 | 2   | Kommunens värdegrund, vad är den för sorts sak?         | Värdering (C-026)          | Hållning (C-025), Bärare (C-016)                                            |
 | 3   | Vår delegationsordning, vad är den?                     | Bärare (C-016)             | Delegation (C-214), Regel (C-020)                                           |
 | 4   | En styrgrupp som träffas en gång i månaden, vad är den? | Forum (C-156)              | Verksamhetssamverkan (C-141), Team (C-123)                                  |
@@ -45,7 +45,6 @@ Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
 | 13 | Vi har ett projekt som inför ett nytt lönesystem. Hur beskriver jag det? | Projekt (C-013), Leverabel (C-171), Lösning (C-055), Verksamhetsförändring (C-172) |
 | 14 | Vi tar emot ansökningar om bidrag på blankett och i e-tjänsten. Hur beskriver jag ansökan? | Informationsobjekt (C-060), Representation (C-085), Lagringsyta (C-165) |
 | 15 | Vi erbjuder företag rådgivning och en tryckt handbok. Hur kan vi beskriva det vi erbjuder? | Produkt (C-014), Verksamhetstjänst (C-127), Vara (C-191), Värdeerbjudande (C-148) |
-| 16 | Hur beskriver jag handläggningen av bidrag hos oss? | Verksamhetsförmåga (C-069), Handläggning (C-160), Roll (C-074), Organisationsenhet (C-121) |
 
 ## Fråga om ett läge eller ett ämne
 
@@ -59,6 +58,7 @@ Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
 | 22 | Vi ska byta lönesystem. Hur beskriver vi vad som behöver ändras? | Gapanalys (C-105) | Nulägesarkitektur (C-057), Målarkitektur (C-054), Transitionsarkitektur (C-056) |
 | 23 | Våra kunder måste kontakta tre avdelningar när de flyttar. Hur kan vi beskriva det? | Resa (C-147) | Upplevelseperspektiv (C-144), Hinder (C-192), Behov (C-146) |
 | 24 | Vi upptäcker i efterhand att utbetalningar har gjorts i strid med reglerna. Hur beskriver man det? | Avvikelse (C-213) | Granskning (C-218), Regel (C-020) |
+| 16 | Hur beskriver jag handläggningen av bidrag hos oss? | Handläggning (C-160) | Verksamhetsförmåga (C-069), Roll (C-074), Organisationsenhet (C-121) |
 
 ## Översätta ett ord utan mappningstabell
 

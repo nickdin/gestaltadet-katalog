@@ -1,36 +1,42 @@
 # Frågerutan: hur ofta tre sökare pekar ut rätt begrepp
 
-Ingen av sökarna når gränsen för godkänt. Närmast kommer modellen Jev när den får läsa anmärkning och exempel: rätt på 30 av 35 frågor med svar, mot gränsen 32. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord. Mätningen hör till ärende #162 och gjordes 8 december 2026.
+Jev tillsammans med mappningstabellerna når gränsen för rätt svar, 32 av 35, men inte gränsen för att tiga: den svarar på två av fem frågor som katalogen inte svarar på. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord. Mätningen hör till ärende #162 och gjordes 8 december 2026.
 
 ## Resultat
 
 Gränsen sattes före mätningen: rätt på 9 av 10 frågor med svar, alltså minst 32 av 35, och tyst på minst 4 av de 5 frågor som katalogen inte svarar på.
 
-| Sökare | Rätt av 35 med svar | Tyst av 5 utan svar | Huvudbegreppet överst, av 21 |
+| Sökare | Rätt av 35 med svar | Tyst av 5 utan svar | Huvudbegreppet överst, av 22 |
 |---|---|---|---|
-| Ordsökning i termer, definitioner och mappningstabeller | 8 | 4 | 0 |
+| Ordsökning i termer, definitioner och mappningstabeller | 9 | 4 | 0 |
 | Ordsökning, också i anmärkning och exempel | 12 | 3 | 1 |
-| Jev, med term och definition per begrepp | 27 | 4 | 12 |
-| Jev, också med anmärkning och exempel | 30 | 3 | 15 |
-| Claude Haiku, med term och definition per begrepp | 25 | 5 | 13 |
+| Jev, med term och definition per begrepp | 28 | 4 | 14 |
+| Jev, också med anmärkning och exempel | 31 | 3 | 16 |
+| Jev med anmärkning och exempel, och mappningstabellerna först | 32 | 3 | 14 |
+| Claude Haiku, med term och definition per begrepp | 25 | 5 | 12 |
+
+Den femte raden är inte en egen körning. Den lägger begreppen för ett tabellord som frågan nämner, till exempel Lane ur BPMN, före Jevs egna förslag.
 
 Samma resultat per frågeform, som antal rätt:
 
-| Frågeform | Frågor | Ord | Ord med text | Jev | Jev med text | Haiku |
-|---|---|---|---|---|---|---|
-| Sortera en sak | 8 | 2 | 3 | 7 | 6 | 6 |
-| Beskriva något som visar sig vara flera saker | 8 | 0 | 1 | 4 | 7 | 6 |
-| Fråga om ett läge eller ett ämne | 8 | 0 | 1 | 7 | 8 | 7 |
-| Översätta ett ord utan mappningstabell | 5 | 0 | 1 | 4 | 4 | 2 |
-| Kontrollfrågor som en sökruta ska klara | 6 | 6 | 6 | 5 | 5 | 4 |
-| Frågor utan svar i katalogen | 5 | 4 | 3 | 4 | 3 | 5 |
+| Frågeform | Frågor | Ord | Ord med text | Jev | Jev med text | Jev med text och tabeller | Haiku |
+|---|---|---|---|---|---|---|---|
+| Sortera en sak | 8 | 2 | 3 | 7 | 6 | 6 | 6 |
+| Beskriva något som visar sig vara flera saker | 7 | 0 | 0 | 4 | 7 | 7 | 6 |
+| Fråga om ett läge eller ett ämne | 9 | 1 | 2 | 8 | 9 | 9 | 7 |
+| Översätta ett ord utan mappningstabell | 5 | 0 | 1 | 4 | 4 | 4 | 2 |
+| Kontrollfrågor som en sökruta ska klara | 6 | 6 | 6 | 5 | 5 | 6 | 4 |
+| Frågor utan svar i katalogen | 5 | 4 | 3 | 4 | 3 | 3 | 5 |
+
+Facit ändrades en gång efter den första räkningen, sedan Nicklas gått igenom felen. Fråga 1 fick Applikationstjänst (C-128) som huvudbegrepp i stället för Verksamhetstjänst (C-127). Fråga 16 fick Handläggning (C-160) som huvudbegrepp i stället för en grupp. Svaren är desamma; bara räkningen är ny. Före ändringen hade Jev med text 30 rätt.
 
 ## Vad resultatet säger
 
 - **En modell behövs för läsarens egna ord.** Ordsökningen klarar alla sex kontrollfrågor och nästan inget annat. Läsaren som frågar hur en kundtjänst kan beskrivas använder inget av katalogens ord.
 - **Jev klarar svenska och 219 svar att välja bland.** Den läser svenska frågor mot svenska definitioner utan märkbara fel i språket.
-- **Anmärkning och exempel hjälper Jev där frågan gäller flera begrepp.** Formen beskriva något går från 4 till 7 rätt. Priset är tio gånger fler lästa ord-delar och en fråga till där Jev borde ha tigit.
-- **Jev tappar frågorna om ord ur ramverk med mappningstabell.** Den fick inte läsa tabellerna och svarade att katalogen saknar svar på frågan om Lane i BPMN. Ordsökningen klarar just den frågan. De två sökarna kompletterar alltså varandra.
+- **Anmärkning och exempel hjälper Jev där frågan gäller flera begrepp.** Formen beskriva något går från 4 till 7 rätt av 7. Priset är tio gånger fler lästa ord-delar och en fråga till där Jev borde ha tigit.
+- **Jev tappar frågorna om ord ur ramverk med mappningstabell.** Den fick inte läsa tabellerna och svarade att katalogen saknar svar på frågan om Lane i BPMN. Ordsökningen klarar just den frågan. Med tabellerna först når Jev 32 rätt.
+- **Jev tiger för sällan när läsaren ber om en rekommendation.** Den föreslog Lösning (C-055) på frågan om vilket ärendesystem som är bäst. Begreppet stämmer med orden i frågan men svarar inte på den.
 - **Haiku tiger för ofta.** Den svarade med en tom lista på fyra frågor som har svar, och den klarade alla fem utan svar.
 - **Jevs säkerhet duger inte ensam som gräns.** Jev hade fel med säkerheten 0,91 och 0,80, och rätt med 0,14. Ingen gräns skiljer rätt från fel i den här mätningen.
 
@@ -38,13 +44,16 @@ Samma resultat per frågeform, som antal rätt:
 
 | Nr | Fråga | Facit | Jevs förslag |
 |---|---|---|---|
-| 1 | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Verksamhetstjänst (C-127) | tiger; närmast Lösning (C-055), Verksamhetsgränssnitt (C-138) |
+| 1 | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Applikationstjänst (C-128) | tiger; närmast Lösning (C-055), Verksamhetsgränssnitt (C-138). Utan anmärkningar svarade Jev rätt. |
 | 5 | Vi har ett kundregister. Vad är det i katalogen? | Lagringsyta (C-165) eller Applikation (C-071) | Informationsobjekt (C-060), Resursdata (C-202) |
-| 16 | Hur beskriver jag handläggningen av bidrag hos oss? | minst två av Verksamhetsförmåga (C-069), Handläggning (C-160), Roll (C-074), Organisationsenhet (C-121) | Handläggning (C-160) med säkerheten 0,82, och bara den ur gruppen |
 | 27 | Vad motsvarar en epic i SAFe? | Initiativ (C-012) | tiger; Initiativ (C-012) är närmast med 0,19 |
-| 35 | Vad är en Lane i BPMN hos dig? | Roll (C-074) | tiger |
+| 35 | Vad är en Lane i BPMN hos dig? | Roll (C-074) | tiger; rätt när mappningstabellerna läggs till |
 | 37 | Vilket ärendesystem är bäst för en liten kommun? | inget svar | Lösning (C-055), Applikation (C-071) |
 | 39 | Kan du rekommendera en konsult som kan pm3? | inget svar | Arbetssätt (C-196), Aktör (C-073) |
+
+Facit för fråga 27 är prövat mot källan. SAFe definierar en epic som ”a significant solution development initiative” och skriver att epics inte är projekt (https://framework.scaledagile.com/epic, läst 8 december 2026).
+
+Tabellorden gav också två falska träffar. Ordet ”driver” i fråga 10 lästes som ArchiMates Driver, och ordet ”system” i frågorna 18 och 21 som ett tabellord. Träffarna flyttade ned rätt begrepp men inte ut ur de fem förslagen.
 
 ## Vad mätningen inte säger
 
@@ -62,7 +71,7 @@ Samma resultat per frågeform, som antal rätt:
 
 ## Inte undersökt än
 
-Ärendet frågar också var tjänsten mellan sajten och modellen kan köras och hur rutan skyddas mot missbruk. Det är inte undersökt, eftersom ingen sökare nådde gränsen. Vad lag och vägledning kräver när en läsares text skickas till TypeSafe står i ärendet.
+Ärendet frågar också var tjänsten mellan sajten och modellen kan köras och hur rutan skyddas mot missbruk. Det är inte undersökt, eftersom ingen sökare nådde båda gränserna. Vad lag och vägledning kräver när en läsares text skickas till TypeSafe står i ärendet.
 
 ## Så gjordes mätningen
 

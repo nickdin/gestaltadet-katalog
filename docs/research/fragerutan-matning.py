@@ -11,6 +11,8 @@ The searchers:
              as an option; the options carry term and definition
   jev+text   the same, the options also carrying remark and examples (long-context request)
   haiku      Claude Haiku through the `claude` command, given term and definition per concept
+  jev+text+tabell   not asked but derived: the concepts of a mapping-table element the question
+             names, then the proposals of jev+text
 
 Jev and Haiku are sent the question and the catalogue's public text, nothing else. Jev needs a
 key in `~/.config/typesafe/api-key`. Answers already in the result file are not asked again;
@@ -143,14 +145,18 @@ class WordSearch:
             for s in stems:
                 self.rarity[s] = self.rarity.get(s, 0) + 1
 
+    def table_hits(self, question):
+        """The concepts of every mapping-table element the question names in full."""
+        lowered, ids = question.lower(), []
+        for name, mapped in self.tables:
+            if re.search(rf"(?<![a-zåäö]){re.escape(name)}(?![a-zåäö])", lowered):
+                ids += [cid for cid in mapped if cid not in ids]
+        return ids
+
     def ask(self, question):
         asked = [stem(w) for w in words(question)]
-        lowered, scores, named, shared = question.lower(), {}, False, {}
-        for name, ids in self.tables:
-            if re.search(rf"(?<![a-zåäö]){re.escape(name)}(?![a-zåäö])", lowered):
-                named = True
-                for cid in ids:
-                    scores[cid] = scores.get(cid, 0) + 8
+        scores, shared = {cid: 8 for cid in self.table_hits(question)}, {}
+        named = bool(scores)
         for c in self.catalogue:
             for term in c["terms"]:
                 term_stems = [stem(w) for w in words(term)]
@@ -282,6 +288,16 @@ def main(argv):
                     answers[str(q["nr"])] = searcher.ask(q["question"])
                     RESULTS.write_text(json.dumps(results, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
                     print(name, q["nr"], answers[str(q["nr"])]["proposals"], flush=True)
+    if "jev+text" in results:
+        # Derived, not asked: Jev never read the mapping tables, so the concepts of a table
+        # element named in the question go first and Jev's own proposals after them.
+        tables = WordSearch(catalogue, table_names(), False)
+        results["jev+text+tabell"] = {
+            nr: {"proposals": (tables.table_hits(q["question"]) + [
+                cid for cid in results["jev+text"][nr]["proposals"]
+                if cid not in tables.table_hits(q["question"])])[:SHOWN]}
+            for q in asked for nr in [str(q["nr"])] if nr in results["jev+text"]}
+        RESULTS.write_text(json.dumps(results, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     report(asked, results)
 
 
