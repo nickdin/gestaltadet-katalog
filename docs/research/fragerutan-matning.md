@@ -2,6 +2,10 @@
 
 Jev pekar ut rätt begrepp tillräckligt ofta, men tiger inte när den borde. På två provmängder hade Jev med anmärkning, exempel och mappningstabeller rätt på 32 av 35 och 12 av 13 frågor, vilket är på gränsen båda gångerna. Den teg bara på 3 av 5 och 3 av 8 frågor som katalogen inte svarar på. En extra kontrollfråga fick den att tiga på alla 8, men då teg den också på frågor som har svar och föll till 7 rätt av 13. Ingen prövad sökare når alltså båda gränserna. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord. Mätningen hör till ärende #162 och gjordes 8 december 2026.
 
+## Vad som avgjordes efter mätningen
+
+Nicklas avgjorde 8 december 2026 att kravet på tystnad släpps. Rutan svarar alltid med fem begrepp och säger själv att den förklarar begrepp och inte ger råd. Gränsen för tystnad sattes före mätningen och flyttades efter den. Det som återstår före ett bygge är tjänsten mellan sajten och Jev, skyddet mot missbruk och dataskyddet.
+
 ## Resultat
 
 Gränsen sattes före mätningen: rätt på 9 av 10 frågor med svar, alltså minst 32 av 35, och tyst på minst 4 av de 5 frågor som katalogen inte svarar på.
