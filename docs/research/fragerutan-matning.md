@@ -1,6 +1,6 @@
 # Frågerutan: hur ofta tre sökare pekar ut rätt begrepp
 
-Jev tillsammans med mappningstabellerna når gränsen för rätt svar, 32 av 35, men inte gränsen för att tiga: den svarar på två av fem frågor som katalogen inte svarar på. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord. Mätningen hör till ärende #162 och gjordes 8 december 2026.
+Jev pekar ut rätt begrepp tillräckligt ofta, men tiger inte när den borde. På två provmängder hade Jev med anmärkning, exempel och mappningstabeller rätt på 32 av 35 och 12 av 13 frågor, vilket är på gränsen båda gångerna. Den teg bara på 3 av 5 och 3 av 8 frågor som katalogen inte svarar på. En extra kontrollfråga fick den att tiga på alla 8, men då teg den också på frågor som har svar och föll till 7 rätt av 13. Ingen prövad sökare når alltså båda gränserna. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord. Mätningen hör till ärende #162 och gjordes 8 december 2026.
 
 ## Resultat
 
@@ -29,6 +29,27 @@ Samma resultat per frågeform, som antal rätt:
 | Frågor utan svar i katalogen | 5 | 4 | 3 | 4 | 3 | 3 | 5 |
 
 Facit ändrades en gång efter den första räkningen, sedan Nicklas gått igenom felen. Fråga 1 fick Applikationstjänst (C-128) som huvudbegrepp i stället för Verksamhetstjänst (C-127). Fråga 16 fick Handläggning (C-160) som huvudbegrepp i stället för en grupp. Svaren är desamma; bara räkningen är ny. Före ändringen hade Jev med text 30 rätt.
+
+## Andra mätningen, på frågor som ingen justerat något efter
+
+Den första provmängden hade använts för att rätta facit och för att lägga till mappningstabellerna. En andra provmängd om 21 frågor skrevs därför, `fragerutan-provmangd-2.md`, och mättes utan att något i sökarna ändrades efteråt. Gränsen är samma andel: minst 12 rätt av 13 och tyst på minst 7 av 8.
+
+Jev fick också en extra ja-eller-nej-fråga i samma anrop, bestämd före mätningen: ber läsaren om något som en begreppskatalog inte kan ge, till exempel en rekommendation, ett pris eller ett juridiskt besked? Svarar Jev ja tiger rutan.
+
+| Sökare | Rätt av 13 med svar | Tyst av 8 utan svar | Huvudbegreppet överst, av 7 |
+|---|---|---|---|
+| Ordsökning i termer, definitioner och mappningstabeller | 2 | 5 | 0 |
+| Jev, med term och definition per begrepp | 10 | 5 | 3 |
+| Jev, också med anmärkning och exempel | 12 | 3 | 3 |
+| Jev med anmärkning och exempel, och mappningstabellerna först | 12 | 3 | 2 |
+| Jev med anmärkning, exempel och kontrollfrågan | 7 | 8 | 2 |
+
+- **Andelen rätt håller.** Jev med anmärkning och exempel hade 12 rätt av 13 på de nya frågorna, mot 32 av 35 på de gamla. Det enda felet var frågan om hur ett intranät beskrivs.
+- **Tystnaden håller inte.** Jev föreslog begrepp på fem av åtta frågor som katalogen inte svarar på: vilket arkitekturverktyg som rekommenderas, hur lång tid det tar att införa pm3, om någon kan hjälpa till att rita en processkarta, om det är lagligt att spara personnummer och hur många anställda en it-avdelning bör ha.
+- **Kontrollfrågan tar bort för mycket.** Den fick Jev att tiga på alla åtta, men också på de tre frågor som slutar ”Hur ser du på det?” eller ”Hur ska vi tänka?”, och på ”Hur ser du på risker?”. Jev läser en sådan fråga som en begäran om råd. Just så frågar läsaren enligt den bild som provmängden bygger på.
+- **Rätt begrepp står sällan överst.** Huvudbegreppet var första förslag i 3 av 7 frågor. Läsaren behöver alltså läsa alla fem förslagen.
+
+Kontrollfrågans ordalydelse har inte ändrats efter mätningen. En annan ordalydelse kan ge ett annat utfall, men den måste i så fall prövas på en tredje provmängd.
 
 ## Vad resultatet säger
 
@@ -66,16 +87,16 @@ Tabellorden gav också två falska träffar. Ordet ”driver” i fråga 10 läs
 ## Kostnad och gränser
 
 - Jev med term och definition läste omkring 10 000 ord-delar per fråga. Det kostar 0,0004 dollar per fråga, och hela mätningen kostade 0,017 dollar.
-- Jev med anmärkning och exempel läste omkring 100 000 ord-delar per fråga. Det kostar 0,004 dollar per fråga, och hela mätningen kostade 0,17 dollar. Tusen frågor i månaden kostar då omkring 4 dollar.
+- Jev med anmärkning och exempel läste omkring 100 000 ord-delar per fråga. Det kostar 0,004 dollar per fråga, och hela första mätningen kostade 0,17 dollar. Alla körningar på båda provmängderna kostade tillsammans 0,37 dollar. Tusen frågor i månaden kostar då omkring 4 dollar.
 - Jev väljer bland högst 255 svar. Katalogen har 219 begrepp, och ett svar går åt till ”inget begrepp”. När katalogen passerar 254 begrepp måste frågan delas i två, eller begrepp som en läsare aldrig frågar efter, som relationstyperna, lämnas utanför.
 
 ## Inte undersökt än
 
-Ärendet frågar också var tjänsten mellan sajten och modellen kan köras och hur rutan skyddas mot missbruk. Det är inte undersökt, eftersom ingen sökare nådde båda gränserna. Vad lag och vägledning kräver när en läsares text skickas till TypeSafe står i ärendet.
+Ärendet frågar också var tjänsten mellan sajten och modellen kan köras och hur rutan skyddas mot missbruk. Det är inte undersökt, eftersom ingen sökare nådde båda gränserna på någon av provmängderna. Vad lag och vägledning kräver när en läsares text skickas till TypeSafe står i ärendet.
 
 ## Så gjordes mätningen
 
-Frågorna och facit står i `fragerutan-provmangd.md`. Programmet `fragerutan-matning.py` ställer varje fråga till varje sökare och sparar alla svar i `fragerutan-matning-resultat.json`. Jev var version 1.14.0. Jev och Haiku fick frågan och katalogens publika text, inget annat.
+Frågorna och facit står i `fragerutan-provmangd.md` och `fragerutan-provmangd-2.md`. Programmet `fragerutan-matning.py` ställer varje fråga till varje sökare och sparar alla svar i `fragerutan-matning-resultat.json` och `fragerutan-matning-resultat-2.json`. Jev var version 1.14.0. Jev och Haiku fick frågan och katalogens publika text, inget annat.
 
 ## Källor
 
