@@ -20,8 +20,9 @@
 # (C-100), as `bpmn.yaml` does with Sub-Process. Collaboration and
 # BusinessNetwork are verksamhetssamverkan (C-141), OrgUnit is
 # organisationsenhet (C-121), Community is målgrupp (C-145) for a market
-# segment and aktör (C-073) for a formal body. Every Role is roll (C-074),
-# Actor and Person are aktör (C-073). BusinessItem is verksamhetsobjekt
+# segment and aktör (C-073) for a formal body. Every Role is roll (C-074)
+# but one: Position is befattning (C-222) in an organisationsenhet and roll
+# in a team or a forum. Actor and Person are aktör (C-073). BusinessItem is verksamhetsobjekt
 # (C-159), and resurs (C-122) when used up or borrowed; DeliverableFlow is
 # the writing and the reading access to the item (C-101), the arrow between
 # the two activities derived; ResourceUse is använder (C-095).
@@ -119,8 +120,16 @@ elements:
   # and task force are team (C-123) and forum (C-156) here.
   - name: OrgUnit
     concepts: [C-121]
+  # VDML calls Position a Role in an OrgUnit, and describes what someone is
+  # employed as: it follows the participant's job classification, may be a
+  # budgeted position that stands vacant, and fills roles in other
+  # collaborations. That is the befattning (C-222), which fills a roll through
+  # tilldelas (C-096), see relationships. VDML's OrgUnit is also a project
+  # team, a committee and a task force, team (C-123) and forum (C-156) here;
+  # nobody is employed as a place in one of those, so there the Position is
+  # the roll. A Position read in is a befattning, the row's first concept.
   - name: Position
-    concepts: [C-074]
+    concepts: [C-222, C-074]
   # An org unit's ability to perform a kind of work with the resources,
   # methods and pools it manages: the lösning, as BACM's
   # CapabilityImplementation.

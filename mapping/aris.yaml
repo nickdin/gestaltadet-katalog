@@ -50,6 +50,24 @@ elements:
   - name: OT_ORG_UNIT
     concepts: [C-073]
     doubtful: true
+  # ARIS's Role, the object type the Method Manual names OT_PERS_TYPE, types
+  # persons and is what carries out a step in a process: the roll (C-074).
+  # An informationsägare (C-167) and a processägare (C-206) are rolls with a
+  # particular responsibility and are written out as a Role, as
+  # archimate.yaml does with Business Role. A Role read in is a roll, the
+  # row's first concept.
+  #
+  # The manual's own examples of a Role, department head and group leader,
+  # are what the catalogue calls a general befattning (C-222). The row
+  # cannot name it: a befattning is a sort of aktör (C-073) with no element
+  # type of its own, and a row here names element types only. A Role read
+  # in that is such a befattning is moved by hand. ARIS's Position, the
+  # individual position persons are staffed on, is the befattning too; it
+  # has no row because the manual gives no type code for it and none was
+  # confirmed elsewhere.
+  - name: OT_PERS_TYPE
+    concepts: [C-074, C-167, C-206]
+    doubtful: true
   - name: OT_APPL_SYS_TYPE
     concepts: [C-071]
     doubtful: true
@@ -80,14 +98,6 @@ unmapped-concepts:
     reason: >-
       beslutslogik is DMN's Decision; ARIS has rule objects for
       EPC branching, not for reusable decision logic, and none was confirmed
-  - id: C-167
-    reason: >-
-      an informationsägare is a roll with a responsibility; no ARIS object type
-      for a role was confirmed this session, see C-074
-  - id: C-206
-    reason: >-
-      a processägare is a roll with a responsibility; no ARIS object
-      type for a role was confirmed this session, see C-074
   - id: C-165
     reason: >-
       a lagringsyta is the place an application keeps representations; no ARIS object type for a storage place was confirmed this session
@@ -147,10 +157,6 @@ unmapped-concepts:
     reason: >-
       a portfölj (a set of initiatives and products prioritised and funded
       together) has no ARIS object type confirmed
-  - id: C-074
-    reason: >-
-      no ARIS object type confirmed for a role distinct from an
-      organisational unit or a position this session
   - id: C-079
     reason: >-
       no ARIS infrastructure/node object type confirmed this session

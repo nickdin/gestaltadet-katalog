@@ -27,9 +27,11 @@ Något ägs på tre sätt, och en regel säger när något får en ägarroll. Et
 
 Motsvarar ArchiMates Business Role.
 
-Motsvarar Actor i Unified Modeling Language (UML), som UML självt definierar som en roll en användare eller ett annat system spelar mot subjektet. Ett annat system är en applikation ([[C-071 Applikation]]), och aktören ([[C-073 Aktör]]) som spelar rollen ritas inte där. Simbanan (ActivityPartition) är rollen när den är döpt efter en.
+Motsvarar Actor i Unified Modeling Language (UML), som UML självt definierar som en roll en användare eller ett annat system spelar mot subjektet. Ett annat system är en applikation ([[C-071 Applikation]]), och aktören ([[C-073 Aktör]]) som spelar rollen ritas inte där. Simbanan (ActivityPartition) är rollen när den är döpt efter en. Det gäller också när simbanan bär en befattnings namn, för den som utför stegen är rollen.
 
-Value Delivery Modeling Language (VDML) har en roll per samverkanstyp: Position i en organisationsenhet, Performer i en CapabilityMethod, Party i ett BusinessNetwork och Member i en Community, och RoleDefinition i rollbiblioteket. Alla är rollen.
+Value Delivery Modeling Language (VDML) har en roll per samverkanstyp: Performer i en CapabilityMethod, Party i ett BusinessNetwork och Member i en Community, och RoleDefinition i rollbiblioteket. Alla är rollen. VDML kallar också Position i en OrgUnit en roll. Den är befattningen ([[C-222 Befattning]]) när OrgUnit är en organisationsenhet, och rollen när OrgUnit är ett team eller ett forum.
+
+Motsvarar Role i ARIS, som utför steg i en process. ARIS Role rymmer också den allmänna befattningen, som enhetschef.
 
 ## Exempel
 

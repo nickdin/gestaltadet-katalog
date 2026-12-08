@@ -29,7 +29,7 @@ En person är både aktör och resurs ([[C-122 Resurs]]). Det är två sätt att
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Business Actor.
+Motsvarar ArchiMates Business Actor. En befattning ([[C-222 Befattning]]) ritas där som en allmän Business Actor, till exempel bovärd.
 
 Aktören som fastställer styrning motsvarar SBVR:s authority.
 
