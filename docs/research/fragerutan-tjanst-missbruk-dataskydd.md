@@ -2,6 +2,8 @@
 
 ## Sammanfattning
 
+**Rättelse 8 december 2026:** TypeSafes hjälpsidor säger att lagring utan sparande (zero data retention) finns för alla organisationer på begäran, inte bara för storkunder som dokumentationen på docs.typesafe.ai anger. Hjälpsidorna bekräftar också att allt behandlas i USA och att TypeSafe inte är anslutet till EU:s och USA:s dataskyddsramverk. Det som står nedan om att TypeSafe sparar texten utan fast tidsgräns gäller alltså ett konto där inställningen inte är påslagen. Hjälpsidorna lästes av sajtens ägare och är inte sparade som kopia.
+
 Frågerutan kan byggas utan månadskostnad för själva tjänsten och utan att din hemserver öppnas mot internet. Ett litet program hos Cloudflare tar emot läsarens fråga, lägger till nyckeln och skickar frågan vidare till TypeSafe; Cloudflares gratisnivå räcker. Det du betalar är TypeSafes avgift, omkring 0,004 dollar per fråga, och den kan du begränsa själv genom att köpa en fast summa i förväg och stänga av automatisk påfyllning. Det som inte är avgjort är juridiskt: TypeSafe finns inte med i EU:s och USA:s dataskyddsramverk, så överföringen till USA vilar på standardavtalsklausuler, och TypeSafe sparar texten utan fast tidsgräns. Om dataskyddsförordningen alls gäller för en privatperson med en sådan ruta, och vilken rättslig grund som passar, avgör ingen källa.
 
 Undersökningen hör till ärende #162 och gjordes 8 december 2026. Den bygger vidare på det som redan står i ärendet och i `fragerutan-matning.md`. Frågerutan betyder här rutan på gestaltadet.se där läsaren skriver en fråga och får fem begrepp ur katalogen. Tjänsten betyder det lilla programmet mellan sajten och TypeSafe som håller nyckeln.
