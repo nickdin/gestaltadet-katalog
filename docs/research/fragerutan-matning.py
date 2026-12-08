@@ -11,6 +11,8 @@ The searchers:
              as an option; the options carry term and definition
   jev+text   the same, the options also carrying remark and examples (long-context request)
   haiku      Claude Haiku through the `claude` command, given term and definition per concept
+  e5, minilm   a small multilingual embedding model of the size a browser can run, so that the
+             question never leaves the reader's machine; `+text` also reads remark and examples
   jev+text+grind    jev+text with a second, yes/no question in the same request: does the reader
              ask for something a concept catalogue cannot give? Silent when Jev says yes.
   jev+text+tabell   not asked but derived: the concepts of a mapping-table element the question
@@ -264,6 +266,63 @@ class Haiku:
         return {"proposals": ID.findall(listed.group(0))[:SHOWN], "raw": done.stdout.strip()[:300]}
 
 
+# ---- searcher: a small model that can run in the reader's browser -----------------------------------
+
+class Local:
+    """A small multilingual embedding model, the 8-bit file transformers.js would load in a
+    browser, run here with onnxruntime. Nothing is sent anywhere. Each concept is a text of term
+    and definition and, with `with_text`, further texts of about 150 words cut from its remark and
+    examples; a concept scores as its best text does against the question. Never silent.
+
+    Needs onnxruntime, tokenizers, numpy and huggingface_hub, which the other searchers do not."""
+
+    def __init__(self, catalogue, repo, with_text, prefixes):
+        import numpy
+        import onnxruntime
+        from huggingface_hub import hf_hub_download
+        from tokenizers import Tokenizer
+        self.numpy, self.prefixes = numpy, prefixes
+        self.tokenizer = Tokenizer.from_file(hf_hub_download(repo, "tokenizer.json"))
+        self.tokenizer.enable_truncation(512)
+        self.tokenizer.enable_padding()
+        self.session = onnxruntime.InferenceSession(hf_hub_download(repo, "onnx/model_quantized.onnx"))
+        self.inputs = {i.name for i in self.session.get_inputs()}
+        texts, self.owner = [], []
+        for c in catalogue:
+            parts = [f"{c['term']}: {c['definition']}"]
+            if with_text:
+                spoken = c["text"].split()
+                parts += [f"{c['term']}: " + " ".join(spoken[i:i + 150]) for i in range(0, len(spoken), 150)]
+            texts += parts
+            self.owner += [c["id"]] * len(parts)
+        self.vectors = self.embed([prefixes[1] + t for t in texts])
+
+    def embed(self, texts):
+        numpy, out = self.numpy, []
+        for start in range(0, len(texts), 16):
+            batch = self.tokenizer.encode_batch(texts[start:start + 16])
+            feed = {"input_ids": numpy.array([e.ids for e in batch], dtype=numpy.int64),
+                    "attention_mask": numpy.array([e.attention_mask for e in batch], dtype=numpy.int64)}
+            if "token_type_ids" in self.inputs:
+                feed["token_type_ids"] = numpy.zeros_like(feed["input_ids"])
+            hidden = self.session.run(None, feed)[0]
+            mask = feed["attention_mask"][:, :, None]
+            mean = (hidden * mask).sum(1) / mask.sum(1)  # mean pooling over the real tokens
+            out.append(mean / numpy.linalg.norm(mean, axis=1, keepdims=True))
+        return numpy.concatenate(out)
+
+    def ask(self, question):
+        scores, best = self.vectors @ self.embed([self.prefixes[0] + question])[0], {}
+        for cid, score in zip(self.owner, scores):
+            best[cid] = max(best.get(cid, -1), float(score))
+        ranked = sorted(best, key=lambda cid: -best[cid])[:SHOWN]
+        return {"proposals": ranked, "top": [(cid, round(best[cid], 3)) for cid in ranked]}
+
+
+E5 = ("Xenova/multilingual-e5-small", ("query: ", "passage: "))  # the prefixes the model was trained with
+MINILM = ("Xenova/paraphrase-multilingual-MiniLM-L12-v2", ("", ""))
+
+
 # ---- running and reporting -----------------------------------------------------------------------
 
 def searchers(catalogue):
@@ -271,7 +330,11 @@ def searchers(catalogue):
             "ord+text": lambda: WordSearch(catalogue, table_names(), True),
             "jev": lambda: Jev(catalogue, False), "jev+text": lambda: Jev(catalogue, True),
             "jev+text+grind": lambda: Jev(catalogue, True, gate=True),
-            "haiku": lambda: Haiku(catalogue)}
+            "haiku": lambda: Haiku(catalogue),
+            "e5": lambda: Local(catalogue, E5[0], False, E5[1]),
+            "e5+text": lambda: Local(catalogue, E5[0], True, E5[1]),
+            "minilm": lambda: Local(catalogue, MINILM[0], False, MINILM[1]),
+            "minilm+text": lambda: Local(catalogue, MINILM[0], True, MINILM[1])}
 
 
 def report(asked, results):
@@ -310,7 +373,7 @@ def main(argv):
                     answers[str(q["nr"])] = searcher.ask(q["question"])
                     RESULTS.write_text(json.dumps(results, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
                     print(name, q["nr"], answers[str(q["nr"])]["proposals"], flush=True)
-    for base in [name for name in ("jev+text", "jev+text+grind") if name in results]:
+    for base in [name for name in ("jev+text", "jev+text+grind", "e5+text", "minilm+text") if name in results]:
         # Derived, not asked: Jev never read the mapping tables, so the concepts of a table
         # element named in the question go first and Jev's own proposals after them.
         tables = WordSearch(catalogue, table_names(), False)

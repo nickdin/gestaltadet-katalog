@@ -1,6 +1,6 @@
 # Frågerutan: hur ofta tre sökare pekar ut rätt begrepp
 
-Jev pekar ut rätt begrepp tillräckligt ofta, men tiger inte när den borde. På två provmängder hade Jev med anmärkning, exempel och mappningstabeller rätt på 32 av 35 och 12 av 13 frågor, vilket är på gränsen båda gångerna. Den teg bara på 3 av 5 och 3 av 8 frågor som katalogen inte svarar på. En extra kontrollfråga fick den att tiga på alla 8, men då teg den också på frågor som har svar och föll till 7 rätt av 13. Ingen prövad sökare når alltså båda gränserna. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord. Mätningen hör till ärende #162 och gjordes 8 december 2026.
+Jev pekar ut rätt begrepp tillräckligt ofta, men tiger inte när den borde. På två provmängder hade Jev med anmärkning, exempel och mappningstabeller rätt på 32 av 35 och 12 av 13 frågor, vilket är på gränsen båda gångerna. Den teg bara på 3 av 5 och 3 av 8 frågor som katalogen inte svarar på. En extra kontrollfråga fick den att tiga på alla 8, men då teg den också på frågor som har svar och föll till 7 rätt av 13. Ingen prövad sökare når alltså båda gränserna. Sökning på ord klarar bara de frågor som innehåller katalogens egna ord, och två små modeller som kan köras i läsarens webbläsare är inte bättre än den. Mätningen hör till ärende #162 och gjordes 8 december 2026.
 
 ## Vad som avgjordes efter mätningen
 
@@ -54,6 +54,25 @@ Jev fick också en extra ja-eller-nej-fråga i samma anrop, bestämd före mätn
 - **Rätt begrepp står sällan överst.** Huvudbegreppet var första förslag i 3 av 7 frågor. Läsaren behöver alltså läsa alla fem förslagen.
 
 Kontrollfrågans ordalydelse har inte ändrats efter mätningen. En annan ordalydelse kan ge ett annat utfall, men den måste i så fall prövas på en tredje provmängd.
+
+## Tredje mätningen: en liten modell i läsarens webbläsare
+
+En sökning som körs i läsarens egen webbläsare skickar ingen text någonstans. Då behövs varken nyckel, tjänst eller informationstext om dataskydd. Två små flerspråkiga modeller av den storlek en webbläsare kan köra mättes därför på båda provmängderna, i den 8-bitarsform som biblioteket transformers.js laddar. Modellen gör om frågan och varje begrepps text till talserier och föreslår de fem begrepp vars talserier ligger närmast frågans.
+
+| Sökare | Rätt av 35, första provmängden | Rätt av 13, andra provmängden |
+|---|---|---|
+| multilingual-e5-small, med term och definition | 11 | 3 |
+| multilingual-e5-small, också med anmärkning och exempel | 9 | 2 |
+| paraphrase-multilingual-MiniLM-L12-v2, med term och definition | 10 | 5 |
+| paraphrase-multilingual-MiniLM-L12-v2, också med anmärkning och exempel | 12 | 5 |
+| Den bästa av dem, med mappningstabellerna först | 14 | 6 |
+| Jev med anmärkning, exempel och mappningstabeller, som jämförelse | 32 | 12 |
+
+- **De små modellerna räcker inte.** Den bästa hade rätt på 14 av 35 och 6 av 13, långt under gränsen 32 och 12. De är ungefär lika bra som sökning på ord.
+- **De hittar ordet men inte saken.** På frågan om hur en kundtjänst kan beskrivas föreslog båda Verksamhetstjänst (C-127), Applikationstjänst (C-128) och Tekniktjänst (C-129), alltså de begrepp som har ordet tjänst i termen.
+- **De tiger aldrig.** En sådan sökning ger alltid fem närmaste begrepp.
+
+Bara två modeller är prövade, och bara i sin minsta form. En större modell kan vara bättre, men den är också tyngre för läsaren att ladda ned. Det är inte mätt.
 
 ## Vad resultatet säger
 
