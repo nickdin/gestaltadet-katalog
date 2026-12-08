@@ -11,12 +11,16 @@ The searchers:
              as an option; the options carry term and definition
   jev+text   the same, the options also carrying remark and examples (long-context request)
   haiku      Claude Haiku through the `claude` command, given term and definition per concept
+  jev+text+grind    jev+text with a second, yes/no question in the same request: does the reader
+             ask for something a concept catalogue cannot give? Silent when Jev says yes.
   jev+text+tabell   not asked but derived: the concepts of a mapping-table element the question
              names, then the proposals of jev+text
 
 Jev and Haiku are sent the question and the catalogue's public text, nothing else. Jev needs a
 key in `~/.config/typesafe/api-key`. Answers already in the result file are not asked again;
 delete the file, or one searcher's part of it, to ask afresh.
+
+`--set2` reads `fragerutan-provmangd-2.md` and writes `fragerutan-matning-resultat-2.json`.
 
 Run with a Python that has PyYAML:
     ~/Devbox/interlingua/.venv/bin/python docs/research/fragerutan-matning.py [searcher ...]
@@ -185,8 +189,8 @@ class Jev:
     leans toward the first option (https://docs.typesafe.ai/models). Proposals are the concepts
     in falling probability; silent when the no-answer option is Jev's choice."""
 
-    def __init__(self, catalogue, with_text):
-        self.with_text = with_text
+    def __init__(self, catalogue, with_text, gate=False):
+        self.with_text, self.gate = with_text, gate
         order = list(catalogue)
         random.Random(162).shuffle(order)
         self.criteria = {f"{c['id']} {c['term']}": c["definition"] + (" " + c["text"] if with_text else "")
@@ -201,6 +205,17 @@ class Jev:
             "instructions": "En läsare ställer frågan i `fraga` till en begreppskatalog för arkitektur och styrning "
                             "av verksamheter. Vilket begrepp i katalogen svarar bäst på frågan?",
             "criteria": self.criteria}}}
+        if self.gate:
+            # Fixed before the second set was measured: the box is silent when the reader asks
+            # for advice the catalogue cannot give, however well a concept fits the words.
+            payload["questions"]["utanfor"] = {
+                "type": "noul",
+                "instructions": "Ber läsaren i `fraga` om något som en begreppskatalog inte kan ge?",
+                "criteria": {
+                    "true": "Läsaren ber om en rekommendation, ett pris, en tidsuppgift, ett juridiskt besked, "
+                            "praktisk hjälp eller något annat än vad ett begrepp betyder och hur begrepp hänger ihop.",
+                    "false": "Läsaren vill veta vad något är, hur något kan beskrivas eller hur begrepp förhåller sig "
+                             "till varandra."}}
         headers = {"Authorization": f"Bearer {self.key}", "Content-Type": "application/json",
                    "User-Agent": "catalogue-question-box-measurement"}
         if self.with_text:
@@ -214,7 +229,9 @@ class Jev:
         answer = reply["answers"]["begrepp"]
         ranked = sorted(answer["probabilities"].items(), key=lambda item: -item[1])
         top = [(name.split()[0], round(p, 4)) for name, p in ranked if name != NONE][:SHOWN]
-        return {"proposals": [] if answer["choice"] == NONE else [cid for cid, _ in top],
+        outside = reply["answers"]["utanfor"]["noul"] if self.gate else None
+        silent = answer["choice"] == NONE or (self.gate and outside >= 0.5)
+        return {"proposals": [] if silent else [cid for cid, _ in top], "outside": outside,
                 "choice": answer["choice"], "confidence": answer["confidence"], "top": top,
                 "none_probability": round(answer["probabilities"].get(NONE, 0), 4),
                 "input_tokens": reply["usage"]["input_tokens"]}
@@ -253,6 +270,7 @@ def searchers(catalogue):
     return {"ord": lambda: WordSearch(catalogue, table_names(), False),
             "ord+text": lambda: WordSearch(catalogue, table_names(), True),
             "jev": lambda: Jev(catalogue, False), "jev+text": lambda: Jev(catalogue, True),
+            "jev+text+grind": lambda: Jev(catalogue, True, gate=True),
             "haiku": lambda: Haiku(catalogue)}
 
 
@@ -277,6 +295,10 @@ def report(asked, results):
 
 
 def main(argv):
+    global QUESTIONS, RESULTS
+    if "--set2" in argv:  # the second set of questions, with its own result file
+        argv.remove("--set2")
+        QUESTIONS, RESULTS = HERE / "fragerutan-provmangd-2.md", HERE / "fragerutan-matning-resultat-2.json"
     catalogue, asked = concepts(), questions()
     results = json.loads(RESULTS.read_text()) if RESULTS.exists() else {}
     if "--report" not in argv:
@@ -288,15 +310,15 @@ def main(argv):
                     answers[str(q["nr"])] = searcher.ask(q["question"])
                     RESULTS.write_text(json.dumps(results, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
                     print(name, q["nr"], answers[str(q["nr"])]["proposals"], flush=True)
-    if "jev+text" in results:
+    for base in [name for name in ("jev+text", "jev+text+grind") if name in results]:
         # Derived, not asked: Jev never read the mapping tables, so the concepts of a table
         # element named in the question go first and Jev's own proposals after them.
         tables = WordSearch(catalogue, table_names(), False)
-        results["jev+text+tabell"] = {
+        results[base + "+tabell"] = {
             nr: {"proposals": (tables.table_hits(q["question"]) + [
-                cid for cid in results["jev+text"][nr]["proposals"]
+                cid for cid in results[base][nr]["proposals"]
                 if cid not in tables.table_hits(q["question"])])[:SHOWN]}
-            for q in asked for nr in [str(q["nr"])] if nr in results["jev+text"]}
+            for q in asked for nr in [str(q["nr"])] if nr in results[base]}
         RESULTS.write_text(json.dumps(results, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     report(asked, results)
 
