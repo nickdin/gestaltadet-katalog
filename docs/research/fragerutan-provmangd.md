@@ -1,57 +1,88 @@
 # Provmängd för frågerutan
 
-Provmängden hör till ärende #162. Den mäter hur ofta en sökare pekar ut rätt begrepp när en besökare beskriver sin egen situation. Facit är ett förslag tills Nicklas har rättat det. Inget mäts före det.
+Provmängden hör till ärende #162. Den mäter hur ofta en sökare pekar ut rätt begrepp när en läsare ställer en fråga till katalogen. Frågorna och facit är förslag tills Nicklas har gått igenom dem. Inget mäts före det.
 
-Situationerna är påhittade och nämner ingen verklig organisation. De hämtas inte ur katalogens två exempelorganisationer, eftersom en besökare inte känner dem. Det är ett undantag från katalogens regel om exempel, och det gäller bara den här filen.
+## Vem som frågar
 
-Varje situation har ett huvudbegrepp och en lista över övriga begrepp som passar. En sökare har rätt när huvudbegreppet finns bland fem förslag. Situationerna 33–40 har inget svar i katalogen. Där har sökaren rätt när den tiger.
+Läsaren arbetar med arkitektur eller styrning och har fackord från ett annat håll. Tre läsare är vanligast: arkitekten som kan ArchiMate eller TOGAF, den som arbetar med styrning och förvaltning och kan pm3:s ord, och den som ritar och funderar på hur en verklighet ska delas upp. Chefen utan fackspråk är också en läsare, men en ovanlig.
 
-## Situationer med svar
+Frågorna är påhittade och nämner ingen verklig organisation. De hämtas inte ur katalogens två exempelorganisationer, eftersom läsaren inte känner dem. Det är ett undantag från katalogens regel om exempel, och det gäller bara den här filen.
 
-| Nr | Situation | Huvudbegrepp | Övriga som passar |
+## Hur facit läses
+
+- **Sortera en sak, hitta ordet och översätta ett ord:** facit har ett huvudbegrepp. Sökaren har rätt när huvudbegreppet finns bland fem förslag.
+- **Dela upp en verklighet:** facit är en grupp begrepp som behövs tillsammans. Sökaren har rätt när minst två av dem finns bland fem förslag.
+- **Kontrollfrågorna** innehåller katalogens eget ord eller ett ord ur ett ramverk som katalogen har en mappningstabell för. En sökruta ska klara dem utan modell.
+- **Frågor utan svar:** sökaren har rätt när den tiger.
+
+Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
+
+## Sortera en sak
+
+| Nr | Fråga | Huvudbegrepp | Övriga som passar |
 |---|---|---|---|
-| 1 | Två förvaltningar i vår kommun använder samma system för bygglov. Ingen vet vem som bestämmer när det ska bytas ut. | Mandat (C-189) | Lösning (C-055), Lösningsstyrning (C-047), Ansvar (C-209) |
-| 2 | Vi är ett kommunalt bolag. Ekonomichefen och it-chefen har var sin lista över vilka projekt som ska göras nästa år. | Portfölj (C-011) | Portföljstyrning (C-044), Initiativ (C-012), Projekt (C-013), Samordning (C-217) |
-| 3 | Vår myndighet har en värdegrund med fem ord på väggen. Ingen vet om de är regler som man kan bryta mot. | Värdering (C-026) | Hållning (C-025), Regel (C-020), Styrmedel (C-015) |
-| 4 | Förbundsstyrelsen har sagt att vi hellre ska köpa färdigt än bygga själva. Ibland bygger vi ändå. Har vi brutit mot något då? | Princip (C-018) | Bedömningsutrymme (C-028), Avvikelse (C-213), Arkitekturprincip (C-040) |
-| 5 | Vårt affärssystem fungerar, men leverantören släpper nya versioner hela tiden. Vi lägger all tid på att hänga med. Räknas det som utveckling? | Vidmakthållande (C-224) | Vidareutveckling (C-225), Lösning (C-055), Fas (C-229) |
-| 6 | Vi har ett projekt som aldrig tar slut. Det har pågått i sex år och sköter numera den dagliga driften av journalsystemet. | Initiativ (C-012) | Projekt (C-013), Vidmakthållande (C-224), Lösningsstyrning (C-047) |
-| 7 | Vem ska bestämma hur länge vi sparar ansökningarna: juristen, arkivarien eller chefen för handläggarna? | Informationsägare (C-167) | Gallring (C-200), Allmän handling (C-199), Linjechef (C-207) |
-| 8 | Samma uppgifter om våra kunder finns i fyra system. Ingen vet vilket av dem som stämmer. | Informationsobjekt (C-060) | Resursdata (C-202), Informationsägare (C-167), Lagringsyta (C-165), Representation (C-085) |
-| 9 | Vi har ritat alla våra arbetsflöden. Handläggarna säger att varje ärende är olika och att bilderna inte stämmer. | Handläggning (C-160) | Process (C-070), Verksamhetsprocess (C-130), Verksamhetsbeteende (C-157) |
-| 10 | Ledningen frågar vad vi egentligen kan som organisation, oavsett hur vi råkar vara organiserade i dag. | Verksamhetsförmåga (C-069) | Strategiperspektiv (C-108), Verksamhet (C-007) |
-| 11 | Säkerhetschefen i kommunen ställer krav på alla system, oavsett vilken förvaltning som äger dem. Förvaltningscheferna tycker att hon lägger sig i. | Aspektbaserad styrning (C-006) | Säkerhet (C-112), Aspekt (C-004), Objektbaserad styrning (C-005), Mandat (C-189) |
-| 12 | Vi ska byta lönesystem. Vi behöver en bild av hur det ser ut i dag, en av hur det ska bli och en lista över vad som skiljer. | Gapanalys (C-105) | Nulägesarkitektur (C-057), Målarkitektur (C-054), Kartläggning (C-107), Transitionsarkitektur (C-056) |
-| 13 | Förbundets kansli lovar medlemmarna svar inom två dagar. Det står ingenstans vad vi faktiskt levererar till dem. | Verksamhetsprodukt (C-173) | Produkt (C-014), Värdeerbjudande (C-148), Målgrupp (C-145) |
-| 14 | Två enhetschefer har samma utredare på halvtid var. Ingen av dem tycker att de får sin halva. | Ram (C-210) | Linjechef (C-207), Team (C-123), Resurs (C-122), Samordning (C-217) |
-| 15 | Generaldirektören har skrivit att avdelningscheferna får besluta om inköp upp till en viss summa. Får de lämna det vidare till sina enhetschefer? | Delegation (C-214) | Mandat (C-189), Regel (C-020) |
-| 16 | Internrevisionen kontrollerar våra utbetalningar. Ekonomichefen vill att hans egen grupp gör kontrollen i stället. | Granskning (C-218) | Delegation (C-214), Avvikelse (C-213), Ansvar (C-209) |
-| 17 | När vi ändrar i skolans elevregister slutar planeringen av skolskjutsen att fungera. | Koppling (C-211) | Applikationssamverkan (C-142), Lösning (C-055), Informationsobjekt (C-060) |
-| 18 | Regeringen ändrar förordningen nästa år. Vi vet inte vad det betyder för våra mål. | Extern påverkan (C-029) | Påverkan (C-184), Bedömning (C-185), Risk (C-186), Mål (C-017) |
-| 19 | Vår vd vill att vi ska vara branschens mest pålitliga leverantör. Styrelsen vill ha siffror och datum. | Vision (C-187) | Mål (C-017), Effektmål (C-170), Verksamhetsmål (C-169) |
-| 20 | It-avdelningen bygger en gemensam inloggning som alla andra system i regionen ska använda. | Plattform (C-072) | Intern produkt (C-118), Leveransprodukt (C-174), Applikationstjänst (C-128) |
-| 21 | En grupp hos oss träffas varannan vecka och går igenom alla förslag om nya system innan it-chefen beslutar. | Forum (C-156) | Mandat (C-189), Styrbeslut (C-019), Verksamhetssamverkan (C-141) |
-| 22 | En kollega är anställd som utredare. Hon är också systemägare och sitter i styrgruppen för ett projekt. Vad är hon egentligen? | Roll (C-074) | Befattning (C-222), Aktör (C-073), tilldelas (C-096) |
-| 23 | Kunderna klagar på att de måste ringa tre avdelningar när de flyttar. Ingen hos oss ser hela vägen. | Resa (C-147) | Upplevelseperspektiv (C-144), Behov (C-146), Hinder (C-192), Målgrupp (C-145), Tjänstedesign (C-150) |
-| 24 | Varje månad går en rapport om väntetider till nämnden. Den byggs ur tre system, och ingen vet vem som svarar för att siffrorna är rätt. | Sammanställning (C-162) | Linjechef (C-207), Informationsägare (C-167), Ansvar (C-209) |
-| 25 | Reglerna för hur stort bidraget blir ligger inbakade i handläggarnas Excel-ark. Vi vill använda samma regler i e-tjänsten. | Beslutslogik (C-178) | Regel (C-020), Ärendebeslut (C-181), Handläggning (C-160) |
-| 26 | Koncernledningen bestämmer allt om våra system, fast det är vi i dotterbolaget som har budgeten och får stå för resultatet. | Centralisering (C-220) | Mandat (C-189), Ansvar (C-209), Verksamhetsdomän (C-008) |
-| 27 | Våra arkitekter ritar i tre olika verktyg med olika symboler. Ingen kan läsa de andras bilder. | Notation (C-212) | Metamodell (C-039), Diagram (C-106), Arkitekturbeskrivning (C-035) |
-| 28 | Vi har en idé om en app för medlemmarna. Vi vill pröva den i en lokalavdelning innan vi bestämmer oss. | Innovation (C-228) | Nyutveckling (C-226), Initiativ (C-012), Bedömning (C-185) |
-| 29 | Vi samlar in uppgifter om dem som söker stöd för att kunna betala ut pengarna. Nu vill analysenheten använda samma uppgifter till statistik. | Behandlingsändamål (C-163) | Rättslig grund (C-164), Behandling (C-168), Informationsägare (C-167) |
-| 30 | Två avdelningar levererar till samma kund och krockar hela tiden. Ingen av cheferna bestämmer över den andra. | Samordning (C-217) | Verksamhetsdomän (C-008), Verksamhetssamverkan (C-141), Överenskommelse (C-084) |
-| 31 | En av våra förvaltningar sköter sitt i dag men hinner aldrig ändra sig när lagarna ändras. | Livskraft (C-216) | Utvecklingsstyrning (C-043), Produktionsstyrning (C-215), Verksamhetsdomän (C-008) |
-| 32 | Vem bestämmer vilka ärenden som går först när kön växer? Är det samma person som bestämmer hur systemet ska byggas om? | Produktionsstyrning (C-215) | Utvecklingsstyrning (C-043), Linjechef (C-207), Lösningsstyrning (C-047) |
+| 1 | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Verksamhetstjänst (C-127) | Applikationsgränssnitt (C-139), Applikationstjänst (C-128), Produkt (C-014) |
+| 2 | Kommunens värdegrund, vad är den för sorts sak? | Värdering (C-026) | Hållning (C-025), Bärare (C-016) |
+| 3 | Vår delegationsordning, vad är den? | Bärare (C-016) | Delegation (C-214), Regel (C-020) |
+| 4 | En styrgrupp som träffas en gång i månaden, vad är den? | Forum (C-156) | Verksamhetssamverkan (C-141), Team (C-123) |
+| 5 | Vi har ett kundregister. Vad är det i katalogen? | Informationsobjekt (C-060) | Resursdata (C-202), Lagringsyta (C-165) |
+| 6 | Månadsrapporten till nämnden, vad är den? | Sammanställning (C-162) | Representation (C-085), Bedömningsunderlag (C-221) |
+| 7 | Budgeten som en avdelning får för året, vad är den? | Ram (C-210) | Styrmedel (C-015), Ekonomi (C-114) |
+| 8 | Ett beslut om bygglov i ett enskilt ärende, vad är det? | Ärendebeslut (C-181) | Handläggning (C-160) |
+
+## Dela upp en verklighet
+
+| Nr | Fråga | Begrepp som behövs tillsammans |
+|---|---|---|
+| 9 | Vi har en kundtjänst som svarar medborgarna i telefon. Är det en sak eller flera, och hur hänger de ihop? | Organisationsenhet (C-121), Verksamhetsfunktion (C-158), Verksamhetstjänst (C-127), Verksamhetsgränssnitt (C-138) |
+| 10 | Vi har ett ärendesystem som en leverantör driver åt oss. Hur många saker är det, och vilka? | Applikation (C-071), Lösning (C-055), Nod (C-079), är leverantör till (C-155) |
+| 11 | En handläggare är också systemförvaltare. Ritar jag en ruta eller två? | Roll (C-074), Befattning (C-222), Aktör (C-073), tilldelas (C-096) |
+| 12 | Vi har en policy för informationssäkerhet. Är dokumentet och det som står i det samma sak? | Bärare (C-016), Styrmedel (C-015), Princip (C-018), Regel (C-020) |
+| 13 | Ett projekt inför ett nytt lönesystem. Hur skiljer jag projektet från det som finns kvar efteråt? | Projekt (C-013), Leverabel (C-171), Lösning (C-055), Verksamhetsförändring (C-172) |
+| 14 | En ansökan finns som blankett, som post i systemet och som pdf i arkivet. Är det en sak eller tre? | Informationsobjekt (C-060), Representation (C-085), Lagringsyta (C-165) |
+| 15 | Vi erbjuder företag rådgivning och en tryckt handbok. Är det en produkt eller två saker? | Produkt (C-014), Verksamhetstjänst (C-127), Vara (C-191), Värdeerbjudande (C-148) |
+| 16 | Hur ritar jag det vi kan, det vi gör och dem som gör det, utan att blanda ihop dem? | Verksamhetsförmåga (C-069), Verksamhetsbeteende (C-157), Roll (C-074), Organisationsenhet (C-121) |
+
+## Hitta ordet
+
+| Nr | Fråga | Huvudbegrepp | Övriga som passar |
+|---|---|---|---|
+| 17 | Vad heter det när en chef får lämna ett beslut vidare till en annan? | Delegation (C-214) | Mandat (C-189) |
+| 18 | Vad kallar du det när en ändring i ett system tvingar fram en ändring i ett annat? | Koppling (C-211) | |
+| 19 | Vad heter det utrymme som en regel lämnar åt den som ska följa den? | Bedömningsutrymme (C-028) | |
+| 20 | Vad heter arbete som håller ett system vid liv utan att ändra vad det gör? | Vidmakthållande (C-224) | Fas (C-229) |
+| 21 | Vad kallar du styrning som går tvärs över alla förvaltningar, som säkerhet eller ekonomi? | Aspektbaserad styrning (C-006) | Aspekt (C-004) |
+| 22 | Vad heter jämförelsen mellan hur det ser ut i dag och hur det ska bli? | Gapanalys (C-105) | Nulägesarkitektur (C-057), Målarkitektur (C-054) |
+| 23 | Vad kallar du det en kund går igenom från början till slut, över flera organisationer? | Resa (C-147) | Upplevelseperspektiv (C-144) |
+| 24 | Vad heter skillnaden mellan vad en regel säger och vad som faktiskt gjordes? | Avvikelse (C-213) | Granskning (C-218) |
+
+## Översätta ett ord utan mappningstabell
+
+| Nr | Fråga | Huvudbegrepp | Övriga som passar |
+|---|---|---|---|
+| 25 | Vad motsvarar pm3:s objektägare hos dig? | Lösningsstyrning (C-047) | Ansvar (C-209), Mandat (C-189), Lösning (C-055) |
+| 26 | Vad motsvarar en architecture building block i TOGAF? | Arkitekturelement (C-034) | |
+| 27 | Vad motsvarar en epic i SAFe? | Initiativ (C-012) | Leverabel (C-171) |
+| 28 | Vi använder ordet systemägare. Vad är det hos dig? | Roll (C-074) | Ansvar (C-209), ansvarar för (C-208), Lösning (C-055) |
+| 29 | Vad motsvarar en value stream i lean? | Värdeström (C-190) | |
+| 30 | Vad är ett SLA i katalogen? | Överenskommelse (C-084) | |
+
+## Kontrollfrågor som en sökruta ska klara
+
+| Nr | Fråga | Facit |
+|---|---|---|
+| 31 | Vad är skillnaden mellan en produkt och en tjänst? | Produkt (C-014) och Tjänst (C-075), båda |
+| 32 | Vad är skillnaden mellan en roll och en befattning? | Roll (C-074) och Befattning (C-222), båda |
+| 33 | Vad är egentligen en verksamhetsförmåga, och vad består den av? | Verksamhetsförmåga (C-069) |
+| 34 | Vad motsvarar ArchiMates Business Function hos dig? | Verksamhetsfunktion (C-158), ur tabellen för ArchiMate |
+| 35 | Vad är en Lane i BPMN hos dig? | Roll (C-074), ur tabellen för BPMN |
 
 ## Frågor utan svar i katalogen
 
 | Nr | Fråga |
 |---|---|
-| 33 | Hur skriver vi en bra platsannons? |
-| 34 | Vilket ärendesystem är bäst för en liten kommun? |
-| 35 | Vad kostar en licens för ett arkitekturverktyg? |
-| 36 | Hur mycket övertid får en anställd arbeta per år? |
-| 37 | Hur får jag min chef att lyssna på mig? |
-| 38 | Vilken dag ska årsredovisningen vara inlämnad? |
-| 39 | Kan ni rekommendera en konsult som kan pm3? |
+| 36 | Hur skriver vi en bra platsannons? |
+| 37 | Vilket ärendesystem är bäst för en liten kommun? |
+| 38 | Vad kostar en licens för ett arkitekturverktyg? |
+| 39 | Kan du rekommendera en konsult som kan pm3? |
 | 40 | Hur gör jag en pivottabell i Excel? |
