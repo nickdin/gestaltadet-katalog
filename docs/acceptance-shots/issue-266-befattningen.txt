@@ -1,0 +1,45 @@
+Ärende #266: VDML:s Position pekar på Befattning (C-222) och sedan Roll (C-074), ARIS har en rad för Role med Roll (C-074), Processägare (C-206) och Informationsägare (C-167), och texterna under Motsvarigheter i Befattning (C-222), Roll (C-074) och Aktör (C-073) säger det beslut 112 säger. Prov kört 2026-12-08 från lagrets rot.
+
+Kommando: ~/Devbox/interlingua/.venv/bin/python docs/acceptance-shots/issue-266-befattningen.py [rot]
+
+Gjort: provet läser de två tabellerna som YAML och jämför begreppen på raderna Position och OT_PERS_TYPE, i ordning. Det ser efter att inget av de tre begreppen står kvar som omappat i ARIS-tabellen. I de tre begreppsfilerna läser det avsnittet Motsvarigheter och letar efter de meningar som bär påståendet.
+
+If wrong (en rad pekar på fel begrepp eller i fel ordning, ett begrepp står kvar som omappat, eller en text saknar sitt påstående): slutkod 1 och raden FALLER med en rad per fel.
+
+På basen, commit bedbde5 (slutkod 1):
+    vdml.yaml: Position pekar på ['C-074'], inte på C-222 och sedan C-074
+    aris.yaml: OT_PERS_TYPE pekar på None, inte på C-074, C-167 och C-206
+    aris.yaml: C-074, C-167, C-206 står kvar som omappade
+    C-222 Befattning: säger inte att VDML:s Position i en organisationsenhet är befattningen
+    C-222 Befattning: nämner inte ARIS Position
+    C-222 Befattning: säger inte att befattningen ritas som en allmän Business Actor
+    C-222 Befattning: säger inte att simbanan med en befattnings namn är rollen
+    C-074 Roll: räknar fortfarande Position bland rollerna, eller länkar inte till befattningen
+    C-074 Roll: nämner inte ARIS Role
+    C-073 Aktör: säger inte att befattningen ritas som en allmän Business Actor
+    FALLER
+
+På grenen, commit 0ce6586 (slutkod 0):
+    vdml.yaml: Position pekar på C-222 och sedan C-074
+    aris.yaml: OT_PERS_TYPE pekar på C-074, C-167 och C-206
+    aris.yaml: C-074, C-167 och C-206 står inte som omappade
+    C-222 Befattning: säger att VDML:s Position i en organisationsenhet är befattningen
+    C-222 Befattning: nämner ARIS Position
+    C-222 Befattning: befattningen ritas som en allmän Business Actor
+    C-222 Befattning: simbanan med en befattnings namn är rollen
+    C-074 Roll: Position är inte längre alltid rollen, och texten länkar till befattningen
+    C-074 Roll: nämner ARIS Role
+    C-073 Aktör: befattningen ritas som en allmän Business Actor
+    HÅLLER
+
+Felaktig kopia 1, omvänd ordning: i en kopia av grenen fick raden Position begreppen [C-074, C-222], så att en Position som läses in blir en roll. Slutkod 1:
+    vdml.yaml: Position pekar på ['C-074', 'C-222'], inte på C-222 och sedan C-074
+
+Felaktig kopia 2, omvänd mening: i en kopia av grenen sa Befattning (C-222) att befattningen ritas som en Business Role. Slutkod 1:
+    C-222 Befattning: säger inte att befattningen ritas som en allmän Business Actor
+
+Felaktig kopia 3, fel begrepp: i en kopia av grenen pekade raden OT_PERS_TYPE på Aktör (C-073) i stället för Roll (C-074). Slutkod 1:
+    aris.yaml: OT_PERS_TYPE pekar på ['C-073', 'C-167', 'C-206'], inte på C-074, C-167 och C-206
+
+$ interlingua check .
+check: 219 files, no violations
