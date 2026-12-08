@@ -35,6 +35,10 @@ Varje text på gestaltadet.se har ett av fyra lägen (ADR 0039): skriven av Nick
 - Besluten i `docs/adr/` är arbetsanteckningar och publiceras inte på gestaltadet.se (beslut 82). Ingen text på sajten hänvisar till ett beslut; beslutet nämner i stället begreppets id. Ordet är beslut, inte ADR. Ett nytt besluts första rad säger vem som beslutade, när och varför.
 - Ingen text på sajten talar om Nicklas i tredje person. Vem som skrivit en text visas av märkningen. I ett beslut i `docs/adr/` är första raden, om vem som beslutade, den enda som nämner honom; resten skrivs utan namn, "avvisat" och inte "avvisat av Nicklas" (Nicklas, 2026-12-02). De äldre beslut som bryter mot det skrivs om i #255.
 
+## Första utkastet
+
+Nicklas skriver första utkastet. Claude skriver inget utkast till en definition och föreslår ingen lydelse förrän utkastet finns. Sedan prövar Claude utkastet mot exempel och klarspråksreglerna och säger var det brister; den nya lydelsen skriver Nicklas. Undantag gäller bara när Nicklas säger "skriv ändå" om en namngiven text (Nicklas, 2026-12-08, på prov).
+
 ## Grillningar
 
 Varje fråga i en grillning bär ett konkret exempel i själva dialogen, hämtat ur de två exempelorganisationerna. Nicklas avgör frågan på fallet, inte på principen. Exemplen skrivs in i filerna först när svaret är givet.
