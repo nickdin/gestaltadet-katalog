@@ -14,7 +14,7 @@ En fråga i provmängden ska gå att ställa utan att känna katalogen. Läsaren
 
 ## Hur facit läses
 
-- **Sortera en sak, fråga om ett läge eller ett ämne och översätta ett ord:** facit har ett huvudbegrepp. Sökaren har rätt när huvudbegreppet finns bland fem förslag.
+- **Sortera en sak, fråga om ett läge eller ett ämne och översätta ett ord:** facit har ett huvudbegrepp. Sökaren har rätt när huvudbegreppet finns bland fem förslag. Står två huvudbegrepp med ”eller” räcker det ena: frågan 5 har två, eftersom ett kundregister kan vara både platsen där uppgifterna förvaras och programmet som håller dem.
 - **Beskriva något som visar sig vara flera saker:** läsaren vet inte att det är flera saker. Facit är en grupp begrepp som behövs tillsammans. Sökaren har rätt när minst två av dem finns bland fem förslag.
 - **Kontrollfrågorna** innehåller katalogens eget ord eller ett ord ur ett ramverk som katalogen har en mappningstabell för. En sökruta ska klara dem utan modell.
 - **Frågor utan svar:** sökaren har rätt när den tiger.
@@ -29,7 +29,7 @@ Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
 | 2   | Kommunens värdegrund, vad är den för sorts sak?         | Värdering (C-026)          | Hållning (C-025), Bärare (C-016)                                            |
 | 3   | Vår delegationsordning, vad är den?                     | Bärare (C-016)             | Delegation (C-214), Regel (C-020)                                           |
 | 4   | En styrgrupp som träffas en gång i månaden, vad är den? | Forum (C-156)              | Verksamhetssamverkan (C-141), Team (C-123)                                  |
-| 5 | Vi har ett kundregister. Vad är det i katalogen? | Lagringsyta (C-165) | Applikation (C-071), Resursdata (C-202) |
+| 5 | Vi har ett kundregister. Vad är det i katalogen? | Lagringsyta (C-165) eller Applikation (C-071) | Resursdata (C-202) |
 | 6 | Månadsrapporten till nämnden, vad är den? | Bedömningsunderlag (C-221) | Sammanställning (C-162), Representation (C-085) |
 | 7   | Budgeten som en avdelning får för året, vad är den?     | Ram (C-210)                | Styrmedel (C-015), Ekonomi (C-114)                                          |
 | 8   | Ett beslut om bygglov i ett enskilt ärende, vad är det? | Ärendebeslut (C-181)       | Handläggning (C-160)                                                        |
@@ -51,14 +51,14 @@ Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
 
 | Nr | Fråga | Huvudbegrepp | Övriga som passar |
 |---|---|---|---|
-| 17 | Vad heter det när en chef får lämna ett beslut vidare till en annan? | Delegation (C-214) | Mandat (C-189) |
-| 18 | Vad kallar du det när en ändring i ett system tvingar fram en ändring i ett annat? | Koppling (C-211) | |
+| 17 | Våra enhetschefer fattar beslut som egentligen är avdelningschefens. Hur ser du på det? | Delegation (C-214) | Mandat (C-189) |
+| 18 | Varje gång vi ändrar i ett system slutar ett annat att fungera. Hur ska vi tänka? | Koppling (C-211) | Applikationssamverkan (C-142) |
 | 19 | Vi har en regel som handläggarna tolkar olika. Hur ser du på det? | Bedömningsutrymme (C-028) | Regel (C-020), Avvikelse (C-213) |
 | 20 | Vi lägger all tid på att hålla systemet igång och hinner aldrig utveckla det. Hur ska vi tänka? | Vidmakthållande (C-224) | Vidareutveckling (C-225), Fas (C-229) |
 | 21 | Hur hanterar man styrning av säkerhet när varje förvaltning äger sina egna system? | Aspektbaserad styrning (C-006) | Säkerhet (C-112), Aspekt (C-004), Objektbaserad styrning (C-005) |
-| 22 | Vad heter jämförelsen mellan hur det ser ut i dag och hur det ska bli? | Gapanalys (C-105) | Nulägesarkitektur (C-057), Målarkitektur (C-054) |
+| 22 | Vi ska byta lönesystem. Hur beskriver vi vad som behöver ändras? | Gapanalys (C-105) | Nulägesarkitektur (C-057), Målarkitektur (C-054), Transitionsarkitektur (C-056) |
 | 23 | Våra kunder måste kontakta tre avdelningar när de flyttar. Hur kan vi beskriva det? | Resa (C-147) | Upplevelseperspektiv (C-144), Hinder (C-192), Behov (C-146) |
-| 24 | Vad heter skillnaden mellan vad en regel säger och vad som faktiskt gjordes? | Avvikelse (C-213) | Granskning (C-218) |
+| 24 | Vi upptäcker i efterhand att utbetalningar har gjorts i strid med reglerna. Hur beskriver man det? | Avvikelse (C-213) | Granskning (C-218), Regel (C-020) |
 
 ## Översätta ett ord utan mappningstabell
 
