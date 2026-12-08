@@ -26,7 +26,7 @@ Resursdata är det verksamheten har: det som finns kvar mellan transaktionerna o
 
 Ett begrepp, ingen elementtyp: en datakategori ([[C-201 Datakategori]]) för ett informationsobjekt ([[C-060 Informationsobjekt]]). Resursdata saknar vanligen en självklar ägare, eftersom många beteenden använder dem och inget av dem har till uppgift att hålla dem rätt. Organisationen behöver därför ge någon uppgiften. Den kan utse en informationsägare ([[C-167 Informationsägare]]) för objektet. Den kan också inrätta en verksamhetsfunktion ([[C-158 Verksamhetsfunktion]]) som håller objektet i skick. Då skapas förekomsterna där, och funktionens processägare ([[C-206 Processägare]]) blir informationsägare genom utgångsläget. Beteendet där förekomsterna skapas läses i lagret genom skapar ([[C-223 skapar]]).
 
-Informationsarkitektens bidrag är en central källa och bred användning. Varje resursdataobjekt ska ha en källa: den representation ([[C-085 Representation]]) på den lagringsyta ([[C-165 Lagringsyta]]) där förekomsten ägs, så att andra ytor hämtar därifrån. Var källan är pekar lagret inte ut ännu; det är en fråga informationsägaren ([[C-167 Informationsägare]]) ska kunna svara på.
+Informationsarkitektens bidrag är en central källa och bred användning. Varje resursdataobjekt ska ha en enda källa: den lagringsyta ([[C-165 Lagringsyta]]) där förekomsterna först skrivs, så att andra ytor hämtar därifrån. Lagret pekar ut källan genom beteendet som skapar objektet, och anmärkningen till lagringsytan säger hur. Två källor för ett resursdataobjekt är en brist som arkitekten bedömer. Informationsobjekt av de andra datakategorierna har också en källa, men bara resursdata har kravet på en enda.
 
 ## Exempel
 
