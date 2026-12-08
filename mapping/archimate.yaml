@@ -404,6 +404,12 @@ unmapped-concepts:
       available; ArchiMate says the same with Assignment from the interface to
       the service, the opposite direction, and an export turns no relation
       round, so no row is claimed
+  - id: C-231
+    reason: >-
+      gäller för goes from the regel or extern påverkan to the element it is
+      to be applied to; ArchiMate says the same with Realization from the core
+      element to the Requirement, the opposite direction, and an export turns
+      no relation round, so no row is claimed
   - id: C-198
     reason: >-
       an informationsområde is a grouping of informationsobjekt with no

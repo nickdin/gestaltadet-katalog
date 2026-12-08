@@ -24,6 +24,8 @@ Handlingen eller läget prövas mot regeln. Regeln lämnar inget bedömningsutry
 
 Regeln är organisationens egen, härledd ur en princip via dess konsekvenser eller direkt ur påverkan ([[C-184 Påverkan]]), extern som intern.
 
+Vad regeln ska tillämpas på sägs med relationen gäller för ([[C-231 gäller för]]). Regeln pekar på det den säger något om: ett beteende, ett informationsobjekt eller ett annat arkitekturelement. En regel som ett beteende redan når genom en beslutslogik får ingen egen relation till beteendet.
+
 En nödvändighet som alltid gäller, "varje ärende har exakt en sökande", står i begreppets anmärkning och som multiplicitet på relationen mellan informationsobjekten ([[C-060 Informationsobjekt]]). En regel som avgör ett utfall för varje fall, när en ansökan är komplett, är en beslutslogik ([[C-178 Beslutslogik]]). En beslutslogik härleds ur regler: regeln är det som ska följas, logiken hur utfallet bestäms.
 
 **Nödvändighet:** Varje regel har ett ursprung: en princip den härleds ur eller en påverkan den kommer direkt ur.

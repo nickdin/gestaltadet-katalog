@@ -188,13 +188,17 @@ relationships:
     unmapped: true
     reason: >-
       a styrmedel applies by being listed in the accepted description of the
-      styrobjekt; no arrow between a styrmedel and what it governs
+      styrobjekt; only a regel (C-020) has an arrow to what it governs, gäller
+      för (C-231), on the row Business Rule guides Business Process
   - name: Business Policy governs Business Process
     unmapped: true
     reason: as Directive governs Course of Action
+  # A regel (C-020) gäller för (C-231) the behaviour it is to be applied to,
+  # the same direction as BMM's association. The catalogue's relation also
+  # ends in elements that are no process, and may start in an extern påverkan
+  # (C-029); BMM has neither.
   - name: Business Rule guides Business Process
-    unmapped: true
-    reason: as Directive governs Course of Action
+    concepts: [C-231]
   - name: Course of Action enables Course of Action
     unmapped: true
     reason: text in the styrbeslut that is enabled

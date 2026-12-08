@@ -356,6 +356,10 @@ unmapped-concepts:
     reason: >-
       nås genom joined the catalogue on 2026-12-07 and has not been read
       against this table's source; no row is claimed for it until it has
+  - id: C-231
+    reason: >-
+      gäller för joined the catalogue on 2026-12-08 and has not been read
+      against this table's source; no row is claimed for it until it has
   - id: C-223
     reason: >-
       skapar says that a behaviour creates the instances of an object. The

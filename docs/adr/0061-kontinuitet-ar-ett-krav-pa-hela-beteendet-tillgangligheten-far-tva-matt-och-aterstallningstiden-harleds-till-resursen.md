@@ -1,5 +1,7 @@
 # Kontinuitet är ett krav på hela beteendet, tillgängligheten får två mått, och återställningstiden härleds till resursen
 
+*[[0114-regeln-galler-for-det-den-ska-tillampas-pa-kravet-arver-relationen-lagen-far-galla-direkt-och-en-regel-bakom-en-beslutslogik-far-ingen-egen-relation|Beslut 114]] lägger till en punkt här. Kontinuitetskravet får relationen gäller för (`C-231`) till beteendet, och tiden står kvar i förteckningen.*
+
 *[[0064-informationshanteringen-har-tre-perspektiv-informationsforsorjningen-ar-arkitekturarbete-och-varje-forteckning-halls-av-ett-perspektiv|Beslut 64]] lägger till en punkt här. Kontinuitetskravet och återställningstiden står i dokumentationen av kontinuiteten, på var sin rad.*
 
 Beslutat av Nicklas 18 november 2026, när [[0058-nulaget-bar-inga-beslut-ur-informationshanteringens-perspektiv-klassen-fasts-pa-objektet-kraven-pa-behandlingen-och-mangden-gor-aldrig-klassen-hogre|beslut 58]] hade gjort tillgängligheten till ett enda mått och lämnat skillnaden mot kontinuitet till ett eget ärende.

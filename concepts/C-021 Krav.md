@@ -18,7 +18,7 @@ generic: '[[C-020 Regel]]'
 
 ## Anmärkning
 
-Ett krav är en sorts regel ([[C-020 Regel]]): regeln anger vad som ska gälla, kravet att det som ska gälla är en egenskap hos styrobjektet. Styrobjektet prövas mot kravet, och prövningen är binär. Ett krav kan härledas ur en princip via dess konsekvenser, eller komma direkt ur påverkan ([[C-184 Påverkan]]): lag och förordning, eller den överordnade nivåns krav på styrobjekten under den. Ursprunget är regelns, och kravet ärver det. Det är inte ett systemkrav i kravhanteringens mening: kravet är ett styrmedel som styrobjektet prövas mot, inte en beskrivning av vad ett system ska göra.
+Ett krav är en sorts regel ([[C-020 Regel]]): regeln anger vad som ska gälla, kravet att det som ska gälla är en egenskap hos styrobjektet. Styrobjektet prövas mot kravet, och prövningen är binär. Ett krav kan härledas ur en princip via dess konsekvenser, eller komma direkt ur påverkan ([[C-184 Påverkan]]): lag och förordning, eller den överordnade nivåns krav på styrobjekten under den. Ursprunget är regelns, och kravet ärver det. Kravet ärver också regelns relation gäller för ([[C-231 gäller för]]). Den säger vilken del av styrobjektet kravet ska tillämpas på. Teknisk chef hos Brinkstadsbostäder kräver att Åtgärda en felanmälan får stå still högst fyra timmar. Styrobjektet är lösningen som processen ligger i, och kravet gäller för processen. Det är inte ett systemkrav i kravhanteringens mening: kravet är ett styrmedel som styrobjektet prövas mot, inte en beskrivning av vad ett system ska göra.
 
 ## Motsvarigheter
 

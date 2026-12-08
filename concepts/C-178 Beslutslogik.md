@@ -28,7 +28,7 @@ associative:
 
 Beslutslogik är att bestämma ett utfall ur indata med en logik som går att skriva ner, en beslutstabell, en formel eller ett regelverk. Logiken ger samma svar varje gång samma indata kommer. Logiken är verksamhetens vare sig en handläggare eller ett system kör den, och hör därför till verksamhetsperspektivet. Ett system som kör den är en applikationstjänst ([[C-128 Applikationstjänst]]) som realiserar den ([[C-094 realiseras av]]). Vad logiken avgör är dess utdata, inte dess sort: hos en myndighet är det ofta ett ärendebeslut ([[C-181 Ärendebeslut]]), men beslutslogik finns lika väl i ett bostadsbolags hyressättning. Beslutslogiken är inte ett styrbeslut ([[C-019 Styrbeslut]]), som är innehållet i en fråga styrningen avgjort en gång.
 
-En aktivitet ([[C-126 Aktivitet]]) använder ([[C-095 använder]]) beslutslogiken: vägskälet i ett flöde.
+En aktivitet ([[C-126 Aktivitet]]) använder ([[C-095 använder]]) beslutslogiken: vägskälet i ett flöde. Regeln som logiken härleds ur får ingen egen relation gäller för ([[C-231 gäller för]]) till beteendet. Att regeln gäller där läses fram genom logiken.
 
 ## Motsvarigheter
 
