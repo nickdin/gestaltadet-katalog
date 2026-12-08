@@ -19,16 +19,16 @@ Godkänt är rätt på 9 av 10 frågor med svar och tyst på 4 av de 5 utan.
 
 ## Sortera en sak
 
-| Nr | Fråga | Huvudbegrepp | Övriga som passar |
-|---|---|---|---|
-| 1 | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Verksamhetstjänst (C-127) | Applikationsgränssnitt (C-139), Applikationstjänst (C-128), Produkt (C-014) |
-| 2 | Kommunens värdegrund, vad är den för sorts sak? | Värdering (C-026) | Hållning (C-025), Bärare (C-016) |
-| 3 | Vår delegationsordning, vad är den? | Bärare (C-016) | Delegation (C-214), Regel (C-020) |
-| 4 | En styrgrupp som träffas en gång i månaden, vad är den? | Forum (C-156) | Verksamhetssamverkan (C-141), Team (C-123) |
-| 5 | Vi har ett kundregister. Vad är det i katalogen? | Informationsobjekt (C-060) | Resursdata (C-202), Lagringsyta (C-165) |
-| 6 | Månadsrapporten till nämnden, vad är den? | Sammanställning (C-162) | Representation (C-085), Bedömningsunderlag (C-221) |
-| 7 | Budgeten som en avdelning får för året, vad är den? | Ram (C-210) | Styrmedel (C-015), Ekonomi (C-114) |
-| 8 | Ett beslut om bygglov i ett enskilt ärende, vad är det? | Ärendebeslut (C-181) | Handläggning (C-160) |
+| Nr  | Fråga                                                   | Huvudbegrepp               | Övriga som passar                                                           |
+| --- | ------------------------------------------------------- | -------------------------- | --------------------------------------------------------------------------- |
+| 1   | Vi har en e-tjänst för bygglov. Vad är den i katalogen? | Verksamhetstjänst (C-127)  | Applikationsgränssnitt (C-139), Applikationstjänst (C-128), Produkt (C-014) |
+| 2   | Kommunens värdegrund, vad är den för sorts sak?         | Värdering (C-026)          | Hållning (C-025), Bärare (C-016)                                            |
+| 3   | Vår delegationsordning, vad är den?                     | Bärare (C-016)             | Delegation (C-214), Regel (C-020)                                           |
+| 4   | En styrgrupp som träffas en gång i månaden, vad är den? | Forum (C-156)              | Verksamhetssamverkan (C-141), Team (C-123)                                  |
+| 5   | Vi har ett kundregister. Vad är det i katalogen?        | Informationsobjekt (C-060) | Resursdata (C-202), Lagringsyta (C-165)                                     |
+| 6   | Månadsrapporten till nämnden, vad är den?               | Sammanställning (C-162)    | Representation (C-085), Bedömningsunderlag (C-221)                          |
+| 7   | Budgeten som en avdelning får för året, vad är den?     | Ram (C-210)                | Styrmedel (C-015), Ekonomi (C-114)                                          |
+| 8   | Ett beslut om bygglov i ett enskilt ärende, vad är det? | Ärendebeslut (C-181)       | Handläggning (C-160)                                                        |
 
 ## Dela upp en verklighet
 
