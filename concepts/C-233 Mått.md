@@ -6,6 +6,10 @@ terms:
     language: sv
     status: preferred
     source: concept new
+  - term: mätetal
+    language: sv
+    source: concept change
+    status: deprecated
 definition: sätt att ange en egenskap hos en företeelse som ett jämförbart tal eller betyg, bestämt så att två som använder det får samma svar
 ---
 # C-233 Mått
