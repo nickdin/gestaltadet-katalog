@@ -1,5 +1,7 @@
 # Initiativ är en elementtyp i strategiperspektivet; projekt registreras som initiativ
 
+*Initiativet står inte längre i strategiperspektivet. Det står i förändringsperspektivet (`C-235`), och ett initiativ kan bestå av initiativ. Ledet om ett sjunde perspektiv prövades och valdes, och initiativet motsvarar Work Package i en rad i `mapping/archimate.yaml` ([[0118-forandring-ar-ett-sjunde-perspektiv-med-initiativ-portfolj-och-leverabel-leverabeln-ar-en-elementtyp-och-archimates-implementationslager-far-rader|beslut 118]]).*
+
 Beslutat av Nicklas 12 oktober 2026, när den första avdelningen beskrevs och dess pågående insatser bara kunde stå som text.
 
 ## Sammanhang
