@@ -14,6 +14,11 @@ definition: sätt att ange en egenskap hos en företeelse som ett jämförbart t
 associative:
   - concept: '[[C-234 Mätbar egenskap]]'
     label: anger
+authorship:
+  definition:
+    state: owner-ai-edited
+    approved: 2026-12-09
+    wording: 223147d0db5bf0f3b8c0e559aa0dddff29ddad14cf2835824bd43cb27d267d2b
 ---
 # C-233 Mått
 
