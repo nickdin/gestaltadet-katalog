@@ -11,6 +11,9 @@ terms:
     source: concept change
     status: deprecated
 definition: sätt att ange en egenskap hos en företeelse som ett jämförbart tal eller betyg, bestämt så att två som använder det får samma svar
+associative:
+  - concept: '[[C-234 Mätbar egenskap]]'
+    label: anger
 ---
 # C-233 Mått
 
