@@ -1,8 +1,9 @@
-# ArchiMate 3.2 core type-mapping table.
+# ArchiMate 3.2 type-mapping table.
 #
 # One row per ArchiMate 3.2 core element type (Business, Application and
-# Technology layers), per core relationship type and per motivation element
-# the governance types map to, plus Junction. Each
+# Technology layers), per core relationship type, per motivation element
+# the governance types map to and per Implementation and Migration element,
+# plus Junction. The Strategy layer has no rows yet. Each
 # row is mapped to one or more concept ids (`concepts:`), or `unmapped:
 # true` with a `reason:`. `doubtful: true` marks a mapping this store's
 # own catalogue and ArchiMate's type only roughly agree on, or a
@@ -193,6 +194,33 @@ elements:
   - name: Assessment
     concepts: [C-185]
 
+  # Implementation and migration elements (gestaltadet-katalog #12). The
+  # förändringsperspektiv (C-235) covers initiativ, leverabel and portfölj.
+  # A part of an initiativ with its own owner and budget is an initiativ
+  # too, so a Work Package of any size reads in as one; a project
+  # portfolio drawn as a Work Package is a portfölj (C-011), retyped by hand.
+  - name: Work Package
+    concepts: [C-012]
+  - name: Deliverable
+    concepts: [C-171]
+  - name: Implementation Event
+    unmapped: true
+    reason: >-
+      the catalogue draws no event for a step in an initiativ: its dates
+      stand in its plan, and its start is a styrbeslut (C-019)
+  - name: Plateau
+    unmapped: true
+    reason: >-
+      a plateau is the state a description with a time perspective (C-037)
+      expresses, a current state, a transition or a target; the store holds
+      the description, not an element for the state
+  - name: Gap
+    unmapped: true
+    reason: >-
+      a gap is the gap analysis (C-105), which stands beside the two
+      descriptions it compares, with its own text and diagrams, and is no
+      element in a description
+
 relationships:
   - name: Composition
     concepts: [C-062]
@@ -264,11 +292,6 @@ unmapped-concepts:
     reason: >-
       capability sits in ArchiMate's Strategy layer, outside the 3.2 core
       this table covers
-  - id: C-012
-    reason: >-
-      an initiativ is ArchiMate's Work Package, which sits in the
-      Implementation and Migration layer, outside the 3.2 core this table
-      covers
   - id: C-011
     reason: >-
       a portfölj is a set of initiatives and products prioritised and funded

@@ -157,6 +157,10 @@ unmapped-concepts:
     reason: >-
       a portfölj (a set of initiatives and products prioritised and funded
       together) has no ARIS object type confirmed
+  - id: C-171
+    reason: >-
+      a leverabel, the result an initiativ hands over, has no object type in
+      classic ARIS EPC/organisation notation confirmed this session
   - id: C-079
     reason: >-
       no ARIS infrastructure/node object type confirmed this session
