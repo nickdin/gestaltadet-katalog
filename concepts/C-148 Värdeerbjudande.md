@@ -44,7 +44,7 @@ Bygger erbjudandet på produkter ur flera lösningar avgör det som binder ägar
 
 ## Motsvarigheter
 
-ValueProposition i Business Architecture Core Metamodel (BACM) mappas hit och dess ValueItem till hjälpen; passningens mått, ValueCharacteristic, väntar på ett måttbegrepp.
+ValueProposition i Business Architecture Core Metamodel (BACM) mappas hit och dess ValueItem till hjälpen; passningen, ValueCharacteristic, är ett omdöme som någon gör och inget mått ([[C-233 Mått]]), och katalogen visar den genom att ett behov saknar hjälp.
 
 Motsvarar ValueProposition i Value Delivery Modeling Language (VDML), värdena sedda från mottagaren med dess nöjdhet, och Value Proposition i Strategyzers kanvaser.
 
