@@ -410,6 +410,14 @@ unmapped-concepts:
       to be applied to; ArchiMate says the same with Realization from the core
       element to the Requirement, the opposite direction, and an export turns
       no relation round, so no row is claimed
+  - id: C-232
+    reason: >-
+      ger form åt goes from a representation (C-085) to the informationsobjekt
+      (C-060) it carries, ArchiMate's Representation and Data Object. The
+      specification lets a Representation realize a Business Object (8.4.3);
+      which relationships it allows from Representation to Data Object stands
+      in the relationship tables (B.5), which the saved copy of the
+      specification lacks, so no row is claimed until they have been read
   - id: C-198
     reason: >-
       an informationsområde is a grouping of informationsobjekt with no

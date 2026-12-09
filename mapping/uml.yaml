@@ -853,6 +853,10 @@ unmapped-concepts:
       UML holds no relationship from a service to its interface: the services
       are the Interface's operations, and the component that provides the
       interface består av (C-062) it
+  - id: C-232
+    reason: >-
+      ger form åt joined the catalogue on 2026-12-09 and has not been read
+      against this table's source; no row is claimed for it until it has
   - id: C-231
     reason: >-
       gäller för joined the catalogue on 2026-12-08 and has not been read
