@@ -1,0 +1,52 @@
+#19 — Beslut 117: Mått (C-233) och Mätbar egenskap (C-234) är begrepp utan elementtyp, SMM har en mappningstabell, och raderna i VDML och BACM som väntade på måttet är ifyllda. Samma prov, issue-19-mattet.py, på basen, på grenen och på två felaktiga kopior av grenen.
+
+If wrong (om beslutet inte är inskrivet): grenen svarar som basen, det vill säga begreppen och smm.yaml saknas, rader väntar fortfarande och Värde (C-195) säger mätetal.
+
+## Basen
+BAS 37143e3
+$ python3 docs/acceptance-shots/issue-19-mattet.py <basen>
+FEL C-233 Mått: filen saknas
+FEL C-234 Mätbar egenskap: filen saknas
+FEL mapping/smm.yaml: filen saknas
+FEL vdml.yaml: Measure mappas till inget, ska vara ['C-233']
+FEL vdml.yaml: Characteristic mappas till inget, ska vara ['C-234']
+FEL vdml.yaml: MeasuredCharacteristic mappas till inget, ska vara ['C-234']
+FEL vdml.yaml: en rad väntar fortfarande: # already has its box. Measures wait for a measure concept, taken with SMM;
+FEL vdml.yaml: en rad väntar fortfarande: the measurements wait for a measure concept
+FEL vdml.yaml: en rad väntar fortfarande: reason: a measured property; waits for a measure concept, taken with SMM
+FEL vdml.yaml: en rad väntar fortfarande: reason: waits for a measure concept, taken with SMM
+FEL vdml.yaml: en rad väntar fortfarande: reason: waits for a measure concept, taken with SMM
+FEL vdml.yaml: en rad väntar fortfarande: reason: waits for a measure concept, taken with SMM
+FEL vdml.yaml: en rad väntar fortfarande: reason: waits for a measure concept, taken with SMM
+FEL vdml.yaml: en rad väntar fortfarande: reason: aggregation of measurements, waits for a measure concept
+FEL vdml.yaml: en rad väntar fortfarande: reason: waits for a measure concept
+FEL bacm.yaml: en rad väntar fortfarande: # waits for a measure concept. The product package is produkt
+FEL bacm.yaml: en rad väntar fortfarande: waits for SMM; a behov without a svar is the fit made
+FEL bacm.yaml: en rad väntar fortfarande: reason: measures; a measure concept waits for SMM
+FEL bacm.yaml: en rad väntar fortfarande: reason: measures wait for SMM
+FEL C-195 Värde: säger fortfarande mätetal
+20 fel
+slutkod 1
+
+## Grenen
+GREN main ovanpå a0f486a
+$ python3 docs/acceptance-shots/issue-19-mattet.py .
+inga fel
+slutkod 0
+$ interlingua check .
+check: 223 files, no violations
+
+## Felaktig kopia 1: måttet och egenskapen har bytt plats
+Kopia av grenen där smm.yaml mappar Measure till C-234 och Characteristic till C-233.
+$ python3 docs/acceptance-shots/issue-19-mattet.py <kopia 1>
+FEL smm.yaml: Measure mappas till ['C-234'], ska vara ['C-233']
+FEL smm.yaml: Characteristic mappas till ['C-233'], ska vara ['C-234']
+2 fel
+slutkod 1
+
+## Felaktig kopia 2: måttet är en elementtyp
+Kopia av grenen där C-233 Mått har fått raden kind: element-type.
+$ python3 docs/acceptance-shots/issue-19-mattet.py <kopia 2>
+FEL C-233 Mått: har en elementtyp, ska vara ett begrepp utan
+1 fel
+slutkod 1
