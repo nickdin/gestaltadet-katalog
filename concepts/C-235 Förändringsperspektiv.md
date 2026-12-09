@@ -12,6 +12,11 @@ covers:
   - '[[C-011 Portfölj]]'
   - '[[C-171 Leverabel]]'
 generic: '[[C-036 Arkitekturperspektiv]]'
+authorship:
+  definition:
+    state: ai-approved
+    approved: 2026-12-09
+    wording: e552aaee6cd66f1b6e6debf063005a2fc7f1596576ae3113c724e84b5a0a3958
 ---
 # C-235 Förändringsperspektiv
 
