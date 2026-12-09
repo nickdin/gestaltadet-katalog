@@ -18,12 +18,18 @@ associative:
 
 ## Anmärkning
 
-Det ett initiativ ([[C-012 Initiativ]]) lämnar ifrån sig är nästan alltid redan ett element: en applikation, en process, en riktlinje som bärare. Leverabeln är ett begrepp, ingen egen typ: den registreras som det element den blir, och initiativet påverkar ([[C-102 påverkar]]) eller, i en målbild, ersätter ([[C-104 ersätter]]) det elementet. Leverabel ersätter ordet produktmål.
+Leverabeln är det ett initiativ ([[C-012 Initiativ]]) lämnar ifrån sig, och den ritas som ett eget element i förändringsperspektivet ([[C-235 Förändringsperspektiv]]). Leverabeln realiseras av ([[C-094 realiseras av]]) initiativet. Det element leverabeln blir realiseras i sin tur av leverabeln: en applikation, en process, en riktlinje som bärare. Hos Myndigheten för föreningsstöd lämnar initiativet Automatisk beräkning av verksamhetsbidraget leverabeln Beräkningstjänsten med hämtning ur registret, och applikationen Beräkningstjänsten realiseras av den.
+
+Kraven ([[C-021 Krav]]) gäller leverabeln. Lösningsägaren ställer dem och tar emot leverabeln, och initiativets ägare svarar för att den blir klar. Kravet att Automatisk beräkning ska vara klar före nästa ansökningsomgång gäller leverabeln, inte applikationen.
+
+En leverabel behöver inte bli ett annat element. Utbildar initiativet handläggarna i den nya beräkningen är utbildningen en leverabel som inget element realiseras av.
+
+Leverabel ersätter ordet produktmål.
 
 ## Motsvarigheter
 
-ArchiMates Deliverable har ingen motsvarande ruta här: leverabeln är ett begrepp, ingen egen typ.
+Motsvarar ArchiMates Deliverable.
 
 ## Exempel
 
-e-tjänsten för redovisning, driftsatt; de nya riktlinjerna för portföljstyrning.
+Beräkningstjänsten med hämtning ur registret; e-tjänsten för redovisning, driftsatt; utbildningen av handläggarna i den nya beräkningen; de nya riktlinjerna för portföljstyrning.

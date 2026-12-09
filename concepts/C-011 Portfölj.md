@@ -22,7 +22,7 @@ associative:
 
 ## Anmärkning
 
-Portföljen är ett styrobjekt ([[C-003 Styrobjekt]]), se portföljstyrning ([[C-044 Portföljstyrning]]). Portföljen aggregerar ([[C-100 aggregerar]]) portföljerna i domänerna under den och sina initiativ ([[C-012 Initiativ]]). Produkter ([[C-014 Produkt]]) står inte i portföljen. Elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]), bredvid verksamhetsförmågan och initiativet.
+Portföljen är ett styrobjekt ([[C-003 Styrobjekt]]), se portföljstyrning ([[C-044 Portföljstyrning]]). Portföljen aggregerar ([[C-100 aggregerar]]) portföljerna i domänerna under den och sina initiativ ([[C-012 Initiativ]]). Produkter ([[C-014 Produkt]]) står inte i portföljen. Elementtyp i förändringsperspektivet ([[C-235 Förändringsperspektiv]]), bredvid initiativet och leverabeln ([[C-171 Leverabel]]).
 
 Förvaltningsobjektet, lösningen ([[C-055 Lösning]]), ingår inte i portföljen. Det som står där, bredvid initiativen, är ramarna för ändring.
 
@@ -40,7 +40,7 @@ Den som sätter både produktionens ram och ramen för ändring håller balansen
 
 ## Motsvarigheter
 
-ArchiMate har inget portföljelement, så typen står under `unmapped-concepts` i mappningstabellerna, som initiativet.
+ArchiMate har inget portföljelement, så typen står under `unmapped-concepts` i mappningstabellerna. ArchiMate ritar en projektportfölj som ett Work Package, men det motsvarar initiativet ([[C-012 Initiativ]]).
 
 ## Exempel
 

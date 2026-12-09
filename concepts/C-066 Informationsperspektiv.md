@@ -18,4 +18,4 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 
 ## Anmärkning
 
-Ett av de sex perspektiven: strategi, verksamhet, information, applikation, teknik och upplevelse.
+Ett av de sju perspektiven: strategi, verksamhet, information, applikation, teknik, upplevelse och förändring.

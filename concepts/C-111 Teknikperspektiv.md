@@ -33,4 +33,4 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 
 ## Anmärkning
 
-Ett av de sex perspektiven.
+Ett av de sju perspektiven.

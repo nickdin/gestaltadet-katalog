@@ -18,8 +18,8 @@ associative:
 
 ## Exempel
 
-strategi, verksamhet, information, applikation, teknik, upplevelse.
+strategi, verksamhet, information, applikation, teknik, upplevelse, förändring.
 
 ## Anmärkning
 
-Det finns sex perspektiv, och information omfattar data. Fem ser verksamheten inifrån; upplevelse ser den utifrån. Varje typ hör till exakt ett perspektiv. Perspektivet har ingen egen metamodell: det väljer typer ur den metamodell beskrivningen följer. Vem som äger ett perspektivs vyer och principer är ett teams ansvar ([[C-117 Arkitekturansvar]]), inte perspektivets eget. ISO 42010: viewpoint.
+Det finns sju perspektiv, och information omfattar data. Sex ser verksamheten inifrån; upplevelse ser den utifrån. Varje typ hör till exakt ett perspektiv. Perspektivet har ingen egen metamodell: det väljer typer ur den metamodell beskrivningen följer. Vem som äger ett perspektivs vyer och principer är ett teams ansvar ([[C-117 Arkitekturansvar]]), inte perspektivets eget. ISO 42010: viewpoint.

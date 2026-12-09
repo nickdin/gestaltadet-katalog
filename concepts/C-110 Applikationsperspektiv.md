@@ -24,6 +24,6 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 
 ## Anmärkning
 
-Ett av de sex perspektiven.
+Ett av de sju perspektiven.
 
 Perspektivet täcker också lagringsytan ([[C-165 Lagringsyta]]), platsen där informationen förvaras. Det gäller även en fysisk plats som ingen applikation tillhandahåller, som pärmen med jourlistan på bostadsbolagets områdeskontor.

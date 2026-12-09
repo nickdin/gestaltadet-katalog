@@ -22,9 +22,11 @@ associative:
 
 ## Anmärkning
 
-Ett initiativ är det som flyttar verksamheten mot dess inriktning, och kartan ska kunna visa vad som pågår och vad det ändrar. Det är en elementtyp i strategiperspektivet ([[C-108 Strategiperspektiv]]), bredvid verksamhetsförmågan. Ett projekt registreras som ett initiativ ([[C-013 Projekt]]). Initiativet är också ett styrobjekt ([[C-003 Styrobjekt]]), se initiativstyrning ([[C-045 Initiativstyrning]]).
+Ett initiativ är det som flyttar verksamheten mot dess inriktning, och kartan ska kunna visa vad som pågår och vad det ändrar. Det är en elementtyp i förändringsperspektivet ([[C-235 Förändringsperspektiv]]), bredvid leverabeln och portföljen. Ett projekt registreras som ett initiativ ([[C-013 Projekt]]). Initiativet är också ett styrobjekt ([[C-003 Styrobjekt]]), se initiativstyrning ([[C-045 Initiativstyrning]]).
 
-Initiativet utvecklar en verksamhetsförmåga ([[C-069 Verksamhetsförmåga]]) och prövas mot ett mål ([[C-017 Mål]]). Automatisk beräkning av verksamhetsbidraget utvecklar Beräkning av bidrag och prövas mot effektmålet att handläggningstiden sjunker med en timme per ärende. I lagret skrivs båda med relationstypen påverkar ([[C-102 påverkar]]). Det initiativet lämnar ifrån sig, dess leverabel ([[C-171 Leverabel]]), registreras som det element det blir. Portföljen ([[C-011 Portfölj]]) aggregerar sina initiativ.
+Initiativet utvecklar en verksamhetsförmåga ([[C-069 Verksamhetsförmåga]]) och prövas mot ett mål ([[C-017 Mål]]). Automatisk beräkning av verksamhetsbidraget utvecklar Beräkning av bidrag och prövas mot effektmålet att handläggningstiden sjunker med en timme per ärende. I lagret skrivs båda med relationstypen påverkar ([[C-102 påverkar]]). Det initiativet lämnar ifrån sig är dess leverabel ([[C-171 Leverabel]]). Leverabeln realiseras av ([[C-094 realiseras av]]) initiativet. Portföljen ([[C-011 Portfölj]]) aggregerar sina initiativ.
+
+Ett initiativ kan bestå av ([[C-062 består av]]) initiativ. En del är ett eget initiativ när den har en egen ägare och en egen ram. Automatisk beräkning ändrar både Ansökningshandläggningen och Registerförvaltningen. Får delen i Registerförvaltningen en egen ägare och en egen ram är den ett initiativ i Automatisk beräkning. En sprint eller en uppgift utan egen ägare registreras inte. Den står i initiativets plan.
 
 Verksamhetsuppföljningen kallar ofta initiativen uppdrag: ett projekt, ett utvecklingsuppdrag, en förbättring registreras som initiativ. Ett tidsbundet arbete som inte förändrar verksamheten är inget initiativ. Det är ett ärende i en handläggning ([[C-160 Handläggning]]).
 
@@ -48,7 +50,7 @@ Initiativet bär inga alternativ. Två utformningar som vägs mot varandra före
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Work Package, som ligger i implementations- och migrationslagret utanför den kärna mappningstabellerna täcker; initiativet står därför under `unmapped-concepts` där.
+Motsvarar ArchiMates Work Package. ArchiMate använder Work Package också för en sprint, en uppgift och en projektportfölj. I katalogen är bara en del med egen ägare och egen ram ett initiativ, och projektportföljen är en portfölj ([[C-011 Portfölj]]).
 
 Initiative i Business Architecture Core Metamodel (BACM) är ett initiativ, och dess Change den verksamhetsförändring ([[C-172 Verksamhetsförändring]]) initiativet åstadkommer.
 

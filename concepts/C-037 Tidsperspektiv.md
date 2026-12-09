@@ -18,3 +18,5 @@ Målläget är det längst bort artikulerade avsedda läget. En beskrivning i m�
 ## Motsvarigheter
 
 Tidsperspektivet kommer från TOGAF och finns inte i ISO 42010.
+
+ArchiMates Plateau är det läge en beskrivning med ett tidsperspektiv uttrycker: nuläget, ett mellanläge eller målläget. Katalogen ritar inget sådant element; läget är beskrivningen.

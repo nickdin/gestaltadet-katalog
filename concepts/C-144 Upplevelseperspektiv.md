@@ -18,7 +18,7 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 
 ## Anmärkning
 
-Ett av de sex perspektiven, det enda som ser verksamheten utifrån. Det rymmer bara det som finns utan verksamheten: målgrupper, behov och resor. Det verksamheten lovar dem, värdeerbjudandet, hör till strategiperspektivet ([[C-108 Strategiperspektiv]]).
+Ett av de sju perspektiven, det enda som ser verksamheten utifrån. Det rymmer bara det som finns utan verksamheten: målgrupper, behov och resor. Det verksamheten lovar dem, värdeerbjudandet, hör till strategiperspektivet ([[C-108 Strategiperspektiv]]).
 
 ## Motsvarigheter
 

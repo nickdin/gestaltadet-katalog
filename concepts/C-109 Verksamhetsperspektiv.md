@@ -36,6 +36,6 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 
 ## Anmärkning
 
-Ett av de sex perspektiven.
+Ett av de sju perspektiven.
 
 Värdeerbjudandet hör till strategiperspektivet ([[C-108 Strategiperspektiv]]). Det värde verksamheten ger sin omgivning ger den genom sina tjänster ([[C-075 Tjänst]]), och definitionen säger tjänster för att ordet värde inte ska peka åt två håll.
