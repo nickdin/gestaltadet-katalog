@@ -18,3 +18,25 @@ authorship:
 # C-232 ger form åt
 
 **Definition:** relationstyp som anger att en representation bär uppgifter ur förekomsterna av ett informationsobjekt
+
+## Anmärkning
+
+Relationen går från representationen ([[C-085 Representation]]) till informationsobjektet ([[C-060 Informationsobjekt]]). Hos Myndigheten för föreningsstöd ger ansökningstabellen i datalagret form åt Ansökan, och Beslutsbrevet ger form åt Beslut om bidrag. Målet är alltid ett informationsobjekt, aldrig ett verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]). Vägen från Ärende till Beslutsbrevet går genom Beslut om bidrag.
+
+En representation får ge form åt flera informationsobjekt. Rapporten Utbetalningar per kommun ger form åt Utbetalning och Förening. Representationen behöver inte bära hela objektet: jourlistan i pärmen hos Brinkstadsbostäder bär hyresgästernas telefonnummer och ger form åt Hyresgäst. En summa är också en uppgift ur förekomsterna. Utbetalningar per kommun visar summor och ingen enskild utbetalning, och rapporten ger ändå form åt Utbetalning.
+
+En ritning av ett informationsobjekt ger inte form åt det. Informationsmodellen över Ansökan redogör för typen och bär inga uppgifter ur någon ansökan. Ritningen beskriver ([[C-065 beskriver]]) objektet.
+
+Åtkomsten ([[C-101 har åtkomst till]]) följer inte den här relationen. Pröva en ansökan har åtkomst till Ansökan, och får inte därmed åtkomst till ansökningstabellen.
+
+Lagret läser tre saker ur relationen. Den första är var ett beteende når objektet: på en lagringsyta ([[C-165 Lagringsyta]]) där en representation som ger form åt objektet ligger. Den andra är var objektet har sin källa. Den tredje är vilken klass representationen har: klassen hos de informationsobjekt den ger form åt, den högsta av dem.
+
+En representation som ännu inte ger form åt något är inget fel i lagret. Anta att bostadsbolaget registrerar rapporten Förbrukning per byggnad innan informationsobjektet Mätvärde finns i lagret. Kartan är då inte färdigritad.
+
+## Motsvarigheter
+
+ArchiMate 3.2 låter en Representation realisera ett Business Object, alltså verksamhetsobjektet. Katalogen kopplar representationen till informationsobjektet, och relationen är inte läst mot ArchiMates tabeller över tillåtna relationer. Den följer därför inte med till ArchiMate ännu.
+
+## Exempel
+
+Beslutsbrevet ger form åt Beslut om bidrag hos Myndigheten för föreningsstöd.

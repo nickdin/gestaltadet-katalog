@@ -1,5 +1,7 @@
 # Beteendet får ha åtkomst direkt till lagringsytan, och kartan visar då vilka beteenden som når varje yta
 
+*[[0116-representationen-ger-form-at-informationsobjektet-med-en-egen-relationstyp-atkomsten-foljer-den-inte-och-en-lasning-ritas-inte-mot-representationen|Beslut 116]] avgör frågan som stod öppen här. Åtkomsten till ett objekt når inte objektets representationer. En representation av objektet ligger på ytan när den ger form åt (`C-232`) objektet och ytan aggregerar (`C-100`) den.*
+
 Beslutat av Nicklas 18 november 2026, när [[0058-nulaget-bar-inga-beslut-ur-informationshanteringens-perspektiv-klassen-fasts-pa-objektet-kraven-pa-behandlingen-och-mangden-gor-aldrig-klassen-hogre|beslut 58]] hade sagt att lagringsytans krav på tillgänglighet och spårbarhet kommer från de beteenden som når ytan, och lagret inte visade vilka de är.
 
 ## Sammanhang
