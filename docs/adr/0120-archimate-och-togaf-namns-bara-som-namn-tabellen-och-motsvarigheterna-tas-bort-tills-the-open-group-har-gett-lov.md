@@ -12,7 +12,10 @@ Rättighetstexten i de två specifikationerna lästes i grillningen. ArchiMate 3
 
 - **Katalogen ber The Open Group om lov.** Ett brev ber om lov för fyra saker: att publicera mappningstabellen, att skriva i ett begrepps text vad som motsvarar det i ArchiMate och TOGAF, att texterna tas fram med ett AI-verktyg och ges ut under CC BY 4.0, och att programmet interlingua läser och skriver ArchiMates filformat och ges ut under Apache 2.0. Brevet gäller ArchiMate 3.2 och 4.
 - **Tabellen och motsvarigheterna tas bort medan frågan väntar.** De tas bort ur dagens filer och därmed från gestaltadet.se. Git behåller dem i historiken, och ett lov lägger tillbaka dem.
-- **ArchiMate och TOGAF får nämnas som namn.** Meningen "ArchiMate är en annan metamodell" under Metamodell (`C-039`) står kvar. Det gör också exemplet under Notation (`C-212`), där Myndigheten för föreningsstöd ritar handläggningen av en bidragsansökan med ArchiMates symboler.
+- **ArchiMate får nämnas som namn.** Metamodell (`C-039`) nämner modelleringsspråket som exempel på en annan metamodell. Notation (`C-212`) nämner det i exemplet där Myndigheten för föreningsstöd ritar handläggningen av en bidragsansökan två gånger.
+- **Namnet skrivs efter The Open Groups regler för varumärken på gestaltadet.se.** Reglerna är villkoret för att nämna namnet i redaktionell text utan lov. Namnet står som bestämning till ett vanligt ord: modelleringsspråket ArchiMate. Det får ingen genitiv och inget bindestreck, och det får tecknet ® första gången på en sida. Att det vanliga ordet står före namnet är en läsning av reglerna för svenskan; de säger inget om ordföljd på andra språk.
+- **De två sidorna får en rad om varumärket.** Raden står sist i anmärkningen under Metamodell (`C-039`) och Notation (`C-212`): "ArchiMate är ett registrerat varumärke som tillhör The Open Group."
+- **TOGAF nämns inte på gestaltadet.se.** Posten "TOGAF:s innehållsmetamodell" stryks ur exemplen under Metamodell (`C-039`), eftersom innehållsmetamodellen är en del av ramverket och inte dess namn.
 - **Inget ur ArchiMate eller TOGAF återges.** Det gäller ett typnamn, en term, en regel och en jämförelse med vad de säger. "Motsvarar ArchiMates Business Service" under Verksamhetstjänst (`C-127`) stryks. Parenteserna i `CONTEXT.md` som säger vad *architecture domain* betyder i TOGAF stryks också.
 - **Stycket om ArchiMate eller TOGAF under Motsvarigheter stryks helt.** Det gäller även när stycket säger något om katalogen, som under ger form åt (`C-232`). Ett stycke om en annan standard som hänvisar till ArchiMate skrivs om så att det står själv.
 - **Inget begrepp tas bort och inget byter namn.** realiseras av (`C-094`) och de andra relationstyperna behåller sina namn. Att en specifikation använder ett ord ger ingen rätt till ordet.
@@ -30,6 +33,7 @@ Rättighetstexten i de två specifikationerna lästes i grillningen. ArchiMate 3
 - **Att göra repot privat tills svaret kommer.** Det gömmer också historiken, men gestaltadet.se slutar troligen fungera, eftersom sajten byggs ur repot. Avvisat.
 - **Att behålla den halva av ett stycke som handlar om katalogen.** Det ger 87 omskrivningar som alla bygger på en jämförelse som inte får stå kvar. Avvisat.
 - **Att byta exemplen under Metamodell (`C-039`) och Notation (`C-212`) mot BPMN och UML.** Regeln om namn gör bytet onödigt. Avvisat.
+- **Raden om varumärket i sidfoten på hela gestaltadet.se.** The Open Group skulle då stå på varje sida, också på de sidor som inte nämner namnet. Avvisat så länge bara två sidor nämner det.
 
 ## Konsekvenser
 
@@ -38,5 +42,6 @@ Rättighetstexten i de två specifikationerna lästes i grillningen. ArchiMate 3
 - Raderna för ArchiMates implementationslager, som [[0118-forandring-ar-ett-sjunde-perspektiv-med-initiativ-portfolj-och-leverabel-leverabeln-ar-en-elementtyp-och-archimates-implementationslager-far-rader|beslut 118]] lade till, följer med tabellen ut. Resten av beslut 118 gäller.
 - Ritningen `layout/Arkitektur/Produkt begreppsmodell.drawio.svg` rörs inte. Sökningen i #372 träffade bokstäver i filens kodade bilddata, inte en text.
 - Katalogens `CLAUDE.md` får regeln om namn, så att en senare text inte återinför en motsvarighet.
+- Arbetsfilerna följer inte reglerna för varumärken: besluten, ärendena och `CLAUDE.md` är inte redaktionell text på gestaltadet.se.
 - Borttagningen görs i #372. #276, #294 och #371 handlar bara om ArchiMate och parkeras. #367 och #369 hoppar över ArchiMate.
 - Ett lov läggs tillbaka i ett eget ärende. Vid ett nej eller ett delvis lov avgörs i en ny grillning vad som gäller besluten, proven, undersökningarna, specifikationerna och programmet.
