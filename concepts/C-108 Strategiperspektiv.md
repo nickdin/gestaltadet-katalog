@@ -11,8 +11,6 @@ terms:
 definition: arkitekturperspektiv som avser vad verksamheten lovar sin omgivning och behöver kunna för att nå sin inriktning
 covers:
   - "[[C-069 Verksamhetsförmåga]]"
-  - "[[C-012 Initiativ]]"
-  - "[[C-011 Portfölj]]"
   - "[[C-190 Värdeström]]"
   - "[[C-148 Värdeerbjudande]]"
   - "[[C-195 Värde]]"

@@ -7,6 +7,7 @@ terms:
     status: preferred
     source: concept new
 definition: resultat som ett initiativ lämnar ifrån sig när det är klart
+kind: element-type
 associative:
   - concept: '[[C-012 Initiativ]]'
     label: lämnas av
