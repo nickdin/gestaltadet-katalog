@@ -1,5 +1,7 @@
 # Värdeström är en elementtyp i strategiperspektivet, utfallet är tillståndet, lösningen är förmågans implementation, och BACM tas in med hinder, vinst och svar som begrepp i texten
 
+*Meningarna att passningen, ValueCharacteristic, är ett mått som väntar gäller inte längre. Passningen är ett omdöme som någon gör och inget Mått (`C-233`), och raden står kvar omappad med det skälet ([[0117-matt-och-matbar-egenskap-ar-begrepp-utan-elementtyp-malvardet-hor-till-malet-matningen-star-utanfor-katalogen-och-smm-tas-in|Beslut 117]]).*
+
 *Meningen att stegens ordning inte bär någon betydelse gäller inte längre. Ordningen säger att ett steg förutsätter det värde ett tidigare steg har gett, och ett steg får sakna ordning till de andra. Mellan två steg står ett värde (`C-195`), som nästa steg använder (`C-095`). Det står i [[0077-ordningen-mellan-stegen-i-en-vardestrom-sager-att-ett-steg-forutsatter-ett-varde-vardet-star-mellan-stegen-och-tillstandet-ar-tecknet-pa-att-det-ar-levererat|beslut 77]].*
 
 *Två meningar gäller inte längre. Kundpaketet landar i tre perspektiv, inte bara i upplevelseperspektivet: Verksamhetsgränssnitt (`C-138`) hör till verksamhetsperspektivet och Värdeerbjudande (`C-148`) till strategiperspektivet. BACM:s Outcome-kopplingar mellan aktiviteter är har åtkomst till (`C-101`), inte flödar till (`C-097`), eftersom Tillstånd (`C-182`) är ett element ([[0089-elva-fynd-om-applikation-teknik-upplevelse-och-relationstyperna-avgors-plattformen-ar-delad-malgruppen-ar-manniskor-och-tre-mappningsrader-flyttar|beslut 89]]).*

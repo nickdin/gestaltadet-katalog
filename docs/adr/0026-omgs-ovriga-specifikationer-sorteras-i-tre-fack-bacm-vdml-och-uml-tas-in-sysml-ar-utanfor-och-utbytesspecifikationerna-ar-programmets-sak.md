@@ -1,5 +1,7 @@
 # OMG:s övriga specifikationer sorteras i tre fack: BACM, VDML och UML tas in, SysML är utanför, och utbytesspecifikationerna är programmets sak
 
+*SMM väntar inte längre. Mått (`C-233`) och Mätbar egenskap (`C-234`) är begrepp i katalogen, och SMM har en egen mappningstabell ([[0117-matt-och-matbar-egenskap-ar-begrepp-utan-elementtyp-malvardet-hor-till-malet-matningen-star-utanfor-katalogen-och-smm-tas-in|Beslut 117]]).*
+
 *Meningen att Metodstyrning (`C-051`) är styrningen av hur arkitekturen arbetas fram gäller inte längre. [[0041-aspektstyrningen-ager-inget-styrobjekt-arbetssattet-ar-ingen-aspekt-metodstyrningen-tas-bort-och-styrmedlet-kan-ta-sikte-pa-en-aspekt|Beslut 41]] tog bort begreppet: hur arkitekturen arbetas fram är ett arbetssätt (`C-196`).*
 
 *Meningen i Beslut att [[0025-paverkan-och-bedomning-ar-elementtyper-strategin-ar-sammanhangande-styrbeslut-visionen-ar-ett-mal-utan-matt-och-bmm-tas-in-med-andamalet-som-katalogens-tillagg|beslut 25]] lämnade måttbegreppet öppet stämmer inte. [[0019-malet-forblir-styrmedel-och-ritas-som-styrmedelselement-portfolj-ar-en-elementtyp|Beslut 19]] avgjorde frågan: måttet står i målets text och blir inget katalogbegrepp.*

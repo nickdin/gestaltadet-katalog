@@ -1,5 +1,7 @@
 # Ordningen mellan stegen i en värdeström säger att ett steg förutsätter ett värde, värdet står mellan stegen och tillståndet är tecknet på att det är levererat
 
+*Måttet är nu ett begrepp, Mått (`C-233`), och ordet mätetal är avrått. Ett värde utan mått är inte färdigt ([[0117-matt-och-matbar-egenskap-ar-begrepp-utan-elementtyp-malvardet-hor-till-malet-matningen-star-utanfor-katalogen-och-smm-tas-in|Beslut 117]]).*
+
 *Orden värdeobjekt och värdesteg är avgjorda. Värdeobjekt är avrådd term på Värde (`C-195`): läsaren som söker på ordet hittar värdet, och katalogen säger värde. Värdesteg är ingen term. Få beslut är ett steg, och steget är en Värdeström (`C-190`), men hela Att få stöd är också en värdeström och ingen kallar den ett värdesteg. Ordet nämns i anmärkningen till Värdeström (2026-11-30, #210).*
 
 Beslutat av Nicklas 30 november 2026, när katalogen sade två saker om ordningen mellan stegen i en värdeström och en vägledning om verksamhetsförmågor gav varje steg ett villkor in och ett villkor ut.

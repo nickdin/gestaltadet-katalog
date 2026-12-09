@@ -1,5 +1,7 @@
 # Målet förblir styrmedel och ritas som styrmedelselement; portfölj är en elementtyp i strategiperspektivet
 
+*Punkten att mått inte blir ett katalogbegrepp gäller inte längre. Mått (`C-233`) och Mätbar egenskap (`C-234`) är begrepp utan elementtyp, och måttet står fortfarande i målets text. Mättillfälle, utfall och prognos står kvar utanför katalogen ([[0117-matt-och-matbar-egenskap-ar-begrepp-utan-elementtyp-malvardet-hor-till-malet-matningen-star-utanfor-katalogen-och-smm-tas-in|Beslut 117]]).*
+
 *[[0101-informationsomradet-ar-en-egen-elementtyp-en-gruppering-utan-forekomster-och-varje-informationsobjekt-ligger-direkt-i-exakt-ett-omrade|Beslut 101]] gör Informationsområde (`C-198`) till en egen elementtyp i informationsperspektivet. Skälet är inte detaljeringsgrad, som det här beslutet avvisade som skäl för en typ, utan att området är ett annat slags sak än ett Informationsobjekt (`C-060`).*
 
 *Två led gäller inte längre. Produkter står inte i portföljen. Och delportföljen är ingen egen sort: varje verksamhetsdomän har en portfölj, och de ligger i varandra ([[0051-verksamheten-och-varje-verksamhetsdoman-har-en-portfolj-portfoljerna-ligger-i-varandra-som-domanerna-och-portfoljen-vager-ramar-for-andring-och-initiativ|beslut 51]]).*
