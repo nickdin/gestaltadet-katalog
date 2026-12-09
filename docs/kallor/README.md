@@ -22,6 +22,7 @@ Innan en källa läggs in läser vi dess villkor. Säger villkoren inget om deln
 | Business Architecture Core Metamodel (BACM), dokumentnummer formal/24-03-01 | version 1.0, mars 2024 | Object Management Group | `ej-delbara/BACM-1.0.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 7 december 2026. |
 | Business Motivation Model (BMM), dokumentnummer formal/2015-05-19 | version 1.3, maj 2015 | Object Management Group | `ej-delbara/BMM-1.3.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 7 december 2026. |
 | Semantics of Business Vocabulary and Business Rules (SBVR), dokumentnummer formal/2019-10-02, huvuddokumentet utan bilagorna E–M | version 1.5, oktober 2019 | Object Management Group | `ej-delbara/SBVR-1.5.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 7 december 2026. |
+| Structured Metrics Metamodel (SMM), dokumentnummer formal/18-05-01 | version 1.2, juni 2018 | Object Management Group | `ej-delbara/SMM-1.2.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 9 december 2026. |
 | ARIS Method Manual | version 10.0, Service Release 27 | Software GmbH | `ej-delbara/ARIS-Method-Manual-10.0-SR27.pdf` | Återgivning och publicering är förbjuden utan licensavtal. Hämtad från docs.aris.com den 7 december 2026. |
 
 ## Får delas
