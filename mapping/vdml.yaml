@@ -33,8 +33,10 @@
 # stage realises. PracticeDefinition is the new concept arbetssätt (C-196).
 # Store and Pool, the stocks of resources between activities, are unmapped:
 # they exist to compute waiting time and availability, and what they hold
-# already has its box. Measures wait for a measure concept, taken with SMM;
-# a Scenario is a set of measurements, and a current- and
+# already has its box. A Measure is a mått (C-233) and what it measures a
+# mätbar egenskap (C-234), both concepts in the text of what is measured
+# (smm.yaml); measurements are the follow-up's information. A Scenario is a
+# set of measurements, and a current- and
 # future-state scenario is the tidsperspektiv (C-037) of an
 # arkitekturbeskrivning.
 
@@ -155,14 +157,14 @@ elements:
     reason: the measurements of one use of a collaboration, the program's concern
   # A set of measurements for one situation. A current- and a future-state
   # scenario correspond to the tidsperspektiv (C-037) of an
-  # arkitekturbeskrivning; the rest is measurement, waiting for a measure
-  # concept.
+  # arkitekturbeskrivning; the rest is measurement, the follow-up's
+  # information.
   - name: Scenario
     unmapped: true
     reason: >-
       a set of measurements for one situation; a current and a future
       state are the tidsperspektiv (C-037) of an arkitekturbeskrivning, and
-      the measurements wait for a measure concept
+      the measurements are the follow-up's information and no concepts
   - name: DelegationContext
     unmapped: true
     reason: the context of one delegation, the program's concern
@@ -182,9 +184,10 @@ elements:
   - name: MeasurableElement
     unmapped: true
     reason: metamodel scaffolding, the program's concern
+  # A characteristic of one named element: the mätbar egenskap always names
+  # what it belongs to.
   - name: MeasuredCharacteristic
-    unmapped: true
-    reason: a measured property; waits for a measure concept, taken with SMM
+    concepts: [C-234]
   - name: Expression
     unmapped: true
     reason: computation over measurements, the program's concern
@@ -271,17 +274,15 @@ elements:
 
   # SMM, imported for measures (7.2.6)
   - name: Measure
-    unmapped: true
-    reason: waits for a measure concept, taken with SMM
+    concepts: [C-233]
   - name: Measurement
     unmapped: true
-    reason: waits for a measure concept, taken with SMM
+    reason: the result of measuring is the follow-up's information and no concept (smm.yaml)
   - name: Characteristic
-    unmapped: true
-    reason: waits for a measure concept, taken with SMM
+    concepts: [C-234]
   - name: Observation
     unmapped: true
-    reason: waits for a measure concept, taken with SMM
+    reason: the occasion of measuring is the follow-up's information and no concept (smm.yaml)
 
 relationships:
   # Assignment: who performs or is responsible for a behaviour.
@@ -372,7 +373,7 @@ relationships:
       an överenskommelse (C-084) with är leverantör till (C-155)
   - name: ValuePropositionComponent aggregated from ValueAdds
     unmapped: true
-    reason: aggregation of measurements, waits for a measure concept
+    reason: aggregation of measurements, the follow-up's information
 
   # Instance to library definition: the store's element is the definition.
   - name: Role roleDefinition
@@ -394,7 +395,9 @@ relationships:
   # Measurement, simulation and scaffolding
   - name: MeasurableElement measuredCharacteristic
     unmapped: true
-    reason: waits for a measure concept
+    reason: >-
+      what a mätbar egenskap (C-234) belongs to is named in its text; no
+      relation is drawn
   - name: AnalysisContext contextCollaboration and contextObservation
     unmapped: true
     reason: the program's concern

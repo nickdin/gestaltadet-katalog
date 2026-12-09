@@ -1,0 +1,219 @@
+# SMM 1.2 type-mapping table.
+#
+# One row per SMM building block, in `archimate.yaml`'s format; `check` does
+# not validate this table yet (interlingua #901). SMM (Structured Metrics
+# Metamodel, formal/18-05-01) describes measures, the measurements they
+# produce and the observations the measurements are taken in. BACM and VDML
+# both import their measures from it.
+#
+# The store's reading: a Measure is a mått (C-233) and its Characteristic a
+# mätbar egenskap (C-234). Both are concepts without an element type: they
+# stand in the text of what is measured, an effektmål (C-170), a värde
+# (C-195), a krav (C-021) or a risk (C-186), and are never drawn as boxes.
+# What the egenskap belongs to (Scope), the unit (UnitOfMeasure) and the
+# steps of a scale (the intervals) are parts of that text. The result of
+# measuring (Measurement) and the occasion (Observation) are the follow-up's
+# information and no concepts: a result somebody judges against a mål is an
+# intern påverkan (C-030) and the report it stands in a bedömningsunderlag
+# (C-221), see bedömning (C-185). SMM has no building block for a target
+# value; the målvärde belongs to the effektmål. The libraries, categories,
+# operations and relationship classes are the program's concern, never the
+# catalogue's.
+
+elements:
+  # Core classes (8)
+  - name: SmmElement
+    unmapped: true
+    reason: metamodel scaffolding, the program's concern
+  - name: SmmModel
+    unmapped: true
+    reason: metamodel scaffolding, the program's concern
+  - name: SmmRelationship
+    unmapped: true
+    reason: metamodel scaffolding, the program's concern
+  - name: MeasureLibrary
+    unmapped: true
+    reason: a container of measures; a mått (C-233) stands in the text of what it measures
+  - name: MeasureCategory
+    unmapped: true
+    reason: a grouping of measures, the program's concern
+  - name: CategoryRelationship
+    unmapped: true
+    reason: a grouping of measures, the program's concern
+
+  # Extensions (9)
+  - name: Attribute
+    unmapped: true
+    reason: metamodel scaffolding, the program's concern
+  - name: Annotation
+    unmapped: true
+    reason: text in the element
+
+  # Measures (10)
+  - name: AbstractMeasureElement
+    unmapped: true
+    reason: metamodel scaffolding, the program's concern
+  # The property or trait a measure characterises; one characteristic may
+  # have several measures.
+  - name: Characteristic
+    concepts: [C-234]
+  - name: Scope
+    unmapped: true
+    reason: >-
+      the set of things a measure applies to; what a mätbar egenskap (C-234)
+      belongs to is named in its text
+  # The evaluation process that assigns comparable numeric or symbolic values.
+  - name: Measure
+    concepts: [C-233]
+  - name: UnitOfMeasure
+    unmapped: true
+    reason: the unit stands in the text of the mått (C-233)
+  - name: Operation
+    unmapped: true
+    reason: an executable query or computation, the program's concern
+  - name: OCLOperation
+    unmapped: true
+    reason: an executable query or computation, the program's concern
+  # The kinds of measure: all are mått, and which kind one is shows in its text.
+  - name: DimensionalMeasure
+    concepts: [C-233]
+  - name: GradeMeasure
+    concepts: [C-233]
+  - name: RankingMeasure
+    concepts: [C-233]
+  - name: Interval
+    unmapped: true
+    reason: the steps of a scale stand in the text of the mått (C-233)
+  - name: GradeInterval
+    unmapped: true
+    reason: the steps of a scale stand in the text of the mått (C-233)
+  - name: RankingInterval
+    unmapped: true
+    reason: the steps of a scale stand in the text of the mått (C-233)
+
+  # Collective measures (11)
+  - name: CollectiveMeasure
+    concepts: [C-233]
+  - name: DirectMeasure
+    concepts: [C-233]
+  - name: CountingMeasure
+    concepts: [C-233]
+  - name: BinaryMeasure
+    concepts: [C-233]
+  - name: RatioMeasure
+    concepts: [C-233]
+  - name: CountingUnit
+    unmapped: true
+    reason: the unit stands in the text of the mått (C-233)
+
+  # Other measures (12)
+  - name: NamedMeasure
+    concepts: [C-233]
+  - name: RescaledMeasure
+    concepts: [C-233]
+
+  # Measurements (13-15): the result of applying a measure to one thing.
+  - name: Measurement
+    unmapped: true
+    reason: >-
+      the result of measuring is the follow-up's information and no concept;
+      a result somebody judges against a mål is an intern påverkan (C-030),
+      see bedömning (C-185)
+  - name: DimensionalMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: GradeMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: RankingMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: CollectiveMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: DirectMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: CountingMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: BinaryMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: RatioMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: NamedMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+  - name: RescaledMeasurement
+    unmapped: true
+    reason: a result of measuring, the follow-up's information
+
+  # Observations (16): when, by whom and with what tool a measurement was taken.
+  - name: Observation
+    unmapped: true
+    reason: the occasion of measuring is the follow-up's information and no concept
+  - name: ObservationScope
+    unmapped: true
+    reason: the models one observation covers, the program's concern
+  - name: ObservedMeasure
+    unmapped: true
+    reason: one use of a measure in one observation, the follow-up's information
+  - name: Argument
+    unmapped: true
+    reason: a parameter of an executable measure, the program's concern
+
+relationships:
+  # The trait a measure characterises: the concept relation "anger" from
+  # mått (C-233) to mätbar egenskap (C-234), no relation type in a layer.
+  - name: Measure trait Characteristic
+    unmapped: true
+    reason: >-
+      a mått (C-233) anger a mätbar egenskap (C-234); both stand in one text,
+      and no relation is drawn
+  - name: Characteristic parent
+    unmapped: true
+    reason: a hierarchy of characteristics; the catalogue names each mätbar egenskap (C-234) in the text
+  - name: Measure scope Scope
+    unmapped: true
+    reason: what the mätbar egenskap (C-234) belongs to is named in its text
+  - name: Measurement measurand
+    unmapped: true
+    reason: the result of measuring is the follow-up's information
+  - name: EquivalentMeasureRelationship
+    unmapped: true
+    reason: a relation between measures, the program's concern
+  - name: RefinementMeasureRelationship
+    unmapped: true
+    reason: a relation between measures, the program's concern
+  - name: GradeMeasureRelationship
+    unmapped: true
+    reason: a relation between measures, the program's concern
+  - name: RankingMeasureRelationship
+    unmapped: true
+    reason: a relation between measures, the program's concern
+  - name: RescaledMeasureRelationship
+    unmapped: true
+    reason: a relation between measures, the program's concern
+  - name: BaseMeasureRelationship
+    unmapped: true
+    reason: how one measure is computed from others, the program's concern
+  - name: ScaledBaseMeasureRelationship
+    unmapped: true
+    reason: how one measure is computed from others, the program's concern
+  - name: BaseNMeasureRelationship
+    unmapped: true
+    reason: how one measure is computed from others, the program's concern
+  - name: Base1MeasureRelationship
+    unmapped: true
+    reason: how one measure is computed from others, the program's concern
+  - name: Base2MeasureRelationship
+    unmapped: true
+    reason: how one measure is computed from others, the program's concern
+  - name: MeasurementRelationship
+    unmapped: true
+    reason: >-
+      a relation between results of measuring, with its equivalent,
+      refinement, grade, ranking, rescaled and base subclasses; the
+      follow-up's information

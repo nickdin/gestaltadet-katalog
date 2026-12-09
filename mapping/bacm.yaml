@@ -27,8 +27,8 @@
 # ValueProposition is värdeerbjudande (C-148). ValueItem, the
 # offer's answer per need, is svar (C-194), a concept without a type that
 # lives in the värdeerbjudande's text beside hinder (C-192) and vinst
-# (C-193) in the behov's; the fit (ValueCharacteristic) is a measure and
-# waits for a measure concept. The product package is produkt
+# (C-193) in the behov's; the fit (ValueCharacteristic) is an assessment
+# somebody makes and no mått (C-233). The product package is produkt
 # (C-014), with goods as vara (C-191) and services as verksamhetstjänst
 # (C-127), and what the business buys in as överenskommelse (C-084). The
 # strategy package is BMM's Means and Ends plus Initiative and Change,
@@ -156,9 +156,9 @@ elements:
   - name: ValueCharacteristic
     unmapped: true
     reason: >-
-      the fit between offer and need is a measure, and a measure concept
-      waits for SMM; a behov without a svar is the fit made
-      visible without one
+      the fit between offer and need is an assessment somebody makes, and
+      no mått (C-233), which two who use it get the same answer from; a
+      behov without a hjälp (C-194) is the fit made visible
   # The business's belief that the customer values an outcome: the offer's
   # answer per need, in the värdeerbjudande's text.
   - name: ValueItem
@@ -281,7 +281,7 @@ elements:
   # SMM import
   - name: MeasureLibrary
     unmapped: true
-    reason: measures; a measure concept waits for SMM
+    reason: a container of measures; a mått (C-233) stands in the text of what it measures (smm.yaml)
 
 relationships:
   # Realisation: the more concrete realises the more abstract.
@@ -454,7 +454,7 @@ relationships:
     reason: text in the element
   - name: BACM_Model measure_library
     unmapped: true
-    reason: measures wait for SMM
+    reason: the link to a container of measures, metamodel scaffolding (smm.yaml)
 
 unmapped-concepts:
   - id: C-135
