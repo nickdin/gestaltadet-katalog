@@ -1,0 +1,22 @@
+Prov för #375: katalogen bär ingen ordagrann text ur OMG:s specifikationer
+Kört 2026-12-10 med docs/acceptance-shots/issue-375-omg-citat.py
+
+Provet jämför varje .md- och .yaml-fil i katalogen med texten i de tio specifikationerna och letar efter sex ord eller fler i följd som står likadant på båda ställena. Webbadresser, specifikationernas titlar och de namn på fyra ord eller fler som en mappningstabell bär i en name-rad räknas inte. Specifikationernas text är gjord med pdftotext ur filerna i docs/kallor/ej-delbara/, så provet går bara att köra där de filerna finns.
+
+Basen, be97119: 25 följder i nio filer, exit 1.
+Grenen: 377 filer lästa, 0 följder, exit 0.
+
+En följd räknas inte, och provet skriver ut den som held: "the values of a set of" i docs/research/informationsklassning-var-klassen-sitter.md. Den står i ett citat ur Artikel 29-gruppens yttrande 05/2014 och delar sex vardagliga ord med BACM 1.0.
+
+Tre felaktiga kopior av grenen:
+
+1. mapping/sdmn.yaml lades tillbaka från basen, med citatet på raden ItemKind Conceptual.
+   Provet föll med en följd på 13 ord ur SDMN 1.0, exit 1.
+2. Verksamhetsaktivitet (C-175) fick en ny mening sist, ordagrant ur BPMN 2.0.2: "A Task is an atomic Activity within a Process flow."
+   Provet föll med en följd på tio ord ur BPMN 2.0.2, exit 1.
+3. docs/research/sammanstallning-eget-objekt-eller-form.md lades tillbaka från basen.
+   Provet föll med nio följder ur UML 2.5.1 och SDMN 1.0, exit 1.
+
+Två gränser: provet hittar inte ett citat som är kortare än sex ord, och inte text som specifikationen avstavar över en radbrytning.
+
+interlingua check: 224 files, no violations.

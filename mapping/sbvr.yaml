@@ -50,8 +50,8 @@ elements:
   - name: intensional definition
     unmapped: true
     reason: >-
-      the catalogue's definition form: the superordinate concept and the
-      delimiting characteristics (ISO 1087, which SBVR builds on too)
+      the catalogue's definition form: the broader concept, then what sets
+      this one apart from it (ISO 1087, which SBVR builds on too)
   - name: extensional definition
     unmapped: true
     reason: the catalogue does not define by enumerating; the `## Exempel` section lists instances without defining
@@ -217,8 +217,8 @@ relationships:
 unmapped-concepts:
   - id: C-017
     reason: >-
-      mål is Business Motivation Model territory, not SBVR's; SBVR shares only
-      business policy and business rule with BMM (bmm.yaml)
+      mål is Business Motivation Model territory, not SBVR's; SBVR and BMM (bmm.yaml)
+      have only business policy and business rule in common
   - id: C-022
     reason: as C-017; ändamål is the catalogue's addition to BMM
   - id: C-021

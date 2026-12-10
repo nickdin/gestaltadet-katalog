@@ -112,7 +112,7 @@ elements:
   - name: RescaledMeasure
     concepts: [C-233]
 
-  # Measurements (13-15): the result of applying a measure to one thing.
+  # Measurements (13-15): what one gets when a measure is applied to one thing.
   - name: Measurement
     unmapped: true
     reason: >-

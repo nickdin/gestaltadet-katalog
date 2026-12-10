@@ -53,7 +53,7 @@ elements:
     concepts: [C-085, C-159]
   - name: ItemKind Conceptual
     unmapped: true
-    reason: a concept in the catalogue that no element is named after; "concepts in the minds of users that are important for tasks or decisions" are the catalogue's business
+    reason: a concept in the catalogue that no element is named after; what users have in mind when they work or decide (SDMN 1.0, table 7) is the catalogue's business
   - name: ItemKind Relationship
     unmapped: true
     reason: a CMIS relationship between documents; the relation between two representations (C-085), no element

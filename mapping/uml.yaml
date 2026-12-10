@@ -452,8 +452,8 @@ elements:
   # application's inside, not drawn.
   - name: UseCase
     concepts: [C-127, C-128]
-  # A role played by a user or another system interacting with the subject,
-  # by UML's own definition: the roll, never the aktör (C-073) that plays
+  # By UML's own definition an Actor is a role, taken by a user or by
+  # another system that deals with the subject: the roll, never the aktör (C-073) that plays
   # it. Another system as actor is an applikation.
   - name: Actor
     concepts: [C-074, C-071]
@@ -606,9 +606,9 @@ relationships:
   - name: Usage «call»
     unmapped: true
     reason: one operation calls another, the inside
-  # skapar (C-223): UML's standard profile defines «Create» on a Usage as
-  # "the client classifier creates instances of the supplier classifier"
-  # (22.3), the catalogue's own definition. The client is the Activity, the
+  # skapar (C-223): UML's standard profile defines «Create» on a Usage
+  # (22.3) as the client making instances of the supplier, the catalogue's
+  # own definition. The client is the Activity, the
   # behaviour, and the supplier the Class whose instances it creates.
   # ObjectFlow stays har åtkomst till (C-101) alone, so one relation has one
   # row. What is lost: an activity diagram shows no flow to the object the

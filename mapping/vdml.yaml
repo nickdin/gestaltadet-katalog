@@ -15,7 +15,7 @@
 # CapabilityOffer, an org unit's capability with its resources, is lösning
 # (C-055), and CapabilityMethod, the reusable activity network that
 # delivers a capability, is verksamhetsbeteende (C-157). Activity is
-# verksamhetsaktivitet (C-175); an activity that delegates its work to a
+# verksamhetsaktivitet (C-175); an activity that hands its work over to a
 # method is drawn as that behaviour, which the outer behaviour aggregerar
 # (C-100), as `bpmn.yaml` does with Sub-Process. Collaboration and
 # BusinessNetwork are verksamhetssamverkan (C-141), OrgUnit is
@@ -35,8 +35,8 @@
 # they exist to compute waiting time and availability, and what they hold
 # already has its box. A Measure is a mått (C-233) and what it measures a
 # mätbar egenskap (C-234), both concepts in the text of what is measured
-# (smm.yaml); measurements are the follow-up's information. A Scenario is a
-# set of measurements, and a current- and
+# (smm.yaml); measurements are the follow-up's information. A Scenario gathers
+# measurements, and a current- and
 # future-state scenario is the tidsperspektiv (C-037) of an
 # arkitekturbeskrivning.
 
@@ -66,15 +66,15 @@ elements:
   # The use of a resource by an activity is a relation; see relationships.
   - name: ResourceUse
     unmapped: true
-    reason: the use of a resource within an activity is the använder (C-095) relation, see relationships
+    reason: an activity using a resource is the använder (C-095) relation, see relationships
   - name: Assignment
     unmapped: true
     reason: how a role is filled is the tilldelas (C-096) relation, see relationships
   - name: DeliverableFlow
     unmapped: true
     reason: the transfer of a deliverable is the writing and the reading access to it (C-101), see relationships
-  # Anything that can be acquired or created and conveys information,
-  # obligation or value: the flow object of a behaviour, and a resurs when
+  # Whatever a behaviour passes on, be it information, obligation or
+  # value: the flow object of a behaviour, and a resurs when
   # an activity uses it up or borrows it.
   - name: BusinessItem
     concepts: [C-159, C-122]
@@ -92,8 +92,7 @@ elements:
       machines utrustning, and the store does not model availability
 
   # ValueAdds and ValuePropositions (7.2.1.3)
-  # The values offered to a recipient, evaluated by the recipient's
-  # satisfaction.
+  # What a recipient is offered, judged by how satisfied the recipient is.
   - name: ValueProposition
     concepts: [C-148]
   # One value seen from the recipient, with weight and satisfaction.

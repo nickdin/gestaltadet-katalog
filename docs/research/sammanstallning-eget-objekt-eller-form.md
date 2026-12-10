@@ -32,7 +32,7 @@ Tabellen svarar på fråga 1: hur varje källa behandlar det sammansatta. Kolumn
 |---|---|---|---|
 | ArchiMate 3.2 | primärkälla | form | Exemplet ger "Claim File Summary" som representation av affärsobjektet Claim (8.4.4) |
 | ArchiMate 4 | primärkälla | inget svar; Representation borttagen | Representation "can be replaced by a (specialization of) data object, artifact, or material" (bilaga E.4) |
-| UML 2.5.1 | primärkälla | vy eller derivat | «Derive»: klienten "may be computed from the supplier" och är "logically redundant" (22.3, standardprofilen) |
+| UML 2.5.1 | primärkälla | vy eller derivat | «Derive»: klienten kan räknas fram ur leverantören och är logiskt överflödig (22.3, standardprofilen) |
 | SDMN 1.0 | primärkälla | inget svar | isCollection är multiplicitet; Document är ett slags DataItem (10.1.1, tabell 7) |
 | ISO/IEC 11179 | primärkälla | inte läst | licensspärr |
 | Dataskyddsförordningen | primärkälla | sammanförandet är en behandling; utdraget är en kopia av uppgifterna | art. 4.2 och 15.3 |
@@ -68,19 +68,19 @@ ArchiMate-specifikationerna får inte delas, så underlaget citerar dem bara kor
 
 ### UML 2.5.1
 
-**UML har härledda egenskaper och härledda beroenden, men ingen härledd klass.** En egenskap med isDerived = true "may be computed from other information" (9.5.3). Samma flagga finns på associationen. Klassen har ingen sådan flagga. Verifierat genom sökning i hela specifikationen.
+**UML har härledda egenskaper och härledda beroenden, men ingen härledd klass.** En egenskap med isDerived = true kan räknas fram ur annan information (9.5.3). Samma flagga finns på associationen. Klassen har ingen sådan flagga. Verifierat genom sökning i hela specifikationen.
 
-**Det härledda är logiskt överflödigt.** Stereotypen «Derive» "Specifies a derivation relationship among model elements that are usually, but not necessarily, of the same type. A derived dependency specifies that the client may be computed from the supplier. … The client may be implemented for design reasons, such as efficiency, even though it is logically redundant" (kapitel 22, standardprofilen). Det sammansatta är i UML alltså ett eget modellelement som pekar på sina källor, men det är överflödigt i logisk mening. Verifierat.
+**Det härledda är logiskt överflödigt.** Stereotypen «Derive» anger att ett modellelement är härlett ur ett annat, oftast av samma slag. Klienten kan räknas fram ur leverantören. Den får ändå finnas av konstruktionsskäl, till exempel för att det går fortare, fast den är logiskt överflödig (kapitel 22, standardprofilen). Det sammansatta är i UML alltså ett eget modellelement som pekar på sina källor, men det är överflödigt i logisk mening. Verifierat.
 
 **UML säger inget om rapporter.** Ordet report förekommer inte som modellbegrepp. Om en rapport är en klass avgör modelleraren. Inte belagt.
 
-**InformationItem är en abstraktion utan förekomster.** InformationItem "cannot be instantiated and do not themselves have features, generalizations, or associations". Ett syfte är "to abstract portions of complex models in less precise, but perhaps more general and communicable, ways" (20.2.2). Det gäller inte sammanställningen, men den parallella frågan om Informationsområde (C-198) *(slutsats i underlaget)*. Verifierat.
+**InformationItem är en abstraktion utan förekomster.** InformationItem kan inte ha förekomster och har varken egenskaper, generaliseringar eller associationer. Ett syfte är att sammanfatta delar av en invecklad modell på ett sätt som är mindre exakt men lättare att förmedla (20.2.2). Det gäller inte sammanställningen, men den parallella frågan om Informationsområde (C-198) *(slutsats i underlaget)*. Verifierat.
 
 ### SDMN 1.0
 
-**SDMN skiljer inte innehåll från form.** Ett DataItem kan vara "a folder or document stored with CMIS, an entire folder hierarchy … or simply an XML document" (10.1). Attributet itemKind säger vad det är: Information, Document, Folder, Physical eller Conceptual (tabell 7). Ett dokument är alltså ett DataItem av ett annat slag, inget eget element. Verifierat.
+**SDMN skiljer inte innehåll från form.** Ett DataItem kan vara en mapp eller ett dokument i ett dokumenthanteringssystem, en hel mappstruktur eller bara ett XML-dokument (10.1). Attributet itemKind säger vad det är: Information, Document, Folder, Physical eller Conceptual (tabell 7). Ett dokument är alltså ett DataItem av ett annat slag, inget eget element. Verifierat.
 
-**isCollection är multiplicitet.** Attributet "Defines if the DataItem represents a collection of elements", och "BPMN and DMN both use an isCollection attribute to determine multiplicity" (10.1.1 och 10.2.1). SDMN har inget begrepp för härledd eller sammanställd information. Verifierat. Katalogens rad i Sammanställning (C-162), att isCollection är en sammanställning först när verksamheten hanterar samlingen som en enhet, är katalogens egen tolkning, inte SDMN:s.
+**isCollection är multiplicitet.** Attributet säger om ett DataItem står för en samling. SDMN anger att BPMN och DMN använder ett attribut med samma namn för multiplicitet (10.1.1 och 10.2.1). SDMN har inget begrepp för härledd eller sammanställd information. Verifierat. Katalogens rad i Sammanställning (C-162), att isCollection är en sammanställning först när verksamheten hanterar samlingen som en enhet, är katalogens egen tolkning, inte SDMN:s.
 
 ### Dataskyddsförordningen och EU-domstolen
 
@@ -166,7 +166,7 @@ Kursmaterialet och ägarens anteckningar är praxis och får inte delas. Underla
 
 **Om gränsen: en stark central entitet och ett hem.** Gruppen ringas in kring de mest centrala entiteterna. Entiteter som inte kan leva utan varandra, hör ihop i en transaktion eller har samma livscykel hör ihop. En relation hör till sidan med många-änden. Varje grupp hör till den enda förmåga som skapar förekomsterna (metodbeskrivningen, s. 15–16; presentationerna dag 3 och 4). Ägarens anteckningar har samma regel om hemmet. Katalogen har tagit in reglerna i Informationsområde (C-198).
 
-UML:s InformationItem är en primärkälla till samma fråga. Det är en abstraktion som "cannot be instantiated" och som används för att sammanfatta delar av en modell (UML 2.5.1, 20.2.2). Både kursmaterialet och UML ser alltså gruppen som något annat än ett objekt med förekomster *(slutsats i underlaget)*.
+UML:s InformationItem är en primärkälla till samma fråga. Det är en abstraktion som inte kan ha förekomster och som används för att sammanfatta delar av en modell (UML 2.5.1, 20.2.2). Både kursmaterialet och UML ser alltså gruppen som något annat än ett objekt med förekomster *(slutsats i underlaget)*.
 
 ## Skälen för och emot ett eget objekt
 

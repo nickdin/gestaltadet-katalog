@@ -102,8 +102,8 @@ elements:
   # (C-015) here.
   - name: CapabilityBehavior
     concepts: [C-157]
-  # The collection of resources and performers that implements a
-  # capability; the store's lösning, which realises exactly one.
+  # What implements a capability, its resources and performers taken
+  # together; the store's lösning, which realises exactly one.
   - name: CapabilityImplementation
     concepts: [C-055]
   # The line between the two is drawn by role here, by tangibility in
@@ -132,7 +132,7 @@ elements:
     reason: abstract; only PerformerRole and ResourceRole are instanced
 
   # Customer package
-  # A customer type or class of customers is a målgrupp; a named partner,
+  # A kind of customer is a målgrupp; a named partner,
   # which BACM also calls Customer, is an aktör.
   - name: Customer
     concepts: [C-145, C-073]
@@ -150,7 +150,7 @@ elements:
     concepts: [C-146]
   - name: JSTP
     unmapped: true
-    reason: metamodel scaffolding, the union of CustomerJourneyStage and Touchpoint
+    reason: metamodel scaffolding that joins CustomerJourneyStage and Touchpoint
   - name: Touchpoint
     concepts: [C-138]
   - name: ValueCharacteristic

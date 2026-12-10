@@ -2,8 +2,8 @@
 #
 # One row per BMM concept and association the store meets, in the format
 # every table in this folder shares; `check` does not validate this table
-# yet (interlingua #901). BMM (OMG) is the model of the why: Ends (what the
-# enterprise wants to be), Means (what it has decided to do and the
+# yet (interlingua #901). BMM (OMG) is the model of the why: Ends (where the
+# enterprise is heading), Means (the course it has chosen and the
 # directives that govern it), Influencers (what can change either) and
 # Assessments (the judgement of an influencer against ends and means).
 # Business Rule, Business Process, Organization Unit and Asset are BMM's
@@ -175,9 +175,9 @@ relationships:
     concepts: [C-183]
   - name: Organization Unit recognizes Influencer
     concepts: [C-183]
-  # BMM 1.3, 8.6.2: "Each Business Process is the responsibility of some
-  # Organization Unit (the process owner)"; who carries the steps out is
-  # outside BMM. The row is ownership, not performance.
+  # BMM 1.3, 8.6.2: an Organization Unit answers for a Business Process as
+  # its process owner; who carries the steps out is outside BMM. The row
+  # is ownership, not performance.
   - name: Organization Unit is responsible for Business Process
     unmapped: true
     reason: >-
