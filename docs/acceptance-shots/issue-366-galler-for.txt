@@ -1,0 +1,16 @@
+Prov för #366: sidan Informationskartläggning säger vilken regel som gäller för vad
+Kört 2026-12-10 med docs/acceptance-shots/issue-366-galler-for.py
+
+Provet läser sidan avsnitt för avsnitt och prövar sex meningar.
+
+Basen, 4715ef0: alla sex föll, exit 1.
+Grenen: alla sex höll, exit 0.
+
+Två felaktiga kopior av grenen:
+
+1. Meningen "Kartan bär inga regler heller." byttes mot "Kartan bär också reglerna."
+   Provet föll på raden om vad kartan bär, exit 1. De fem andra höll.
+2. Meningen "ett fynd mot den är en bedömning." byttes mot "ett fynd mot den är en avvikelse."
+   Provet föll på raden om fyndet mot en bestämmelse, exit 1. De fem andra höll.
+
+interlingua check: 224 files, no violations.

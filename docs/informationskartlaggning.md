@@ -43,6 +43,8 @@ Tre perspektiv går igenom samma karta. Varje perspektiv har en huvudfråga, och
 - **Dataskydd.** Har varje [[C-168 Behandling|behandling]] av personuppgifter ett [[C-163 Behandlingsändamål|ändamål]] och en [[C-164 Rättslig grund|rättslig grund]] i registret över behandling? Lagen kräver behandlingsändamålet i registret, och organisationen väljer att skriva den rättsliga grunden där. Processägaren går igenom.
 - **Offentlighet och arkiv.** Har varje handlingsslag och varje handlingstyp ett beslut om bevarande eller [[C-200 Gallring|gallring]] i informationshanteringsplanen? Processägaren går igenom.
 
+Den som går igenom kartan läser också vilka regler som gäller för varje element på den. En [[C-020 Regel|regel]] [[C-231 gäller för|gäller för]] det som den ska tillämpas på: ett beteende, ett informationsobjekt, en lagringsyta eller en applikation. Regeln står inte på kartan. Den pekar på elementet, och genomgången prövar elementet mot regeln.
+
 Kontinuiteten är inget fjärde perspektiv. Kontinuitetskravet är den längsta tid beteendet får stå still, och processägaren ställer det. Kontinuiteten gäller beteendet och alla dess resurser: personal, lokaler, applikationer och information. Informationssäkerheten läser den del som rör information och applikationer. Det gör den genom återställningstiden, som härleds ur kontinuitetskravet.
 
 Informationsförsörjningen är inget perspektiv. Den är arkitekturarbete. Arkitekten läser samma karta och frågar: har varje [[C-202 Resursdata|resursdataobjekt]] en enda källa, och hämtar kopiorna därifrån? Ett nej blir en [[C-185 Bedömning|bedömning]] som går till [[C-054 Målarkitektur|målarkitekturen]]. Bedömningen följer arkitekturarbetets egen takt.
@@ -51,12 +53,12 @@ Exempel: Varje perspektiv ger ett fynd i Ta fram statistik, och arkitekten gör 
 
 ## Steg 5: skriv varje fynd som en avvikelse eller en bedömning
 
-Ett fynd är en [[C-213 Avvikelse|avvikelse]] när organisationen har fastställt ett [[C-015 Styrmedel|styrmedel]] att pröva mot, till exempel en [[C-020 Regel|regel]]. Annars är fyndet en [[C-185 Bedömning|bedömning]], oftast en [[C-186 Risk|risk]]. En lag är en [[C-184 Påverkan|påverkan]] utifrån. Lagen blir ett styrmedel först när organisationen har härlett en egen regel ur den.
+Ett fynd är en [[C-213 Avvikelse|avvikelse]] när organisationen har fastställt ett [[C-015 Styrmedel|styrmedel]] att pröva mot, till exempel en [[C-020 Regel|regel]]. Annars är fyndet en [[C-185 Bedömning|bedömning]], oftast en [[C-186 Risk|risk]]. En lag är en [[C-184 Påverkan|påverkan]] utifrån. En bestämmelse i lagen kan gälla för ett beteende direkt, utan att organisationen har en egen regel emellan. Bestämmelsen är ändå inget styrmedel, och ett fynd mot den är en bedömning. Lagen blir ett styrmedel först när organisationen har härlett en egen regel ur den.
 
 Exempel: Ta fram statistik har tre fynd, ett per perspektiv.
 
-- **Informationssäkerhet: en avvikelse.** En analytiker har exporterat Riskindikator per förening till en Excelfil i enhetens grupprum. Grupprummet är en lagringsyta som hela myndigheten kan öppna, och Riskindikator per förening är känslig. Myndigheten har fastställt regeln att behörigheten på en lagringsyta följer den högsta klassen där. Filen går emot regeln, och därför är fyndet en avvikelse.
-- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. Ändamålet för Ta fram statistik i registret över behandling nämner bara Ansökan, Beslut och Utbetalning. Myndigheten har ingen egen regel om vad behandlingsändamålet i registret ska nämna. Chefen för Analysenheten bedömer fyndet som en risk: en företrädare kan fråga varför uppgifterna finns i datalagret, och myndigheten har inget svar.
+- **Informationssäkerhet: en avvikelse.** En analytiker har exporterat Riskindikator per förening till en Excelfil i enhetens grupprum. Grupprummet är en lagringsyta som hela myndigheten kan öppna, och Riskindikator per förening är känslig. Myndigheten har fastställt regeln att behörigheten på en lagringsyta följer den högsta klassen där. Regeln gäller för myndighetens lagringsytor, och alltså för grupprummet. Filen går emot regeln, och därför är fyndet en avvikelse.
+- **Dataskydd: en bedömning.** Datalagret innehåller Företrädare, som är personuppgifter. Ändamålet för Ta fram statistik i registret över behandling nämner bara Ansökan, Beslut och Utbetalning. Myndigheten har ingen egen regel om vad behandlingsändamålet i registret ska nämna. Lagens bestämmelse om registret gäller för Ta fram statistik direkt, men den är inget styrmedel som myndigheten har fastställt. Chefen för Analysenheten bedömer fyndet som en risk: en företrädare kan fråga varför uppgifterna finns i datalagret, och myndigheten har inget svar.
 - **Offentlighet och arkiv: en bedömning.** Informationshanteringsplanen har ingen rad för ansökningstabellen i datalagret. Tabellen har ett nytt syfte i ett annat beteende: den tjänar Ta fram statistik, inte prövningen. Därför är den en egen handlingstyp. Riskindikatortabellen har en rad, och den raden gäller också Excelfilen i grupprummet. Myndigheten har ingen regel om tabellerna i datalagret. Chefen för Analysenheten bedömer fyndet som en risk: ansökningstabellen kan ligga kvar när ansökningsformulären är borta.
 
 Arkitekten läser samma karta i arkitekturarbetet med informationsförsörjningen och ser en brist. Datalagret hämtar Förening ur Ärendesystemet och inte ur Föreningsregistret, som är källan. Antalet medlemmar skiljer sig därför ibland mellan datalagret och Föreningsregistret. Myndigheten har ingen regel om att en kopia hämtas ur källan. Den som har [[C-117 Arkitekturansvar|arkitekturansvaret]] bedömer bristen som en svaghet, eftersom skillnaden redan finns.
@@ -101,6 +103,8 @@ Exempel: Chefen för Bidragsenheten äger både processen Genomföra ansöknings
 Kartan bär beteendet, informationsobjekten med ägare, representationerna, lagringsytorna och applikationerna. Kartan visar också vilka beteenden som har åtkomst till varje lagringsyta. Kartan beskriver hur det är.
 
 Kartan bär inga beslut ur de tre perspektiven. Den visar vem som beslutar, aldrig vad hen har beslutat. Klassningen står därför inte på kartan. Den som går igenom kartan läser ihop den med perspektivens dokumentation.
+
+Kartan bär inga regler heller. Kartan visar hur det är, och regeln säger hur det ska vara. En regel står i den [[C-016 Bärare|bärare]] där organisationen har fastställt den, och den gäller för elementet på kartan.
 
 Besluten står i perspektivens dokumentation, och varje perspektiv håller sin egen. Sidan beskriver inte dokumentationen i sin helhet. Den säger vilka dokument som pekar på kartan, vad de pekar på och var resten står. Där en källa namnger dokumentet har det källans namn.
 
@@ -153,6 +157,7 @@ Varje huvudfråga har följdfrågor som hjälper den som går igenom kartan. Ark
 - Vilka beteenden har åtkomst till lagringsytan, och vilket är det strängaste kravet på tillgänglighet och spårbarhet bland dem?
 - Vilka objekt på lagringsytan går att koppla ihop till en ny uppgift?
 - Vilka kan öppna lagringsytan?
+- Vilka regler gäller för lagringsytan, och följer lagringsytan dem?
 - Vilken återställningstid ger kontinuitetskravet varje lagringsyta och applikation, och klarar de tiden?
 
 Exempel: Anta att myndigheten har beslutat att grundnivån för konfidentialitet är intern. Chefen för Bidragsenheten har sagt att grundnivån räcker för informationsområdet Utbetalningsinformation. I området ligger Återkrav, som visar vilka föreningar som har fått betala tillbaka. Återkrav är känsligare än Utbetalning. Grundnivån håller alltså inte för Återkrav, och det blir ett fynd som informationsägaren beslutar om.
