@@ -22,7 +22,7 @@ katalogen själv, metamodellen i ArchiMate®, i BPMN och hos DIGG.
 
 Katalogen är GestaltaDets metamodell: dess elementtyper, dess relationstyper och vad varje perspektiv täcker. Modelleringsspråket ArchiMate® har en annan metamodell.
 
-Lagret rymmer bara beskrivningar som följer katalogens metamodell. En beskrivning som följer en annan metamodell översätts genom en mappningstabell innan den tas in. Exempel: bostadsbolagets konsult ritar felanmälan i modelleringsspråket ArchiMate. Ritningen är en arkitekturbeskrivning som följer ArchiMate. När bolaget tar in den i sin målarkitektur översätts varje typ i ritningen till en typ i katalogen.
+Lagret rymmer bara beskrivningar som följer katalogens metamodell. En beskrivning som följer en annan metamodell översätts genom en mappningstabell innan den tas in. Exempel: bostadsbolagets konsult ritar felanmälan i modelleringsspråket ArchiMate. Ritningen är en arkitekturbeskrivning som följer det språkets metamodell. När bolaget tar in den i sin målarkitektur översätts varje typ i ritningen till en typ i katalogen.
 
 En mappningstabell översätter mellan två metamodeller, typ för typ. Den säger ingenting om symboler.
 

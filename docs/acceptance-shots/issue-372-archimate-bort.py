@@ -20,7 +20,8 @@ ENCODED_RUN = re.compile(r"[A-Za-z0-9+/=%]{80,}")
 # "ArchiMate 3.2:s") or joined to another word with a hyphen, with or without
 # the sign ® between the name and the ending.
 GENITIVE_OR_HYPHEN = re.compile(r"ArchiMate®?(s\b|:s|-|\s+\d[\d.]*:s)")
-TRADEMARK_LINE = "ArchiMate är ett registrerat varumärke som tillhör The Open Group."
+DEFINITION_LINE = re.compile(r"^\*\*Definition:\*\*.*$", re.MULTILINE)
+TRADEMARK_LINE ="ArchiMate är ett registrerat varumärke som tillhör The Open Group."
 PAGES_WITH_THE_NAME = {"C-039 Metamodell.md", "C-212 Notation.md"}
 ROOT_FILES = ("README.md", "CONTEXT.md", "CLAUDE.md")
 
@@ -66,6 +67,11 @@ def rows(text: str) -> list[str]:
     return [line for line in text.splitlines() if not line.lstrip().startswith("#")]
 
 
+def differing(tested: dict[str, str], base: dict[str, str], part) -> list[str]:
+    """Return the base's files that are missing in the tested copy, or whose given part differs there."""
+    return sorted(name for name in base if name not in tested or part(tested[name]) != part(base[name]))
+
+
 def main() -> int:
     root, base = Path(sys.argv[1]), Path(sys.argv[2])
     concepts = {path.name: path.read_text(encoding="utf-8") for path in sorted((root / "concepts").glob("*.md"))}
@@ -73,23 +79,13 @@ def main() -> int:
     naming = files_naming(root)
     allowed = {f"concepts/{name}" for name in PAGES_WITH_THE_NAME} | {"CLAUDE.md"}
 
-    other_tables = sorted(path.name for path in (base / "mapping").glob("*.yaml") if path.name != "archimate.yaml")
-    changed_rows = [
-        name
-        for name in other_tables
-        if not (root / "mapping" / name).is_file()
-        or rows((root / "mapping" / name).read_text(encoding="utf-8"))
-        != rows((base / "mapping" / name).read_text(encoding="utf-8"))
-    ]
-    changed_front_matter = sorted(
-        name for name in base_concepts if name not in concepts or front_matter(concepts[name]) != front_matter(base_concepts[name])
-    )
-    definition_line = re.compile(r"^\*\*Definition:\*\*.*$", re.MULTILINE)
-    changed_definition_lines = sorted(
-        name
-        for name in base_concepts
-        if name in concepts and definition_line.findall(concepts[name]) != definition_line.findall(base_concepts[name])
-    )
+    tables = {path.name: path.read_text(encoding="utf-8") for path in (root / "mapping").glob("*.yaml")}
+    base_tables = {
+        path.name: path.read_text(encoding="utf-8") for path in (base / "mapping").glob("*.yaml") if path.name != "archimate.yaml"
+    }
+    changed_rows = differing(tables, base_tables, rows)
+    changed_front_matter = differing(concepts, base_concepts, front_matter)
+    changed_definition_lines = differing(concepts, base_concepts, DEFINITION_LINE.findall)
     genitives = sorted(name for name, text in concepts.items() if GENITIVE_OR_HYPHEN.search(body(text)))
 
     checks = {
@@ -100,19 +96,20 @@ def main() -> int:
         "no concept's front matter differs from the base, so every definition and approval stands": not changed_front_matter,
         "no concept's definition line differs from the base": not changed_definition_lines,
         "no concept was added or removed": set(concepts) == set(base_concepts),
-        "no row of the eleven other mapping tables differs from the base": len(other_tables) == 11 and not changed_rows,
+        "no row of the eleven other mapping tables differs from the base": len(base_tables) == 11 and not changed_rows,
     }
     # The type names the removed table held, read from the base. A page that
     # names ArchiMate must not carry any of them: the name alone is allowed.
     type_names = re.findall(r"^  - name: (.+)$", (base / "mapping" / "archimate.yaml").read_text(encoding="utf-8"), re.MULTILINE)
     for name in sorted(PAGES_WITH_THE_NAME):
-        text = body(concepts.get(name, "\n---\n"))
+        page = concepts.get(name, "\n---\n")
+        text = body(page)
         reproduced = sorted({type_name for type_name in type_names if re.search(rf"\b{re.escape(type_name)}\b", text)})
         checks[f"{name}: no type name from the removed table stands on the page"] = bool(type_names) and not reproduced
         if reproduced:
             print(f"      {name} carries the type name {reproduced[0]}")
         first = re.search(r"ArchiMate", text)
-        remark = [line for line in section(concepts.get(name, "\n---\n"), "Anmärkning").splitlines() if line.strip()]
+        remark = [line for line in section(page, "Anmärkning").splitlines() if line.strip()]
         checks[f"{name}: the first ArchiMate on the page carries ®"] = bool(first) and text[first.end() : first.end() + 1] == "®"
         checks[f"{name}: the remark ends with the line about the trademark"] = bool(remark) and remark[-1] == TRADEMARK_LINE
         checks[f"{name}: The Open Group is named only in the line about the trademark"] = [
