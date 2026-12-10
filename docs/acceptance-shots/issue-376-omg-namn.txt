@@ -1,0 +1,84 @@
+Prov för ärende #376: namnen på OMG:s standarder skrivs efter OMG:s regler för varumärken
+Kört 10 december 2026 med issue-376-omg-namn.py, som tar katalogen, sajten byggd ur den och katalogen före ändringen.
+
+Fem körningar:
+1 base            katalogen och sajten före ändringen (commit b6caaf1). Provet faller.
+2 branch          katalogen och sajten efter ändringen. Provet håller.
+3 genitive left   en kopia av den ändrade katalogen där Notation (C-212) åter har en genitiv av namnet BPMN. Provet faller på genitiven.
+4 sign missing    en kopia av den byggda sajten där tecknet är borttaget vid första CMMN på sidan för Handläggning (C-160). Provet faller på tecknet.
+5 line missing    en kopia av den byggda sajten där raden om Object Management Group är borttagen på sidan för mappningstabellen uml. Provet faller på raden.
+
+Sidan Historik är undantagen från kontrollen av tecknet. Den visar gamla commit-meddelanden, och de går inte att ändra.
+
+### 1 base
+FELL  none of the ten names stands in the genitive in concepts/, the published documents or mapping/ (found 125)
+held  the site has pages (669)
+FELL  every built page carries the line about Object Management Group (pages without: 669)
+FELL  the first occurrence of each of the eight names carries its sign on every built page but the history (missing: 125)
+held  no name carries the wrong sign, and BACM and SDMN carry none (wrong: 0)
+FELL  CLAUDE.md says how the names are written and names Object Management Group, Inc.
+held  no concept was added or removed
+held  no concept's front matter differs from the base, so every definition and approval stands
+held  no mapping table was added or removed
+held  no row of a mapping table has another name, mapping or mark of doubt than in the base
+      genitive: concepts/C-014 Produkt.md has BACM:s
+      genitive: concepts/C-018 Princip.md has SBVR:s
+      genitive: concepts/C-020 Regel.md has SBVR:s
+      no line: C-001/index.html
+      no line: C-002/index.html
+      no line: C-003/index.html
+      file/C-015/index.html: the first SBVR has no ™
+      file/C-018/index.html: the first SBVR has no ™
+      file/C-019/index.html: the first SBVR has no ™
+exit=1
+### 2 branch
+held  none of the ten names stands in the genitive in concepts/, the published documents or mapping/ (found 0)
+held  the site has pages (669)
+held  every built page carries the line about Object Management Group (pages without: 0)
+held  the first occurrence of each of the eight names carries its sign on every built page but the history (missing: 0)
+held  no name carries the wrong sign, and BACM and SDMN carry none (wrong: 0)
+held  CLAUDE.md says how the names are written and names Object Management Group, Inc.
+held  no concept was added or removed
+held  no concept's front matter differs from the base, so every definition and approval stands
+held  no mapping table was added or removed
+held  no row of a mapping table has another name, mapping or mark of doubt than in the base
+exit=0
+### 3 genitive left
+FELL  none of the ten names stands in the genitive in concepts/, the published documents or mapping/ (found 1)
+held  the site has pages (669)
+held  every built page carries the line about Object Management Group (pages without: 0)
+held  the first occurrence of each of the eight names carries its sign on every built page but the history (missing: 0)
+held  no name carries the wrong sign, and BACM and SDMN carry none (wrong: 0)
+held  CLAUDE.md says how the names are written and names Object Management Group, Inc.
+held  no concept was added or removed
+held  no concept's front matter differs from the base, so every definition and approval stands
+held  no mapping table was added or removed
+held  no row of a mapping table has another name, mapping or mark of doubt than in the base
+      genitive: concepts/C-212 Notation.md has BPMN:s
+exit=1
+### 4 sign missing
+held  none of the ten names stands in the genitive in concepts/, the published documents or mapping/ (found 0)
+held  the site has pages (225)
+held  every built page carries the line about Object Management Group (pages without: 0)
+FELL  the first occurrence of each of the eight names carries its sign on every built page but the history (missing: 1)
+held  no name carries the wrong sign, and BACM and SDMN carry none (wrong: 0)
+held  CLAUDE.md says how the names are written and names Object Management Group, Inc.
+held  no concept was added or removed
+held  no concept's front matter differs from the base, so every definition and approval stands
+held  no mapping table was added or removed
+held  no row of a mapping table has another name, mapping or mark of doubt than in the base
+      file/C-160/index.html: the first CMMN has no ™
+exit=1
+### 5 line missing
+held  none of the ten names stands in the genitive in concepts/, the published documents or mapping/ (found 0)
+held  the site has pages (11)
+FELL  every built page carries the line about Object Management Group (pages without: 1)
+held  the first occurrence of each of the eight names carries its sign on every built page but the history (missing: 0)
+held  no name carries the wrong sign, and BACM and SDMN carry none (wrong: 0)
+held  CLAUDE.md says how the names are written and names Object Management Group, Inc.
+held  no concept was added or removed
+held  no concept's front matter differs from the base, so every definition and approval stands
+held  no mapping table was added or removed
+held  no row of a mapping table has another name, mapping or mark of doubt than in the base
+      no line: mapping/uml/index.html
+exit=1

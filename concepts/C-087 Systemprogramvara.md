@@ -17,4 +17,4 @@ generic: "[[C-122 Resurs]]"
 
 ## Motsvarigheter
 
-Motsvarar ExecutionEnvironment i Unified Modeling Language (UML).
+Motsvarar ExecutionEnvironment i Unified Modeling Language (UML®).

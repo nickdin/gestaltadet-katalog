@@ -21,4 +21,4 @@ Sorten av steg är ingen typ utan läses ur aktivitetens relationer: en roll til
 
 ## Motsvarigheter
 
-Aktiviteten är steget, det BPMN och CMMN båda kallar Task. BPMN:s sekvensflöde är relationen utlöser ([[C-098 utlöser]]). Ett vägskäl är BPMN:s gateway. Sorterna är BPMN:s User, Manual, Service, Script, Business Rule, Send och Receive Task, eller CMMN:s HumanTask, ProcessTask, CaseTask och DecisionTask.
+Aktiviteten är steget, det BPMN™ och CMMN™ båda kallar Task. Sekvensflödet i BPMN är relationen utlöser ([[C-098 utlöser]]). Ett vägskäl är gateway i BPMN. Sorterna är User, Manual, Service, Script, Business Rule, Send och Receive Task i BPMN, eller HumanTask, ProcessTask, CaseTask och DecisionTask i CMMN.

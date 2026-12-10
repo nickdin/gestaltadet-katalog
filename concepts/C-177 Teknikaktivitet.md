@@ -21,4 +21,4 @@ Ett steg i ett teknikbeteende ([[C-180 Teknikbeteende]]): i en teknikprocess ([[
 
 ## Motsvarigheter
 
-Motsvarar Action i Unified Modeling Language (UML) när en teknisk resurs utför den.
+Motsvarar Action i Unified Modeling Language (UML®) när en teknisk resurs utför den.

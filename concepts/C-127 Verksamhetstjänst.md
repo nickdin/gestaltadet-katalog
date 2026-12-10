@@ -36,4 +36,4 @@ Tjänsten och beteendet får heta lika. Beteendet namnges efter arbetet. Ofta bl
 
 ## Motsvarigheter
 
-Motsvarar UseCase i Unified Modeling Language (UML) när subjektet är verksamheten eller en lösning. Användningsfallets namn är tjänsten, dess händelseflöde beteendet som realiserar den, och aktörens streck till det är använder ([[C-095 använder]]).
+Motsvarar UseCase i Unified Modeling Language (UML®) när subjektet är verksamheten eller en lösning. Användningsfallets namn är tjänsten, dess händelseflöde beteendet som realiserar den, och aktörens streck till det är använder ([[C-095 använder]]).

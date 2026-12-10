@@ -19,4 +19,4 @@ Relationen går från det preciserande elementet till det allmänna, till exempe
 
 ## Motsvarigheter
 
-Motsvarar «refine» i Unified Modeling Language (UML).
+Motsvarar «refine» i Unified Modeling Language (UML®).

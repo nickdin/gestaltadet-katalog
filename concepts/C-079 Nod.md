@@ -26,4 +26,4 @@ En nod består av ([[C-062 består av]]) sina teknikgränssnitt ([[C-140 Teknikg
 
 ## Motsvarigheter
 
-Motsvarar Node i Unified Modeling Language (UML), delat med [[C-072 Plattform]]: plattform när flera lösningar körs på den. Simbanan (ActivityPartition) är noden när den är döpt efter en.
+Motsvarar Node i Unified Modeling Language (UML®), delat med [[C-072 Plattform]]: plattform när flera lösningar körs på den. Simbanan (ActivityPartition) är noden när den är döpt efter en.

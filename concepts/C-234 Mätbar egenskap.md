@@ -29,9 +29,9 @@ Ordet egenskap är vidare än begreppet. Ett krav anger en egenskap som styrobje
 
 ## Motsvarigheter
 
-Motsvarar Characteristic i Structured Metrics Metamodel (SMM), egenskapen som ett mått anger. SMM:s Scope, mängden av det som måttet gäller, står i egenskapens text som det egenskapen hör till.
+Motsvarar Characteristic i Structured Metrics Metamodel (SMM™), egenskapen som ett mått anger. Scope i SMM, mängden av det som måttet gäller, står i egenskapens text som det egenskapen hör till.
 
-Motsvarar Characteristic och MeasuredCharacteristic i Value Delivery Modeling Language (VDML): egenskapen som sort och egenskapen hos ett namngivet element.
+Motsvarar Characteristic och MeasuredCharacteristic i Value Delivery Modeling Language (VDML™): egenskapen som sort och egenskapen hos ett namngivet element.
 
 ## Exempel
 

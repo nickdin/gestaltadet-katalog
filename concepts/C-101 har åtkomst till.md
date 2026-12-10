@@ -30,4 +30,4 @@ Relationen bär fältet `access` med värdet `read`, `write` eller `read-write`;
 
 ## Motsvarigheter
 
-Motsvarar en handlings läsning eller skrivning av ett objekt i Unified Modeling Language (UML) (StructuralFeatureAction, LinkAction).
+Motsvarar en handlings läsning eller skrivning av ett objekt i Unified Modeling Language (UML®) (StructuralFeatureAction, LinkAction).

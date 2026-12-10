@@ -48,7 +48,7 @@ Den potentiella handlingen i tryckfrihetsförordningen 2 kap. 6 § är en samman
 
 ## Motsvarigheter
 
-SDMN:s isCollection motsvarar en representation ([[C-085 Representation]]). Fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.
+isCollection i SDMN motsvarar en representation ([[C-085 Representation]]). Fältet säger att uppgifterna visas som en samling, till exempel förteckningen över alla föreningars företrädare.
 
 ## Exempel
 

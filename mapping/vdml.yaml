@@ -27,7 +27,7 @@
 # the writing and the reading access to the item (C-101), the arrow between
 # the two activities derived; ResourceUse is använder (C-095).
 # ValueProposition is
-# värdeerbjudande (C-148), and VDML's value, ValueDefinition,
+# värdeerbjudande (C-148), and the VDML value, ValueDefinition,
 # ValuePropositionComponent and ValueAdd, is the new element type värde
 # (C-195), the measurable benefit the offer consists of and a värdeström's
 # stage realises. PracticeDefinition is the new concept arbetssätt (C-196).
@@ -117,7 +117,7 @@ elements:
     concepts: [C-145, C-073]
   - name: Member
     concepts: [C-074]
-  # The only collaboration that owns resources. VDML's committee, project
+  # The only collaboration that owns resources. The VDML committee, project
   # and task force are team (C-123) and forum (C-156) here.
   - name: OrgUnit
     concepts: [C-121]
@@ -125,14 +125,14 @@ elements:
   # employed as: it follows the participant's job classification, may be a
   # budgeted position that stands vacant, and fills roles in other
   # collaborations. That is the befattning (C-222), which fills a roll through
-  # tilldelas (C-096), see relationships. VDML's OrgUnit is also a project
+  # tilldelas (C-096), see relationships. The VDML OrgUnit is also a project
   # team, a committee and a task force, team (C-123) and forum (C-156) here;
   # nobody is employed as a place in one of those, so there the Position is
   # the roll. A Position read in is a befattning, the row's first concept.
   - name: Position
     concepts: [C-222, C-074]
   # An org unit's ability to perform a kind of work with the resources,
-  # methods and pools it manages: the lösning, as BACM's
+  # methods and pools it manages: the lösning, as the BACM
   # CapabilityImplementation.
   - name: CapabilityOffer
     concepts: [C-055]
@@ -141,7 +141,7 @@ elements:
     reason: the priority rule for the next unit of work, simulation support
   # A reusable activity network that delivers a capability, like a process
   # definition and equally a case type: the verksamhetsbeteende, process or
-  # handläggning, as BACM's CapabilityBehavior.
+  # handläggning, as the BACM CapabilityBehavior.
   - name: CapabilityMethod
     concepts: [C-157]
   - name: Performer
@@ -301,7 +301,7 @@ relationships:
     concepts: [C-096]
   - name: OrgUnit owns CapabilityMethod
     unmapped: true
-    reason: design responsibility other than the line is text, as BACM's Responsible
+    reason: design responsibility other than the line is text, as the BACM Responsible
 
   # Realisation: the more concrete realises the more abstract.
   - name: Activity requires Capability (capabilityRequirement)
@@ -413,7 +413,7 @@ relationships:
 unmapped-concepts:
   - id: C-014
     reason: >-
-      VDML has no product: what is delivered is a BusinessItem and the
+      VDML™ has no product: what is delivered is a BusinessItem and the
       promise a ValueProposition
   - id: C-127
     reason: >-
@@ -439,9 +439,9 @@ unmapped-concepts:
       no class of its own: the activity network with its ValueAdds is the
       value stream, and VDML uses the word informally for line operations
   - id: C-017
-    reason: VDML has no goal; a future-state scenario's values stand in for one, and goals are BMM's
+    reason: VDML has no goal; a future-state scenario's values stand in for one, and goals belong to BMM™
   - id: C-015
-    reason: VDML has no styrmedel; they are BMM's
+    reason: VDML has no styrmedel; they belong to BMM
   - id: C-012
     reason: VDML cannot model the transition, by its own words; a future state is a scenario
   - id: C-084
@@ -451,6 +451,6 @@ unmapped-concepts:
   - id: C-138
     reason: a VDML port is a connection point for flows, not where services are made available
   - id: C-158
-    reason: VDML's work is an activity network directed toward completion; the ongoing grouping without start and end is not in it
+    reason: work in VDML is an activity network directed toward completion; the ongoing grouping without start and end is not in it
   - id: C-178
     reason: VDML has no decision; alternative flows are statistical allocations in a ResourceUse

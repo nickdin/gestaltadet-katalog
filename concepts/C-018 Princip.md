@@ -49,7 +49,7 @@ Den som har mandat ([[C-189 Mandat]]) formulerar principen som svar på en bedö
 
 ## Motsvarigheter
 
-Principen är SBVR:s och Business Motivation Models business policy: styrning som inte är direkt prövbar, finns för att vägleda och som regler härleds ur. På svenska är en policy oftast dokumentet: en bärare ([[C-016 Bärare]]) som kan rymma principer, regler och mål. Policy är därför ingen term för principen.
+Principen är business policy i SBVR™ och i Business Motivation Model: styrning som inte är direkt prövbar, finns för att vägleda och som regler härleds ur. På svenska är en policy oftast dokumentet: en bärare ([[C-016 Bärare]]) som kan rymma principer, regler och mål. Policy är därför ingen term för principen.
 
 ## Exempel
 

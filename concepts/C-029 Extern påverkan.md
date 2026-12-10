@@ -20,7 +20,7 @@ Lag, förordning, uppdrag och ägardirektiv är extern påverkan i dokumentform 
 
 ## Motsvarigheter
 
-Motsvarar External Influencer i Business Motivation Model; BMM:s kategori Regulation är den påverkan i dokumentform som bäraren står för.
+Motsvarar External Influencer i Business Motivation Model; kategorin Regulation i BMM™ är den påverkan i dokumentform som bäraren står för.
 
 ## Exempel
 

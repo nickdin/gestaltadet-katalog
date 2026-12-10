@@ -19,4 +19,4 @@ Relationen går från det utförande elementet till beteendet. Den går också f
 
 ## Motsvarigheter
 
-Motsvarar Deployment i Unified Modeling Language (UML), artefakten driftsatt på noden, och simbanan (ActivityPartition) som utför stegen i den.
+Motsvarar Deployment i Unified Modeling Language (UML®), artefakten driftsatt på noden, och simbanan (ActivityPartition) som utför stegen i den.

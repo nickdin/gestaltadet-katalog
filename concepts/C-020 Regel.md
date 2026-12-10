@@ -32,11 +32,11 @@ En nödvändighet som alltid gäller, "varje ärende har exakt en sökande", st�
 
 ## Motsvarigheter
 
-Regeln, det som ska följas, är det DMN kallar Knowledge Source.
+Regeln, det som ska följas, är det DMN™ kallar Knowledge Source.
 
-Regeln är det SBVR (Semantics of Business Vocabulary and Business Rules) kallar behavioral business rule: en regel som förpliktar eller förbjuder ett sakläge, direkt prövbar och under verksamhetens jurisdiktion, det vill säga något organisationen själv kan ändra. Lagen är ingen regel i den meningen utan extern påverkan ([[C-029 Extern påverkan]]). Hur hårt regeln upprätthålls, SBVR:s enforcement level, är text i regeln, ingen typ. Regler som anger vad något är, SBVR:s definitional rule, är inga styrmedel.
+Regeln är det SBVR™ (Semantics of Business Vocabulary and Business Rules) kallar behavioral business rule: en regel som förpliktar eller förbjuder ett sakläge, direkt prövbar och under verksamhetens jurisdiktion, det vill säga något organisationen själv kan ändra. Lagen är ingen regel i den meningen utan extern påverkan ([[C-029 Extern påverkan]]). Hur hårt regeln upprätthålls, enforcement level i SBVR, är text i regeln, ingen typ. Regler som anger vad något är, definitional rule i SBVR, är inga styrmedel.
 
-Motsvarar Constraint i Unified Modeling Language (UML) när villkoret säger vad som ska gälla i verksamheten, "sökanden är minst 18 år"; ett villkor som bara skyddar koden är applikationens insida.
+Motsvarar Constraint i Unified Modeling Language (UML®) när villkoret säger vad som ska gälla i verksamheten, "sökanden är minst 18 år"; ett villkor som bara skyddar koden är applikationens insida.
 
 ## Exempel
 

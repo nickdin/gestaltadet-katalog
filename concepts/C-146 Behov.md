@@ -25,7 +25,7 @@ Behovet är människornas eget och finns vare sig verksamheten möter det eller 
 
 Ett steg i en resa ([[C-147 Resa]]) är ett behov: CustomerJourneyStage i Business Architecture Core Metamodel (BACM) mappas hit. Dess CustomerSegment, vem kunden är och vad den känner vid steget, är text i målgruppen och behovet.
 
-Value Delivery Modeling Language (VDML) har inget behov; mottagaren finns där bara som nöjdhet i värdeerbjudandet.
+Value Delivery Modeling Language (VDML™) har inget behov; mottagaren finns där bara som nöjdhet i värdeerbjudandet.
 
 Motsvarar EDGYs Task.
 

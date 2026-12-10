@@ -4,8 +4,8 @@
 # every table in this folder shares; `check` does not validate this table yet
 # (interlingua #901). SDMN
 # (Shared Data Model and Notation) is the data model BPMN, CMMN and DMN
-# share: one DataItem that is at once BPMN's Data Object, CMMN's Case File
-# Item and DMN's Input Data, with its structure in an ItemDefinition. The
+# share: one DataItem that is at once the BPMN Data Object, the CMMN Case File
+# Item and the DMN Input Data, with its structure in an ItemDefinition. The
 # store is that shared data model: a DataItem is an
 # informationsobjekt, and a BPM+ tool that is taken in gets its data elements
 # from the store's informationsobjekt, not the other way round. SDMN has no
@@ -123,11 +123,11 @@ unmapped-concepts:
   - id: C-159
     reason: >-
       the behaviour side of what SDMN sees as one DataItem: what a process or
-      a handläggning hands on, drawn in BPMN and CMMN; its information side is
+      a handläggning hands on, drawn in BPMN™ and CMMN™; its information side is
       the informationsobjekt the DataItem row maps
   - id: C-182
     reason: >-
-      SDMN has no state; BPMN's dataState and CMMN's Case File Item lifecycle
+      SDMN has no state; the BPMN dataState and the CMMN Case File Item lifecycle
       stay on the behaviour side, which is why the tillstånd is the
       verksamhetsobjekt's
   - id: C-161

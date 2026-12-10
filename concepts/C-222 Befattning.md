@@ -44,11 +44,11 @@ Yrkesroll och position är tillåtna termer.
 
 ## Motsvarigheter
 
-Value Delivery Modeling Language (VDML) har Position, en plats i en organisationsenhet. VDML kallar den en roll, men beskriver det någon är anställd som: den följer tjänstens benämning, den kan stå tom, och den fyller roller i annan samverkan. Position i en organisationsenhet motsvarar därför befattningen. I ett team ([[C-123 Team]]) eller ett forum ([[C-156 Forum]]) är Position en roll ([[C-074 Roll]]), för ingen anställs som en plats där.
+Value Delivery Modeling Language (VDML™) har Position, en plats i en organisationsenhet. VDML kallar den en roll, men beskriver det någon är anställd som: den följer tjänstens benämning, den kan stå tom, och den fyller roller i annan samverkan. Position i en organisationsenhet motsvarar därför befattningen. I ett team ([[C-123 Team]]) eller ett forum ([[C-156 Forum]]) är Position en roll ([[C-074 Roll]]), för ingen anställs som en plats där.
 
 ARIS har Position, den enskilda platsen som personer bemannar. Den motsvarar befattningen. En allmän befattning, som enhetschef, är i ARIS en Role.
 
-En simbana som bär en befattnings namn är rollen, inte befattningen. Simbanan säger vem som utför stegen, och det som utför något i ett beteende är en roll. Det gäller Lane i Business Process Model and Notation (BPMN) och ActivityPartition i Unified Modeling Language (UML).
+En simbana som bär en befattnings namn är rollen, inte befattningen. Simbanan säger vem som utför stegen, och det som utför något i ett beteende är en roll. Det gäller Lane i Business Process Model and Notation (BPMN™) och ActivityPartition i Unified Modeling Language (UML®).
 
 ## Exempel
 

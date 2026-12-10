@@ -19,4 +19,4 @@ Relationen går från det hela elementet till delen.
 
 ## Motsvarigheter
 
-Motsvarar Composition i Unified Modeling Language (UML), en association med aggregationen composite; också gränssnittet en komponent ger (InterfaceRealization, Port), och ett sammansatt tillstånds deltillstånd.
+Motsvarar Composition i Unified Modeling Language (UML®), en association med aggregationen composite; också gränssnittet en komponent ger (InterfaceRealization, Port), och ett sammansatt tillstånds deltillstånd.

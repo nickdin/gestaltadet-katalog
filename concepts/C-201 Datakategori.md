@@ -36,7 +36,7 @@ Ett begrepp, ingen elementtyp. Tills interlingua bär kategorin som ett fält p�
 
 ## Motsvarigheter
 
-Varken UML eller SDMN har kategorin, så den har inga mappningsrader.
+Varken UML® eller SDMN har kategorin, så den har inga mappningsrader.
 
 ## Exempel
 

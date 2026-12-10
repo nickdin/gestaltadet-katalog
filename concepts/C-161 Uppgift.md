@@ -31,11 +31,11 @@ En uppgift klassas inte för sig. Klassen sätts på informationsobjektet och g�
 
 ## Motsvarigheter
 
-Den identifierande uppgiften, ärendenumret, är SBVR:s reference scheme.
+Den identifierande uppgiften, ärendenumret, är reference scheme i SBVR™.
 
-SDMN:s itemComponents, fälten i en ItemDefinition, är uppgifter.
+itemComponents i SDMN, fälten i en ItemDefinition, är uppgifter.
 
-Motsvarar Property i Unified Modeling Language (UML), attributet i klassen. De värden uppgiften får anta är dess värdemängd ([[C-197 Värdemängd]]), och en DataType är uppgiftens format, text.
+Motsvarar Property i Unified Modeling Language (UML®), attributet i klassen. De värden uppgiften får anta är dess värdemängd ([[C-197 Värdemängd]]), och en DataType är uppgiftens format, text.
 
 ## Exempel
 

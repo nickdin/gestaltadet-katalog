@@ -16,7 +16,7 @@ associative:
 
 ## Exempel
 
-katalogen själv, metamodellen i ArchiMate®, i BPMN och hos DIGG.
+katalogen själv, metamodellen i ArchiMate®, i BPMN™ och hos DIGG.
 
 ## Anmärkning
 

@@ -19,4 +19,4 @@ Relationen går från det specifika elementet till det allmänna. I diagrammen r
 
 ## Motsvarigheter
 
-Motsvarar Generalization i Unified Modeling Language (UML).
+Motsvarar Generalization i Unified Modeling Language (UML®).

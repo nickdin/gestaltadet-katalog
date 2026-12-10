@@ -43,4 +43,4 @@ Arkivredovisningens klassificeringsstruktur är beteendena lästa ur lagret, ing
 
 Motsvarar CapabilityBehavior i Business Architecture Core Metamodel (BACM), beteendebeskrivningen som levererar en förmåga, en av flera varianter som ger samma utfall. De regler och policyer BACM låter samma klass bära är i lagret styrmedel ([[C-015 Styrmedel]]).
 
-Motsvarar CapabilityMethod i Value Delivery Modeling Language (VDML), ett återanvändbart aktivitetsnätverk som levererar en förmåga, likt en processdefinition men lika gärna en handläggning. Ett beteende följer ett arbetssätt ([[C-196 Arbetssätt]]), som står i dess text.
+Motsvarar CapabilityMethod i Value Delivery Modeling Language (VDML™), ett återanvändbart aktivitetsnätverk som levererar en förmåga, likt en processdefinition men lika gärna en handläggning. Ett beteende följer ett arbetssätt ([[C-196 Arbetssätt]]), som står i dess text.

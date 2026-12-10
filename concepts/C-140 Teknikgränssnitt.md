@@ -23,4 +23,4 @@ Gränssnittet är frivilligt att rita.
 
 ## Motsvarigheter
 
-Motsvarar Interface och Port i Unified Modeling Language (UML) när en nod eller exekveringsmiljö ger dem.
+Motsvarar Interface och Port i Unified Modeling Language (UML®) när en nod eller exekveringsmiljö ger dem.

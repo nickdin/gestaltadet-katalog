@@ -4,7 +4,7 @@
 # every table in this folder shares; `check` does not validate this table yet
 # (interlingua issue). DMN
 # draws decision logic; the store has one type for it, beslutslogik (C-178),
-# and expresses the rest of DMN's requirements diagram with relations.
+# and expresses the rest of the DMN requirements diagram with relations.
 
 elements:
   - name: Decision
@@ -29,7 +29,7 @@ elements:
   - name: Decision Table
     unmapped: true
     reason: >-
-      the inside of a beslutslogik (C-178), drawn in DMN; the store names the
+      the inside of a beslutslogik (C-178), drawn in DMN™; the store names the
       logic, not its table
   - name: Boxed Expression
     unmapped: true

@@ -20,7 +20,7 @@ Korrespondenserna är det som gör beskrivningen till en och inte flera: utan de
 
 ## Motsvarigheter
 
-UML:s «trace» mellan element i två modeller är en korrespondens, ingen relationstyp.
+«trace» i UML® mellan element i två modeller är en korrespondens, ingen relationstyp.
 
 ## Exempel
 

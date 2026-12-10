@@ -19,4 +19,4 @@ En teknikprocess är ett teknikbeteende ([[C-180 Teknikbeteende]]). Stegen är t
 
 ## Motsvarigheter
 
-Motsvarar Activity i Unified Modeling Language (UML) när en teknisk resurs utför den.
+Motsvarar Activity i Unified Modeling Language (UML®) när en teknisk resurs utför den.

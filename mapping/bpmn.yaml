@@ -2,9 +2,9 @@
 #
 # One row per BPMN building block the store meets, mapped to one or more
 # concept ids (`concepts:`), or `unmapped: true` with a `reason:`. `doubtful:
-# true` marks a row where BPMN's element and the store's concept only roughly
+# true` marks a row where the BPMN element and the store's concept only roughly
 # agree. BPMN draws the inside of a process; the store describes the
-# architecture around it, so most of BPMN's finer vocabulary (gateways, task
+# architecture around it, so most of the finer BPMN vocabulary (gateways, task
 # types, sequence flow) lands on relations and text, not on types. Which is
 # said per row. `check` does not validate this table yet (interlingua issue);
 # the format is the one every table in this folder shares, so that it can
@@ -13,7 +13,7 @@
 elements:
   - name: Process
     concepts: [C-130]
-  # A Task is the store's activity; BPMN's task types are read from the
+  # A Task is the store's activity; the BPMN task types are read from the
   # activity's relations (C-126 Aktivitet, anmärkning), not from a type.
   - name: Task
     concepts: [C-175]
@@ -87,7 +87,7 @@ elements:
     doubtful: true
   - name: Data Object
     concepts: [C-159]
-    doubtful: true  # the information side is an informationsobjekt (C-060) that realiserar it; SDMN's DataItem is that side (sdmn.yaml); the dataState is a tillstånd (C-182)
+    doubtful: true  # the information side is an informationsobjekt (C-060) that realiserar it; the SDMN DataItem is that side (sdmn.yaml); the dataState is a tillstånd (C-182)
   - name: Data Store
     concepts: [C-165]
     doubtful: true

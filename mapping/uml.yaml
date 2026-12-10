@@ -100,7 +100,7 @@ elements:
   # Simple Classifiers (10)
   - name: DataType
     unmapped: true
-    reason: the format of an uppgift (C-161), text in the uppgift, as SDMN's UMLClass
+    reason: the format of an uppgift (C-161), text in the uppgift, as the SDMN UMLClass
   - name: PrimitiveType
     unmapped: true
     reason: as DataType
@@ -184,7 +184,7 @@ elements:
     reason: as Package
   - name: Profile
     unmapped: true
-    reason: profiles extend UML itself and are the inside
+    reason: profiles extend UML® itself and are the inside
   - name: Stereotype
     unmapped: true
     reason: as Profile; the standard profile's stereotypes that meet the store have rows below
@@ -205,7 +205,7 @@ elements:
   # An event that fires a transition in a verksamhetsobjekt's state
   # machine: the verksamhetshändelse that utlöser the tillstånd the
   # transition enters. The kind of event, signal, time, change
-  # or call, is text in the händelse's description, as BPMN's event
+  # or call, is text in the händelse's description, as the BPMN event
   # definitions. An event in a component's protocol state machine is the
   # inside.
   - name: SignalEvent
@@ -250,7 +250,7 @@ elements:
       initial, choice, junction, fork, join, history and entry and exit
       points are notation: the first tillstånd is a tillstånd, a choice is
       several utlöser (C-098) relations with the condition in each
-      relation's description, as BPMN's gateways
+      relation's description, as the BPMN™ gateways
   - name: ConnectionPointReference
     unmapped: true
     reason: as Pseudostate
@@ -279,7 +279,7 @@ elements:
     concepts: [C-159]
   - name: CentralBufferNode
     concepts: [C-159]
-  # Where objects persist between runs: the lagringsyta, as BPMN's Data
+  # Where objects persist between runs: the lagringsyta, as the BPMN Data
   # Store.
   - name: DataStoreNode
     concepts: [C-165]
@@ -294,7 +294,7 @@ elements:
     reason: >-
       notation: the first step is the first aktivitet; what starts the
       behaviour is a verksamhetshändelse (C-135) that utlöser (C-098) it,
-      as BPMN's Start Event
+      as the BPMN Start Event
   - name: ActivityFinalNode
     unmapped: true
     reason: notation, as InitialNode; what ends the behaviour is a verksamhetshändelse (C-135)
@@ -306,7 +306,7 @@ elements:
     reason: >-
       a branching is an activity that använder (C-095) a beslutslogik (C-178)
       and utlöser (C-098) several steps, the condition in each relation's
-      description; no element of its own, as BPMN's Exclusive
+      description; no element of its own, as the BPMN Exclusive
       Gateway
   - name: MergeNode
     unmapped: true
@@ -315,7 +315,7 @@ elements:
     unmapped: true
     reason: >-
       several utlöser (C-098) relations from the same step; no element of
-      its own, as BPMN's Parallel Gateway
+      its own, as the BPMN Parallel Gateway
   - name: JoinNode
     unmapped: true
     reason: as ForkNode
@@ -350,7 +350,7 @@ elements:
   # The step: a verksamhetsaktivitet when an aktör performs it, an
   # applikationsaktivitet when an application does, a teknikaktivitet when
   # a technical resource does. The kind of action is text in the aktivitet,
-  # as BPMN's task types; the rows below take the kinds that are not a
+  # as the BPMN task types; the rows below take the kinds that are not a
   # step of their own.
   - name: Action
     concepts: [C-175, C-176, C-177]
@@ -369,12 +369,12 @@ elements:
     unmapped: true
     reason: >-
       waiting for an event: the event is a verksamhetshändelse (C-135) that
-      utlöser (C-098) the next step, as BPMN's Intermediate Event
+      utlöser (C-098) the next step, as the BPMN Intermediate Event
   - name: SendSignalAction
     unmapped: true
     reason: >-
       raising an event: the signal sent is a verksamhetshändelse (C-135)
-      the receiving behaviour's step is utlöst by, as BPMN's throwing event
+      the receiving behaviour's step is utlöst by, as the BPMN throwing event
   - name: StructuralFeatureAction
     unmapped: true
     reason: >-
@@ -452,7 +452,7 @@ elements:
   # application's inside, not drawn.
   - name: UseCase
     concepts: [C-127, C-128]
-  # By UML's own definition an Actor is a role, taken by a user or by
+  # By the definition UML itself gives, an Actor is a role, taken by a user or by
   # another system that deals with the subject: the roll, never the aktör (C-073) that plays
   # it. Another system as actor is an applikation.
   - name: Actor
@@ -579,7 +579,7 @@ relationships:
   - name: Generalization
     concepts: [C-063]
   # Realization in every form: the abstract thing is realiseras av the
-  # concrete one, the direction reversed as against UML's arrow, which runs
+  # concrete one, the direction reversed as against the UML arrow, which runs
   # from the concrete thing to the abstract one.
   - name: Realization
     concepts: [C-094]
@@ -606,7 +606,7 @@ relationships:
   - name: Usage «call»
     unmapped: true
     reason: one operation calls another, the inside
-  # skapar (C-223): UML's standard profile defines «Create» on a Usage
+  # skapar (C-223): the UML standard profile defines «Create» on a Usage
   # (22.3) as the client making instances of the supplier, the catalogue's
   # own definition. The client is the Activity, the
   # behaviour, and the supplier the Class whose instances it creates.
@@ -757,7 +757,7 @@ unmapped-concepts:
   - id: C-084
     reason: UML has no agreement; a contract between classes is the inside
   - id: C-145
-    reason: UML's Actor is a role, not the people who share a need
+    reason: the UML Actor is a role, not the people who share a need
   - id: C-146
     reason: UML has no need; the use case is the system's answer, never the question
   - id: C-147
@@ -769,7 +769,7 @@ unmapped-concepts:
   - id: C-195
     reason: UML has no value
   - id: C-016
-    reason: UML has no styrmedel; they are BMM's, and a Comment is text
+    reason: UML has no styrmedel; they belong to BMM™, and a Comment is text
   - id: C-017
     reason: as C-016
   - id: C-018
@@ -792,19 +792,19 @@ unmapped-concepts:
   - id: C-156
     reason: UML has no forum; a Collaboration is roles for a task, not a recurring meeting
   - id: C-158
-    reason: UML's Activity runs from start to end; the ongoing grouping without them is in no UML element
+    reason: the UML Activity runs from start to end; the ongoing grouping without them is in no UML element
   - id: C-160
-    reason: UML's Activity is a process with a fixed flow; the case whose steps are chosen as it goes is CMMN's
+    reason: the UML Activity is a process with a fixed flow; the case whose steps are chosen as it goes belongs to CMMN™
   - id: C-167
     reason: UML has no owner of information; Actor is a role toward the system
   - id: C-206
     reason: UML has no owner of a behaviour; Actor is a role toward the system
   - id: C-178
-    reason: a DecisionNode is a branch in one flow, not reusable decision logic; that is DMN's
+    reason: a DecisionNode is a branch in one flow, not reusable decision logic; that belongs to DMN™
   - id: C-138
-    reason: UML's Interface is software's; where an aktör makes verksamhetstjänster available is in no UML element
+    reason: the UML Interface is software's; where an aktör makes verksamhetstjänster available is in no UML element
   - id: C-085
-    reason: UML's Artifact is the file on the technology side; the form an informationsobjekt takes for a reader is in no UML element
+    reason: the UML Artifact is the file on the technology side; the form an informationsobjekt takes for a reader is in no UML element
 
   # Application and technology: what UML has no element for.
   - id: C-133
@@ -812,15 +812,15 @@ unmapped-concepts:
   - id: C-134
     reason: as C-158, for a technical resource
   - id: C-129
-    reason: UML's use case subject is a system, so the service of a technical resource has no row; its gränssnitt is Interface on a Node
+    reason: the UML use case subject is a system, so the service of a technical resource has no row; its gränssnitt is Interface on a Node
   - id: C-136
     reason: an event in a component's protocol state machine is the inside; only a verksamhetsobjekt's state machine is drawn in the store
   - id: C-137
     reason: as C-136
   - id: C-088
-    reason: UML's CommunicationPath is the link between nodes, the sökväg; the network itself is in no UML element
+    reason: the UML CommunicationPath is the link between nodes, the sökväg; the network itself is in no UML element
   - id: C-090
-    reason: UML's Device is a node that runs software; equipment that runs none is in no UML element
+    reason: the UML Device is a node that runs software; equipment that runs none is in no UML element
   - id: C-091
     reason: UML has no facility
   - id: C-092
@@ -832,9 +832,9 @@ unmapped-concepts:
   - id: C-065
     reason: a Comment annotates one element; the store's beskriver relates two
   - id: C-102
-    reason: UML has no influence; BMM's
+    reason: UML has no influence; it belongs to BMM
   - id: C-104
-    reason: UML's Substitution is a runtime contract, not one element taking another's place in the architecture
+    reason: the UML Substitution is a runtime contract, not one element taking another's place in the architecture
   - id: C-151
     reason: UML has no need
   - id: C-152

@@ -12,7 +12,7 @@
 # governance types.
 
 elements:
-  # --- the terminological dictionary: SBVR's vocabulary against the catalogue
+  # --- the terminological dictionary: the SBVR vocabulary against the catalogue
   - name: general concept
     unmapped: true
     reason: >-
@@ -51,7 +51,7 @@ elements:
     unmapped: true
     reason: >-
       the catalogue's definition form: the broader concept, then what sets
-      this one apart from it (ISO 1087, which SBVR builds on too)
+      this one apart from it (ISO 1087, which SBVR™ builds on too)
   - name: extensional definition
     unmapped: true
     reason: the catalogue does not define by enumerating; the `## Exempel` section lists instances without defining
@@ -91,7 +91,7 @@ elements:
   - name: role
     unmapped: true
     reason: >-
-      SBVR's role is a noun concept seen through its part in a verb concept;
+      the SBVR role is a noun concept seen through its part in a verb concept;
       the store's roll (C-074) is what an aktör acts as and is another thing;
       a verb concept role is the end of a relation, see relationships
   - name: situation
@@ -117,7 +117,7 @@ elements:
     doubtful: true  # whoever decides or adopts guidance: an aktör (a named person with delegation, an organisationsenhet), a roll (the head of a unit) or a forum; reached through fastställs av (C-183)
   - name: proposition
     unmapped: true
-    reason: SBVR's logical layer; the store holds the meanings as text, not as formulations
+    reason: the SBVR logical layer; the store holds the meanings as text, not as formulations
   - name: fact
     unmapped: true
     reason: as proposition
@@ -127,7 +127,7 @@ elements:
   - name: logical formulation
     unmapped: true
     reason: as proposition
-  # --- the rulebook: SBVR's elements of guidance against the governance types
+  # --- the rulebook: the SBVR elements of guidance against the governance types
   - name: element of guidance
     concepts: [C-015]
     doubtful: true  # the family styrmedel, never itself a type; ändamål (C-022) guides too but is no styrmedel
@@ -217,7 +217,7 @@ relationships:
 unmapped-concepts:
   - id: C-017
     reason: >-
-      mål is Business Motivation Model territory, not SBVR's; SBVR and BMM (bmm.yaml)
+      mål is Business Motivation Model territory, not that of SBVR; SBVR and BMM™ (bmm.yaml)
       have only business policy and business rule in common
   - id: C-022
     reason: as C-017; ändamål is the catalogue's addition to BMM

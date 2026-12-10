@@ -19,4 +19,4 @@ En applikationsprocess är ett applikationsbeteende ([[C-179 Applikationsbeteend
 
 ## Motsvarigheter
 
-Motsvarar Activity i Unified Modeling Language (UML) när en applikation utför den.
+Motsvarar Activity i Unified Modeling Language (UML®) när en applikation utför den.

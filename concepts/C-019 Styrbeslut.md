@@ -39,7 +39,7 @@ Myndighetsbeslut i ärenden avses inte. Beslutet i ett enskilt ärende är ett �
 
 Business Motivation Models Course of Action, Strategy och Tactic är alla styrbeslut.
 
-Det SBVR kallar advice, rådet som bekräftar att en frihet finns, är ett styrbeslut när det alls skrivs ner: svaret på frågan om en regel ska finnas, när svaret blev nej.
+Det SBVR™ kallar advice, rådet som bekräftar att en frihet finns, är ett styrbeslut när det alls skrivs ner: svaret på frågan om en regel ska finnas, när svaret blev nej.
 
 ## Exempel
 

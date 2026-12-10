@@ -21,4 +21,4 @@ Relationen bär också att ett element förutsätter ett annat. Ett steg i en v�
 
 ## Motsvarigheter
 
-Motsvarar Usage i Unified Modeling Language (UML), aktörens streck till användningsfallet, Include mellan två användningsfall och kopplingen (Connector) från en komponents krävda gränssnitt till ett givet.
+Motsvarar Usage i Unified Modeling Language (UML®), aktörens streck till användningsfallet, Include mellan två användningsfall och kopplingen (Connector) från en komponents krävda gränssnitt till ett givet.

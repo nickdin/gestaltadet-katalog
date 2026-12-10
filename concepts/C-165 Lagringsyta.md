@@ -59,11 +59,11 @@ Det breda syftet räcker för frågor som ingen har ställt än, men det ger ing
 
 ## Motsvarigheter
 
-CMMN:s CaseFile är det handläggningen hanterar, verksamhetsobjektet ([[C-159 Verksamhetsobjekt]]).
+CaseFile i CMMN™ är det handläggningen hanterar, verksamhetsobjektet ([[C-159 Verksamhetsobjekt]]).
 
-SDMN:s Folder, en mapp i ett dokumentsystem som rymmer dokument och andra mappar, är en lagringsyta, och dess Containment är relationen aggregerar ([[C-100 aggregerar]]).
+Folder i SDMN, en mapp i ett dokumentsystem som rymmer dokument och andra mappar, är en lagringsyta, och Containment i SDMN är relationen aggregerar ([[C-100 aggregerar]]).
 
-Motsvarar DataStoreNode i Unified Modeling Language (UML).
+Motsvarar DataStoreNode i Unified Modeling Language (UML®).
 
 ## Exempel
 

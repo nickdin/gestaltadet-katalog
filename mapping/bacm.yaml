@@ -31,7 +31,7 @@
 # somebody makes and no mått (C-233). The product package is produkt
 # (C-014), with goods as vara (C-191) and services as verksamhetstjänst
 # (C-127), and what the business buys in as överenskommelse (C-084). The
-# strategy package is BMM's Means and Ends plus Initiative and Change,
+# strategy package is the BMM Means and Ends plus Initiative and Change,
 # landing on styrbeslut (C-019), mål (C-017), initiativ (C-012) and
 # verksamhetsförändring (C-172). The scaffolding is the program's, never
 # the catalogue's.
@@ -181,7 +181,7 @@ elements:
       hinder (C-192), vinst (C-193) and svar (C-194)
 
   # Organization package
-  # BACM's OrgUnit spans organisations and individuals; the store's aktör
+  # The BACM OrgUnit spans organisations and individuals; the store's aktör
   # does the same, and organisationsenhet (C-121) is a sort reached through
   # this row.
   - name: OrgUnit
@@ -218,7 +218,7 @@ elements:
   - name: Activity
     concepts: [C-175]
 
-  # Product package. BACM's ProductOffering is the product and its terms in
+  # Product package. The BACM ProductOffering is the product and its terms in
   # one box; the store has two, and the row points at the produkt because
   # that is what the reader looks for. Goods are varor (C-191), services
   # verksamhetstjänster (C-127); which a product holds is what it
@@ -252,7 +252,7 @@ elements:
     unmapped: true
     reason: a relation of any arity between offerings; text in the produkt
 
-  # Strategy package: BMM's Ends and Means plus Initiative and Change.
+  # Strategy package: the BMM Ends and Means plus Initiative and Change.
   - name: StrategyModel
     concepts: [C-188]
   - name: Means
@@ -355,7 +355,7 @@ relationships:
     concepts: [C-152]
   - name: Customer accepts ProductOffering
     concepts: [C-154]
-  # Influence, as BMM's expects and channels
+  # Influence, as expects and channels in BMM
   - name: Means expects Ends
     concepts: [C-102]
   - name: Initiative expects Change
@@ -472,7 +472,7 @@ unmapped-concepts:
       has no row
   - id: C-160
     reason: >-
-      handläggning, the case-driven behaviour that CMMN describes,
+      handläggning, the case-driven behaviour that CMMN™ describes,
       is in BACM a CapabilityBehavior like any other
   - id: C-178
     reason: beslutslogik is in BACM at most an InformationItem that informs a capability
@@ -482,7 +482,7 @@ unmapped-concepts:
       the regel as a styrmedel, never as behaviour
   - id: C-022
     reason: >-
-      the end that comes with the uppdrag and outlives the management; BACM's
+      the end that comes with the uppdrag and outlives the management; the BACM
       Ends are what the strategy chooses
   - id: C-149
     reason: BACM has no mission; the ongoing activity the business exists for is nowhere in it

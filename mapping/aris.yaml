@@ -92,7 +92,7 @@ unmapped-concepts:
       own process; no ARIS object type names it
   - id: C-178
     reason: >-
-      beslutslogik is DMN's Decision; ARIS has rule objects for
+      beslutslogik is the DMN™ Decision; ARIS has rule objects for
       EPC branching, not for reusable decision logic, and none was confirmed
   - id: C-165
     reason: >-
@@ -335,22 +335,22 @@ unmapped-concepts:
   - id: C-184
     reason: >-
       påverkan is what can change a styrobjekt's purpose or
-      steering, BMM's Influencer; ARIS has no object type for it that was
+      steering, the BMM™ Influencer; ARIS has no object type for it that was
       confirmed, and the table is unconfirmed as a whole
   - id: C-185
     reason: >-
       bedömning is the judgement of a påverkan against ends and
-      means, BMM's Assessment; no ARIS object type confirmed
+      means, the BMM Assessment; no ARIS object type confirmed
   - id: C-190
     reason: >-
       värdeström is the set of stages that build up the value a
-      värdeerbjudande promises, BACM's ValueStream; the value-added chain
+      värdeerbjudande promises, the BACM ValueStream; the value-added chain
       diagram is the nearest ARIS has, and no object type was confirmed
   - id: C-195
     reason: >-
       värde is the measurable benefit a product's delivery gives
       its recipient, part of the värdeerbjudande and realised by a värdeström's
-      stages, VDML's ValueDefinition, ValuePropositionComponent and ValueAdd;
+      stages, the VDML™ ValueDefinition, ValuePropositionComponent and ValueAdd;
       ARIS has no value object type
   - id: C-230
     reason: >-

@@ -33,7 +33,7 @@ Ett arbetssätt kan beskrivas med de element lagret redan har, som ett återanv�
 
 ## Motsvarigheter
 
-Motsvarar PracticeDefinition och PracticeCategory i Value Delivery Modeling Language (VDML): ett beprövat sätt att hantera en sorts arbete som många organisationer använt.
+Motsvarar PracticeDefinition och PracticeCategory i Value Delivery Modeling Language (VDML™): ett beprövat sätt att hantera en sorts arbete som många organisationer använt.
 
 ## Exempel
 

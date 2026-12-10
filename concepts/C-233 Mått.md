@@ -40,9 +40,9 @@ Mätetal är ett avrått ord för mått.
 
 ## Motsvarigheter
 
-Motsvarar Measure i Structured Metrics Metamodel (SMM), med dess sorter för tal, kvot, betyg och rangordning. Enheten, SMM:s UnitOfMeasure, och skalans steg, GradeInterval, står i måttets text. SMM:s Measurement, resultatet av en mätning, och Observation, mättillfället, är uppföljningens information och har ingen motsvarighet i katalogen. SMM har ingen byggsten för målvärdet.
+Motsvarar Measure i Structured Metrics Metamodel (SMM™), med dess sorter för tal, kvot, betyg och rangordning. Enheten, UnitOfMeasure i SMM, och skalans steg, GradeInterval, står i måttets text. Measurement i SMM, resultatet av en mätning, och Observation, mättillfället, är uppföljningens information och har ingen motsvarighet i katalogen. SMM har ingen byggsten för målvärdet.
 
-Motsvarar Measure i Value Delivery Modeling Language (VDML), som hämtar den från SMM. Business Motivation Model (BMM) kallar måttet measure of performance och låter ett mål ha ett eller flera.
+Motsvarar Measure i Value Delivery Modeling Language (VDML™), som hämtar den från SMM. Business Motivation Model (BMM™) kallar måttet measure of performance och låter ett mål ha ett eller flera.
 
 ## Exempel
 

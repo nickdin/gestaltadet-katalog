@@ -22,7 +22,7 @@ De flesta arkitekturelement styrs inte själva. De beskrivs för att ett styrobj
 
 ## Motsvarigheter
 
-Elementet är SBVR:s individual noun concept.
+Elementet är individual noun concept i SBVR™.
 
 ## Exempel
 

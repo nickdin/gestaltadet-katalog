@@ -21,6 +21,6 @@ Applikationsaktiviteten är steget inuti applikationens egen process: ett steg i
 
 ## Motsvarigheter
 
-BPMN:s Service Task är ett steg en applikation utför åt verksamheten.
+Service Task i BPMN™ är ett steg en applikation utför åt verksamheten.
 
-Motsvarar Action i Unified Modeling Language (UML) när en applikation utför den.
+Motsvarar Action i Unified Modeling Language (UML®) när en applikation utför den.

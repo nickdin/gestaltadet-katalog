@@ -32,10 +32,10 @@ En aktivitet ([[C-126 Aktivitet]]) använder ([[C-095 använder]]) beslutslogike
 
 ## Motsvarigheter
 
-BPMN:s Business Rule Task är en aktivitet ([[C-126 Aktivitet]]) som använder ([[C-095 använder]]) beslutslogiken.
+Business Rule Task i BPMN™ är en aktivitet ([[C-126 Aktivitet]]) som använder ([[C-095 använder]]) beslutslogiken.
 
-CMMN:s DecisionTask är en aktivitet ([[C-126 Aktivitet]]) som använder ([[C-095 använder]]) beslutslogiken.
+DecisionTask i CMMN™ är en aktivitet ([[C-126 Aktivitet]]) som använder ([[C-095 använder]]) beslutslogiken.
 
-Beslutslogik är det DMN (Decision Model and Notation) kallar Decision. DMN:s Decision Service är applikationstjänsten ([[C-128 Applikationstjänst]]) som realiserar beslutslogiken ([[C-094 realiseras av]]). DMN:s övriga byggstenar är relationer, inte typer. En Business Knowledge Model, beslutskunskap skriven för att återanvändas utan eget sammanhang, är en beslutslogik som en annan beslutslogik använder. Input Data är informationsobjekt ([[C-060 Informationsobjekt]]) som logiken har åtkomst till ([[C-101 har åtkomst till]]). Knowledge Source, auktoriteten bakom logiken, är den regel ([[C-020 Regel]]) eller externa påverkan ([[C-029 Extern påverkan]]) som logiken härleds ur ([[C-064 härleds ur]]).
+Beslutslogik är det DMN™ (Decision Model and Notation) kallar Decision. Decision Service i DMN är applikationstjänsten ([[C-128 Applikationstjänst]]) som realiserar beslutslogiken ([[C-094 realiseras av]]). De övriga byggstenarna i DMN är relationer, inte typer. En Business Knowledge Model, beslutskunskap skriven för att återanvändas utan eget sammanhang, är en beslutslogik som en annan beslutslogik använder. Input Data är informationsobjekt ([[C-060 Informationsobjekt]]) som logiken har åtkomst till ([[C-101 har åtkomst till]]). Knowledge Source, auktoriteten bakom logiken, är den regel ([[C-020 Regel]]) eller externa påverkan ([[C-029 Extern påverkan]]) som logiken härleds ur ([[C-064 härleds ur]]).
 
-En definitionsregel i SBVR:s mening som avgör ett utfall för varje fall, till exempel när en ansökan är komplett, är en beslutslogik; en som bara alltid gäller står i begreppets anmärkning.
+En definitionsregel i den mening SBVR™ ger ordet, som avgör ett utfall för varje fall, till exempel när en ansökan är komplett, är en beslutslogik; en som bara alltid gäller står i begreppets anmärkning.

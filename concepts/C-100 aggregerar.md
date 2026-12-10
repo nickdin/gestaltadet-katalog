@@ -20,4 +20,4 @@ Relationen går från det hela elementet till delen, som [[C-062 består av]] me
 
 ## Motsvarigheter
 
-Motsvarar Aggregation i Unified Modeling Language (UML), en association med aggregationen shared; det yttre beteendet aggregerar det beteende ett CallBehaviorAction anropar.
+Motsvarar Aggregation i Unified Modeling Language (UML®), en association med aggregationen shared; det yttre beteendet aggregerar det beteende ett CallBehaviorAction anropar.

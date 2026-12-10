@@ -19,4 +19,4 @@ Relationen går från det startande elementet till det startade.
 
 ## Motsvarigheter
 
-Motsvarar Transition i en tillståndsmaskin och ControlFlow i en aktivitet i Unified Modeling Language (UML); händelsen på övergången utlöser tillståndet den leder till.
+Motsvarar Transition i en tillståndsmaskin och ControlFlow i en aktivitet i Unified Modeling Language (UML®); händelsen på övergången utlöser tillståndet den leder till.

@@ -6,16 +6,16 @@
 # enterprise is heading), Means (the course it has chosen and the
 # directives that govern it), Influencers (what can change either) and
 # Assessments (the judgement of an influencer against ends and means).
-# Business Rule, Business Process, Organization Unit and Asset are BMM's
+# Business Rule, Business Process, Organization Unit and Asset are the BMM
 # placeholders for concepts defined elsewhere (SBVR, BPMN, the
 # organisation's own structure).
 #
 # The store's reading: BMM is written from a company that chooses its own
 # ends and means. The catalogue separates what a thing is from who decides
-# it, so BMM's Mission is an uppdrag whoever sets it, and no row is doubtful
+# it, so the BMM Mission is an uppdrag whoever sets it, and no row is doubtful
 # for that reason alone. What BMM lacks is the end that comes with the
 # uppdrag and outlives the management: ändamål (C-022), the catalogue's
-# addition, named under `unmapped-concepts`. BMM's three Ends are three
+# addition, named under `unmapped-concepts`. The three BMM Ends are three
 # levels of one type, mål (C-017), told apart by förfinar (C-103); its
 # Courses of Action are styrbeslut (C-019), the chosen path, not the
 # initiativ that carries it out; Influencer and Assessment are the
@@ -77,7 +77,7 @@ elements:
   - name: Regulation
     concepts: [C-016, C-030]
   # Influencers. External and Internal are sorts of påverkan (C-184),
-  # measured from the organisation's boundary; BMM's example categories map
+  # measured from the organisation's boundary; the BMM example categories map
   # to the store's concepts where one exists, else they are text.
   - name: Influencer
     concepts: [C-184]
@@ -194,7 +194,7 @@ relationships:
     unmapped: true
     reason: as Directive governs Course of Action
   # A regel (C-020) gäller för (C-231) the behaviour it is to be applied to,
-  # the same direction as BMM's association. The catalogue's relation also
+  # the same direction as the BMM association. The catalogue's relation also
   # ends in elements that are no process, and may start in an extern påverkan
   # (C-029); BMM has neither.
   - name: Business Rule guides Business Process
@@ -234,8 +234,8 @@ unmapped-concepts:
     reason: >-
       the end that comes with the uppdrag and outlives the management: for a
       public body in its instruktion and the law it applies, for a company in
-      its bolagsordning. BMM's Goal is what the management chose, its Mission
-      is the uppdrag, and none of its Ends is given with the uppdrag; the
+      its bolagsordning. The BMM™ Goal is what the management chose, the BMM Mission
+      is the uppdrag, and no BMM End is given with the uppdrag; the
       catalogue's addition
   - id: C-021
     reason: krav is a kind of regel (C-020) and is reached through the Business Rule row

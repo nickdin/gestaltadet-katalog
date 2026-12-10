@@ -19,4 +19,4 @@ Relationen går från det härledda elementet till ursprunget.
 
 ## Motsvarigheter
 
-Motsvarar «derive» i Unified Modeling Language (UML).
+Motsvarar «derive» i Unified Modeling Language (UML®).

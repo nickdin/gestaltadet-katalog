@@ -20,8 +20,8 @@ elements:
   - name: Stage
     concepts: [C-130, C-160]
     doubtful: true
-  # A Task is the store's activity, the same building block as BPMN's Task;
-  # CMMN's task kinds are read from the activity's relations.
+  # A Task is the store's activity, the same building block as the BPMN Task;
+  # The CMMN task kinds are read from the activity's relations.
   - name: Task
     concepts: [C-175]
   - name: Human Task
@@ -55,7 +55,7 @@ elements:
     doubtful: true  # the ärende as a whole, the verksamhetsobjekt the handläggning has access to
   - name: Case File Item
     concepts: [C-159]
-    doubtful: true  # the information side is an informationsobjekt (C-060) that realiserar it; SDMN's DataItem is that side (sdmn.yaml); the item's lifecycle is a tillstånd (C-182)
+    doubtful: true  # the information side is an informationsobjekt (C-060) that realiserar it; the SDMN DataItem is that side (sdmn.yaml); the item's lifecycle is a tillstånd (C-182)
   - name: Case Role
     concepts: [C-074]
   - name: Sentry
@@ -92,7 +92,7 @@ relationships:
 unmapped-concepts:
   - id: C-223
     reason: >-
-      skapar says which behaviour creates the instances of an object. CMMN's
+      skapar says which behaviour creates the instances of an object. The CMMN™
       create is an event on the case file item (5.4.6.2): an on-part runs from
       the item to the task its creation triggers, never from the task that
       created it. A task's output parameter has no symbol and does not say

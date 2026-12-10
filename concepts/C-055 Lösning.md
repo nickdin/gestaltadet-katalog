@@ -79,7 +79,7 @@ En lösning är i en fas ([[C-229 Fas]]): under uppbyggnad, i förvaltning, unde
 
 Motsvarar CapabilityImplementation i Business Architecture Core Metamodel (BACM), den samling resurser och utförare som implementerar en förmåga; lagrets skärpning är att en lösning realiserar exakt en förmåga.
 
-Motsvarar också CapabilityOffer i Value Delivery Modeling Language (VDML), en organisationsenhets förmåga med de resurser, metoder och personpooler som levererar den.
+Motsvarar också CapabilityOffer i Value Delivery Modeling Language (VDML™), en organisationsenhets förmåga med de resurser, metoder och personpooler som levererar den.
 
 Förvaltningsobjekt är det ord en förvaltningsmodell byggd på pm3 använder för lösningen som styrobjekt (se Lösningsstyrning, [[C-047 Lösningsstyrning]]). Där äger två objektet tillsammans, en objektägare från verksamheten och en från IT; katalogen har en ägare. pm3 kallar objektet i dag leveransområde, under byggstenen ansvarsområde, och kallade det tidigare objekt.
 

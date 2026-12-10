@@ -22,4 +22,4 @@ Styrmedlet är en måttstock: styrobjektet, valet eller handlingen prövas mot d
 
 Business Motivation Models Directive, policy och regel, är styrmedel. Dess Course of Action är styrbeslut, och dess Influencer och Assessment är påverkan ([[C-184 Påverkan]]) och bedömning ([[C-185 Bedömning]]); de hör till familjen utan att vara styrmedel, som ändamålet.
 
-Styrmedlet är det SBVR kallar element of guidance och element of governance: det som styr, definierar eller begränsar något i verksamheten.
+Styrmedlet är det SBVR™ kallar element of guidance och element of governance: det som styr, definierar eller begränsar något i verksamheten.

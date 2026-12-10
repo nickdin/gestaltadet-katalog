@@ -29,11 +29,11 @@ En person är både aktör och resurs ([[C-122 Resurs]]). Det är två sätt att
 
 ## Motsvarigheter
 
-Aktören som fastställer styrning motsvarar SBVR:s authority.
+Aktören som fastställer styrning motsvarar authority i SBVR™.
 
-I Unified Modeling Language (UML) är Actor en roll ([[C-074 Roll]]), inte aktören som spelar den. Aktören syns i UML som en simbana (ActivityPartition) döpt efter en organisation eller en enhet.
+I Unified Modeling Language (UML®) är Actor en roll ([[C-074 Roll]]), inte aktören som spelar den. Aktören syns i UML som en simbana (ActivityPartition) döpt efter en organisation eller en enhet.
 
-Motsvarar Actor och Person i Value Delivery Modeling Language (VDML). En automat som deltagare är där en Actor, här en applikation ([[C-071 Applikation]]) eller utrustning ([[C-090 Utrustning]]).
+Motsvarar Actor och Person i Value Delivery Modeling Language (VDML™). En automat som deltagare är där en Actor, här en applikation ([[C-071 Applikation]]) eller utrustning ([[C-090 Utrustning]]).
 
 ## Exempel
 

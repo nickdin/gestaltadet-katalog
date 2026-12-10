@@ -37,7 +37,7 @@ Referensdata ([[C-203 Referensdata]]) är informationsobjektet vars förekomster
 
 ## Motsvarigheter
 
-Motsvarar Enumeration i Unified Modeling Language (UML), vars literaler är värdena.
+Motsvarar Enumeration i Unified Modeling Language (UML®), vars literaler är värdena.
 
 ## Exempel
 

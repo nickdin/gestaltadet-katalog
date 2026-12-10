@@ -17,4 +17,4 @@ generic: "[[C-082 Samverkan]]"
 
 ## Motsvarigheter
 
-Motsvarar Collaboration i Unified Modeling Language (UML) när rollerna spelas av tekniska resurser.
+Motsvarar Collaboration i Unified Modeling Language (UML®) när rollerna spelas av tekniska resurser.
