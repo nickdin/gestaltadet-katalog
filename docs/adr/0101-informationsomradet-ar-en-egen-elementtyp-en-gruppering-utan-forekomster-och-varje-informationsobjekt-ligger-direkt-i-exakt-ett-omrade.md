@@ -1,5 +1,7 @@
 # Informationsområdet är en egen elementtyp, en gruppering utan förekomster, och varje informationsobjekt ligger direkt i exakt ett område
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter en term. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och det här beslutet skriver det gamla ordet.*
+
 Beslutat av Nicklas 5 december 2026, i grillningen av #67, när fem fynd om Informationsområde (`C-198`) ledde till att området inte längre är ett Informationsobjekt (`C-060`).
 
 ## Sammanhang

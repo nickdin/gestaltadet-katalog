@@ -1,5 +1,7 @@
 # Katalogen bär exemplens arkitektur, lagret är hemmet för namn och kopplingar, texten för skälen, och exemplen är små beskrivningar som delar element
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter en term. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och det här beslutet skriver det gamla ordet.*
+
 *[[0123-detaljeringsgraden-mater-hur-mycket-som-lamnas-oppet-at-realiseringen-de-tre-vardena-ar-egna-begrepp-och-kartan-over-ta-fram-statistik-ar-fysisk-och-halls-hel|Beslut 123]] gör en punkt snävare. Beskrivningar delar element bara inom samma Detaljeringsgrad (`C-038`). En konceptuell och en fysisk beskrivning som båda visar Analysenheten har var sitt element. Beslutet säger också att beskrivningen "Statistikframställningen, nuläge" är fysisk.*
 
 Beslutat av Nicklas 27 november 2026, när de två exempelorganisationerna bara fanns som text och tre ritningar, och en läsare inte kunde öppna ett enda element ur dem.

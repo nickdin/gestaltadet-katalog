@@ -1,5 +1,7 @@
 # Uppgift, sammanställning och behandling är begrepp, inte elementtyper
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter en term. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och det här beslutet skriver det gamla ordet.*
+
 *[[0102-klassen-satts-pa-informationsobjektet-representationen-far-en-egen-rad-och-inget-bryts-ut-for-att-klassas-eller-regleras-for-sig|Beslut 102]] ändrar en punkt här. En Uppgift (`C-161`) blir inte ett eget Informationsobjekt (`C-060`) för att den klassas eller regleras för sig. Personnumret är en uppgift i Företrädare.*
 
 *[[0101-informationsomradet-ar-en-egen-elementtyp-en-gruppering-utan-forekomster-och-varje-informationsobjekt-ligger-direkt-i-exakt-ett-omrade|Beslut 101]] gör Informationsområde (`C-198`) till en egen elementtyp. Skälet är inte detaljeringsgrad, som det här beslutet avvisade som skäl för en typ, utan att området är ett annat slags sak än ett Informationsobjekt (`C-060`).*

@@ -1,5 +1,7 @@
 # Elva fynd om mål, ändamål, effekt och bedömning avgörs: effekten är inget slags konsekvens, och utfallet är intern påverkan
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter en term. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och det här beslutet skriver det gamla ordet.*
+
 Beslutat av Nicklas 4 december 2026, när granskningen i #43 hade hittat elva ställen där texterna om mål, ändamål, effekt och bedömning sade emot varandra eller emot begreppens relationer.
 
 *En lösnings ändamål får härledas också ur ändamål hos det som domänen ingår i, och relationen härleds ur från Ändamål (`C-022`) till sig självt har fått sina gränser ([[0106-andamal-harleds-bara-ur-andamal-hogre-upp-far-hoppa-over-led-och-har-alltid-minst-ett-ursprung|beslut 106]]).*

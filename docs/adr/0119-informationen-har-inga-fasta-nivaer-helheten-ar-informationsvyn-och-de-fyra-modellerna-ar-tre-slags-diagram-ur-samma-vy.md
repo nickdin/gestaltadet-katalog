@@ -1,5 +1,7 @@
 # Informationen har inga fasta nivåer, helheten är informationsvyn, och de fyra modellerna är tre slags diagram ur samma vy
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter en term. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och det här beslutet skriver det gamla ordet.*
+
 Beslutat av Nicklas 10 december 2026, i grillningen av #37, när ett förslag om tre namngivna nivåer, ordet informationssamling och fyra modeller för olika läsare behövde ett svar.
 
 ## Sammanhang

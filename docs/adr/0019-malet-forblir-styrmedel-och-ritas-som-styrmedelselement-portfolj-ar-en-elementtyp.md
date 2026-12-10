@@ -1,5 +1,7 @@
 # Målet förblir styrmedel och ritas som styrmedelselement; portfölj är en elementtyp i strategiperspektivet
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter en term. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och det här beslutet skriver det gamla ordet.*
+
 *Två led gäller inte längre. Leverabel (`C-171`) är en elementtyp: initiativet realiserar den, och den realiserar det element den blir. Portföljen står i förändringsperspektivet (`C-235`), inte i strategiperspektivet ([[0118-forandring-ar-ett-sjunde-perspektiv-med-initiativ-portfolj-och-leverabel-leverabeln-ar-en-elementtyp-och-archimates-implementationslager-far-rader|beslut 118]]).*
 
 *Punkten att mått inte blir ett katalogbegrepp gäller inte längre. Mått (`C-233`) och Mätbar egenskap (`C-234`) är begrepp utan elementtyp, och måttet står fortfarande i målets text. Mättillfälle, utfall och prognos står kvar utanför katalogen ([[0117-matt-och-matbar-egenskap-ar-begrepp-utan-elementtyp-malvardet-hor-till-malet-matningen-star-utanfor-katalogen-och-smm-tas-in|Beslut 117]]).*

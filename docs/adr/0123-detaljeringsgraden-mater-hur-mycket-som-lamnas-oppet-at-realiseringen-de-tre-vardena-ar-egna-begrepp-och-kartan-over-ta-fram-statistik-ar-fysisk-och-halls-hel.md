@@ -1,5 +1,7 @@
 # Detaljeringsgraden mäter hur mycket som lämnas öppet åt realiseringen, de tre värdena är egna begrepp, och kartan över Ta fram statistik är fysisk och hålls hel
 
+*[[0124-detaljeringsgrad-heter-abstraktionsgrad-och-lopande-text-skriver-adjektivet-ensamt-eller-hela-ordet|Beslut 124]] byter termerna. Detaljeringsgrad (`C-038`) heter Abstraktionsgrad, och de tre värdena heter Konceptuell abstraktionsgrad (`C-236`), Logisk abstraktionsgrad (`C-237`) och Fysisk abstraktionsgrad (`C-238`). Det här beslutet skriver de gamla orden.*
+
 Beslutat av Nicklas 10 december 2026, i grillningen av #364, eftersom ingen kunde sortera ett element som konceptuellt, logiskt eller fysiskt med det katalogen sa. Beslutet gäller på prov.
 
 ## Sammanhang
