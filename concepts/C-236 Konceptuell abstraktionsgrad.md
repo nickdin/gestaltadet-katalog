@@ -2,10 +2,6 @@
 id: C-236
 term: Konceptuell abstraktionsgrad
 terms:
-  - term: Konceptuell detaljeringsgrad
-    language: sv
-    status: admitted
-    source: concept new
   - term: Konceptuell abstraktionsgrad
     language: sv
     source: concept change
