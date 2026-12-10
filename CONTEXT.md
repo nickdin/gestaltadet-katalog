@@ -15,7 +15,7 @@ Det finns tre: affärsmodellen (*business model*), uppdragsmodellen (*mission mo
 
 **Arkitekturperspektiv (C-036)**:
 Den ståndpunkt som styr en vy och avgör vilka elementtyper den täcker. Det finns sju: strategi (affär), verksamhet, information (som rymmer data), applikation, teknik, upplevelse och förändring. Förändring är verksamhetens tidsbegränsade förändringsinsatser, det de lämnar ifrån sig och portföljerna där de vägs mot varandra (beslut 118). Upplevelse är utsidan: vem organisationen finns för, vad de behöver och vad de går igenom (EDGY:s *Experience*). Upplevelse rymmer det som finns där utan organisationen (målgrupp, behov, resa). Det organisationen gör för dem hör till verksamhet. Varje elementtyp och arkitekturobjektstyp hör till exakt ett perspektiv, så att den har en ägare. Finns samma slags sak i flera perspektiv har var och en en egen typ (verksamhetstjänst, applikationstjänst, tekniktjänst). Var och en är då ett slags tjänst, ett familjebegrepp som inte självt är en typ. Vem som äger ett perspektivs vyer och principer är ett teams sak, aldrig perspektivets egen.
-_Undvik_: *viewpoint*, lager, *architecture domain* (TOGAF:s ord för det)
+_Undvik_: *viewpoint*, lager, *architecture domain*
 
 **Aspekt (C-004)**:
 En egenskap hos det som styrs som går tvärs igenom varje perspektiv: Säkerhet (C-112), Juridik (C-113), Ekonomi (C-114) och Struktur och sammanhang (C-115). Listan är sluten och katalogens egen, och varje aspekt är ett eget begrepp.
@@ -38,7 +38,7 @@ _Undvik_: organisationsenhet (den formella linjen, med egen ledning), disciplin,
 
 **Arkitekturansvar (C-117)**:
 Ansvaret för att arkitekturbeskrivningarna av ett eller flera arkitekturobjekt tas fram ur ett eller flera perspektiv och är riktiga och sammanhängande. En roll bär det, och ett team eller en befattning fyller rollen: "Team Information fyller rollen som bär informationsperspektivet för domänen Bidragsgivning". Den som bär det tar fram vyerna och förslagen till målarkitektur och bereder principerna. Den som fastställer äger.
-_Undvik_: arkitekturdomän (en domän har ett eget uppdrag; arkitekturarbete är en funktion i någon annans tjänst), *architecture domain* (TOGAF:s ord för ett perspektiv), ägarskap
+_Undvik_: arkitekturdomän (en domän har ett eget uppdrag; arkitekturarbete är en funktion i någon annans tjänst), *architecture domain*, ägarskap
 
 **Enterprisearkitektur**:
 En arkitekturdisciplin. Inom en organisation är det den roll som bär ansvaret för verksamhetsnivån, hela verksamheten, över alla perspektiv. Dess vyer använder alla perspektiven utan att vara ett.

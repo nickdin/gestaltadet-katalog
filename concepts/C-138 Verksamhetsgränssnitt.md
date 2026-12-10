@@ -35,6 +35,4 @@ Kanalen är frivillig att rita.
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Business Interface.
-
 Touchpoint i Business Architecture Core Metamodel (BACM), interaktionen mellan verksamheten och kunden, är ett verksamhetsgränssnitt.

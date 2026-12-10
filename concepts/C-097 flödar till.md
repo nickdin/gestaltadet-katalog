@@ -20,6 +20,6 @@ Relationen går från det avsändande elementet till mottagaren, och det som gå
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Flow och BPMN:s Message Flow när etiketten är fri text.
+Motsvarar BPMN:s Message Flow när etiketten är fri text.
 
 I Unified Modeling Language (UML) bär ObjectFlow och InformationFlow alltid ett element, liksom DeliverableFlow i Value Delivery Modeling Language (VDML); de är åtkomstparet, inte denna relation.

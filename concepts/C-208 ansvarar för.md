@@ -21,7 +21,3 @@ Relationen går från rollen till det den äger: informationsägaren ([[C-167 In
 Relationen säger vem som äger och svarar, inte vem ägaren svarar inför. Processägaren svarar inför ägaren till lösningen ([[C-055 Lösning]]) där beteendet ligger, och informationsägaren inför ägaren till lösningen där objektet skapas. Den lösningen läses i lagret genom beteendet som skapar ([[C-223 skapar]]) objektet.
 
 Relationen är bara för ägarrollerna. Ett styrmedel eller en bärare ägs av den som fastställt det ([[C-183 fastställs av]]), och ett styrobjekt av den som har mandatet ([[C-189 Mandat]]) över det.
-
-## Motsvarigheter
-
-ArchiMates Assignment får inte gå från en roll till ett passivt objekt, så ArchiMate saknar motsvarighet och exporten får Association.

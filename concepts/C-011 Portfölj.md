@@ -38,10 +38,6 @@ Många organisationer säger produktportfölj om listan över vad de erbjuder. D
 
 Den som sätter både produktionens ram och ramen för ändring håller balansen mellan i dag och i morgon. Portföljen fördelar den ena ramen. Verksamhetsplanen är en bärare ([[C-016 Bärare]]) och rymmer båda. Balansen hör till det livskraften ([[C-216 Livskraft]]) kräver.
 
-## Motsvarigheter
-
-ArchiMate har inget portföljelement, så typen står under `unmapped-concepts` i mappningstabellerna. ArchiMate ritar en projektportfölj som ett Work Package, men det motsvarar initiativet ([[C-012 Initiativ]]).
-
 ## Exempel
 
 Utvecklingsportföljen hos Myndigheten för föreningsstöd. I den står ramen för ändring i domänen Registerföring och tillsyn, 0,5 miljoner kronor per år, bredvid initiativen ny e-tjänst för redovisning och automatisk beräkning av verksamhetsbidraget. Chefen för Register- och tillsynsenheten har en egen portfölj för domänen. Där lägger hen de 0,5 miljonerna på rättningar av Registerförvaltningen.

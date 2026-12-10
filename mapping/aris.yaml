@@ -4,11 +4,10 @@
 # of interlingua #10 for what a real licensed export must be checked against
 # before this table is trusted.
 #
-# Same shape as mapping/archimate.yaml (interlingua #5), read and validated the same
-# way (`check/mapping_rules.py:check_aris_mapping`), independently: this
-# table names every metamodel concept it knows about, mapped or explicitly
-# `unmapped-concepts`, on its own — a concept archimate.yaml covers is
-# still named here too, since the two tables are validated separately.
+# The format every table in this folder shares, validated by
+# `check/mapping_rules.py:check_aris_mapping`: this table names every
+# metamodel concept it knows about, mapped or explicitly
+# `unmapped-concepts`, on its own.
 #
 # `elements` rows key on an ARIS `TypeNum` (an ObjDef's type, e.g.
 # `OT_FUNC`); `relationships` rows key on a `CxnDef.Type` (an ARIS
@@ -20,12 +19,11 @@
 # is community-confirmed as ARIS's type 43; `AT_NAME`/`AT_DESC` and
 # `CT_IS_A` likewise) — the others follow the same convention but are this
 # worker's best-effort reading of the documented structure, not a
-# verified string. `mapping/archimate.yaml` carries no such
-# caveat; this table does, on every row.
+# verified string. This table carries that caveat on every row.
 #
 # ARIS's classic EPC/organisation notation has no equivalent at all for
-# most of interlingua's ArchiMate-derived technology- and business-layer
-# concepts (there is no ArchiMate-style layering in ARIS to begin with),
+# most of the catalogue's technology- and business-layer concepts
+# (ARIS has no such layering to begin with),
 # so most of the catalogue's metamodel concepts are named under
 # `unmapped-concepts:` rather than mapped — that is a real property of
 # ARIS's vocabulary, not a shortfall of this table.
@@ -53,8 +51,7 @@ elements:
   # ARIS's Role, the object type the Method Manual names OT_PERS_TYPE, types
   # persons and is what carries out a step in a process: the roll (C-074).
   # An informationsägare (C-167) and a processägare (C-206) are rolls with a
-  # particular responsibility and are written out as a Role, as
-  # archimate.yaml does with Business Role. A Role read in is a roll, the
+  # particular responsibility and are written out as a Role. A Role read in is a roll, the
   # row's first concept.
   #
   # The manual's own examples of a Role, department head and group leader,

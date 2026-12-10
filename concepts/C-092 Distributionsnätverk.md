@@ -14,7 +14,3 @@ generic: "[[C-122 Resurs]]"
 **Definition:** fysiskt nätverk avsett att transportera materiel eller energi
 
 ## Anmärkning
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Distribution Network.

@@ -14,7 +14,3 @@ generic: "[[C-122 Resurs]]"
 **Definition:** fysisk förbindelse mellan två eller flera tekniska resurser, avsedd för dataöverföring
 
 ## Anmärkning
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Communication Network.

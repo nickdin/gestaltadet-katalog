@@ -29,8 +29,6 @@ En person är både aktör och resurs ([[C-122 Resurs]]). Det är två sätt att
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Business Actor. En befattning ([[C-222 Befattning]]) ritas där som en allmän Business Actor, till exempel bovärd.
-
 Aktören som fastställer styrning motsvarar SBVR:s authority.
 
 I Unified Modeling Language (UML) är Actor en roll ([[C-074 Roll]]), inte aktören som spelar den. Aktören syns i UML som en simbana (ActivityPartition) döpt efter en organisation eller en enhet.

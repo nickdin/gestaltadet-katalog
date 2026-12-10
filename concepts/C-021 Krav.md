@@ -22,7 +22,7 @@ Ett krav är en sorts regel ([[C-020 Regel]]): regeln anger vad som ska gälla, 
 
 ## Motsvarigheter
 
-SBVR skiljer inte kravet från regeln; lagret behåller ordet för att arkitekter säger krav och ArchiMate har Requirement.
+SBVR skiljer inte kravet från regeln; lagret behåller ordet för att arkitekter säger krav.
 
 ## Exempel
 

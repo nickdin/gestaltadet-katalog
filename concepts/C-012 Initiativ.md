@@ -50,8 +50,6 @@ Initiativet bär inga alternativ. Två utformningar som vägs mot varandra före
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Work Package. ArchiMate använder Work Package också för en sprint, en uppgift och en projektportfölj. I katalogen är bara en del med egen ägare och egen ram ett initiativ, och projektportföljen är en portfölj ([[C-011 Portfölj]]).
-
 Initiative i Business Architecture Core Metamodel (BACM) är ett initiativ, och dess Change den verksamhetsförändring ([[C-172 Verksamhetsförändring]]) initiativet åstadkommer.
 
 Initiativet är inte Business Motivation Models Course of Action, vägvalet, som är ett styrbeslut ([[C-019 Styrbeslut]]); initiativet är arbetet som genomför vägvalet.

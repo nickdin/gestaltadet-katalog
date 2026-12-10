@@ -14,7 +14,3 @@ generic: "[[C-122 Resurs]]"
 **Definition:** fysisk materiel eller maskinvara som verksamheten använder
 
 ## Anmärkning
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Equipment.

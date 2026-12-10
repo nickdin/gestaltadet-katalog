@@ -22,8 +22,6 @@ Stegen en handläggning väljer bland är verksamhetsaktiviteter ([[C-175 Verksa
 
 ## Motsvarigheter
 
-ArchiMate har inget case-element: en export skriver en handläggning som Business Process, med skillnaden förlorad på vägen ut.
-
 BPMN:s ad hoc-delprocess, steg utan fast ordning inuti en process, är en handläggning inuti processen.
 
 Handläggningen är det CMMN (Case Management Model and Notation) kallar ett case. CMMN:s Task är de verksamhetsaktiviteter ([[C-175 Verksamhetsaktivitet]]) en handläggning väljer bland. Relationen utlöser ([[C-098 utlöser]]) med sitt villkor är CMMN:s ingångskriterium. Det handläggaren väljer ur CMMN:s planeringstabell är den valbara aktiviteten. CMMN:s milstolpe och utgångskriterium är verksamhetshändelsen ([[C-135 Verksamhetshändelse]]) handläggningen utlöser när den eller en del av den är klar. CMMN:s etapp (Stage) är inget eget begrepp utan ett sätt att nästla. En etapp med fast stegföljd är en verksamhetsprocess handläggningen rymmer. En etapp vars steg väljs efter hand är en handläggning i handläggningen. En etapp utan den tyngden är en rubrik i beskrivningen.

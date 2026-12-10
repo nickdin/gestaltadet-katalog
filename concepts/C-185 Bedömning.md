@@ -38,7 +38,7 @@ Bedömningen av utfallet når ägaren på två vägar. Uppföljningen går genom
 
 ## Motsvarigheter
 
-Motsvarar Assessment i Business Motivation Model och i ArchiMates motivationsmodell.
+Motsvarar Assessment i Business Motivation Model.
 
 ## Exempel
 

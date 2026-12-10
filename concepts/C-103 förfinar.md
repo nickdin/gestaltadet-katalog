@@ -19,6 +19,4 @@ Relationen går från det preciserande elementet till det allmänna, till exempe
 
 ## Motsvarigheter
 
-Ingen ArchiMate-kärnrelation täcker den precist; se unmapped-concepts.
-
 Motsvarar «refine» i Unified Modeling Language (UML).

@@ -1,7 +1,7 @@
 # SBVR 1.5 type-mapping table.
 #
-# One row per SBVR building block the store meets, in `archimate.yaml`'s
-# format; `check` does not validate this table yet (interlingua #901). SBVR
+# One row per SBVR building block the store meets, in
+# the format every table in this folder shares; `check` does not validate this table yet (interlingua #901). SBVR
 # (Semantics of Business Vocabulary and Business Rules) is no drawing
 # notation: it standardises a terminological dictionary (concepts, their
 # designations and definitions) and a rulebook (elements of guidance). The

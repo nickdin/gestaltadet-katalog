@@ -29,7 +29,3 @@ En tekniktjänst behöver ingen plattform eller nod i lagret. Anta att myndighet
 En applikation ([[C-071 Applikation]]) använder ([[C-095 använder]]) tekniktjänsten. Föreningsregistret använder Databaslagring, och Föreningsportalen använder Webbhotell. Anta att IT byter databasprodukt. Lagret visar då vilka applikationer som berörs. Är ingen tekniktjänst namngiven använder applikationen plattformen eller noden direkt, som Ekonomisystemet använder plattformen i datahallen. Ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]) använder ingen tekniktjänst: en handläggare möter tekniken genom en applikation.
 
 Tjänsten nås genom ([[C-230 nås genom]]) ett eller flera teknikgränssnitt ([[C-140 Teknikgränssnitt]]). Har den flera får applikationen också använda ett av gränssnitten.
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Technology Service.

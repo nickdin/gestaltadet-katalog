@@ -18,4 +18,4 @@ Fjärde typen av arkitekturbeskrivning, bredvid referens-, mål- och transitions
 
 ## Motsvarigheter
 
-TOGAF: baseline architecture; finns inte i ISO 42010.
+Nulägesarkitekturen finns inte i ISO 42010.

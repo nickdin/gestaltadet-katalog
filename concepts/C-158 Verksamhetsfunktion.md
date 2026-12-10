@@ -21,7 +21,3 @@ En verksamhetsfunktion håller något i ett önskat skick. Hantera risker och in
 Arbete som lämnar ett resultat varje gång det utförs är en process eller en handläggning, också när det återkommer år efter år. Ta fram statistik lämnar en rapport varje omgång och är en process. Skicket är inget tillstånd ([[C-182 Tillstånd]]). Ett tillstånd är läget hos ett verksamhetsobjekt och nås genom en händelse. Ett skick hålls.
 
 Funktionen är ett verksamhetsbeteende ([[C-157 Verksamhetsbeteende]]) bredvid verksamhetsprocessen, inte en behållare för den, och en process kan utlösa en funktion. Funktioner namnges som processer, med ett verb i infinitiv följt av objektet; typen bär skillnaden, inte namnet. Det en funktion gör är inte det verksamheten kan: förmågan ([[C-069 Verksamhetsförmåga]]) realiseras av funktioner och processer.
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Business Function. ArchiMate säger hur beteendet är grupperat, efter kompetens eller resurs. Katalogen säger i stället vad funktionen håller i skick.

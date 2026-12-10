@@ -23,7 +23,7 @@ Påverkan i dokumentform ritas inte som påverkan. En lag, en förordning eller 
 
 ## Motsvarigheter
 
-Motsvarar Influencer i Business Motivation Model och Driver i ArchiMates motivationsmodell.
+Motsvarar Influencer i Business Motivation Model.
 
 ## Exempel
 

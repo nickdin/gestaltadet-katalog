@@ -20,6 +20,4 @@ Relationen går från det förverkligade elementet till förverkligaren.
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Realization.
-
 Motsvarar Realization, ComponentRealization och Manifestation i Unified Modeling Language (UML), riktningen vänd.

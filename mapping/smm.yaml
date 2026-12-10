@@ -1,6 +1,6 @@
 # SMM 1.2 type-mapping table.
 #
-# One row per SMM building block, in `archimate.yaml`'s format; `check` does
+# One row per SMM building block, in the format every table in this folder shares; `check` does
 # not validate this table yet (interlingua #901). SMM (Structured Metrics
 # Metamodel, formal/18-05-01) describes measures, the measurements they
 # produce and the observations the measurements are taken in. BACM and VDML

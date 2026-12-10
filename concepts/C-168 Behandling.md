@@ -37,10 +37,6 @@ Paret beteende och informationsobjekt bär tre saker: ändamålet, kravet på ti
 
 Dokumentationen upprättas ur kartan. Registret över behandling enligt dataskyddsförordningens artikel 30 upprättas ur behandlingarna. Arkivredovisningen och informationshanteringsplanen upprättas ur handlingsslagen och handlingstyperna. Handlingsslaget läses ur verksamhetsbeteendet, och handlingstypen ur paret av aktivitet och representation ([[C-085 Representation]], [[C-200 Gallring]]). Ändamål och rättslig grund står i registret över behandling, inte i lagret: lagret ger ankaret, paret beteende och informationsobjekt, och registret säger vad som gäller för det. Ändamålet står i registret för att artikel 30 kräver det. Den rättsliga grunden står där för att organisationen väljer det: artikel 30 nämner den inte. Innehållet per rad, ändamål, grund och frist, ändras av juridiska skäl utan att arkitekturen gör det. Därför bor det i registret, och lagret bär ingen kopia. Informationshanteringsplanen och arkivredovisningen är bärare ([[C-016 Bärare]]) för de regler de bär; registret över behandling är ett register utan regler. Att lämna ut en handling, ett registerutdrag eller uppgifter för dataportabilitet är behandlingen lämna ut, i det beteende som prövar begäran. Det som lämnas ut är en representation i begärd form.
 
-## Motsvarigheter
-
-ArchiMate läser behandlingen ur verksamhetsbeteendet och informationsobjekten.
-
 ## Exempel
 
 att dela upp listan över utbetalningar per handläggare och mejla den, att lägga till område i ekonomiunderlaget, att summera felanmälningarna per byggnad, att lämna ut en handling på begäran.

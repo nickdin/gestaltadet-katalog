@@ -26,10 +26,6 @@ En leverabel behöver inte bli ett annat element. Utbildar initiativet handlägg
 
 Leverabel ersätter ordet produktmål.
 
-## Motsvarigheter
-
-Motsvarar ArchiMates Deliverable.
-
 ## Exempel
 
 Beräkningstjänsten med hämtning ur registret; e-tjänsten för redovisning, driftsatt; utbildningen av handläggarna i den nya beräkningen; de nya riktlinjerna för portföljstyrning.

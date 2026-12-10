@@ -16,6 +16,4 @@ kind: element-type
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Path.
-
 Motsvarar CommunicationPath i Unified Modeling Language (UML), länken mellan två noder.

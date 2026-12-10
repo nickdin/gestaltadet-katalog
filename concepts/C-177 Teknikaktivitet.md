@@ -21,6 +21,4 @@ Ett steg i ett teknikbeteende ([[C-180 Teknikbeteende]]): i en teknikprocess ([[
 
 ## Motsvarigheter
 
-ArchiMate har ingen aktivitetstyp: en export skriver den som Technology Process, och en import läser varje Technology Process som teknikprocess.
-
 Motsvarar Action i Unified Modeling Language (UML) när en teknisk resurs utför den.

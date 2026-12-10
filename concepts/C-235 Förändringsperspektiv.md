@@ -34,10 +34,6 @@ Det löpande arbetet med en lösning hör inte hit. När IT rättar ett fel i Ä
 
 Verksamhetsarkitekturen håller perspektivet, liksom verksamhet och upplevelse.
 
-## Motsvarigheter
-
-Motsvarar ArchiMate 3.2:s implementations- och migrationslager. Work Package är initiativet och Deliverable leverabeln. Plateau är ett läge som en arkitekturbeskrivning med ett tidsperspektiv ([[C-037 Tidsperspektiv]]) uttrycker, och Gap är gapanalysen. Ingen av de två är ett element i katalogen. Implementation Event har ingen motsvarighet: ett initiativs tidpunkter står i dess plan.
-
 ## Exempel
 
 Hos Myndigheten för föreningsstöd: utvecklingsportföljen, initiativet Automatisk beräkning av verksamhetsbidraget och dess leverabel Beräkningstjänsten med hämtning ur registret.

@@ -23,6 +23,4 @@ Gränssnittet är frivilligt att rita.
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Technology Interface.
-
 Motsvarar Interface och Port i Unified Modeling Language (UML) när en nod eller exekveringsmiljö ger dem.

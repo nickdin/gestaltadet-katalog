@@ -14,7 +14,3 @@ generic: "[[C-122 Resurs]]"
 **Definition:** fysisk struktur eller lokal som verksamheten använder
 
 ## Anmärkning
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Facility.

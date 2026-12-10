@@ -33,7 +33,7 @@ Målbild och viljeinriktning används som synonymer.
 
 ## Motsvarigheter
 
-TOGAF: target architecture; finns inte i ISO 42010.
+Målarkitekturen finns inte i ISO 42010.
 
 ## Exempel
 

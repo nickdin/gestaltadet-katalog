@@ -25,7 +25,3 @@ En överenskommelse ingås med en aktör ([[C-073 Aktör]]): en leverantör, en 
 Parterna i en överenskommelse är namngivna. En målgrupp ([[C-145 Målgrupp]]) är ingen part, och det en organisation lovar en hel målgrupp står i värdeerbjudandet ([[C-148 Värdeerbjudande]]). Värdeerbjudandet är det som sägs innan någon har tackat ja. Överenskommelsen är det två parter har enats om. En hyresgäst i Åbrinken har ett hyresavtal i sitt namn, och det är en överenskommelse. Föreningen Ekbacken ansöker om Verksamhetsbidrag utan att något är avtalat med just den, och har ingen överenskommelse.
 
 Överenskommelsen får avvika från nivån i värdeerbjudandet. Brinkstadsbostäder lovar alla hyresgäster ett fel avhjälpt inom fem arbetsdagar. Anta att bolaget också erbjuder 24 timmar mot en avgift. Då har erbjudandet två nivåer, och överenskommelsen med hyresgästen säger vilken nivå hyresgästen har valt. Det som förhandlats fram med en enda part och inte erbjuds andra står bara i överenskommelsen. Säger överenskommelsen inget om nivån gäller värdeerbjudandets nivå. Mot en mottagare inom organisationen finns inget värdeerbjudande, och nivån står i krav ([[C-021 Krav]]) och överenskommelse.
-
-## Motsvarigheter
-
-Motsvarar ArchiMate 3.2:s Contract.

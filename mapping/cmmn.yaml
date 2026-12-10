@@ -1,7 +1,7 @@
 # CMMN 1.1 type-mapping table.
 #
-# One row per CMMN building block the store meets, in `archimate.yaml`'s
-# format; `check` does not validate this table yet (interlingua issue). CMMN
+# One row per CMMN building block the store meets, in
+# the format every table in this folder shares; `check` does not validate this table yet (interlingua issue). CMMN
 # draws the inside of a case, which the store calls a handläggning (C-160).
 # Its planning vocabulary (sentries, planning tables, discretion)
 # lands on relations and text, said per row.

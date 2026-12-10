@@ -27,6 +27,4 @@ Gränssnittet är frivilligt att rita. Den som inte behöver det ritar bara appl
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Application Interface.
-
 Motsvarar Interface och Port i Unified Modeling Language (UML) när en komponent ger dem: kontraktet som ritas som klubban, och punkten det sitter på; operationerna är de tjänster gränssnittet gör tillgängliga. En tjänst som är ett eget element nås genom ([[C-230 nås genom]]) gränssnittet, och de övriga är text.

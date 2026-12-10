@@ -23,10 +23,6 @@ Aspekterna är en sluten lista som katalogen äger, och varje aspekt är ett ege
 
 Arbetssätt ([[C-196 Arbetssätt]]) är ingen aspekt. Det är en egenskap hos beteendet och gäller inte tvärs över perspektiven. Ett styrmedel ([[C-015 Styrmedel]]) kan ta sikte på en aspekt men måste inte.
 
-## Motsvarigheter
-
-Inte att förväxla med ArchiMates aspekt (aktiv struktur, beteende, passiv struktur).
-
 ## Exempel
 
 säkerhet, juridik, ekonomi, struktur och sammanhang.

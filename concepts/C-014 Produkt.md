@@ -68,6 +68,4 @@ En produkt namnges med ett substantiv i obestämd form: Rekrytering, Riskindikat
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Product.
-
 ProductOffering i Business Architecture Core Metamodel (BACM), med MerchandiseOffering och ServiceOffering, mappas hit. Villkoren BACM lägger i erbjudandet står i överenskommelsen. Det verksamheten själv köper in, BACM:s OutsourcedServiceOffering och ProcurementOffering, är en överenskommelse ([[C-084 Överenskommelse]]) med en aktör som är leverantör till ([[C-155 är leverantör till]]).

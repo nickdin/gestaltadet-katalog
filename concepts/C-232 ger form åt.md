@@ -33,10 +33,6 @@ Lagret läser tre saker ur relationen. Den första är var ett beteende når obj
 
 En representation som ännu inte ger form åt något är inget fel i lagret. Anta att bostadsbolaget registrerar rapporten Förbrukning per byggnad innan informationsobjektet Mätvärde finns i lagret. Kartan är då inte färdigritad.
 
-## Motsvarigheter
-
-ArchiMate 3.2 låter en Representation realisera ett Business Object, alltså verksamhetsobjektet. Katalogen kopplar representationen till informationsobjektet, och relationen är inte läst mot ArchiMates tabeller över tillåtna relationer. Den följer därför inte med till ArchiMate ännu.
-
 ## Exempel
 
 Beslutsbrevet ger form åt Beslut om bidrag hos Myndigheten för föreningsstöd.

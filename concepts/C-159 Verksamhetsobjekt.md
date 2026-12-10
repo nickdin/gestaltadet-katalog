@@ -28,8 +28,6 @@ Ett verksamhetsobjekt består av ([[C-062 består av]]) sina tillstånd ([[C-182
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Business Object.
-
 Motsvarar BusinessObject i Business Architecture Core Metamodel (BACM). Lagret drar gränsen mot informationsobjektet efter roll: vad beteendet hanterar mot vad verksamheten håller som information. BACM drar den efter påtaglighet, så ett ärende är ett verksamhetsobjekt här och en InformationItem där. En vara ([[C-191 Vara]]) är ett verksamhetsobjekt som lämnas över till mottagaren.
 
 BPMN:s dataobjekt och CMMN:s ärendeakt (CaseFile, CaseFileItem) är verksamhetsobjekt.

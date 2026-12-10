@@ -34,6 +34,4 @@ En applikationstjänst kan realisera en beslutslogik ([[C-178 Beslutslogik]]). R
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Application Service.
-
 Motsvarar UseCase i Unified Modeling Language (UML) när subjektet är en applikation. Användningsfallets namn är tjänsten, och subjektet är applikationen som realiserar den. Händelseflödet är applikationens insida och ritas inte.

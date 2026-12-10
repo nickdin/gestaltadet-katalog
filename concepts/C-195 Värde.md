@@ -37,8 +37,6 @@ Värdeobjekt är ett avrått ord för värdet. Ordet används ibland för det et
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Value, som får sin rad när ArchiMate-tabellen ses över.
-
 Motsvarar ValueDefinition, ValuePropositionComponent och ValueAdd i Value Delivery Modeling Language (VDML): värdet som sort, sett från mottagaren och som en aktivitets bidrag.
 
 ## Exempel

@@ -22,7 +22,7 @@ Verksamhetsmålet är målet på verksamhetsplanens nivå, satt för en planerin
 
 ## Motsvarigheter
 
-Motsvarar Goal i ArchiMates motivationsmodell och i Business Motivation Model: kvalitativt, längre sikt, prövas genom sina effektmål.
+Motsvarar Goal i Business Motivation Model: kvalitativt, längre sikt, prövas genom sina effektmål.
 
 ## Exempel
 

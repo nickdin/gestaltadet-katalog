@@ -50,7 +50,7 @@ Värdeströmmen visar var det skaver, och förmågan vad som ska åtgärdas. Ant
 
 ## Motsvarigheter
 
-Motsvarar ValueStream och ValueStreamStage i Business Architecture Core Metamodel (BACM) och ArchiMates Value Stream.
+Motsvarar ValueStream och ValueStreamStage i Business Architecture Core Metamodel (BACM).
 
 Value Delivery Modeling Language (VDML) har ingen egen klass för värdeströmmen: aktivitetsnätverket med sina ValueAdds är den. Varje steg realiserar ([[C-094 realiseras av]]) de värden ([[C-195 Värde]]) det tillför, så att värdeströmskartan visar värdet vid steget.
 

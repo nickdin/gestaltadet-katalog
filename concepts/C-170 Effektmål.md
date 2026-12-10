@@ -24,7 +24,7 @@ Ett begrepp, ingen egen typ: ett effektmål registreras som ett element av typen
 
 ## Motsvarigheter
 
-Motsvarar Outcome i ArchiMates motivationsmodell och Objective i Business Motivation Model: mätbart, tidsatt, uppnåeligt.
+Motsvarar Objective i Business Motivation Model: mätbart, tidsatt, uppnåeligt.
 
 ## Exempel
 

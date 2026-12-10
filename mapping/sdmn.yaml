@@ -1,7 +1,7 @@
 # SDMN 1.0 type-mapping table.
 #
-# One row per SDMN building block the store meets, in `archimate.yaml`'s
-# format; `check` does not validate this table yet (interlingua #901). SDMN
+# One row per SDMN building block the store meets, in
+# the format every table in this folder shares; `check` does not validate this table yet (interlingua #901). SDMN
 # (Shared Data Model and Notation) is the data model BPMN, CMMN and DMN
 # share: one DataItem that is at once BPMN's Data Object, CMMN's Case File
 # Item and DMN's Input Data, with its structure in an ItemDefinition. The
@@ -18,7 +18,7 @@ elements:
   # The shared data element: the information side that a process, a case and
   # a decision all use. The verksamhetsobjekt (C-159) it realiserar is what
   # the behaviour hands on and is drawn in BPMN and CMMN (bpmn.yaml,
-  # cmmn.yaml), so the store keeps ArchiMate's split where SDMN sees one thing.
+  # cmmn.yaml), so the store keeps the two apart where SDMN sees one thing.
   - name: DataItem
     concepts: [C-060]
   # The structure of a DataItem: the informationsobjekt's inside, its uppgifter

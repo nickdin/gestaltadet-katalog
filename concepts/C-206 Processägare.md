@@ -41,10 +41,6 @@ Processägaren äger beteendet, inte lösningen ([[C-055 Lösning]]). Lösnings�
 
 Typ i verksamhetsperspektivet, en typ av roll ([[C-074 Roll]]).
 
-## Motsvarigheter
-
-Skrivs ut som ArchiMates Business Role, som informationsägaren.
-
 ## Exempel
 
 teknisk chef för processen Åtgärda en felanmälan hos bostadsbolaget; chefen för Bidragsenheten för handläggningen Pröva en ansökan hos Myndigheten för föreningsstöd; chefen för Analysenheten för processen Ta fram statistik; chefen för Register- och tillsynsenheten för funktionen Hålla föreningsregistret aktuellt.

@@ -14,7 +14,3 @@ generic: "[[C-122 Resurs]]"
 **Definition:** fysisk materia som verksamheten hanterar
 
 ## Anmärkning
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Material.

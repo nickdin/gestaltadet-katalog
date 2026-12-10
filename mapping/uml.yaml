@@ -1,7 +1,7 @@
 # Unified Modeling Language 2.5.1 type-mapping table.
 #
 # One row per UML metaclass the store meets, and one row per group the
-# store only meets at its edge, in `archimate.yaml`'s format; `check`
+# store only meets at its edge, in the format every table in this folder shares; `check`
 # does not validate this table yet (interlingua #901). UML (OMG, 2017)
 # draws the inside of what the store's application and technology elements
 # point at: classes with attributes and operations, components with ports
@@ -27,8 +27,8 @@
 # applikationstjänst (C-128) by its subject; Actor is roll (C-074), as UML
 # itself defines it, and applikation (C-071) when the actor is another
 # system. Component is applikation, Interface and Port are the gränssnitt
-# (C-139, C-140), and the deployment chapter follows `archimate.yaml`: Node,
-# Device, ExecutionEnvironment, Artifact. Generalization, Realization,
+# (C-139, C-140), and the deployment chapter has Node,
+# Device, ExecutionEnvironment and Artifact. Generalization, Realization,
 # Composition, Aggregation and Association land on their relation types;
 # Usage is använder (C-095), «create» from an Activity to a Class skapar
 # (C-223), «refine» förfinar (C-103), «derive» härleds ur (C-064). Interactions, packages, profiles, templates, instances and
@@ -460,7 +460,7 @@ elements:
     unmapped: true
     reason: where an extending use case hooks in, text in the use case
 
-  # Deployments (19), as archimate.yaml
+  # Deployments (19)
   # A computational resource: the nod, and the plattform when several
   # lösningar run on it (C-072's definition).
   - name: Node
@@ -578,13 +578,13 @@ relationships:
   - name: Generalization
     concepts: [C-063]
   # Realization in every form: the abstract thing is realiseras av the
-  # concrete one, the direction reversed as against ArchiMate.
+  # concrete one, the direction reversed.
   - name: Realization
     concepts: [C-094]
   - name: ComponentRealization
     concepts: [C-094]
   # A component or node provides an interface: the gränssnitt is a part
-  # of it, as ArchiMate composes the interface into the component; a
+  # of it; a
   # service the interface declares nås genom (C-230) the gränssnitt when the
   # tjänst is an element, and is the gränssnitt's text otherwise.
   - name: InterfaceRealization
@@ -721,12 +721,11 @@ relationships:
       (C-055) or an applikation (C-071) named by the view, not a relation
 
   # Deployments
-  # The artifact deployed on the node: tilldelas, as ArchiMate assigns a
-  # node to an artifact.
+  # The artifact deployed on the node: tilldelas.
   - name: Deployment
     concepts: [C-096]
   # The artifact manifests the component: the applikation realiseras av
-  # the artefakt, as ArchiMate's artifact realises the component.
+  # the artefakt.
   - name: Manifestation
     concepts: [C-094]
   # The association between two nodes over which they exchange signals and

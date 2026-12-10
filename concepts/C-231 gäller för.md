@@ -32,8 +32,6 @@ Informationen som behövs för att pröva en regel syns inte i den här relation
 
 Motsvarar Business Motivation Models business rule guides business process.
 
-ArchiMate säger samma sak med Realization, men från kärnelementet till kravet. Exporten vänder inga relationer, så gäller för följer inte med till ArchiMate.
-
 ## Exempel
 
 Myndigheten för föreningsstöd har regeln att parten får del av underlaget och tid att yttra sig innan beslutet fattas. Regeln gäller för handläggningarna Pröva en ansökan och Pröva ett återkrav.

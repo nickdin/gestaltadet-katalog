@@ -25,6 +25,6 @@ Relationen går från det fastställda till den som beslutat eller antagit det. 
 
 ## Motsvarigheter
 
-ArchiMate och ARIS saknar motsvarighet.
+ARIS saknar motsvarighet.
 
 Fastställa täcker SBVR:s båda fall, att skapa och att anta.

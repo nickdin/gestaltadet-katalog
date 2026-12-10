@@ -27,8 +27,6 @@ Tillståndsmodellen ritas i lagret som en tillståndsvy per verksamhetsobjekt. E
 
 ## Motsvarigheter
 
-Tillståndet är utan motsvarighet i ArchiMate.
-
 Outcome i Business Architecture Core Metamodel (BACM), det läge hos ett objekt som en förmåga producerar eller behöver, är ett tillstånd. Att hålla lägena utanför objektet, så att förmågorna kan peka på dem, är BACM:s skäl och tillståndsvyns. Förmågans produces och needs ritas inte som pilar från förmågan: övergångarna står i tillståndsvyn, drivna av det beteende som realiserar förmågan.
 
 BPMN:s dataState och CMMN:s livscykel för aktens delar ligger på beteendesidan, och det är därför tillståndet är verksamhetsobjektets.

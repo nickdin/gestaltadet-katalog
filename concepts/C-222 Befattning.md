@@ -48,8 +48,6 @@ Value Delivery Modeling Language (VDML) har Position, en plats i en organisation
 
 ARIS har Position, den enskilda platsen som personer bemannar. Den motsvarar befattningen. En allmän befattning, som enhetschef, är i ARIS en Role.
 
-ArchiMate har ingen egen typ för befattningen. Den ritas som en allmän Business Actor, och den tilldelas en Business Role. Befattningen bovärd är en Business Actor. Rollen som bedömer och åtgärdar en felanmälan är en Business Role.
-
 En simbana som bär en befattnings namn är rollen, inte befattningen. Simbanan säger vem som utför stegen, och det som utför något i ett beteende är en roll. Det gäller Lane i Business Process Model and Notation (BPMN) och ActivityPartition i Unified Modeling Language (UML).
 
 ## Exempel

@@ -1,7 +1,7 @@
 # Business Architecture Core Metamodel 1.0 type-mapping table.
 #
 # One row per BACM metaclass and association the store meets, in
-# `archimate.yaml`'s format; `check` does not validate this table yet
+# the format every table in this folder shares; `check` does not validate this table yet
 # (interlingua #901). BACM (OMG, 2024) is the formal metamodel of the
 # store's own domain: six packages, Capability (Capability, Outcome,
 # BusinessObject, InformationItem, roles), Customer (customer, segment,
@@ -165,8 +165,7 @@ elements:
     concepts: [C-194]
   - name: ValueProposition
     concepts: [C-148]
-  # A stage is a värdeström too; the whole består av (C-062) its stages,
-  # as ArchiMate composes value streams.
+  # A stage is a värdeström too; the whole består av (C-062) its stages.
   - name: ValueStream
     concepts: [C-190]
   - name: ValueStreamStage
@@ -299,8 +298,8 @@ relationships:
     concepts: [C-094]
   - name: ServiceOffering object AbstractCapability
     concepts: [C-094]
-  # Serving: the value stream stage uses the capabilities it presupposes;
-  # ArchiMate's serving. A capability is a possibility, not something going
+  # The value stream stage uses the capabilities it presupposes.
+  # A capability is a possibility, not something going
   # on, so it does not realise the stage; the process does.
   - name: Capability supports ValueStreamStage
     concepts: [C-095]

@@ -17,6 +17,4 @@ generic: "[[C-082 Samverkan]]"
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Application Collaboration.
-
 Motsvarar Collaboration i Unified Modeling Language (UML) när rollerna spelas av applikationer.

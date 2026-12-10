@@ -83,8 +83,6 @@ Namnet säger att förmågan är verksamhetens; typen hör till strategiperspekt
 
 ## Motsvarigheter
 
-ArchiMates Capability hör till strategilagret, utanför den kärna mappningstabellen för ArchiMate täcker; se unmapped-concepts.
-
 Business Architecture Core Metamodel (BACM) definierar Capability på samma sätt: förmågan att producera ett utfall utan att säga hur. Dess CapabilityBehavior är det verksamhetsbeteende som realiserar förmågan, och dess CapabilityImplementation är lösningen. En värdeström ([[C-190 Värdeström]]) använder ([[C-095 använder]]) de förmågor dess steg förutsätter: förmågan är en möjlighet, det som pågår i steget är processen.
 
 Value Delivery Modeling Language (VDML) delar förmågan i tre. CapabilityDefinition, förmågan som sort, är verksamhetsförmågan. CapabilityOffer, en organisationsenhets förmåga med sina resurser, är lösningen ([[C-055 Lösning]]). CapabilityLibrary, samlingen av alla, är förmågekartan, en arkitekturvy och inget element.

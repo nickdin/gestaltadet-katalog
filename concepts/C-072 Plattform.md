@@ -28,6 +28,4 @@ En plattform består av ([[C-062 består av]]) sina teknikgränssnitt ([[C-140 T
 
 ## Motsvarigheter
 
-Delar ArchiMates Node med [[C-079 Nod]]; raden är markerad som tveksam i mappningstabellen för ArchiMate.
-
 Delar Node i Unified Modeling Language (UML) med [[C-079 Nod]]: plattform när flera lösningar körs på den, efter definitionen.

@@ -29,10 +29,6 @@ Den som bär arkitekturansvaret väntar inte på en beställning. Håller nuläg
 
 Arkitekturansvaret är inte en arkitekturdomän: en domän har ett eget uppdrag, medan arkitekturarbete tjänar någon annans.
 
-## Motsvarigheter
-
-Arkitekturansvaret är inte TOGAFs architecture domain, som är vad den här katalogen kallar ett perspektiv.
-
 ## Exempel
 
 En roll hos Myndigheten för föreningsstöd bär arkitekturansvaret för informationsperspektivet i bidragsgivningen, och ett team i Verksamhetsstöd fyller rollen. IT-chefen hos Brinkstadsbostäder bär arkitekturansvaret för hela bolaget åt vd.

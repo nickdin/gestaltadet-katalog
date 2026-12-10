@@ -19,6 +19,4 @@ Symmetrisk relation; vilketdera elementet den står på är godtyckligt.
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Association.
-
 Motsvarar Association i Unified Modeling Language (UML), med multipliciteten i beskrivningen och rollnamn och riktning som text, och Dependency utan stereotyp.

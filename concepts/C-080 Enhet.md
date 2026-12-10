@@ -17,6 +17,4 @@ generic: "[[C-122 Resurs]]"
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Device.
-
 Motsvarar Device i Unified Modeling Language (UML).

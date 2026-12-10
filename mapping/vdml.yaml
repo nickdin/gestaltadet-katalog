@@ -1,7 +1,7 @@
 # Value Delivery Modeling Language 1.1 type-mapping table.
 #
 # One row per VDML class and association the store meets, in
-# `archimate.yaml`'s format; `check` does not validate this table yet
+# the format every table in this folder shares; `check` does not validate this table yet
 # (interlingua #901). VDML (OMG, 2018) is a language for analysing how
 # value is created: participants in roles perform activities, business
 # items flow between the activities, every activity adds value, and

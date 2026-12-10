@@ -48,6 +48,4 @@ Systemägare är vardagens ord för den som ansvarar ([[C-209 Ansvar]]) för en 
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Application Component.
-
 Motsvarar Component i Unified Modeling Language (UML), och Actor när aktören är ett annat system. Komponenterna inuti en applikation är dess insida och ritas inte i lagret. Applikationen består av sina gränssnitt (Interface, Port), realiseras av sin artefakt (Manifestation) och använder det gränssnitt kopplingen (Connector) går till.

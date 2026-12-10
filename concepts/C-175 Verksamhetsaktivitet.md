@@ -30,8 +30,6 @@ Ett steg använder ([[C-095 använder]]) de applikationstjänster ([[C-128 Appli
 
 ## Motsvarigheter
 
-ArchiMate har ingen aktivitetstyp: en export skriver en verksamhetsaktivitet som Business Process, med skillnaden förlorad på vägen ut, och en import läser varje Business Process som verksamhetsprocess.
-
 I ARIS är verksamhetsaktiviteten EPC:ns funktion (OT_FUNC).
 
 Verksamhetsaktiviteten är det BPMN kallar Task i en process och CMMN kallar Task i ett case. En aktivitet som en roll ([[C-074 Roll]]) tilldelas är BPMN:s User Task och CMMN:s HumanTask; en som använder ([[C-095 använder]]) en applikationstjänst ([[C-128 Applikationstjänst]]) utan att någon roll tilldelas är BPMN:s Service Task.

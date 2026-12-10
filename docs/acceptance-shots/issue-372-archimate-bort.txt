@@ -1,0 +1,24 @@
+Prov för #372: inget ur ArchiMate eller TOGAF återges i katalogen
+Kört 2026-12-10 med docs/acceptance-shots/issue-372-archimate-bort.py
+
+Provet läser en kopia av katalogen och jämför den med basen. Det prövar fjorton saker: att mappningstabellen för ArchiMate är borta, var de tre namnen ArchiMate, TOGAF och The Open Group står, hur namnet ArchiMate skrivs på de två sidor som nämner det, och att ingen definition, inget godkännande och ingen rad i de elva andra tabellerna är ändrad.
+
+Basen, 9dadfb0: tio föll och fyra höll, exit 1. De fyra som höll jämför med basen själv.
+Grenen: alla fjorton höll, exit 0.
+
+Fem felaktiga kopior av grenen:
+
+1. Verksamhetstjänst (C-127) fick tillbaka filen från basen, med stycket "Motsvarar ArchiMates Business Service."
+   Provet föll på raden om var namnen står och på raden om genitiv, exit 1.
+2. Tecknet ® togs bort i exemplen under Notation (C-212), sidans första ArchiMate.
+   Provet föll på raden om ® vid första förekomsten, exit 1.
+3. "symbolerna i modelleringsspråket ArchiMate®" under Notation (C-212) byttes mot "ArchiMates".
+   Provet föll på raden om genitiv, exit 1.
+4. Definitionen av ger form åt (C-232) fick ett ord struket i filhuvudet.
+   Provet föll på raden om filhuvudet och på raden om definitionsraden, exit 1.
+5. mapping/archimate.yaml lades tillbaka från basen.
+   Provet föll på raden om att tabellen är borta och på raden om var namnen står, exit 1.
+
+Tecknet ® står på två ställen per sida. Sidan visar exemplen före anmärkningen, så sidans första ArchiMate står i exemplen.
+
+interlingua check: 224 files, no violations.

@@ -21,8 +21,6 @@ Applikationsaktiviteten är steget inuti applikationens egen process: ett steg i
 
 ## Motsvarigheter
 
-ArchiMate har ingen aktivitetstyp: en export skriver aktiviteten som Application Process, och en import läser varje Application Process som applikationsprocess.
-
 BPMN:s Service Task är ett steg en applikation utför åt verksamheten.
 
 Motsvarar Action i Unified Modeling Language (UML) när en applikation utför den.

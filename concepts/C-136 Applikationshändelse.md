@@ -14,7 +14,3 @@ generic: "[[C-078 Händelse]]"
 **Definition:** händelse som inträffar i en applikation
 
 ## Anmärkning
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Application Event.

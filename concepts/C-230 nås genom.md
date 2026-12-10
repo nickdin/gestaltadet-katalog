@@ -21,7 +21,3 @@ Relationen går från tjänsten till gränssnittet, inom samma slag. En verksamh
 En tjänst får ha flera gränssnitt, och ett gränssnitt får ge flera tjänster. Anta att applikationstjänsten Slå upp förening hos Myndigheten för föreningsstöd nås genom både ett API och en sökbild. Stänger myndigheten API:et finns tjänsten kvar i sökbilden.
 
 Relationen säger var tjänsten finns, inte vem som ger den. Föreningsregistret realiserar ([[C-094 realiseras av]]) Slå upp förening, och API:et är en del av Föreningsregistret ([[C-062 består av]]).
-
-## Motsvarigheter
-
-ArchiMate säger samma sak med Assignment, men från gränssnittet till tjänsten. Exporten vänder inga relationer, så nås genom följer inte med till ArchiMate.

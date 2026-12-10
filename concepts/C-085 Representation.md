@@ -53,4 +53,4 @@ Formatet uppfyller tillgängligheten. Filen ska gå att öppna idag, i ett forma
 
 ## Motsvarigheter
 
-Motsvarar ArchiMate 3.2:s Representation. SDMN:s Document, ett dokument tryckt eller elektroniskt, är en representation, och dess Physical är det när saken bär information. Utan informationssida är den ett verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]).
+SDMN:s Document, ett dokument tryckt eller elektroniskt, är en representation, och dess Physical är det när saken bär information. Utan informationssida är den ett verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]).

@@ -32,8 +32,6 @@ En aktivitet ([[C-126 Aktivitet]]) använder ([[C-095 använder]]) beslutslogike
 
 ## Motsvarigheter
 
-ArchiMate har ingen motsvarighet; logiken ritas i DMN.
-
 BPMN:s Business Rule Task är en aktivitet ([[C-126 Aktivitet]]) som använder ([[C-095 använder]]) beslutslogiken.
 
 CMMN:s DecisionTask är en aktivitet ([[C-126 Aktivitet]]) som använder ([[C-095 använder]]) beslutslogiken.

@@ -14,7 +14,3 @@ definition: "något som inträffar och som kan starta eller vara resultatet av e
 ## Anmärkning
 
 Familjebegrepp; typerna är verksamhetshändelse, applikationshändelse och teknikhändelse.
-
-## Motsvarigheter
-
-ArchiMate 3.2:s Implementation Event har ingen motsvarighet. Ett initiativs tidpunkter står i dess plan, och starten är ett styrbeslut ([[C-019 Styrbeslut]]).

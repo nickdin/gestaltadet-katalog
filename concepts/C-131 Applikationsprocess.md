@@ -19,6 +19,4 @@ En applikationsprocess är ett applikationsbeteende ([[C-179 Applikationsbeteend
 
 ## Motsvarigheter
 
-Motsvarar ArchiMates Application Process.
-
 Motsvarar Activity i Unified Modeling Language (UML) när en applikation utför den.

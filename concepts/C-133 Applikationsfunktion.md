@@ -20,7 +20,3 @@ En applikationsfunktion är ett applikationsbeteende ([[C-179 Applikationsbeteen
 Håller två applikationer samma sak i skick överlappar de. Föreningsregistret håller uppgifterna om föreningar aktuella. Anta att Ärendesystemet håller en egen kopia av Förening aktuell. Då överlappar de två applikationerna.
 
 En modul är ingen applikationsfunktion. Fastighetssystemets moduler Hyra, Marknad och Teknisk förvaltning är delar av applikationen, sorterade efter ämne, och håller inget i skick. De är applikationens insida ([[C-071 Applikation]]) och står inte i lagret.
-
-## Motsvarigheter
-
-Motsvarar ArchiMates Application Function. ArchiMate säger bara att funktionen är något en applikation gör. Katalogen säger vad funktionen håller i skick.

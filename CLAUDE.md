@@ -4,7 +4,7 @@ GestaltaDets begreppskatalog: begreppen, mappningstabellerna, besluten bakom dem
 
 ## Svenska
 
-Data och samtal här är svenska. Översätt aldrig data för att kod eller text ska läsas lättare. Engelska ord som är termer i sig (EDGY:s *journey*, TOGAF:s *architecture domain*) står kvar som främmande ord.
+Data och samtal här är svenska. Översätt aldrig data för att kod eller text ska läsas lättare. Engelska ord som är termer i sig (EDGY:s *journey*) står kvar som främmande ord.
 
 ## Katalogens enda hem
 
@@ -12,7 +12,7 @@ En definition ändras här och ingen annanstans. Element, relationer, beskrivnin
 
 ## Ingen verklig organisation
 
-Katalogen är allmän och nämner ingen verklig arbetsgivare, enhet, system eller internt dokument, varken i filerna, i commit-meddelandena eller i ärendena. Varje exempel hämtas ur de två påhittade organisationerna i `docs/exempel/`: Myndigheten för föreningsstöd och bostadsbolaget. Lag och allmänna ramverk nämns fritt: förvaltningslagen, myndighetsförordningen, pm3, ArchiMate, BPMN, DMN, SBVR. Ett behov som en verklig organisations dokument gav upphov till skrivs som ett allmänt behov. Arbete som kräver att en verklig organisation nämns hör till ett privat repo, inte hit.
+Katalogen är allmän och nämner ingen verklig arbetsgivare, enhet, system eller internt dokument, varken i filerna, i commit-meddelandena eller i ärendena. Varje exempel hämtas ur de två påhittade organisationerna i `docs/exempel/`: Myndigheten för föreningsstöd och bostadsbolaget. Lag och allmänna ramverk nämns fritt: förvaltningslagen, myndighetsförordningen, pm3, ArchiMate, BPMN, DMN, SBVR. ArchiMate och TOGAF nämns bara som namn. Inget ur dem återges: inget typnamn, ingen term, ingen jämförelse med vad de säger, så länge tillstånd saknas (#372). I en text på gestaltadet.se står namnet som bestämning till ett vanligt ord, modelleringsspråket ArchiMate, utan genitiv och bindestreck och med ® första gången på sidan, och TOGAF nämns inte där. Ett behov som en verklig organisations dokument gav upphov till skrivs som ett allmänt behov. Arbete som kräver att en verklig organisation nämns hör till ett privat repo, inte hit.
 
 ## Skriv ut termen
 
