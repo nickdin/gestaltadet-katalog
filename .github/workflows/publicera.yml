@@ -6,7 +6,8 @@
 # hemligheten INTERLINGUA_DEPLOY_KEY i det här repot. Själva katalogen läggs
 # under /katalog/, och dess första sida visar docs/startsida.md. Roten
 # (.github/pages/index.html) skickar bara läsaren dit, så sajten har en enda
-# första sida och en enda meny.
+# första sida och en enda meny. Bredvid den läggs flikikonen, favicon.ico, som
+# webbläsare hämtar själva från sajtens rot (docs/grafisk-profil.md).
 # Ritningarna i layout/ och deras sida, katalog/drawings/, skriver publish själv
 # ur de mappar som drawings: i settings.yaml räknar upp (#109).
 name: Publicera katalogen
@@ -55,6 +56,7 @@ jobs:
         run: |
           interlingua publish . "$RUNNER_TEMP/site/katalog"
           cp .github/pages/index.html "$RUNNER_TEMP/site/index.html"
+          cp .github/pages/favicon.ico "$RUNNER_TEMP/site/favicon.ico"
 
       - uses: actions/upload-pages-artifact@v5
         with:
