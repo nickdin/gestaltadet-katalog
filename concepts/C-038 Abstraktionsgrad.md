@@ -1,16 +1,22 @@
 ---
 id: C-038
-term: Detaljeringsgrad
+term: Abstraktionsgrad
 terms:
   - term: Detaljeringsgrad
     language: sv
     source: catalogue
+    status: deprecated
   - term: Abstraktionsnivå
     language: sv
     source: concept change
+    status: admitted
+  - term: Abstraktionsgrad
+    language: sv
+    source: concept change
+    status: preferred
 definition: "egenskap hos en arkitekturbeskrivning eller ett arkitekturelement som anger om den är konceptuell, logisk eller fysisk"
 ---
-# C-038 Detaljeringsgrad
+# C-038 Abstraktionsgrad
 
 **Definition:** egenskap hos en arkitekturbeskrivning eller ett arkitekturelement som anger om den är konceptuell, logisk eller fysisk
 

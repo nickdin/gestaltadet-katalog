@@ -30,4 +30,4 @@ Ett informationsobjekt som hör hemma i ett annat område ritas utanför ramen, 
 
 Helheten har inget eget ord. Allt verksamheten hanterar är informationsvyn i dess arkitekturbeskrivning. Vill verksamheten ha en ram runt alltihop lägger den ett område överst.
 
-Stegen område, informationsobjekt och uppgift är inga detaljeringsgrader ([[C-038 Detaljeringsgrad]]). En översikt och ett diagram över ett objekts uppgifter kan båda vara konceptuella. En främmande nyckel hör till den logiska nivån och står inte som uppgift i informationsobjektet. Relationen bär kopplingen: Utbetalning hänvisar till Bankkonto, och kontonumret är en uppgift i Bankkonto.
+Stegen område, informationsobjekt och uppgift är inga detaljeringsgrader ([[C-038 Abstraktionsgrad]]). En översikt och ett diagram över ett objekts uppgifter kan båda vara konceptuella. En främmande nyckel hör till den logiska nivån och står inte som uppgift i informationsobjektet. Relationen bär kopplingen: Utbetalning hänvisar till Bankkonto, och kontonumret är en uppgift i Bankkonto.

@@ -7,13 +7,13 @@ terms:
     source: catalogue
 definition: "beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer"
 associative:
-  - concept: "[[C-031 Arkitektur]]"
+  - concept: '[[C-031 Arkitektur]]'
     label: beskriver
-  - concept: "[[C-040 Arkitekturprincip]]"
+  - concept: '[[C-040 Arkitekturprincip]]'
     label: prövas mot
-  - concept: "[[C-037 Tidsperspektiv]]"
+  - concept: '[[C-037 Tidsperspektiv]]'
     label: har
-  - concept: "[[C-038 Detaljeringsgrad]]"
+  - concept: '[[C-038 Abstraktionsgrad]]'
     label: har
   - concept: '[[C-039 Metamodell]]'
     label: följer

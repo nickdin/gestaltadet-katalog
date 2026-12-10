@@ -7,7 +7,7 @@ terms:
     status: preferred
     source: concept new
 definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
-generic: '[[C-038 Detaljeringsgrad]]'
+generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
   definition:
     state: ai-approved
@@ -20,7 +20,7 @@ authorship:
 
 ## Anmärkning
 
-Ett av de tre värdena hos detaljeringsgraden ([[C-038 Detaljeringsgrad]]), det som lämnar mest öppet.
+Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), det som lämnar mest öppet.
 
 Ett konceptuellt element vet ännu inte vilken sort det blir. Stöd för felanmälan hos bostadsbolaget kan realiseras av ett system eller av en blankett. Först på logisk grad ([[C-237 Logisk detaljeringsgrad]]) är det valt.
 

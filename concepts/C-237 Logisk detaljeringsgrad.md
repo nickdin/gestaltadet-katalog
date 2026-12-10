@@ -7,7 +7,7 @@ terms:
     status: preferred
     source: concept new
 definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
-generic: '[[C-038 Detaljeringsgrad]]'
+generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
   definition:
     state: ai-approved
@@ -20,7 +20,7 @@ authorship:
 
 ## Anmärkning
 
-Ett av de tre värdena hos detaljeringsgraden ([[C-038 Detaljeringsgrad]]), mellan konceptuell ([[C-236 Konceptuell detaljeringsgrad]]) och fysisk ([[C-238 Fysisk detaljeringsgrad]]).
+Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), mellan konceptuell ([[C-236 Konceptuell detaljeringsgrad]]) och fysisk ([[C-238 Fysisk detaljeringsgrad]]).
 
 Uppbyggt betyder vilka delar något har och hur delarna hänger ihop. En lösning med en statistikfunktion, ett datalager och en analytikerroll är logisk. Det är också en process med sina steg och en roll per steg, och ett informationsobjekt med sina hänvisningar till andra informationsobjekt.
 
