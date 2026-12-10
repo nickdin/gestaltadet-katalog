@@ -1,11 +1,15 @@
 ---
 id: C-236
-term: Konceptuell detaljeringsgrad
+term: Konceptuell abstraktionsgrad
 terms:
   - term: Konceptuell detaljeringsgrad
     language: sv
-    status: preferred
+    status: admitted
     source: concept new
+  - term: Konceptuell abstraktionsgrad
+    language: sv
+    source: concept change
+    status: preferred
 definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
 generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
@@ -14,7 +18,7 @@ authorship:
     approved: 2026-12-10
     wording: aeb70fc7c91cde2d602b94516ca063106a43809759a49bd4b519ae86865444cf
 ---
-# C-236 Konceptuell detaljeringsgrad
+# C-236 Konceptuell abstraktionsgrad
 
 **Definition:** detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
 
