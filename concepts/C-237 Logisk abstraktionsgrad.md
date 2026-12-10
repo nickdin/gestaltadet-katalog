@@ -2,10 +2,6 @@
 id: C-237
 term: Logisk abstraktionsgrad
 terms:
-  - term: Logisk detaljeringsgrad
-    language: sv
-    status: admitted
-    source: concept new
   - term: Logisk abstraktionsgrad
     language: sv
     source: concept change
