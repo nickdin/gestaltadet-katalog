@@ -36,4 +36,4 @@ Verksamhetsaktiviteten är det BPMN kallar Task i en process och CMMN kallar Tas
 
 Motsvarar Action i Unified Modeling Language (UML®) när en aktör i verksamheten utför den. Slaget av handling är text i aktiviteten, som uppgiftstyperna i BPMN.
 
-Motsvarar Activity i Value Delivery Modeling Language (VDML™), arbete som en deltagare i en roll bidrar med. En aktivitet vars arbete görs av en hel CapabilityMethod ritas som det beteendet, som det yttre beteendet rymmer, så som BPMN-tabellen gör med Sub-Process.
+Motsvarar Activity i Value Delivery Modeling Language (VDML™), arbete som en deltagare i en roll bidrar med. En aktivitet vars arbete görs av en hel CapabilityMethod ritas som det beteendet, som det yttre beteendet rymmer, så som tabellen för BPMN gör med Sub-Process.

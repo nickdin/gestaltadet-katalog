@@ -21,7 +21,7 @@ elements:
     concepts: [C-130, C-160]
     doubtful: true
   # A Task is the store's activity, the same building block as the BPMN Task;
-  # The CMMN task kinds are read from the activity's relations.
+  # the CMMN task kinds are read from the activity's relations.
   - name: Task
     concepts: [C-175]
   - name: Human Task

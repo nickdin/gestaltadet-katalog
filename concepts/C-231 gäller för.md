@@ -30,7 +30,7 @@ Informationen som behövs för att pröva en regel syns inte i den här relation
 
 ## Motsvarigheter
 
-Motsvarar Business Motivation Models business rule guides business process.
+Motsvarar business rule guides business process i Business Motivation Model.
 
 ## Exempel
 

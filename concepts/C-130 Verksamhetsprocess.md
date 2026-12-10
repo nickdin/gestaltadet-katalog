@@ -29,4 +29,4 @@ Arkivredovisningens klassificeringsstruktur läses ur verksamhetsbeteendena, int
 
 I BPMN™ motsvarar verksamhetsprocessen Process; stegen i den är verksamhetsaktiviteter och ritas i BPMN, och en delprocess är en process som processen rymmer.
 
-Motsvarar Activity i Unified Modeling Language (UML®) när aktörer i verksamheten utför den, med stegen som Action; tabellen speglar BPMN-tabellen rad för rad.
+Motsvarar Activity i Unified Modeling Language (UML®) när aktörer i verksamheten utför den, med stegen som Action; tabellen speglar tabellen för BPMN rad för rad.

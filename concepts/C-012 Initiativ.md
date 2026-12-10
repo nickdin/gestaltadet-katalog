@@ -52,7 +52,7 @@ Initiativet bär inga alternativ. Två utformningar som vägs mot varandra före
 
 Initiative i Business Architecture Core Metamodel (BACM) är ett initiativ, och dess Change den verksamhetsförändring ([[C-172 Verksamhetsförändring]]) initiativet åstadkommer.
 
-Initiativet är inte Business Motivation Models Course of Action, vägvalet, som är ett styrbeslut ([[C-019 Styrbeslut]]); initiativet är arbetet som genomför vägvalet.
+Initiativet är inte Course of Action i Business Motivation Model, vägvalet, som är ett styrbeslut ([[C-019 Styrbeslut]]); initiativet är arbetet som genomför vägvalet.
 
 ## Exempel
 

@@ -22,7 +22,7 @@ Förhållanden inne i organisationen är antaganden, vanor, infrastruktur, resur
 
 ## Motsvarigheter
 
-Den överordnade nivåns styrmedel, som intern påverkan, är det Business Motivation Model kallar Directive as Regulation. Business Motivation Models kategorier av Internal Influencer är förhållandena inne i organisationen.
+Den överordnade nivåns styrmedel, som intern påverkan, är det Business Motivation Model kallar Directive as Regulation. Kategorierna av Internal Influencer i Business Motivation Model är förhållandena inne i organisationen.
 
 ## Exempel
 

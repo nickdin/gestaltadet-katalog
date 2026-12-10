@@ -27,11 +27,11 @@ Tillståndsmodellen ritas i lagret som en tillståndsvy per verksamhetsobjekt. E
 
 ## Motsvarigheter
 
-Outcome i Business Architecture Core Metamodel (BACM), det läge hos ett objekt som en förmåga producerar eller behöver, är ett tillstånd. Att hålla lägena utanför objektet, så att förmågorna kan peka på dem, är skälet i BACM och tillståndsvyns skäl. Förmågans produces och needs ritas inte som pilar från förmågan: övergångarna står i tillståndsvyn, drivna av det beteende som realiserar förmågan.
+Outcome i Business Architecture Core Metamodel (BACM), det läge hos ett objekt som en förmåga producerar eller behöver, är ett tillstånd. Att hålla lägena utanför objektet, så att förmågorna kan peka på dem, är skälet både i BACM och i tillståndsvyn. Förmågans produces och needs ritas inte som pilar från förmågan: övergångarna står i tillståndsvyn, drivna av det beteende som realiserar förmågan.
 
 dataState i BPMN™ och livscykeln för aktens delar i CMMN ligger på beteendesidan, och det är därför tillståndet är verksamhetsobjektets.
 
-En characteristic med ett led i SBVR™, "ärendet är avslutat", är ett tillstånd när ett verksamhetsbeteende driver övergången. En egenskap som inget beteende ändrar, "beslutet är gynnande", är en uppgift. En som ger egna regler eller eget beteende, "ärendet är ett omprövningsärende", är en specialisering ([[C-063 specialiserar]]).
+En characteristic i SBVR™ med ett led, "ärendet är avslutat", är ett tillstånd när ett verksamhetsbeteende driver övergången. En egenskap som inget beteende ändrar, "beslutet är gynnande", är en uppgift. En som ger egna regler eller eget beteende, "ärendet är ett omprövningsärende", är en specialisering ([[C-063 specialiserar]]).
 
 SDMN (Shared Data Model and Notation) har inget tillstånd.
 
