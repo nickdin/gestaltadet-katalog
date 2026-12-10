@@ -1,11 +1,15 @@
 ---
 id: C-237
-term: Logisk detaljeringsgrad
+term: Logisk abstraktionsgrad
 terms:
   - term: Logisk detaljeringsgrad
     language: sv
-    status: preferred
+    status: admitted
     source: concept new
+  - term: Logisk abstraktionsgrad
+    language: sv
+    source: concept change
+    status: preferred
 definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
 generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
@@ -14,7 +18,7 @@ authorship:
     approved: 2026-12-10
     wording: 70ee46492c1bb73d57fea6329b74558ac8410e3a0e05a2f98b744ea12c987765
 ---
-# C-237 Logisk detaljeringsgrad
+# C-237 Logisk abstraktionsgrad
 
 **Definition:** detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
 
