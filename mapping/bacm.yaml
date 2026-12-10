@@ -1,8 +1,8 @@
 # Business Architecture Core Metamodel 1.0 type-mapping table.
 #
-# One row per BACM metaclass and association the store meets, in
-# the format every table in this folder shares; `check` does not validate this table yet
-# (interlingua #901). BACM (OMG, 2024) is the formal metamodel of the
+# One row per BACM metaclass and association the store meets, in the format
+# every table in this folder shares; `check` does not validate this table
+# yet (interlingua #901). BACM (OMG, 2024) is the formal metamodel of the
 # store's own domain: six packages, Capability (Capability, Outcome,
 # BusinessObject, InformationItem, roles), Customer (customer, segment,
 # journey, touchpoint, value proposition, value stream), Organization

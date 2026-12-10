@@ -1,7 +1,8 @@
 # DMN 1.7 type-mapping table.
 #
-# One row per DMN building block the store meets, in
-# the format every table in this folder shares; `check` does not validate this table yet (interlingua issue). DMN
+# One row per DMN building block the store meets, in the format
+# every table in this folder shares; `check` does not validate this table yet
+# (interlingua issue). DMN
 # draws decision logic; the store has one type for it, beslutslogik (C-178),
 # and expresses the rest of DMN's requirements diagram with relations.
 

@@ -1,7 +1,8 @@
 # SDMN 1.0 type-mapping table.
 #
-# One row per SDMN building block the store meets, in
-# the format every table in this folder shares; `check` does not validate this table yet (interlingua #901). SDMN
+# One row per SDMN building block the store meets, in the format
+# every table in this folder shares; `check` does not validate this table yet
+# (interlingua #901). SDMN
 # (Shared Data Model and Notation) is the data model BPMN, CMMN and DMN
 # share: one DataItem that is at once BPMN's Data Object, CMMN's Case File
 # Item and DMN's Input Data, with its structure in an ItemDefinition. The

@@ -1,9 +1,9 @@
 # Unified Modeling Language 2.5.1 type-mapping table.
 #
 # One row per UML metaclass the store meets, and one row per group the
-# store only meets at its edge, in the format every table in this folder shares; `check`
-# does not validate this table yet (interlingua #901). UML (OMG, 2017)
-# draws the inside of what the store's application and technology elements
+# store only meets at its edge, in the format every table in this folder
+# shares; `check` does not validate this table yet (interlingua #901). UML
+# (OMG, 2017) draws the inside of what the store's application and technology elements
 # point at: classes with attributes and operations, components with ports
 # and interfaces, state machines, activities, interactions, deployments.
 # The table is written for readers who think in UML: the main compartment is outside the store, and the
@@ -27,8 +27,9 @@
 # applikationstjänst (C-128) by its subject; Actor is roll (C-074), as UML
 # itself defines it, and applikation (C-071) when the actor is another
 # system. Component is applikation, Interface and Port are the gränssnitt
-# (C-139, C-140), and the deployment chapter has Node,
-# Device, ExecutionEnvironment and Artifact. Generalization, Realization,
+# (C-139, C-140), and the deployment chapter's Node, Device,
+# ExecutionEnvironment and Artifact are nod (C-079), enhet (C-080),
+# systemprogramvara (C-087) and artefakt (C-081). Generalization, Realization,
 # Composition, Aggregation and Association land on their relation types;
 # Usage is använder (C-095), «create» from an Activity to a Class skapar
 # (C-223), «refine» förfinar (C-103), «derive» härleds ur (C-064). Interactions, packages, profiles, templates, instances and
@@ -578,7 +579,8 @@ relationships:
   - name: Generalization
     concepts: [C-063]
   # Realization in every form: the abstract thing is realiseras av the
-  # concrete one, the direction reversed.
+  # concrete one, the direction reversed as against UML's arrow, which runs
+  # from the concrete thing to the abstract one.
   - name: Realization
     concepts: [C-094]
   - name: ComponentRealization

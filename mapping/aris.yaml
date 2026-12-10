@@ -22,8 +22,7 @@
 # verified string. This table carries that caveat on every row.
 #
 # ARIS's classic EPC/organisation notation has no equivalent at all for
-# most of the catalogue's technology- and business-layer concepts
-# (ARIS has no such layering to begin with),
+# most of the catalogue's technology and business element types,
 # so most of the catalogue's metamodel concepts are named under
 # `unmapped-concepts:` rather than mapped — that is a real property of
 # ARIS's vocabulary, not a shortfall of this table.
@@ -51,8 +50,8 @@ elements:
   # ARIS's Role, the object type the Method Manual names OT_PERS_TYPE, types
   # persons and is what carries out a step in a process: the roll (C-074).
   # An informationsägare (C-167) and a processägare (C-206) are rolls with a
-  # particular responsibility and are written out as a Role. A Role read in is a roll, the
-  # row's first concept.
+  # particular responsibility and are written out as a Role. A Role read in
+  # is a roll, the row's first concept.
   #
   # The manual's own examples of a Role, department head and group leader,
   # are what the catalogue calls a general befattning (C-222). The row

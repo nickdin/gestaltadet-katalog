@@ -17,8 +17,9 @@ NAMES = re.compile(r"archimate|togaf|open group", re.IGNORECASE)
 # is not text a reader sees, and three letters in it may spell a name by chance.
 ENCODED_RUN = re.compile(r"[A-Za-z0-9+/=%]{80,}")
 # The name with a genitive ending ("ArchiMates", "ArchiMate:s",
-# "ArchiMate 3.2:s") or joined to another word with a hyphen.
-GENITIVE_OR_HYPHEN = re.compile(r"ArchiMate(s\b|:s|-|\s+\d[\d.]*:s)")
+# "ArchiMate 3.2:s") or joined to another word with a hyphen, with or without
+# the sign ® between the name and the ending.
+GENITIVE_OR_HYPHEN = re.compile(r"ArchiMate®?(s\b|:s|-|\s+\d[\d.]*:s)")
 TRADEMARK_LINE = "ArchiMate är ett registrerat varumärke som tillhör The Open Group."
 PAGES_WITH_THE_NAME = {"C-039 Metamodell.md", "C-212 Notation.md"}
 ROOT_FILES = ("README.md", "CONTEXT.md", "CLAUDE.md")
@@ -26,7 +27,7 @@ ROOT_FILES = ("README.md", "CONTEXT.md", "CLAUDE.md")
 
 def readable(path: Path) -> str:
     """Return the text of a file a reader sees, with encoded picture data cut out."""
-    text = path.read_text(encoding="utf-8", errors="replace")
+    text = path.read_text(encoding="utf-8")
     return ENCODED_RUN.sub("", text) if path.suffix == ".svg" else text
 
 
@@ -101,8 +102,15 @@ def main() -> int:
         "no concept was added or removed": set(concepts) == set(base_concepts),
         "no row of the eleven other mapping tables differs from the base": len(other_tables) == 11 and not changed_rows,
     }
+    # The type names the removed table held, read from the base. A page that
+    # names ArchiMate must not carry any of them: the name alone is allowed.
+    type_names = re.findall(r"^  - name: (.+)$", (base / "mapping" / "archimate.yaml").read_text(encoding="utf-8"), re.MULTILINE)
     for name in sorted(PAGES_WITH_THE_NAME):
         text = body(concepts.get(name, "\n---\n"))
+        reproduced = sorted({type_name for type_name in type_names if re.search(rf"\b{re.escape(type_name)}\b", text)})
+        checks[f"{name}: no type name from the removed table stands on the page"] = bool(type_names) and not reproduced
+        if reproduced:
+            print(f"      {name} carries the type name {reproduced[0]}")
         first = re.search(r"ArchiMate", text)
         remark = [line for line in section(concepts.get(name, "\n---\n"), "Anmärkning").splitlines() if line.strip()]
         checks[f"{name}: the first ArchiMate on the page carries ®"] = bool(first) and text[first.end() : first.end() + 1] == "®"
