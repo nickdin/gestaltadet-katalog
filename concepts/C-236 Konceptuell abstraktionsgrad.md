@@ -6,17 +6,17 @@ terms:
     language: sv
     source: concept change
     status: preferred
-definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
+definition: abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
 generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
   definition:
     state: ai-approved
     approved: 2026-12-10
-    wording: aeb70fc7c91cde2d602b94516ca063106a43809759a49bd4b519ae86865444cf
+    wording: 2f5ccdd31a1ef1d278362b478d0ed06be314e4d0db60d309c8a196f44ab21bb2
 ---
 # C-236 Konceptuell abstraktionsgrad
 
-**Definition:** detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
+**Definition:** abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
 
 ## Anmärkning
 

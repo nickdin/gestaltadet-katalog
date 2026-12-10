@@ -81,7 +81,7 @@ Har en förmåga delar ligger varje hem i en del, aldrig i helheten. Myndigheten
 
 Namnet säger att förmågan är verksamhetens; typen hör till strategiperspektivet.
 
-En verksamhetsförmåga har alltid konceptuell detaljeringsgrad ([[C-236 Konceptuell abstraktionsgrad]]). Den säger vad verksamheten kan göra och lämnar öppet hur. Det som binder förmågan är lösningen ([[C-055 Lösning]]), och den är logisk eller fysisk. En fysisk beskrivning visar därför lösningen och inte förmågan.
+En verksamhetsförmåga har alltid konceptuell abstraktionsgrad ([[C-236 Konceptuell abstraktionsgrad]]). Den säger vad verksamheten kan göra och lämnar öppet hur. Det som binder förmågan är lösningen ([[C-055 Lösning]]), och den är logisk eller fysisk. En fysisk beskrivning visar därför lösningen och inte förmågan.
 
 ## Motsvarigheter
 

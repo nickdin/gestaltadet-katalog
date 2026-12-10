@@ -6,17 +6,17 @@ terms:
     language: sv
     source: concept change
     status: preferred
-definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
+definition: abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
 generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
   definition:
     state: ai-approved
     approved: 2026-12-10
-    wording: 70ee46492c1bb73d57fea6329b74558ac8410e3a0e05a2f98b744ea12c987765
+    wording: 59031909481a4ca3ca50409774f24f72c35db8818c85c77830660c9f3cec86ce
 ---
 # C-237 Logisk abstraktionsgrad
 
-**Definition:** detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
+**Definition:** abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
 
 ## Anmärkning
 

@@ -14,7 +14,7 @@ generic: "[[C-035 Arkitekturbeskrivning]]"
 
 ## Anmärkning
 
-Fjärde typen av arkitekturbeskrivning, bredvid referens-, mål- och transitionsarkitekturen. Ett arkitekturobjekt har högst en gällande nulägesarkitektur per detaljeringsgrad ([[C-038 Abstraktionsgrad]]). En ny nulägesarkitektur ersätter bara den som har samma arkitekturobjekt och samma detaljeringsgrad. Lösningen Statistikframställningen hos Myndigheten för föreningsstöd kan alltså ha en konceptuell och en fysisk nulägesarkitektur samtidigt.
+Fjärde typen av arkitekturbeskrivning, bredvid referens-, mål- och transitionsarkitekturen. Ett arkitekturobjekt har högst en gällande nulägesarkitektur per abstraktionsgrad ([[C-038 Abstraktionsgrad]]). En ny nulägesarkitektur ersätter bara den som har samma arkitekturobjekt och samma abstraktionsgrad. Lösningen Statistikframställningen hos Myndigheten för föreningsstöd kan alltså ha en konceptuell och en fysisk nulägesarkitektur samtidigt.
 
 ## Motsvarigheter
 

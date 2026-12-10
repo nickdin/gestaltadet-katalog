@@ -19,7 +19,7 @@ associative:
 
 ## Anmärkning
 
-Ett arkitekturobjekt har högst en gällande målarkitektur per tidshorisont och detaljeringsgrad ([[C-038 Abstraktionsgrad]]), och arkitekturen realiseras enligt den. En ny målarkitektur ersätter bara den som har samma arkitekturobjekt, samma tidshorisont och samma detaljeringsgrad. Målarkitekturen för 2028 för lösningen Statistikframställningen hos Myndigheten för föreningsstöd står alltså kvar när lösningsägaren godkänner en för 2030. På vägen dit har objektet noll eller flera transitionsarkitekturer. Domänens målarkitektur förfinar verksamhetens, prövas mot den och använder dess arkitekturelement; det binder nivåerna ihop.
+Ett arkitekturobjekt har högst en gällande målarkitektur per tidshorisont och abstraktionsgrad ([[C-038 Abstraktionsgrad]]), och arkitekturen realiseras enligt den. En ny målarkitektur ersätter bara den som har samma arkitekturobjekt, samma tidshorisont och samma abstraktionsgrad. Målarkitekturen för 2028 för lösningen Statistikframställningen hos Myndigheten för föreningsstöd står alltså kvar när lösningsägaren godkänner en för 2030. På vägen dit har objektet noll eller flera transitionsarkitekturer. Domänens målarkitektur förfinar verksamhetens, prövas mot den och använder dess arkitekturelement; det binder nivåerna ihop.
 
 Perspektiven är vyer i målarkitekturen, beskrivna var för sig och i relation till varandra genom korrespondenser. En vy kan saknas eller beslutas senare utan att det blir en annan målarkitektur. Det som finns per perspektiv är principer och referensarkitekturer.
 

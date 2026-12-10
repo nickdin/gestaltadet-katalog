@@ -6,17 +6,17 @@ terms:
     language: sv
     source: concept change
     status: preferred
-definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
+definition: abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
 generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
   definition:
     state: ai-approved
     approved: 2026-12-10
-    wording: e57f91e990952c3e7be476e1f62f24472d23eefb8e9a5c5f68b6b3e6ed02d49b
+    wording: 856472a191633fc68932e6f870df1da5a1d862fdcea73b6daa9693ee5e9368ae
 ---
 # C-238 Fysisk abstraktionsgrad
 
-**Definition:** detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
+**Definition:** abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
 
 ## Anmärkning
 
