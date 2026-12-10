@@ -2,10 +2,6 @@
 id: C-238
 term: Fysisk abstraktionsgrad
 terms:
-  - term: Fysisk detaljeringsgrad
-    language: sv
-    status: admitted
-    source: concept new
   - term: Fysisk abstraktionsgrad
     language: sv
     source: concept change
