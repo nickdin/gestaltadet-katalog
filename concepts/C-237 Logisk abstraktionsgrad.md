@@ -20,13 +20,13 @@ authorship:
 
 ## Anmärkning
 
-Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), mellan konceptuell ([[C-236 Konceptuell abstraktionsgrad]]) och fysisk ([[C-238 Fysisk abstraktionsgrad]]).
+Ett av de tre värdena hos abstraktionsgraden ([[C-038 Abstraktionsgrad]]), mellan konceptuell ([[C-236 Konceptuell abstraktionsgrad]]) och fysisk ([[C-238 Fysisk abstraktionsgrad]]).
 
 Uppbyggt betyder vilka delar något har och hur delarna hänger ihop. En lösning med en statistikfunktion, ett datalager och en analytikerroll är logisk. Det är också en process med sina steg och en roll per steg, och ett informationsobjekt med sina hänvisningar till andra informationsobjekt.
 
 Ett logiskt element säger vilken sort det är, men inte vilket. Felanmälningssystem med arbetsorder i mobilen är logiskt: det kan vara vilken produkt som helst.
 
-Ett element som är en enda sak är svårast att ge logisk grad, för det har inga delar. En plats på varje områdeskontor som bovärdarna når utan inloggning är logisk för att den säger hur förvaringen är upplagd, en plats per kontor.
+Ett element som är en enda sak är svårast att ge logisk abstraktionsgrad, för det har inga delar. En plats på varje områdeskontor som bovärdarna når utan inloggning är logisk för att den säger hur förvaringen är upplagd, en plats per kontor.
 
 ## Exempel
 

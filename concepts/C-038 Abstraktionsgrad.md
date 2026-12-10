@@ -22,7 +22,7 @@ definition: "egenskap hos en arkitekturbeskrivning eller ett arkitekturelement s
 
 ## Anmärkning
 
-Detaljeringsgraden säger hur mycket en beskrivning eller ett element lämnar öppet åt den som ska realisera det. Den har tre värden: konceptuell ([[C-236 Konceptuell abstraktionsgrad]]), logisk ([[C-237 Logisk abstraktionsgrad]]) och fysisk ([[C-238 Fysisk abstraktionsgrad]]).
+Abstraktionsgraden säger hur mycket en beskrivning eller ett element lämnar öppet åt den som ska realisera det. Den har tre värden: konceptuell ([[C-236 Konceptuell abstraktionsgrad]]), logisk ([[C-237 Logisk abstraktionsgrad]]) och fysisk ([[C-238 Fysisk abstraktionsgrad]]).
 
 Graden mäter inte hur många detaljer som visas. En grov karta som namnger sina system är fysisk. Ett diagram över alla uppgifter i ett informationsobjekt kan vara konceptuellt.
 

@@ -20,9 +20,9 @@ authorship:
 
 ## Anmärkning
 
-Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), det som lämnar mest öppet.
+Ett av de tre värdena hos abstraktionsgraden ([[C-038 Abstraktionsgrad]]), det som lämnar mest öppet.
 
-Ett konceptuellt element vet ännu inte vilken sort det blir. Stöd för felanmälan hos bostadsbolaget kan realiseras av ett system eller av en blankett. Först på logisk grad ([[C-237 Logisk abstraktionsgrad]]) är det valt.
+Ett konceptuellt element vet ännu inte vilken sort det blir. Stöd för felanmälan hos bostadsbolaget kan realiseras av ett system eller av en blankett. Först på logisk abstraktionsgrad ([[C-237 Logisk abstraktionsgrad]]) är det valt.
 
 Konceptuell betyder inte grov. Ett diagram över alla uppgifter i informationsobjektet Ansökan är konceptuellt så länge det bara säger vad Ansökan är.
 

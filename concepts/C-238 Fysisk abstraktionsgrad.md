@@ -20,7 +20,7 @@ authorship:
 
 ## Anmärkning
 
-Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), det som inte lämnar realiseringen öppen.
+Ett av de tre värdena hos abstraktionsgraden ([[C-038 Abstraktionsgrad]]), det som inte lämnar realiseringen öppen.
 
 Fysisk betyder här inte att saken går att ta på, och inte att den är ett it-system. Pärmen med jourlistan på områdeskontoret är fysisk, och det är också Fastighetssystemet. En anläggning ([[C-091 Anläggning]]) går att ta på men kan ändå vara logisk: ett områdeskontor i varje bostadsområde pekar inte ut något hus. Områdeskontor Norr gör det.
 

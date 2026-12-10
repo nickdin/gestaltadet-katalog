@@ -239,7 +239,7 @@ Interlinguas ordlista hänvisade till katalogens begrepp med id på de här stä
 - **View**: Arkitekturvy (C-052)
 - **Perspective**: Arkitekturperspektiv (C-036)
 - **Aspect**: Aspekt (C-004)
-- **Detail level**: Detaljeringsgrad (C-038)
+- **Detail level**: Abstraktionsgrad (C-038)
 - **Architecture object**: Arkitekturobjekt (C-032), Styrobjekt (C-003)
 - **Architecture level**: Arkitekturnivå (C-033)
 - **Element**: Arkitekturelement (C-034)

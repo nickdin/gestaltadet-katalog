@@ -27,7 +27,7 @@ Målarkitekturen skiljer sig från referensarkitekturen, som uttrycker de allmä
 
 Som dokument är målarkitekturen en bärare ([[C-016 Bärare]]): målen och kraven står i den. Principerna står i referensarkitekturen; mål och krav är ändå inga delar av arkitekturen.
 
-Före valet kan flera förslag till målläge finnas för samma arkitekturobjekt. Varje förslag är en arkitekturbeskrivning ([[C-035 Arkitekturbeskrivning]]) som ännu inte beskriver någon arkitektur, och inget av dem är en målarkitektur. Myndigheten för föreningsstöd har två förslag för lösningen Ansökningshandläggningen: manuell beräkning med en ny mall och automatisk beräkning. När generaldirektören har valt automatiken är det förslaget lösningens målarkitektur, och det andra är avslaget. Objektet har alltså fortfarande högst en målarkitektur för den tidshorisonten och den detaljeringsgraden.
+Före valet kan flera förslag till målläge finnas för samma arkitekturobjekt. Varje förslag är en arkitekturbeskrivning ([[C-035 Arkitekturbeskrivning]]) som ännu inte beskriver någon arkitektur, och inget av dem är en målarkitektur. Myndigheten för föreningsstöd har två förslag för lösningen Ansökningshandläggningen: manuell beräkning med en ny mall och automatisk beräkning. När generaldirektören har valt automatiken är det förslaget lösningens målarkitektur, och det andra är avslaget. Objektet har alltså fortfarande högst en målarkitektur för den tidshorisonten och den abstraktionsgraden.
 
 Målbild och viljeinriktning används som synonymer.
 
