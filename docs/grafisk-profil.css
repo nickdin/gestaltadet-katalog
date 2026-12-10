@@ -15,6 +15,9 @@
   --gd-accent: #C8401E;         /* sajtens enda färg: id:n, sidan läsaren är på, länken under pekaren */
   --gd-antikva: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;  /* den antikva läsarens enhet redan har */
   --gd-grotesk: system-ui, sans-serif;                                             /* enhetens eget typsnitt utan klackar */
+  /* Ikonen i sidhuvudet: samma teckning som docs/ikon.svg, inskriven här eftersom en stilmall inte kan
+     bära egna filer (interlingua #1771). Ändras teckningen ändras den på båda ställena. */
+  --gd-ikon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M50 14 L14 14 L14 50 L50 50 L50 32 L32 32' fill='none' stroke='%23C8401E' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='14' r='6.5' fill='%23111111'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='%23111111'/%3E%3Ccircle cx='14' cy='50' r='6.5' fill='%23111111'/%3E%3Ccircle cx='50' cy='50' r='6.5' fill='%23111111'/%3E%3Ccircle cx='50' cy='32' r='6.5' fill='%23111111'/%3E%3Ccircle cx='32' cy='32' r='6.5' fill='%23111111'/%3E%3C/svg%3E");
 }
 
 @media (prefers-color-scheme: dark) {
@@ -25,6 +28,7 @@
     --gd-linje: #333333;
     --gd-yta: #1E1E1E;
     --gd-accent: #F0764F;       /* accenten ljusare, läsbar som text på det mörka */
+    --gd-ikon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M50 14 L14 14 L14 50 L50 50 L50 32 L32 32' fill='none' stroke='%23F0764F' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='14' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='14' cy='50' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='50' cy='50' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='50' cy='32' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='32' cy='32' r='6.5' fill='%23ECEAE6'/%3E%3C/svg%3E");
   }
 }
 
@@ -57,9 +61,10 @@ h1, h2, h3, h4 {
 }
 
 /* Sidhuvudet är gränssnitt och står i grotesk; ordmärket är namnet och står i
-   antikva som rubrikerna. Ingen symbol bredvid ordmärket. */
+   antikva som rubrikerna. Ikonen står till vänster om ordmärket. */
 header { font-family: var(--gd-grotesk); font-size: 1rem; }
 header .site, header .site a { font-family: var(--gd-antikva); font-size: 1.5rem; font-weight: 500; color: var(--gd-text); text-decoration: none; }
+header .site a::before { content: ""; display: inline-block; width: 1.4em; height: 1.4em; margin-right: .4em; vertical-align: -.36em; background: var(--gd-ikon) center / contain no-repeat; }
 .switcher-label { color: var(--gd-text-sekundar); opacity: 1; }
 
 /* Ett begrepps id står i grotesk. Bredvid namnet i en länk bär det accenten;

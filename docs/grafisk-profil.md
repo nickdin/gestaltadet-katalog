@@ -23,9 +23,9 @@ Sajten är svartvit med en enda färg. Katalogens bilder har redan en färg per 
 | Sekundär text | `#555555` | `#A8A8A8` | förklaringar, etiketter |
 | Linje | `#D9D9D9` | `#333333` | tunna gränser, tabellinjer |
 | Yta | `#F5F5F3` | `#1E1E1E` | kodrutor och andra avgränsade ytor |
-| Accent | `#C8401E` orangerött | `#F0764F` | ett begrepps id i en länk, sidan läsaren är på, länken under pekaren |
+| Accent | `#C8401E` orangerött | `#F0764F` | ett begrepps id i en länk, sidan läsaren är på, länken under pekaren, linjen i ikonen |
 
-Accenten är sajtens enda färg. Den bär tre saker och inget annat: ett begrepps id bredvid namnet i en länk, strecket under den sida läsaren är på i sidhuvudet, och den länk pekaren är över. Rubriker och länkar är svarta; en länk känns igen på understrykningen, inte på färgen.
+Accenten är sajtens enda färg. Den bär fyra saker och inget annat: ett begrepps id bredvid namnet i en länk, strecket under den sida läsaren är på i sidhuvudet, den länk pekaren är över och linjen i ikonen. Rubriker och länkar är svarta; en länk känns igen på understrykningen, inte på färgen.
 
 Kontrasten är mätt med den formel webbläsare och tillgänglighetsreglerna (WCAG) använder, där text behöver 4,5 mot sin bakgrund. I ljust läge har text 18,4, sekundär text 7,3 och accenten 4,9 mot bakgrunden, och accenten 4,6 mot ytan. I mörkt läge har text 15,2, sekundär text 7,7 och accenten 6,4 mot bakgrunden. Alla klarar kravet.
 
@@ -65,11 +65,11 @@ Sidhuvudet ställs upp så här:
 
 ## Ordmärket och ikonen
 
-**GestaltaDet** skrivs i ett ord med G och D versala. Logotypen är ordmärket i antikva, i textens färg och utan understrykning, i sidhuvudet. Ingen symbol står bredvid ordmärket.
+**GestaltaDet** skrivs i ett ord med G och D versala. Logotypen är ordmärket i antikva, i textens färg och utan understrykning, i sidhuvudet. Till vänster om ordmärket står ikonen, lika hög som ordet.
 
 Ikonen finns i två bilder:
 
-- `ikon.svg` är illustrationen: sex punkter som en linje binder ihop till ett G. Punkterna är begrepp och linjen relationer. Punkterna är svarta och linjen har accentfärgen. Den är tänkt för startsidan och för artiklar; ingen sida visar den än.
+- `ikon.svg` är illustrationen: sex punkter som en linje binder ihop till ett G. Punkterna är begrepp och linjen relationer. Punkterna har textens färg och linjen accentfärgen. Den står i sidhuvudet på varje sida och är tänkt också för startsidan och för artiklar. Stilmallen har en egen kopia av teckningen, eftersom en stilmall inte kan bära filer; ändras den ena ändras den andra.
 - `flikikon.svg` är flikikonen, den lilla bilden i webbläsarens flik: en svart platta med rundade hörn och bokstaven G. Den är vald för att synas i 16 punkter. Filen `.github/pages/favicon.ico` är samma bild i den form webbläsare hämtar själva från sajtens rot, så den gäller varje sida på gestaltadet.se.
 
 Flikikonen är svart också i mörkt läge. En flikikon som byter färg med läget kräver att varje sida pekar ut bilden, och det gör interlingua inte än ([interlingua #1771](https://github.com/nickdin/interlingua/issues/1771)).
@@ -82,4 +82,4 @@ Profilen sätter färgerna, typsnitten, textens storlek och radavstånd, rubrike
 
 `settings.yaml` pekar på stilmallen med nyckeln `theme` ([interlingua #915](https://github.com/nickdin/interlingua/issues/915), inkopplad i #18). interlinguas `publish` skriver stilmallen som `katalog/static/theme.css` och länkar den efter interlinguas egen, `page.css`, på varje sida. Läsarens webbläsare läser dem i den ordningen, så profilen vinner där båda säger något. Startsidan (#16) och ritningssidan länkar samma två filer, så utseendet finns i ett exemplar.
 
-Stilmallen sätter i första hand interlinguas egna variabler, som `--color-text` och `--font-size`, från profilens värden. Då byter katalogen utseende utan att interlinguas regler skrivs om. Egna regler har stilmallen bara för det variablerna inte når: rubrikerna, sidhuvudet och ordmärket, ett begrepps id, länken under pekaren, versionsväljarens etikett och kryssrutelistans ram.
+Stilmallen sätter i första hand interlinguas egna variabler, som `--color-text` och `--font-size`, från profilens värden. Då byter katalogen utseende utan att interlinguas regler skrivs om. Egna regler har stilmallen bara för det variablerna inte når: rubrikerna, sidhuvudet med ordmärket och ikonen, ett begrepps id, länken under pekaren, versionsväljarens etikett och kryssrutelistans ram.
