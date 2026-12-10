@@ -1,11 +1,15 @@
 ---
 id: C-238
-term: Fysisk detaljeringsgrad
+term: Fysisk abstraktionsgrad
 terms:
   - term: Fysisk detaljeringsgrad
     language: sv
-    status: preferred
+    status: admitted
     source: concept new
+  - term: Fysisk abstraktionsgrad
+    language: sv
+    source: concept change
+    status: preferred
 definition: detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
 generic: '[[C-038 Abstraktionsgrad]]'
 authorship:
@@ -14,7 +18,7 @@ authorship:
     approved: 2026-12-10
     wording: e57f91e990952c3e7be476e1f62f24472d23eefb8e9a5c5f68b6b3e6ed02d49b
 ---
-# C-238 Fysisk detaljeringsgrad
+# C-238 Fysisk abstraktionsgrad
 
 **Definition:** detaljeringsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
 

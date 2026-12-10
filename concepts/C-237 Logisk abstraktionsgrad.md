@@ -20,7 +20,7 @@ authorship:
 
 ## Anmärkning
 
-Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), mellan konceptuell ([[C-236 Konceptuell abstraktionsgrad]]) och fysisk ([[C-238 Fysisk detaljeringsgrad]]).
+Ett av de tre värdena hos detaljeringsgraden ([[C-038 Abstraktionsgrad]]), mellan konceptuell ([[C-236 Konceptuell abstraktionsgrad]]) och fysisk ([[C-238 Fysisk abstraktionsgrad]]).
 
 Uppbyggt betyder vilka delar något har och hur delarna hänger ihop. En lösning med en statistikfunktion, ett datalager och en analytikerroll är logisk. Det är också en process med sina steg och en roll per steg, och ett informationsobjekt med sina hänvisningar till andra informationsobjekt.
 
