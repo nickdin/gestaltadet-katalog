@@ -81,6 +81,8 @@ Har en förmåga delar ligger varje hem i en del, aldrig i helheten. Myndigheten
 
 Namnet säger att förmågan är verksamhetens; typen hör till strategiperspektivet.
 
+En verksamhetsförmåga har alltid konceptuell detaljeringsgrad ([[C-236 Konceptuell detaljeringsgrad]]). Den säger vad verksamheten kan göra och lämnar öppet hur. Det som binder förmågan är lösningen ([[C-055 Lösning]]), och den är logisk eller fysisk. En fysisk beskrivning visar därför lösningen och inte förmågan.
+
 ## Motsvarigheter
 
 Business Architecture Core Metamodel (BACM) definierar Capability på samma sätt: förmågan att producera ett utfall utan att säga hur. Dess CapabilityBehavior är det verksamhetsbeteende som realiserar förmågan, och dess CapabilityImplementation är lösningen. En värdeström ([[C-190 Värdeström]]) använder ([[C-095 använder]]) de förmågor dess steg förutsätter: förmågan är en möjlighet, det som pågår i steget är processen.
