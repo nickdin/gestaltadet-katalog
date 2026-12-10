@@ -57,6 +57,20 @@ jobs:
           interlingua publish . "$RUNNER_TEMP/site/katalog"
           cp .github/pages/index.html "$RUNNER_TEMP/site/index.html"
           cp .github/pages/favicon.ico "$RUNNER_TEMP/site/favicon.ico"
+          cp docs/flikikon.svg "$RUNNER_TEMP/site/favicon.svg"
+
+      # interlingua kan inte peka ut en flikikon än (nickdin/interlingua#1771), och
+      # alla webbläsare hämtar inte favicon.ico från roten själva. Steget skriver
+      # därför in två rader i varje sidas huvud. Det tas bort när #1771 är byggt.
+      - name: Peka ut flikikonen på varje sida
+        run: |
+          find "$RUNNER_TEMP/site/katalog" -name '*.html' -exec sed -i \
+            's|</head>|<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>|' {} +
+          utan=$(grep -rL --include='*.html' 'href="/favicon.svg"' "$RUNNER_TEMP/site/katalog" | wc -l)
+          if [ "$utan" -ne 0 ]; then
+            echo "$utan sidor saknar raden som pekar ut flikikonen" >&2
+            exit 1
+          fi
 
       - uses: actions/upload-pages-artifact@v5
         with:

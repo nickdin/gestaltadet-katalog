@@ -70,9 +70,9 @@ Sidhuvudet ställs upp så här:
 Ikonen finns i två bilder:
 
 - `ikon.svg` är illustrationen: sex punkter som en linje binder ihop till ett G. Punkterna är begrepp och linjen relationer. Punkterna har textens färg och linjen accentfärgen. Den står i sidhuvudet på varje sida och är tänkt också för startsidan och för artiklar. Stilmallen har en egen kopia av teckningen, eftersom en stilmall inte kan bära filer; ändras den ena ändras den andra.
-- `flikikon.svg` är flikikonen, den lilla bilden i webbläsarens flik: en svart platta med rundade hörn och bokstaven G. Den är vald för att synas i 16 punkter. Filen `.github/pages/favicon.ico` är samma bild i den form webbläsare hämtar själva från sajtens rot, så den gäller varje sida på gestaltadet.se.
+- `flikikon.svg` är flikikonen, den lilla bilden i webbläsarens flik: en platta med rundade hörn och bokstaven G. Den är vald för att synas i 16 punkter. Plattan är svart med ljust G i ljust läge och ljus med mörkt G i mörkt läge.
 
-Flikikonen är svart också i mörkt läge. En flikikon som byter färg med läget kräver att varje sida pekar ut bilden, och det gör interlingua inte än ([interlingua #1771](https://github.com/nickdin/interlingua/issues/1771)).
+Publiceringen lägger flikikonen i sajtens rot som `favicon.svg` och skriver in en rad på varje sida som pekar ut den. Filen `.github/pages/favicon.ico` är samma bild, alltid svart, för webbläsare som inte läser en flikikon i formatet SVG. Raden skrivs in av arbetsflödet och inte av interlingua, som inte kan peka ut en flikikon än ([interlingua #1771](https://github.com/nickdin/interlingua/issues/1771)).
 
 ## Gränsen mot interlingua
 
