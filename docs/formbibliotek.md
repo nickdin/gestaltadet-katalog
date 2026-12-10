@@ -43,7 +43,7 @@ Filerna skrivs om varje gång katalogen publiceras, så att de följer katalogen
 
 ## Alla rutor ser likadana ut i dag
 
-Varje ruta är i dag en rektangel med typens namn. Bara namnet skiljer en typ från en annan. Hur rutorna ska se ut avgörs i ärende 149 i katalogens ärendelista på GitHub.
+Varje ruta är i dag en rektangel med typens namn. Bara namnet skiljer en typ från en annan. Hur rutorna ska se ut säger sidan [[notationen|Notationen]]. Biblioteket får de rutorna när ikonerna är ritade.
 
 ## Rutorna är katalogens notation
 
