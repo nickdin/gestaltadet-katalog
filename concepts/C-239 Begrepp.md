@@ -29,7 +29,7 @@ Mellan två begrepp går tre relationer. Styrelseledamot specialiserar ([[C-063 
 
 Begreppen ritas i en begreppsmodell, som alltid är en egen ritning. Rutan bär ordet begrepp och begreppets ikon. Det gäller också när begreppet är en av katalogens typer: i myndighetens begreppsmodell över tillsynen bär rutan Handläggning samma ikon som rutan Tillsyn. Katalogens egna begreppsmodeller ritas direkt ur posterna, med samma ruta, eftersom begreppen där redan gäller.
 
-Typen hör till begreppsperspektivet.
+Typen hör till begreppsperspektivet ([[C-240 Begreppsperspektiv]]).
 
 ## Motsvarigheter
 

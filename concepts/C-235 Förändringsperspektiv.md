@@ -24,7 +24,7 @@ authorship:
 
 ## Anmärkning
 
-Ett av de sju perspektiven. Det rymmer arbetet som förändrar verksamheten och har ett slut: initiativen ([[C-012 Initiativ]]), leverablerna ([[C-171 Leverabel]]) som initiativen lämnar ifrån sig och portföljerna ([[C-011 Portfölj]]) där initiativen vägs mot varandra.
+Ett av de åtta perspektiven. Det rymmer arbetet som förändrar verksamheten och har ett slut: initiativen ([[C-012 Initiativ]]), leverablerna ([[C-171 Leverabel]]) som initiativen lämnar ifrån sig och portföljerna ([[C-011 Portfölj]]) där initiativen vägs mot varandra.
 
 Det initiativen ändrar står kvar i sitt eget perspektiv. Förmågan står i strategiperspektivet ([[C-108 Strategiperspektiv]]) och applikationen i applikationsperspektivet ([[C-110 Applikationsperspektiv]]). Relationerna går ändå mellan perspektiven, och ett diagram kan visa initiativet bredvid förmågan det utvecklar och applikationen som leverabeln blir.
 

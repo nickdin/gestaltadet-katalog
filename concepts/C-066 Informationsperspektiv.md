@@ -5,7 +5,7 @@ terms:
   - term: Informationsperspektiv
     language: sv
     source: catalogue
-definition: "arkitekturperspektiv som avser den information och de data verksamheten hanterar, deras begrepp och sambanden mellan dem"
+definition: arkitekturperspektiv som avser den information och de data verksamheten hanterar och sambanden mellan dem
 covers:
   - "[[C-060 Informationsobjekt]]"
   - "[[C-085 Representation]]"
@@ -14,11 +14,13 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 ---
 # C-066 Informationsperspektiv
 
-**Definition:** arkitekturperspektiv som avser den information och de data verksamheten hanterar, deras begrepp och sambanden mellan dem
+**Definition:** arkitekturperspektiv som avser den information och de data verksamheten hanterar och sambanden mellan dem
 
 ## Anmärkning
 
-Ett av de sju perspektiven: strategi, verksamhet, information, applikation, teknik, upplevelse och förändring.
+Ett av de åtta perspektiven: strategi, verksamhet, information, applikation, teknik, upplevelse, förändring och begrepp.
+
+Begreppen hör inte hit. Vad verksamheten menar med förening och företrädare står i begreppsperspektivet ([[C-240 Begreppsperspektiv]]). Informationsperspektivet visar vilken information verksamheten håller om dem.
 
 Informationsvyn ([[C-052 Arkitekturvy]]) ritas i tre slags diagram ([[C-106 Diagram]]), och alla tre hämtas ur samma vy. Översikten visar informationsområdena ([[C-198 Informationsområde]]) som ramar utan innehåll. Diagrammet över ett område visar områdets informationsobjekt ([[C-060 Informationsobjekt]]) och relationerna mellan dem. Diagrammet över ett informationsobjekt visar objektets uppgifter ([[C-161 Uppgift]]). Varje diagram säger i rubriken vilken fråga det svarar på, till exempel "Vilken information har vi?" för översikten. Vem som läser diagrammet registreras inte.
 

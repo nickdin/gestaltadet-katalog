@@ -77,6 +77,11 @@ relationships:
     doubtful: true
 
 unmapped-concepts:
+  - id: C-239
+    reason: >-
+      begrepp is the unit of knowledge a business draws in its concept
+      model; the type is new and has not been tried against ARIS yet
+      (gestaltadet-katalog #388)
   - id: C-182
     reason: >-
       tillstånd is the state a verksamhetsobjekt is in; ARIS's EPC

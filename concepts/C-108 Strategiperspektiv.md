@@ -22,6 +22,6 @@ generic: "[[C-036 Arkitekturperspektiv]]"
 
 ## Anmärkning
 
-Ett av de sju perspektiven. Även kallat affärsperspektiv.
+Ett av de åtta perspektiven. Även kallat affärsperspektiv.
 
 Värdeerbjudandet ([[C-148 Värdeerbjudande]]) och dess värden ([[C-195 Värde]]) hör hit: löftet är strategi, affärsmodellens kärna, och värdeströmmen som realiserar det står redan här. Initiativen ([[C-012 Initiativ]]) och portföljerna ([[C-011 Portfölj]]) hör inte hit: de är arbetet som förändrar verksamheten och står i förändringsperspektivet ([[C-235 Förändringsperspektiv]]).

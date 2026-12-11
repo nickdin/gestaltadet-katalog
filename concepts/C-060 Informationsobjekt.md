@@ -20,7 +20,7 @@ generic: "[[C-122 Resurs]]"
 
 ## Anmärkning
 
-Ett informationsobjekt är informationssidan av det verksamheten hanterar: ett verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]) realiseras av ett eller flera informationsobjekt. Det är en typ i informationsperspektivet. Begreppet som definierar objektet hör till katalogen, inte till arkitekturen: katalogen är organisationens ordlista, och begreppet ärende tas in där när arkitekturen namnger objektet Ärende.
+Ett informationsobjekt är informationssidan av det verksamheten hanterar: ett verksamhetsobjekt ([[C-159 Verksamhetsobjekt]]) realiseras av ett eller flera informationsobjekt. Det är en typ i informationsperspektivet. Informationsobjektet har ingen egen definition. Det pekar på begreppet det står för, och definitionen står en gång, i organisationens ordlista: begreppet ärende tas in där när arkitekturen namnger objektet Ärende. I en begreppsmodell ritas begreppet som ett eget element ([[C-239 Begrepp]]). Alla begrepp har inte ett informationsobjekt. Myndigheten för föreningsstöd har begreppet Firmatecknare men bara informationsobjektet Företrädare, där firmatecknarna är rader.
 
 Ett informationsobjekt består av uppgifter ([[C-161 Uppgift]]), attributen. Uppgifterna ritas inuti rutan, inte som egna element, och varje uppgift som ritas har sitt begrepp i katalogen, som objektet självt. Informationsobjektet har inget eget tillstånd: en uppgift, statusfältet, bär verksamhetsobjektets tillstånd ([[C-182 Tillstånd]]). Multipliciteten mellan två informationsobjekt, "ett ärende har exakt en sökande", står på relationen mellan dem, i dess beskrivning tills interlingua har fältet, och ritningarna visar den.
 

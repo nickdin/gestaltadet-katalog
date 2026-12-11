@@ -62,6 +62,8 @@ När områdena är perspektiv står de i fast ordning uppifrån och ned:
 
 Förändring står som en spalt till höger, över hela höjden. Ett perspektiv som ritningen inte använder ritas inte.
 
+Begreppen har inget område. Du ritar dem i en begreppsmodell, som alltid är en egen ritning. Rutan för ett begrepp bär ordet begrepp och begreppets ikon, som varje annat element bär sin typs ord och ikon.
+
 ## Grundritningen har ingen färg
 
 Rutor, ramar och linjer ritas utan färg. Färg läggs ovanpå för att peka ut något: ett element, en relation eller flera tillsammans.
