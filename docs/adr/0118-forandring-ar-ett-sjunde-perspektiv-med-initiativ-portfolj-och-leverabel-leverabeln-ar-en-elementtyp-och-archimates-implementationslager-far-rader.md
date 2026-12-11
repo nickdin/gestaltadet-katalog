@@ -1,5 +1,7 @@
 # Förändring är ett sjunde perspektiv med initiativ, portfölj och leverabel, leverabeln är en elementtyp, och ArchiMates implementationslager får rader
 
+*Perspektiven är åtta sedan [[0126-begrepp-ar-en-elementtyp-i-ett-eget-attonde-perspektiv-elementet-star-for-posten-i-ordlistan-och-posten-bar-definitionen-som-galler|beslut 126]], som lade till Begreppsperspektiv (`C-240`).*
+
 Beslutat av Nicklas 9 december 2026, i grillningen av #12, när mappningstabellen för ArchiMate lämnade hela implementations- och migrationslagret utanför och en export därför tappade varje initiativ.
 
 ## Sammanhang

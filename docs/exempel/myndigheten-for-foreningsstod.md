@@ -96,6 +96,18 @@ Analysenheten läser Ansökan, Beslut och Utbetalning in i ett datalager, en lag
 
 Tillgängligheten är ett krav på behandlingen, och processägaren ställer det. Pröva en ansökan behöver Förening samma dag och läser objektet i Föreningsregistret. Chefen för Bidragsenheten anger dagen. Ta fram statistik klarar en vecka utan Förening och läser kopian i datalagret. Chefen för Analysenheten anger veckan. Föreningsregistret ska därför klara dagen, och datalagret veckan. Kartan visar vilken yta som får vilket krav: Pröva en ansökan har åtkomst till Föreningsregistret, och Ta fram statistik har åtkomst till datalagret.
 
+## Begrepp
+
+Myndigheten har en ordlista. Varje begrepp har en post där, med en definition. Begreppsmodellen över föreningsregistret visar fem begrepp: Förening, Företrädare, Styrelseledamot, Firmatecknare och Lokalavdelning. Styrelseledamot och Firmatecknare är slag av Företrädare. Förening består av Lokalavdelning. Förening företräds av Företrädare.
+
+Begreppsmodellen har fler rutor än informationsmodellen. Myndigheten håller ingen information om firmatecknare som en egen enhet. De är rader i informationsobjektet Företrädare. Lokalavdelning är inte heller ett informationsobjekt: Förening har bara uppgiften antal lokalavdelningar. Informationsobjekten Förening och Företrädare har ingen egen definition. De pekar på sina begrepp.
+
+Linjerna i begreppsmodellen bär inga antal. Att en förening alltid har minst en företrädare står på relationen mellan informationsobjekten Förening och Företrädare.
+
+Begreppen tas fram i arbetet med en arkitekturbeskrivning. I målarkitekturen för domänen Bidragsgivning är Lokalavdelning ett nytt begrepp. Det hittades på en arbetsträff, innan någon hade enats om vad det skulle heta. Företrädare får en vidare lydelse: i dag räknar myndigheten bara styrelseledamöter, och målarkitekturen räknar också firmatecknare utanför styrelsen. Lokalavdelning är en kandidat tills chefen för Bidragsenheten antar beskrivningen. Då går begreppet in i ordlistan, och Företrädare får den nya lydelsen där.
+
+Verksamhetsarkitekten, informationsarkitekten och IT-arkitekten arbetar alla med begreppen. Begreppet tillsyn behövs för handläggningen Granska en förening i tillsyn, för informationsobjektet Tillsynsärende och för uppdraget Tillsyn. I myndighetens begreppsmodell över tillsynen står också Handläggning, som är en av katalogens typer. Rutan ser ut som de andra begreppens.
+
 ## System
 
 - **Föreningsportalen**: e-tjänsten där föreningen ansöker och kompletterar, med inloggning för företrädaren. Redovisningen lämnar föreningen i dag på blankett.
@@ -229,6 +241,7 @@ Myndigheten har erbjudanden bara till föreningarna. Rapporten till regeringen �
 
 Myndigheten står för förvaltningens mekanik. Hämta härifrån exempel på:
 
+- begrepp (C-239) och begreppsperspektiv (C-240): ett begrepp utan informationsobjekt, en kandidat och en ny lydelse i en målarkitektur
 - uppdrag (C-149), verksamhetsmål (C-169), portfölj (C-011) och initiativ (C-012), med portföljens och initiativets ägare
 - vidmakthållande, vidareutveckling och ett initiativ inom lösningens egen ram
 - verksamhetsdomän (C-008) med utformning och produktion, lösningens ram och produktionens ram
