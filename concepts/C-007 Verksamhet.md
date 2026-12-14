@@ -9,6 +9,7 @@ definition: "samlad uppsättning av verksamhetsförmågor och processer genom vi
 kind: architecture-object-type
 architecture_level: enterprise
 generic: "[[C-032 Arkitekturobjekt]]"
+nesting_relation_type: composed_of
 ---
 # C-007 Verksamhet
 
