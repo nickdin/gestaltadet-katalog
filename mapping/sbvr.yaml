@@ -13,9 +13,9 @@
 
 elements:
   # --- the terminological dictionary: the SBVR vocabulary against the catalogue
-  # The unit of knowledge itself, which SBVR adopts from ISO 1087-1 (8.3.1):
-  # the element type begrepp (C-239) is what a business draws in its concept
-  # model.
+  # The unit of knowledge itself: the entry concept in SBVR (8.3.1) names
+  # entry 3.2.1 of ISO 1087-1 as its source. The element type begrepp (C-239)
+  # is what a business draws in its concept model.
   - name: concept
     concepts: [C-239]
   # The kind of concept that classifies things by what they have in common
