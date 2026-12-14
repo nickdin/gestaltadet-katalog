@@ -883,8 +883,9 @@ unmapped-concepts:
       Class specifies the Features of its objects (11.4.1); this table reads
       the Class as the informationsobjekt (C-060), which a begrepp is not.
       Firmatecknare is a begrepp, but there is no informationsobjekt (C-060)
-      for it, and therefore no class. A definition can only be written as a
-      Comment, which adds no semantics (7.2.3.2). The standard stereotype
+      for it, and therefore no class. Every Element may own Comments, and
+      they add no semantics (7.2.3.2), so a definition written as a Comment
+      makes no element of the begrepp. The standard stereotype
       «Entity» stands for a business concept, but it applies to a Component
       (22.3), an applikation (C-071) in this table
   - id: C-198
