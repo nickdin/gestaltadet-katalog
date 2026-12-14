@@ -1,0 +1,62 @@
+Ärende #367: gäller för (C-231) är läst mot källan för varje mappningstabell, prov kört 2026-12-14 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-367-galler-for.py
+If wrong (en tabell saknar både rad och skäl för relationstypen, till exempel smm.yaml som inte hade någon lista över omappade begrepp, eller ett skäl namnger inget avsnitt i källan): slutkod 1 och raden FALLER med tabellens namn.
+
+På basen 253269c, före ändringen (slutkod 1):
+mapping/bmm.yaml: rad Business Rule guides Business Process, läst före ärendet
+concepts/C-231 gäller för.md: 1 meningar under Motsvarigheter, tabeller med rad: bmm
+FALLER:
+- mapping/aris.yaml: posten säger att relationen inte är läst mot källan
+- mapping/bacm.yaml: varken rad eller omappad post för C-231
+- mapping/bpmn.yaml: varken rad eller omappad post för C-231
+- mapping/cmmn.yaml: varken rad eller omappad post för C-231
+- mapping/dmn.yaml: varken rad eller omappad post för C-231
+- mapping/sbvr.yaml: varken rad eller omappad post för C-231
+- mapping/sdmn.yaml: varken rad eller omappad post för C-231
+- mapping/smm.yaml: varken rad eller omappad post för C-231
+- mapping/uml.yaml: posten säger att relationen inte är läst mot källan
+- mapping/vdml.yaml: varken rad eller omappad post för C-231
+
+På grenen issue-367-galler-for, commit 20e6b2e (slutkod 0):
+mapping/aris.yaml: omappad, läst i 3.4.1.2, figure 71; 10.2.3.15; 3.5.3
+mapping/bacm.yaml: omappad, läst i 7.3.2.8; 7.3.2.8.1
+mapping/bmm.yaml: rad Business Rule guides Business Process, läst före ärendet
+mapping/bpmn.yaml: omappad, läst i 7.2; 10.3.3
+mapping/cmmn.yaml: omappad, läst i 5.4.11; 5.4.9.3
+mapping/dmn.yaml: omappad, läst i 6.2.2.3, 6.3.15; 6.3.7
+mapping/sbvr.yaml: omappad, läst i 16.1.2; 11.2.4; 24.2.1.2
+mapping/sdmn.yaml: omappad, läst i 10.1 to 10.4
+mapping/smm.yaml: omappad, läst i clauses 8 to 16; 10.4
+mapping/uml.yaml: rad Constraint constrainedElement, läst i 7.6.1; 7.8.3.5; 7.6.3
+mapping/vdml.yaml: omappad, läst i B.3; B.9.2; 7.2.1.2.1, 7.2.2.4.1
+concepts/C-231 gäller för.md: 2 meningar under Motsvarigheter, tabeller med rad: bmm, uml
+HÅLLER: 11 tabeller, 2 med rad och 9 med skäl, alla lästa mot källan.
+
+Read back (bas 253269c): FALLER, tio tabeller. aris.yaml och uml.yaml säger att relationen inte är läst mot källan, och de åtta övriga har varken rad eller skäl.
+Read back (gren 20e6b2e): HÅLLER: 11 tabeller, 2 med rad och 9 med skäl, alla lästa mot källan.
+
+Fyra felaktiga kopior av grenen, klonade ur commit 83824c5 i en tillfällig mapp. Provet föll på alla fyra (slutkod 1).
+
+Kopia A, raden Constraint constrainedElement är borttagen ur uml.yaml:
+FALLER:
+- mapping/uml.yaml: varken rad eller omappad post för C-231
+- concepts/C-231 gäller för.md: Motsvarigheter nämner Unified Modeling Language, som saknar rad i uml.yaml
+
+Kopia B, skälet i smm.yaml namnger inget avsnitt i källan:
+FALLER:
+- mapping/smm.yaml: omappad, men inget avsnitt i källan är namngivet
+
+Kopia C, uml.yaml har raden och dessutom det gamla skälet att relationen inte är läst:
+FALLER:
+- mapping/uml.yaml: både rad och omappad post för C-231
+
+Kopia D, meningen om UML är borttagen under Motsvarigheter i gäller för (C-231):
+FALLER:
+- concepts/C-231 gäller för.md: Motsvarigheter nämner inte Unified Modeling Language, som har en rad i uml.yaml
+
+Den byggda sajten: interlingua publish . <tom mapp>, sedan sidorna mapping/uml/index.html, mapping/bpmn/index.html och file/C-231/index.html som text.
+If wrong (raden eller skälet når inte sidan, eller ett ord i den nya meningen länkas till ett begrepp som meningen inte avser): raden gäller för C-231 saknas i tabellen på sidan, eller meningen bär en länk.
+Read back (mapping/uml/index.html): Relationer Typ Begrepp Constraint constrainedElement gäller för C-231
+Read back (mapping/bpmn/index.html): Begrepp utan mappning Begrepp Skäl gäller för C-231 BPMN™ has no element for a rule
+Read back (file/C-231/index.html): Motsvarar constrainedElement i Unified Modeling Language (UML®), som går från en Constraint till de element som villkoret begränsar.
