@@ -6,7 +6,8 @@ status: proposal
 level: physical
 as_of: 2026-12
 owner: Chefen för Analysenheten
-views: []
+views:
+  - '[[V-0009 Lösningen och funktionen]]'
 elements:
   - '[[E-0178 Ta fram statistik]]'
   - '[[E-0179 Ansökan]]'
