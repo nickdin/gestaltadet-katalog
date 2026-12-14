@@ -13,17 +13,22 @@
 
 elements:
   # --- the terminological dictionary: the SBVR vocabulary against the catalogue
-  # The unit of knowledge itself, which SBVR adopts from ISO 1087-1: the
-  # element type begrepp (C-239) is what a business draws in its concept model.
+  # The unit of knowledge itself, which SBVR adopts from ISO 1087-1 (8.3.1):
+  # the element type begrepp (C-239) is what a business draws in its concept
+  # model.
   - name: concept
     concepts: [C-239]
+  # The kind of concept that classifies things by what they have in common
+  # (11.1.3), and the kind every begrepp (C-239) in a concept model is:
+  # förening classifies organisations, and företrädare and firmatecknare
+  # classify persons by the part they play, which SBVR counts as a general
+  # concept too (role, 11.1.3). The other kinds of concept have their own
+  # rows: the individual noun concept below, and the verb concept under
+  # relationships, which is the words on the line between two begrepp. A
+  # concept of the catalogue itself, a file under `concepts/`, is drawn with
+  # the same box.
   - name: general concept
-    unmapped: true
-    reason: >-
-      a concept of the catalogue, a file under `concepts/` with a `C-nnn` id,
-      of any kind or none; the catalogue is the organisation's own vocabulary,
-      so a business concept such as ärende is a general concept
-      here too
+    concepts: [C-239]
   # The named individual in the architecture's universe: there is one
   # informationsobjekt Ärende, one applikation Ärendehanteringen. The
   # business's own individuals (case 2026-00123) are the systems' data and

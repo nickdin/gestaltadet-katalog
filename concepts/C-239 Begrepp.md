@@ -33,7 +33,7 @@ Typen hör till begreppsperspektivet ([[C-240 Begreppsperspektiv]]).
 
 ## Motsvarigheter
 
-Motsvarar concept i SBVR™ (Semantics of Business Vocabulary and Business Rules), som hämtar sin definition ur ISO 1087: en kunskapsenhet som skapas av en unik kombination av kännetecken.
+Motsvarar concept i SBVR™ (Semantics of Business Vocabulary and Business Rules), som hämtar sin definition ur ISO 1087: en kunskapsenhet som skapas av en unik kombination av kännetecken. Motsvarar närmast general concept i SBVR, det slag av concept som sorterar saker efter vad de har gemensamt.
 
 ## Exempel
 

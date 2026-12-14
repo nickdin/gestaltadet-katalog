@@ -876,6 +876,17 @@ unmapped-concepts:
       represented of an InformationItem names the classifiers that give the
       information its structure (20.2.2.4), and this table reads the
       InformationItem as a verksamhetsobjekt (C-159)
+  - id: C-239
+    reason: >-
+      UML has no element for a unit of knowledge that a definition delimits.
+      A Classifier classifies instances by their Features (9.2.1), and a
+      Class specifies the Features of its objects (11.4.1); this table reads
+      the Class as the informationsobjekt (C-060), which a begrepp is not. A
+      begrepp such as firmatecknare, which no information is handled as a
+      unit for, has no class to be. A definition can only be written as a
+      Comment, which adds no semantics (7.2.3.2). The standard stereotype
+      «Entity» stands for a business concept, but it applies to a Component
+      (22.3), an applikation (C-071) in this table
   - id: C-198
     reason: >-
       an informationsområde is a grouping of informationsobjekt with no

@@ -79,9 +79,14 @@ relationships:
 unmapped-concepts:
   - id: C-239
     reason: >-
-      begrepp is the unit of knowledge a business draws in its concept
-      model; the type is new and has not been tried against ARIS yet
-      (gestaltadet-katalog #388)
+      the ARIS Method Manual has an object type for the words a company
+      uses, the Technical term (3.2.1.6). It is the term and not the begrepp:
+      several technical terms are assigned to one information object as its
+      synonyms, where the catalogue has one begrepp with several terms.
+      Technical terms can be related to each other and arranged in a
+      hierarchy, which is the nearest the manual comes to a concept model.
+      The manual gives no type code for the object type, so no row is
+      claimed until a real export has been read
   - id: C-182
     reason: >-
       tillstånd is the state a verksamhetsobjekt is in; ARIS's EPC
