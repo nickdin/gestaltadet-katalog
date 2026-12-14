@@ -1,0 +1,99 @@
+Ärende #225: beskrivningen "Statistikframställningen, nuläge" läst in ur kartan över Ta fram statistik, prov kört 2026-12-14 från lagrets rot.
+
+Kommando 1: python3 docs/acceptance-shots/issue-225-nulage.py
+If wrong (en ruta saknar element eller har fel typ, ett element är kvar som kandidat eller är konceptuellt, en pil saknar relation eller har fel typ, håll eller åtkomstläge, beskrivningen handlar om något annat än lösningen eller är inte fysisk, ritningens fil är en annan än kartan, eller sidan för Ta fram statistik saknar länken till Riskindikator per förening): slutkod 1 och raden FALLER med en rad per fel.
+Det troligaste misstaget är att låta inläsningens grad stå kvar. Inläsningen sätter conceptual på varje element. Provet skriver då raden "har graden conceptual, ska vara physical" för varje ruta.
+
+Read back (bas 2e585eb och antalen där): 1. Lagret: 0 element, 0 relationer. Kartan: 15 rutor, 21 pilar.
+Read back (gren och antalen där): 1. Lagret: 16 element, 24 relationer. Kartan: 15 rutor, 21 pilar.
+Read back (gren och sista raden): HÅLLER: varje ruta i kartan har ett fysiskt element och varje pil en relation, beskrivningen "Statistikframställningen, nuläge" visar dem, och sidan för Ta fram statistik länkar till Riskindikator per förening.
+
+På basen 2e585eb, en kopia gjord med git clone och git checkout --detach (slutkod 1):
+1. Lagret: 0 element, 0 relationer. Kartan: 15 rutor, 21 pilar.
+2. Rutor med ett element av rutans namn och typ, fysiskt och inte kandidat: 0 av 15
+3. Pilar med en relation av pilens typ, håll och åtkomstläge: 0 av 21
+5. Kandidater: 0. Kön: 0 frågor, 0 öppna.
+6. Beskrivningen "Statistikframställningen, nuläge": finns inte
+7. Sajten: sidan för beskrivningen finns inte
+7. Sajten: elementen Ta fram statistik och Riskindikator per förening finns inte båda
+FALLER:
+- rutan Ta fram statistik (b-f-analys) har inget element
+- rutan Ansökan (b-o-ansokan) har inget element
+- rutan Beslut (b-o-beslut) har inget element
+- rutan Företrädare (b-o-foretradare) har inget element
+- rutan Förening (b-o-forening) har inget element
+- rutan Utbetalning (b-o-utbetalning) har inget element
+- rutan Utbetalningar per kommun (b-o-per-kommun) har inget element
+- rutan Riskindikator per förening (b-o-risk) har inget element
+- rutan Tabellerna i datalagret (b-r-kopior) har inget element
+- rutan Excelfil (b-r-excel) har inget element
+- rutan Datalagret (b-s-datalager) har inget element
+- rutan Grupprummet (b-s-grupprum) har inget element
+- rutan Myndighetens analysplattform (b-a-plattform) har inget element
+- rutan Ärendesystemet (b-a-arende) har inget element
+- rutan Föreningsregistret (b-a-register) har inget element
+- pilen Ta fram statistik --[har åtkomst till read]--> Ansökan har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till read]--> Beslut har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till read]--> Företrädare har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till read]--> Förening har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till read]--> Utbetalning har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till write]--> Utbetalningar per kommun har 0 relationer, ska ha en
+- pilen Ta fram statistik --[skapar]--> Riskindikator per förening har 0 relationer, ska ha en
+- pilen Tabellerna i datalagret --[ger form åt]--> Ansökan har 0 relationer, ska ha en
+- pilen Tabellerna i datalagret --[ger form åt]--> Beslut har 0 relationer, ska ha en
+- pilen Tabellerna i datalagret --[ger form åt]--> Företrädare har 0 relationer, ska ha en
+- pilen Tabellerna i datalagret --[ger form åt]--> Förening har 0 relationer, ska ha en
+- pilen Tabellerna i datalagret --[ger form åt]--> Utbetalning har 0 relationer, ska ha en
+- pilen Excelfil --[ger form åt]--> Riskindikator per förening har 0 relationer, ska ha en
+- pilen Utbetalningar per kommun --[ger form åt]--> Utbetalning har 0 relationer, ska ha en
+- pilen Utbetalningar per kommun --[ger form åt]--> Förening har 0 relationer, ska ha en
+- pilen Datalagret --[aggregerar]--> Tabellerna i datalagret har 0 relationer, ska ha en
+- pilen Grupprummet --[aggregerar]--> Excelfil har 0 relationer, ska ha en
+- pilen Myndighetens analysplattform --[associeras med]--> Datalagret har 0 relationer, ska ha en
+- pilen Myndighetens analysplattform --[använder]--> Ärendesystemet har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till read]--> Datalagret har 0 relationer, ska ha en
+- pilen Ta fram statistik --[har åtkomst till write]--> Grupprummet har 0 relationer, ska ha en
+- elementen utöver rutorna är 0, ska vara ett: lösningen som beskrivningen handlar om
+- kön har ingen fråga: kartan är inte inläst
+- 0 beskrivningar heter "Statistikframställningen, nuläge", ska vara en
+- sajten har ingen sida för beskrivningen
+- lagret saknar Ta fram statistik eller Riskindikator per förening
+
+På grenen (slutkod 0):
+1. Lagret: 16 element, 24 relationer. Kartan: 15 rutor, 21 pilar.
+2. Rutor med ett element av rutans namn och typ, fysiskt och inte kandidat: 15 av 15
+3. Pilar med en relation av pilens typ, håll och åtkomstläge: 21 av 21
+4. Element som inte är en ruta: Statistikframställningen (E-0177), Lösning, physical
+4. Relation som inte är en pil: Statistikframställningen aggregerar Ta fram statistik (R-0065)
+4. Relation som inte är en pil: Statistikframställningen aggregerar Datalagret (R-0066)
+4. Relation som inte är en pil: Statistikframställningen aggregerar Riskindikator per förening (R-0067)
+5. Kandidater: 0. Kön: 15 frågor, 0 öppna.
+6. Beskrivningen D-0002 "Statistikframställningen, nuläge": slag current-state, grad physical, läge proposal, ägare Chefen för Analysenheten, objekt Statistikframställningen, 3 vyer, 1 ritningar, 16 element, 24 relationer
+6. Ritningen G-0002 "Informationen i Ta fram statistik": filen layout/G-0002.drawio.svg är densamma som layout/Exempel/Ta fram statistik karta.drawio.svg
+6. Element i beskrivningen som inte är fysiska: 0. Element i lagret som beskrivningen inte visar: 0.
+7. Sidan file/D-0002/index.html länkar till 16 av 16 element
+7. Sidan file/E-0178/index.html (Ta fram statistik) har 1 länk med texten Riskindikator per förening till ../E-0185/index.html, och den sidans rubrik är "E-0185 Riskindikator per förening"
+HÅLLER: varje ruta i kartan har ett fysiskt element och varje pil en relation, beskrivningen "Statistikframställningen, nuläge" visar dem, och sidan för Ta fram statistik länkar till Riskindikator per förening.
+
+Kommando 2: python3 docs/acceptance-shots/issue-225-nulage.py --felkopior
+If wrong (provet läser inte det rutan handlar om): en felaktig kopia ger slutkod 0 och raden HÅLLER.
+Read back (kopian en-pil-utan-relation där relationen för pilen skapar är borta): slutkod 1, pilen har 0 relationer, och sidan för Ta fram statistik har ingen länk till Riskindikator per förening.
+Read back (kopian konceptuell-beskrivning där beskrivningen har graden conceptual): slutkod 1, beskrivningen har graden conceptual.
+
+Kopian en-pil-utan-relation (slutkod 1):
+- pilen Ta fram statistik --[skapar]--> Riskindikator per förening har 0 relationer, ska ha en
+- sidan för Ta fram statistik har ingen länk som leder till sidan för Riskindikator per förening
+
+Kopian konceptuell-beskrivning (slutkod 1):
+- beskrivningen har graden conceptual, ska vara physical
+
+
+Kommando 3: interlingua publish . <tom mapp>, sedan /usr/bin/chromium --headless --screenshot --window-size=1400,2600 av file/D-0002/index.html.
+If wrong (sidan för beskrivningen visar inte ritningen med elementen): bilden visar rubriken utan ritning under vyerna.
+Read back (bilden docs/acceptance-shots/issue-225-nulage-sida.png): rubriken D-0002 Statistikframställningen, nuläge, raden Förslag, inte godkänt ännu, och ritningen Informationen i Ta fram statistik G-0002 med de femton rutorna under var och en av de tre vyerna.
+
+Udda indata, prövade i en kopia av lagret och inte sparade i det:
+- En pil vars dolda märke inte namnger någon relationstyp. Kartan med type="finns inte" på pilen e-form-0 vägras: arrow 'e-form-0': type 'finns inte' matches no concept of kind relation-type. Inget skrivs.
+- En cell som inte är ett element. Kartan med fynd, som saknar dolda märken, vägras vid ramen: shape 'frame': '' matches no concept of kind element-type or architecture-object-type. Kartan utan fynd har märket decoration på ramen och teckenförklaringen, och provet räknar 15 rutor.
+- Samma karta en gång till i samma beskrivning: already imported as G-0002, nothing changed.
+- En ritning till i en godkänd beskrivning: D-0002 is accepted, nothing imported.
