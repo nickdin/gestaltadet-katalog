@@ -1,0 +1,6 @@
+Ärende #388, Begrepp (C-239) mot SBVR, UML och ARIS: den publicerade sidan läst efter pushen.
+
+Sidan: https://gestaltadet.se/katalog/file/C-239/index.html, hämtad med curl 2026-12-14 efter arbetsflödet Publicera katalogen (körning 49268405596, success) på main 148b571. Texten utan taggar söktes efter meningen som ärendet lade till under Motsvarigheter.
+
+If wrong (sajten är inte ombyggd, eller meningen kom inte med): sidan saknar meningen "Motsvarar närmast general concept i SBVR", som basen 81bd600 inte har.
+Read back (148b571): "Motsvarar närmast general concept i SBVR, det slag av concept som sorterar saker efter vad de har gemensamt." står direkt efter meningen om concept, före rubriken Exempel.
