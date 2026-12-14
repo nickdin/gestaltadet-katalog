@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-provide
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-provide).
+description: Myndighetens analysplattform tillhandahåller Datalagret.
 ---
 # R-0061 Myndighetens analysplattform associeras med Datalagret
