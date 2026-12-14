@@ -27,6 +27,10 @@ Katalogen samlar begrepp för arkitektur och styrning av verksamheter. Varje beg
 - [Diagrammen](https://gestaltadet.se/katalog/drawings/) visar ett ämne i taget, till exempel styrning eller information.
 - [[formbibliotek|Formbiblioteken]] ger dig katalogens typer att rita med i draw.io och Excalidraw.
 
+## Begreppen
+
+<!-- interlingua: concepts -->
+
 ## Varför
 
 De flesta organisationer vet vad de vill uppnå och vad de bygger. Det som saknas är en länk däremellan som går att följa. Länken går genom gemensamma begrepp, och begreppen står i katalogen.
