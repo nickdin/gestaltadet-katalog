@@ -41,7 +41,7 @@ Provet går igenom när biblioteket visas bland formerna till vänster under fil
 
 Förberedelse: ingen. Posten läser arket på GitHub, efter att vågen har pushat.
 
-### [ ] #384 — Ikonarket: en ikon per typord för katalogens notation, Notation (C-212), ritat för godkännande
+### [x] #384 — Ikonarket: en ikon per typord för katalogens notation, Notation (C-212), ritat för godkännande
 
 Maskin: vilken dator eller telefon som helst. Nicklas prövar själv, eftersom bara han kan godkänna arket.
 
