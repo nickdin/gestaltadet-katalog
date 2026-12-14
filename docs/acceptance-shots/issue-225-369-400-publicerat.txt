@@ -1,0 +1,7 @@
+Våg 2 i tavelkörningen 2026-12-14 läste den publicerade sajten efter push av c140888 (arbetsflödet Publicera katalogen: completed success), under https://gestaltadet.se/katalog/.
+
+If wrong (sidan för beskrivningen visar inte elementen, länken från Ta fram statistik saknas, ordet Beslut länkas till Styrbeslut, eller Motsvarigheter i ger form åt saknas): färre än 16 länkar till elementsidor på file/D-0002, 0 länkar till E-0185 på file/E-0178, minst en träff på C-019 på sidorna E-0180, E-0186, R-0045 eller R-0052, eller 0 träffar på Motsvarigheter på file/C-232. På basen före #400 hade sidorna 8 markerade ord med rutan för Styrbeslut (docs/acceptance-shots/issue-400-beslut.txt).
+Read back (file/D-0002): 16 olika länkar till elementsidor, E-0177 till E-0192.
+Read back (file/E-0178): 1 länk till ../E-0185/index.html, och sidan E-0185 har titeln Riskindikator per förening E-0185 - GestaltaDet.
+Read back (file/E-0180, file/E-0186, file/R-0045, file/R-0052): 0 träffar på C-019 på var och en.
+Read back (file/C-232): avsnittet Motsvarigheter finns, och meningen om SDMN lyder "SDMN skiljer dokumentet från informationen med egenskapen itemKind. SDMN har fyra relationer mellan två DataItems. Ingen av dem säger att ett dokument bär …".
