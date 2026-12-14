@@ -83,9 +83,20 @@ relationships:
   - name: Entry Criterion (on-part)
     concepts: [C-098]
     doubtful: true
+  # A Case File Item On-Part says when a task starts, never what it reads or
+  # writes (5.4.6.2). An object starts nothing: the relation runs from the
+  # verksamhetshändelse (C-135) that the item is created or changed, to the
+  # task. What is lost: which item the event is about stands only as text in
+  # the event's description. An on-part on an exit criterion, which ends a
+  # task, has no counterpart: utlöser (C-098) only starts.
   - name: Case File Item On-Part
-    concepts: [C-101]
+    concepts: [C-098]
     doubtful: true
+  # A task's input retrieves the item from the case file and its output is
+  # the task's effect on the item (5.4.10.3): a reading and a writing access.
+  # The parameter has no symbol in a diagram.
+  - name: Task input and output (CaseParameter with bindingRef)
+    concepts: [C-101]
   - name: Association
     concepts: [C-099]
 
