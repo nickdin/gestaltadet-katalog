@@ -9,6 +9,7 @@ owner: Chefen för Analysenheten
 views:
   - '[[V-0009 Lösningen och funktionen]]'
   - '[[V-0010 Informationen och dess form]]'
+  - '[[V-0011 Lagringsytorna och applikationerna]]'
 elements:
   - '[[E-0178 Ta fram statistik]]'
   - '[[E-0179 Ansökan]]'
