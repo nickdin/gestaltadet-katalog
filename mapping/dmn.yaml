@@ -1,4 +1,4 @@
-# DMN 1.7 type-mapping table.
+# DMN 1.7 Beta 1 type-mapping table.
 #
 # One row per DMN building block the store meets, in the format
 # every table in this folder shares; `check` does not validate this table yet
