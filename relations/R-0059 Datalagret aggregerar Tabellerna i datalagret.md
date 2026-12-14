@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-agg-datalager
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-agg-datalager).
+description: Tabellerna ligger i Datalagret.
 ---
 # R-0059 Datalagret aggregerar Tabellerna i datalagret
