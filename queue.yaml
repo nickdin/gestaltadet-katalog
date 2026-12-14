@@ -61,7 +61,7 @@ items:
     element: E-0189
 - queue_id: Q-0029
   kind: term
-  status: open
+  status: accepted
   concerns:
     element: E-0190
 - queue_id: Q-0030
