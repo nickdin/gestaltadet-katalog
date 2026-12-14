@@ -75,7 +75,7 @@ def read_map():
     arrows = []
     for edge_id, term, access, source, target in edges:
         if source not in boxes or target not in boxes:
-            continue  # teckenförklaringens provpilar
+            continue  # ingen pil mellan två rutor: strecket under namnet i en ruta eller en linje i teckenförklaringen
         term = term or TERM_OF_WORD.get(words.get(edge_id, ''))
         if term is None:
             fail(f'pilen {edge_id} i kartan har varken märke eller ett ord som provet känner: {words.get(edge_id)!r}')
