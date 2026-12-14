@@ -32,6 +32,8 @@ Informationen som behövs för att pröva en regel syns inte i den här relation
 
 Motsvarar business rule guides business process i Business Motivation Model.
 
+Motsvarar constrainedElement i Unified Modeling Language (UML®): kopplingen från en Constraint till de element som villkoret begränsar.
+
 ## Exempel
 
 Myndigheten för föreningsstöd har regeln att parten får del av underlaget och tid att yttra sig innan beslutet fattas. Regeln gäller för handläggningarna Pröva en ansökan och Pröva ett återkrav.

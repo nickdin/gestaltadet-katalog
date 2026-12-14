@@ -114,4 +114,11 @@ relationships:
   - name: Association
     concepts: [C-099]
 
-unmapped-concepts: []
+unmapped-concepts:
+  - id: C-231
+    reason: >-
+      BPMN™ has no element for a rule: models of business rules are outside
+      its scope (7.2), and a Business Rule Task only sends data to a rules
+      engine and takes the result back (10.3.3). With no rule in the model,
+      nothing runs from a rule to the process or the task it is to be applied
+      to

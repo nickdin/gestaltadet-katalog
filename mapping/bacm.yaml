@@ -480,6 +480,13 @@ unmapped-concepts:
     reason: >-
       BACM lets CapabilityBehavior carry rules and policies; the store keeps
       the regel as a styrmedel, never as behaviour
+  - id: C-231
+    reason: >-
+      BACM has no class for a rule: rules, regulations and policies are
+      CapabilityBehavior, the same class as a description of the behaviour
+      (7.3.2.8). The association that class adds, delivers, ends on a
+      Capability and says that the behaviour produces what the capability
+      produces, not that a rule is to be applied to it (7.3.2.8.1)
   - id: C-022
     reason: >-
       the end that comes with the uppdrag and outlives the management; the BACM

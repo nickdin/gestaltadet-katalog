@@ -134,6 +134,12 @@ unmapped-concepts:
     reason: >-
       an uppgift is a concept and no element; it is reached through the
       ItemComponent row
+  - id: C-231
+    reason: >-
+      SDMN has no rule and no outside influence. Its model elements are
+      DataItems, ItemDefinitions, the connectors between them and model
+      artifacts (10.1 to 10.4), and none of them stands for something the
+      data is to follow
   - id: C-223
     reason: >-
       skapar goes from a behaviour to the object it creates. SDMN has no

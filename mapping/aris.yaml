@@ -367,8 +367,13 @@ unmapped-concepts:
       against this table's source; no row is claimed for it until it has
   - id: C-231
     reason: >-
-      gäller för joined the catalogue on 2026-12-08 and has not been read
-      against this table's source; no row is claimed for it until it has
+      the ARIS Method Manual has no object type for a regel (C-020) or an
+      extern påverkan (C-029), so no connection runs from one to what it is
+      to be applied to. The Rule of the manual is the logic operator, AND, OR
+      or XOR, that branches an EPC (3.4.1.2, figure 71), and Rule activates
+      Function is the flow out of the branch (10.2.3.15). The product
+      allocation diagram shows the legal basis of a product (3.5.3), and the
+      manual names no connection type for it
   - id: C-223
     reason: >-
       skapar says that a behaviour creates the instances of an object. The

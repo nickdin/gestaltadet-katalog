@@ -217,3 +217,12 @@ relationships:
       a relation between results of measuring, with its equivalent,
       refinement, grade, ranking, rescaled and base subclasses; the
       follow-up's information
+
+unmapped-concepts:
+  - id: C-231
+    reason: >-
+      SMM™ has no rule. Its classes are measures, what they measure, and the
+      measurements and observations made with them (clauses 8 to 16), and
+      none of them stands for something that is to be followed. The nearest,
+      the scope of a measure, says which objects the measure measures (10.4)
+      and is the row Measure scope Scope
