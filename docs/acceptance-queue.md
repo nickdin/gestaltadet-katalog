@@ -36,3 +36,17 @@ Maskin: en dator med skärm. Nicklas prövar för hand; ingen kan klicka i draw.
 6. Dra en ruta från biblioteket in i ritningen.
 
 Provet går igenom när biblioteket visas bland formerna till vänster under filens namn, rutan går att dra in och varje menyord på sidan finns i draw.io. Stegen för Excalidraw på samma sida är inte heller prövade; pröva dem gärna samtidigt på excalidraw.com.
+
+## Körningen 2026-12-14, ändringarna 253269c..54565c9 (våg 1)
+
+Förberedelse: ingen. Posten läser arket på GitHub, efter att vågen har pushat.
+
+### [ ] #384 — Ikonarket: en ikon per typord för katalogens notation, Notation (C-212), ritat för godkännande
+
+Maskin: vilken dator eller telefon som helst. Nicklas prövar själv, eftersom bara han kan godkänna arket.
+
+1. Öppna https://github.com/nickdin/gestaltadet-katalog/blob/main/docs/research/notation-provritningar/ikonarket.png.
+2. Läs arket perspektiv för perspektiv. Varje elementtyp har en ikon. Ingen ikon delas av två typer i samma perspektiv. De sju gemensamma orden har samma ikon i alla perspektiv.
+3. Läs raden med ikonerna i 16 gånger 16 punkter. Varje ikon går att känna igen.
+
+Provet går igenom när Nicklas skriver i #384 att arket är godkänt, med datum. Två ikoner, systemprogramvara och sökväg, saknar elementnamn, eftersom exemplen inte har något sådant element.
