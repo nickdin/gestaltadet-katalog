@@ -1,7 +1,7 @@
-Ticket #384: ikonerna och ikonarket.
+Ticket #384 och #390: ikonerna och ikonarket.
 Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-384-ikoner.py
 
-If wrong (det troligaste misstaget): två typer i samma perspektiv har samma teckning, till exempel Kommunikationsnätverk (C-088) och Distributionsnätverk (C-092), och provet skriver FEL med båda namnen. Filnamnen ensamma visar det inte, så provet jämför teckningarna.
+If wrong (de troligaste misstagen): en ruta får ett annat ord ur exemplen, till exempel Excelfilen för Artefakt, och provet håller ändå. Eller två typer i samma perspektiv har samma teckning, och provet ser bara filnamnen.
 
 == grenen
 perspektiv: 8, elementtyper: 62
@@ -13,48 +13,56 @@ delat ord händelse: 3 typer, en fil
 delat ord tjänst: 3 typer, en fil
 delat ord gränssnitt: 3 typer, en fil
 delat ord samverkan: 3 typer, en fil
+rutor med elementnamn: 52, utan: 10
+utan elementnamn: Applikationssamverkan (C-142), Artefakt (C-081), Systemprogramvara (C-087), Sökväg (C-089), Tekniktjänst (C-129), Teknikaktivitet (C-177), Teknikhändelse (C-137), Teknikgränssnitt (C-140), Tekniksamverkan (C-143), Leverabel (C-171)
+raden säger inte typen med något ord (19): Myndigheten för föreningsstöd (C-007), Föreningen Norrsken (C-073), Ansökan kommer in (C-135), Kundcenter (C-138), Arkitekterna (C-141), Arkitekturrådet (C-156), Skicka betalningsuppdraget (C-175), Verksamhetsbidragets storlek (C-178), Ärendesystemet (C-071), E-tjänsten (C-128), Räknar ut verksamhetsbidraget (C-176), Avvikelselarm (C-136), Mina sidor (C-139), Driftcentralen (C-079), Bovärdens mobil (C-080), Eget nät (C-088), Myndighetens datahall (C-091), Stammar (C-092), Vatten (C-093)
+ikoner utan någon ruta med elementnamn: artefakt, leverabel, systemprogramvara, sökväg
+HÅLLER (0 fel)
+
+Read back (grenen): 62 elementtyper i 8 perspektiv, 48 ikonfiler, 0 fel. 52 rutor har ett elementnamn och 10 har inget. För 19 av de 52 namnen säger raden i exemplet inte typen med något ord. Provet räknar upp dem och kontrollerar bara att namnet står på raden.
+
+== basen 3bd970c, en klon med det nya provet
+FEL: arket: Artefakt (C-081) bär "Blankett", men exemplen ger inget namn den typen
+FEL: arket: Leverabel (C-171) bär "E-tjänst för redovisning", men exemplen ger inget namn den typen
 rutor med elementnamn: 54, utan: 8
-utan elementnamn: Applikationssamverkan (C-142), Systemprogramvara (C-087), Sökväg (C-089), Tekniktjänst (C-129), Teknikaktivitet (C-177), Teknikhändelse (C-137), Teknikgränssnitt (C-140), Tekniksamverkan (C-143)
-ikoner utan någon ruta med elementnamn: systemprogramvara, sökväg
-GODKÄNT (0 fel)
-
-Read back (grenen): 62 elementtyper i 8 perspektiv, 48 ikonfiler, 0 fel. 54 rutor har ett elementnamn och 8 har inget. Ikonerna systemprogramvara och sökväg har ingen ruta med elementnamn.
-
-== basen 253269c, en klon
-(63 fel; här står de sista raderna)
-FEL: Informationsområde (C-198) har ingen ikonfil
-FEL: Processägare (C-206) har ingen ikonfil
-FEL: Begrepp (C-239) har ingen ikonfil
-delat ord process: 3 typer, en fil
-delat ord funktion: 3 typer, en fil
-delat ord aktivitet: 3 typer, en fil
-delat ord händelse: 3 typer, en fil
-delat ord tjänst: 3 typer, en fil
-delat ord gränssnitt: 3 typer, en fil
-delat ord samverkan: 3 typer, en fil
-FEL: docs/research/notation-provritningar/ikonarket.html finns inte
-UNDERKÄNT (63 fel)
+FALLER (2 fel)
 exit 1
 
-Read back (bas 253269c): provet faller med 63 fel. Mappen ikoner/ och arket finns inte.
+Read back (bas 3bd970c): provet faller med 2 fel, på Blankett i rutan för Artefakt och på E-tjänst för redovisning i rutan för Leverabel.
 
-== brutet 1: ikoner/nod.svg kopierad över ikoner/enhet.svg
+== brutet 1: Ärendesystemet och Ansökan har bytt ruta
+FEL: arket: Informationsobjekt (C-060) bär "Ärendesystemet", tabellen säger "Ansökan"
+FEL: arket: Applikation (C-071) bär "Ansökan", tabellen säger "Ärendesystemet"
+FALLER (2 fel)
+Det gamla provet på samma kopia: GODKÄNT (0 fel)
+
+Read back (brutet 1): provet faller på båda rutorna. Det gamla provet godkände kopian.
+
+== brutet 2: rutan för Artefakt får namnet Excelfilen, som står i exemplen men är en representation
+FEL: arket: Artefakt (C-081) bär "Excelfilen", men exemplen ger inget namn den typen
+FALLER (1 fel)
+Det gamla provet på samma kopia: GODKÄNT (0 fel)
+
+Read back (brutet 2): provet faller på rutan. Det gamla provet godkände kopian.
+
+== brutet 3: rutan för Leverabel får namnet Beräkningstjänsten, ett ord ur exemplen
+FEL: arket: Leverabel (C-171) bär "Beräkningstjänsten", men exemplen ger inget namn den typen
+FALLER (1 fel)
+Det gamla provet på samma kopia: GODKÄNT (0 fel)
+
+Read back (brutet 3): provet faller på rutan. Det gamla provet godkände kopian.
+
+== brutet 4: ikoner/nod.svg kopierad över ikoner/enhet.svg
 FEL: Teknikperspektiv (C-111): Nod (C-079) och Enhet (C-080) har samma teckning
 FEL: samma teckning i flera filer: enhet, nod
 FEL: arket: rutan för Enhet (C-080) visar en annan teckning än ikoner/enhet.svg
-UNDERKÄNT (3 fel)
+FALLER (3 fel)
 
-Read back (brutet 1): provet faller och säger att Nod (C-079) och Enhet (C-080) i Teknikperspektiv (C-111) har samma teckning.
+Read back (brutet 4): provet faller och säger att Nod och Enhet i Teknikperspektiv har samma teckning.
 
-== brutet 2: ikoner/sökväg.svg borttagen
+== brutet 5: ikoner/sökväg.svg borttagen
 FEL: Sökväg (C-089) har ingen ikonfil
 FEL: arket: rutan för Sökväg (C-089) visar en annan teckning än ikoner/sökväg.svg
-UNDERKÄNT (2 fel)
+FALLER (2 fel)
 
-Read back (brutet 2): provet faller och säger att Sökväg (C-089) har ingen ikonfil.
-
-== brutet 3: arkets Ärendesystemet bytt mot Diariesystemet, ett namn som exemplen inte har
-FEL: arket: elementnamnet "Diariesystemet" (C-071) står inte i docs/exempel/
-UNDERKÄNT (1 fel)
-
-Read back (brutet 3): provet faller på namnet.
+Read back (brutet 5): provet faller och säger att Sökväg saknar ikonfil.
