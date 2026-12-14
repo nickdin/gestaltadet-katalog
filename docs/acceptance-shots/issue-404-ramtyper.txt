@@ -1,0 +1,79 @@
+Ärende #404: fem typer ritas som ram, och varje ram står för den relation typen anger. Prov kört 2026-12-14.
+
+Fixtur: del 1 läser begreppen, docs/notationen.md och beslut 125 i utcheckningen. Del 2 klonar utcheckningen till en tillfällig mapp och importerar dit, aldrig till lagret. Ritningen har fem omärkta ramar: verksamheten Myndigheten för föreningsstöd runt domänen Bidragsgivning, domänen runt lösningen Ansökningshandläggningen, lösningen runt applikationen Ärendesystemet, portföljen Myndighetens portfölj runt initiativet Automatisk beräkning, och informationsobjektet Föreningsinformation runt informationsobjektet Förening.
+Kommando: python3 docs/acceptance-shots/issue-404-ramtyper.py <utcheckning>, från lagrets rot. Provet från grenen kördes mot varje utcheckning, så basen behövde ingen egen kopia av provet.
+
+If wrong (basen: ramtyperna saknar raden och Informationsobjekt (C-060) har den): ramarna Verksamhet och Verksamhetsdomän läses efter settings.yaml som aggregerar (C-100), ramen Informationsobjekt som består av (C-062), och texterna namnger Plattform (C-072). Slutkod 1 och två rader FALLER.
+If wrong (fel relation: Verksamhetsdomän (C-008) fick aggregates i stället för composed_of): Bidragsgivning aggregerar (C-100) Ansökningshandläggningen. Slutkod 1 och två rader FALLER.
+If wrong (texten följde inte med: sidan Notationen säger sex typer med Plattform (C-072)): del 1 visar Plattform (C-072) på sidan men inte i begreppen. Slutkod 1 och en rad FALLER.
+
+Read back (bas 63fa8b4 med slutkod 1):
+Utcheckning: 63fa8b4
+Del 1. Begreppen som anger nesting_relation_type:
+  Informationsobjekt (C-060): composed_of
+  Informationsområde (C-198): composed_of
+Sidan Notationen namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Plattform (C-072), Informationsområde (C-198)
+Beslut 125 namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Plattform (C-072), Informationsområde (C-198)
+Del 2. Importens svar: import drawio: G-0003 created from <tillfällig mapp>/ramar.drawio
+  Myndigheten för föreningsstöd --[aggregerar (C-100)]--> Bidragsgivning
+  Bidragsgivning --[aggregerar (C-100)]--> Ansökningshandläggningen
+  Ansökningshandläggningen --[aggregerar (C-100)]--> Ärendesystemet
+  Myndighetens portfölj --[aggregerar (C-100)]--> Automatisk beräkning
+  Föreningsinformation --[består av (C-062)]--> Förening
+FALLER: begreppen, sidan Notationen och beslut 125 namnger inte samma fem ramtyper med rätt relation.
+FALLER: importen skrev inte de fem relationer som väntas.
+
+Read back (gren e7d0e52 med slutkod 0):
+Utcheckning: e7d0e52
+Del 1. Begreppen som anger nesting_relation_type:
+  Verksamhet (C-007): composed_of
+  Verksamhetsdomän (C-008): composed_of
+  Portfölj (C-011): aggregates
+  Lösning (C-055): aggregates
+  Informationsområde (C-198): composed_of
+Sidan Notationen namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Informationsområde (C-198)
+Beslut 125 namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Informationsområde (C-198)
+Del 2. Importens svar: import drawio: G-0003 created from <tillfällig mapp>/ramar.drawio
+  Myndigheten för föreningsstöd --[består av (C-062)]--> Bidragsgivning
+  Bidragsgivning --[består av (C-062)]--> Ansökningshandläggningen
+  Ansökningshandläggningen --[aggregerar (C-100)]--> Ärendesystemet
+  Myndighetens portfölj --[aggregerar (C-100)]--> Automatisk beräkning
+  Föreningsinformation --[aggregerar (C-100)]--> Förening
+HÅLLER: begreppen, sidan Notationen och beslut 125 namnger samma fem ramtyper, och importen läste varje ram rätt.
+
+Read back (felaktig kopia av grenen där Verksamhetsdomän (C-008) anger aggregates med slutkod 1):
+Utcheckning: 6654955
+Del 1. Begreppen som anger nesting_relation_type:
+  Verksamhet (C-007): composed_of
+  Verksamhetsdomän (C-008): aggregates
+  Portfölj (C-011): aggregates
+  Lösning (C-055): aggregates
+  Informationsområde (C-198): composed_of
+Sidan Notationen namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Informationsområde (C-198)
+Beslut 125 namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Informationsområde (C-198)
+Del 2. Importens svar: import drawio: G-0003 created from <tillfällig mapp>/ramar.drawio
+  Myndigheten för föreningsstöd --[består av (C-062)]--> Bidragsgivning
+  Bidragsgivning --[aggregerar (C-100)]--> Ansökningshandläggningen
+  Ansökningshandläggningen --[aggregerar (C-100)]--> Ärendesystemet
+  Myndighetens portfölj --[aggregerar (C-100)]--> Automatisk beräkning
+  Föreningsinformation --[aggregerar (C-100)]--> Förening
+FALLER: begreppen, sidan Notationen och beslut 125 namnger inte samma fem ramtyper med rätt relation.
+FALLER: importen skrev inte de fem relationer som väntas.
+
+Read back (felaktig kopia av grenen där sidan Notationen säger sex typer med Plattform (C-072) med slutkod 1):
+Utcheckning: a902f10
+Del 1. Begreppen som anger nesting_relation_type:
+  Verksamhet (C-007): composed_of
+  Verksamhetsdomän (C-008): composed_of
+  Portfölj (C-011): aggregates
+  Lösning (C-055): aggregates
+  Informationsområde (C-198): composed_of
+Sidan Notationen namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Plattform (C-072), Informationsområde (C-198)
+Beslut 125 namnger: Verksamhet (C-007), Verksamhetsdomän (C-008), Portfölj (C-011), Lösning (C-055), Informationsområde (C-198)
+Del 2. Importens svar: import drawio: G-0003 created from <tillfällig mapp>/ramar.drawio
+  Myndigheten för föreningsstöd --[består av (C-062)]--> Bidragsgivning
+  Bidragsgivning --[består av (C-062)]--> Ansökningshandläggningen
+  Ansökningshandläggningen --[aggregerar (C-100)]--> Ärendesystemet
+  Myndighetens portfölj --[aggregerar (C-100)]--> Automatisk beräkning
+  Föreningsinformation --[aggregerar (C-100)]--> Förening
+FALLER: begreppen, sidan Notationen och beslut 125 namnger inte samma fem ramtyper med rätt relation.
