@@ -85,8 +85,9 @@ unmapped-concepts:
       synonyms, where the catalogue has one begrepp with several terms.
       Technical terms can be related to each other and arranged in a
       hierarchy, which is the nearest the manual comes to a concept model.
-      The manual gives no type code for the object type, so no row is
-      claimed until a real export has been read
+      No row is claimed, because the object type stands for the term. A
+      type code would not change that, and the manual gives none for the
+      object type
   - id: C-182
     reason: >-
       tillstånd is the state a verksamhetsobjekt is in; ARIS's EPC
