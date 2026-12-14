@@ -15,6 +15,7 @@ associative:
     label: ingår i
   - concept: '[[C-011 Portfölj]]'
     label: kan ingå i
+nesting_relation_type: aggregates
 ---
 # C-011 Portfölj
 
