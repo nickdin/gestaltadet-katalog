@@ -26,6 +26,7 @@ elements:
   - '[[E-0190 Myndighetens analysplattform]]'
   - '[[E-0191 Ärendesystemet]]'
   - '[[E-0192 Föreningsregistret]]'
+  - '[[E-0177 Statistikframställningen]]'
 relations:
   - '[[R-0044 Ta fram statistik har åtkomst till Ansökan]]'
   - '[[R-0045 Ta fram statistik har åtkomst till Beslut]]'
@@ -48,6 +49,9 @@ relations:
   - '[[R-0062 Myndighetens analysplattform använder Ärendesystemet]]'
   - '[[R-0063 Ta fram statistik har åtkomst till Datalagret]]'
   - '[[R-0064 Ta fram statistik har åtkomst till Grupprummet]]'
+  - '[[R-0065 Statistikframställningen aggregerar Ta fram statistik]]'
+  - '[[R-0066 Statistikframställningen aggregerar Datalagret]]'
+  - '[[R-0067 Statistikframställningen aggregerar Riskindikator per förening]]'
 ---
 # D-0002 Statistikframställningen, nuläge
 
