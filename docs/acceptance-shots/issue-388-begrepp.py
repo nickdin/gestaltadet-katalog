@@ -12,15 +12,15 @@ rubrikerna ur dem med `pdftotext` när det körs och sparar ingenting.
 Provet läser varje `mapping/*.yaml` och begreppet Begrepp (C-239) och prövar:
 
 1. Varje tabell som ärendet gäller (SBVR, UML, ARIS) har antingen minst en
-   rad som mappar till C-239 eller en post för C-239 under
-   `unmapped-concepts:`, aldrig båda och aldrig ingen. För alla andra
+   rad som mappar till Begrepp (C-239) eller en post för Begrepp (C-239)
+   under `unmapped-concepts:`, aldrig båda och aldrig ingen. För alla andra
    tabeller säger provet bara vad som står där.
-2. Ingen post säger att typen inte är prövad mot källan.
+2. Ingen rad och ingen post säger att typen inte är prövad mot källan.
 3. Varje rad och varje skäl namnger inom parentes minst ett avsnitt, och
    varje namngivet avsnitt finns som rubrik i källan.
 4. Varje mening under Motsvarigheter som nämner SBVR, UML eller ARIS börjar
-   med Motsvarar och namnger en rad som tabellen har för C-239. Varje sådan
-   rad har en mening.
+   med Motsvarar och namnger en rad som tabellen har för Begrepp (C-239).
+   Varje sådan rad har en mening.
 
 Provet prövar inte att avsnittet säger det som raden påstår. Det avgör en
 läsare av källan.
