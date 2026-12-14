@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-form-2
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-form-2).
+description: I Datalagret har Företrädare formen av en tabell.
 ---
 # R-0053 Tabellerna i datalagret ger form åt Företrädare
