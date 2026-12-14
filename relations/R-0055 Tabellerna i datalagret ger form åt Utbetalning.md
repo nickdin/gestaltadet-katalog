@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-form-4
-description: I Datalagret har Utbetalning formen av en tabell.
+description: Tabellerna i datalagret bär uppgifter ur förekomsterna av [[E-0183 Utbetalning]].
 ---
 # R-0055 Tabellerna i datalagret ger form åt Utbetalning

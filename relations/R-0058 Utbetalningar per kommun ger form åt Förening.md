@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-form-6
-description: Rapporten Utbetalningar per kommun visar uppgifter ur Förening.
+description: Utbetalningar per kommun bär uppgifter ur förekomsterna av [[E-0182 Förening]].
 ---
 # R-0058 Utbetalningar per kommun ger form åt Förening

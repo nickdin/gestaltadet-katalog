@@ -43,4 +43,4 @@ relations:
 ---
 # G-0002 Informationen i Ta fram statistik
 
-Ritningen är kartan över funktionens information hos Myndigheten för föreningsstöd, inläst som den är ur `layout/Exempel/Ta fram statistik karta.drawio.svg`. Den visar funktionen [[E-0178 Ta fram statistik]] och informationsobjekten som funktionen läser, skriver och skapar. Den visar också representationerna som ger informationsobjekten form, lagringsytorna där representationerna ligger och applikationerna.
+Ritningen visar funktionen [[E-0178 Ta fram statistik]] hos Myndigheten för föreningsstöd och informationen som funktionen arbetar med. Funktionen läser fem informationsobjekt: [[E-0179 Ansökan]], [[E-0180 Beslut]], [[E-0181 Företrädare]], [[E-0182 Förening]] och [[E-0183 Utbetalning]]. Den skriver rapporten [[E-0184 Utbetalningar per kommun]], som är en representation. Den skapar informationsobjektet [[E-0185 Riskindikator per förening]]. Ritningen visar också representationerna som ger informationsobjekten form, lagringsytorna där representationerna ligger och applikationerna.
