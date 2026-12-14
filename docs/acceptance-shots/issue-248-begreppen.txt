@@ -1,0 +1,92 @@
+Ärende #248: startnoten placerar begreppsgrupperna under rubriken Begreppen efter Börja här. Prov kört 2026-12-14 från arbetskopians rot.
+
+Kommando: python3 docs/acceptance-shots/issue-248-begreppen.py <arbetskopia> <mapp för bygget>
+Provet jämför docs/startsida.md med förlagan docs/acceptance-shots/issue-248-golden-startsida.md, som är startnoten på basen 253269c. Sedan läser det rubrikerna i den byggda förstasidan, index.html, byggd med interlingua publish i en mapp utanför arbetskopian.
+
+If wrong (rubriken eller markeringsraden står på fel plats eller saknas eller ett ord i en annan del av startnoten är ändrat): slutkod 1 och sista raden FAIL. En rad som börjar med fel: säger vad som brister. Det troligaste misstaget är att lägga rubriken och markeringsraden sist i noten eller efter Varför. Då står Begreppen efter Varför i raderna om rubrik och provet skriver fel: rubrikerna står i ordningen.
+
+Förlagans rader och de delar av ändringen de täcker:
+- front matter med de fyra godkännandena Varför, interlingua, Om mig och Kontakt: förlagans rad 1–19
+- texten före det inlagda, inledningen och avsnittet Börja här: förlagans rad 20–29
+- texten efter det inlagda, avsnitten Varför, interlingua, Om mig och Kontakt: förlagans rad 30–48 och filens avslutande radbrytning
+
+På basen 253269c, före ändringen (slutkod 1):
+Startnoten mot förlagan:
+  front matter med godkännandena, 19 rader i förlagan: lika
+  texten före det inlagda, inledningen och Börja här, 10 rader i förlagan: lika
+  det inlagda direkt efter Börja här, 4 rader: SAKNAS, där står ['## Varför', '', 'De flesta organisationer vet vad de vill uppnå och vad de bygger. Det som saknas är en länk däremellan som går att följa. Länken går genom gemensamma begrepp, och begreppen står i katalogen.', '']
+  texten efter det inlagda, Varför, interlingua, Om mig och Kontakt, 20 rader i förlagan: lika
+Den byggda förstasidan:
+  rubrik: En begreppskatalog för arkitektur och styrning – 0 länkar till begreppsgrupper under den
+  rubrik: Börja här – 0 länkar till begreppsgrupper under den
+  rubrik: Varför – 0 länkar till begreppsgrupper under den
+  rubrik: interlingua – 0 länkar till begreppsgrupper under den
+  rubrik: Om mig – 0 länkar till begreppsgrupper under den
+  rubrik: Kontakt – 0 länkar till begreppsgrupper under den
+  rubrik: Vägar in – 13 länkar till begreppsgrupper under den
+fel: rubriken Begreppen och markeringsraden står inte direkt efter avsnittet Börja här
+fel: rubrikerna står i ordningen ['En begreppskatalog för arkitektur och styrning', 'Börja här', 'Varför', 'interlingua', 'Om mig', 'Kontakt', 'Vägar in'], väntat ['En begreppskatalog för arkitektur och styrning', 'Börja här', 'Begreppen', 'Varför', 'interlingua', 'Om mig', 'Kontakt']
+fel: rubriken Vägar in står kvar
+fel: inga länkar till begreppsgrupper står under rubriken Begreppen
+fel: 13 länkar till begreppsgrupper står under rubriken Vägar in
+FAIL
+Read back (bas 253269c): FAIL. Startnoten är lika med förlagan och saknar det inlagda. Den byggda förstasidan har Vägar in sist med 13 länkar till begreppsgrupper och ingen rubrik Begreppen.
+
+På grenen issue-248-begreppen, commit d13bcd6 (slutkod 0):
+Startnoten mot förlagan:
+  front matter med godkännandena, 19 rader i förlagan: lika
+  texten före det inlagda, inledningen och Börja här, 10 rader i förlagan: lika
+  det inlagda direkt efter Börja här, 4 rader: rubriken Begreppen och markeringsraden
+  texten efter det inlagda, Varför, interlingua, Om mig och Kontakt, 20 rader i förlagan: lika
+Den byggda förstasidan:
+  rubrik: En begreppskatalog för arkitektur och styrning – 0 länkar till begreppsgrupper under den
+  rubrik: Börja här – 0 länkar till begreppsgrupper under den
+  rubrik: Begreppen – 13 länkar till begreppsgrupper under den
+  rubrik: Varför – 0 länkar till begreppsgrupper under den
+  rubrik: interlingua – 0 länkar till begreppsgrupper under den
+  rubrik: Om mig – 0 länkar till begreppsgrupper under den
+  rubrik: Kontakt – 0 länkar till begreppsgrupper under den
+PASS
+Read back (gren d13bcd6): PASS. De tre delarna är lika med förlagan och de fyra inlagda raderna står direkt efter Börja här. Förstasidans rubriker står i ordningen inledningen, Börja här, Begreppen, Varför, interlingua, Om mig, Kontakt. Under Begreppen står 13 länkar till begreppsgrupper och Vägar in finns inte.
+
+Felaktig kopia 1 av grenen: rubriken Begreppen och markeringsraden flyttade till efter avsnittet Varför (slutkod 1):
+Startnoten mot förlagan:
+  front matter med godkännandena, 19 rader i förlagan: lika
+  texten före det inlagda, inledningen och Börja här, 10 rader i förlagan: lika
+  det inlagda direkt efter Börja här, 4 rader: SAKNAS, där står ['## Varför', '', 'De flesta organisationer vet vad de vill uppnå och vad de bygger. Det som saknas är en länk däremellan som går att följa. Länken går genom gemensamma begrepp, och begreppen står i katalogen.', '']
+  texten efter det inlagda, Varför, interlingua, Om mig och Kontakt, 20 rader i förlagan: OLIKA
+Den byggda förstasidan:
+  rubrik: En begreppskatalog för arkitektur och styrning – 0 länkar till begreppsgrupper under den
+  rubrik: Börja här – 0 länkar till begreppsgrupper under den
+  rubrik: Varför – 0 länkar till begreppsgrupper under den
+  rubrik: Begreppen – 13 länkar till begreppsgrupper under den
+  rubrik: interlingua – 0 länkar till begreppsgrupper under den
+  rubrik: Om mig – 0 länkar till begreppsgrupper under den
+  rubrik: Kontakt – 0 länkar till begreppsgrupper under den
+fel: rubriken Begreppen och markeringsraden står inte direkt efter avsnittet Börja här
+fel: texten efter det inlagda skiljer sig från förlagan
+fel: rubrikerna står i ordningen ['En begreppskatalog för arkitektur och styrning', 'Börja här', 'Varför', 'Begreppen', 'interlingua', 'Om mig', 'Kontakt'], väntat ['En begreppskatalog för arkitektur och styrning', 'Börja här', 'Begreppen', 'Varför', 'interlingua', 'Om mig', 'Kontakt']
+FAIL
+Read back (felaktig kopia 1): FAIL. Provet föll på båda sätten. Jämförelsen med förlagan hittade inte det inlagda efter Börja här. Den byggda förstasidan visade Begreppen efter Varför, så rubrikernas ordning var fel.
+
+Felaktig kopia 2 av grenen: det inlagda står rätt, men i det godkända avsnittet Om mig är ordet saker bytt mot sakerna (slutkod 1):
+Startnoten mot förlagan:
+  front matter med godkännandena, 19 rader i förlagan: lika
+  texten före det inlagda, inledningen och Börja här, 10 rader i förlagan: lika
+  det inlagda direkt efter Börja här, 4 rader: rubriken Begreppen och markeringsraden
+  texten efter det inlagda, Varför, interlingua, Om mig och Kontakt, 20 rader i förlagan: OLIKA
+Den byggda förstasidan:
+  rubrik: En begreppskatalog för arkitektur och styrning – 0 länkar till begreppsgrupper under den
+  rubrik: Börja här – 0 länkar till begreppsgrupper under den
+  rubrik: Begreppen – 13 länkar till begreppsgrupper under den
+  rubrik: Varför – 0 länkar till begreppsgrupper under den
+  rubrik: interlingua – 0 länkar till begreppsgrupper under den
+  rubrik: Om mig – 0 länkar till begreppsgrupper under den
+  rubrik: Kontakt – 0 länkar till begreppsgrupper under den
+fel: texten efter det inlagda skiljer sig från förlagan
+FAIL
+Read back (felaktig kopia 2): FAIL. Förstasidans rubriker var rätt men jämförelsen med förlagan skrev OLIKA för texten efter det inlagda. Provet fångar alltså en ändring i annan text än den ärendet beställer.
+
+Godkännandena, kommando: interlingua text unapproved .
+Före ändringen gav kommandot 684 rader. Efter ändringen gav det samma rader och en ny: start:Begreppen  never reviewed (docs/startsida.md). Ingen rad om avsnitten Varför, interlingua, Om mig eller Kontakt finns före eller efter, så inget godkännande har fallit.
+Read back (godkännanden): diff mellan utskriften före och efter visar en enda rad, den nya om start:Begreppen.
