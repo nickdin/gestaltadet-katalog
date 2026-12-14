@@ -575,6 +575,17 @@ elements:
     reason: as Package
 
 relationships:
+  # Constraints
+  # gäller för (C-231): a Constraint is attached to the elements it
+  # constrains and says something more about them (7.6.1). The association
+  # end constrainedElement runs from the Constraint to those elements
+  # (7.8.3.5), the direction of the catalogue's relation. The row holds when
+  # the Constraint is a regel (C-020), as its row under `elements` says. The
+  # catalogue's relation may also start in an extern påverkan (C-029), which
+  # UML has not. The context of a Constraint, the Namespace that owns it,
+  # says when the Constraint is evaluated (7.6.3) and is no relation.
+  - name: Constraint constrainedElement
+    concepts: [C-231]
   # Classification and structure
   - name: Generalization
     concepts: [C-063]
@@ -857,10 +868,6 @@ unmapped-concepts:
   - id: C-232
     reason: >-
       ger form åt joined the catalogue on 2026-12-09 and has not been read
-      against this table's source; no row is claimed for it until it has
-  - id: C-231
-    reason: >-
-      gäller för joined the catalogue on 2026-12-08 and has not been read
       against this table's source; no row is claimed for it until it has
   - id: C-198
     reason: >-

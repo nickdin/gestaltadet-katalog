@@ -56,6 +56,17 @@ relationships:
     concepts: [C-099]
 
 unmapped-concepts:
+  - id: C-231
+    reason: >-
+      the requirement DMN draws from a Knowledge Source, the regel (C-020) or
+      the extern påverkan (C-029), is the Authority Requirement (6.2.2.3,
+      6.3.15). It ends on a Decision, a Business Knowledge Model or another
+      Knowledge Source and says that the logic depends on the authority: the
+      row härleds ur (C-064). A regel gets no gäller för to what it reaches
+      through a beslutslogik (C-178). The processes and tasks that use a
+      decision are listed on the Decision, not on the Knowledge Source
+      (6.3.7), and nothing runs from a Knowledge Source to a process or to
+      data
   - id: C-223
     reason: >-
       skapar says that a behaviour creates the instances of an object. A DMN

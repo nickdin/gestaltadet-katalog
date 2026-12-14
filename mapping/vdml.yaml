@@ -442,6 +442,15 @@ unmapped-concepts:
     reason: VDML has no goal; a future-state scenario's values stand in for one, and goals belong to BMM™
   - id: C-015
     reason: VDML has no styrmedel; they belong to BMM
+  - id: C-231
+    reason: >-
+      VDML has no rule: its own comparison with the REA model says that a
+      policy has no element in VDML that matches it directly (B.3), and that
+      policies are developed beside the VDML model (B.9.2). The nearest
+      runs the other way: an Activity or a CapabilityMethod names the
+      PracticeDefinition it implements (7.2.1.2.1, 7.2.2.4.1), a proven way
+      of working and no rule, the row Activity or CapabilityMethod
+      implements Practice
   - id: C-012
     reason: VDML cannot model the transition, by its own words; a future state is a scenario
   - id: C-084

@@ -90,6 +90,16 @@ relationships:
     concepts: [C-099]
 
 unmapped-concepts:
+  - id: C-231
+    reason: >-
+      a CMMN™ rule is a condition inside the step it steers, not a regel
+      (C-020) that stands on its own. A ManualActivationRule, a RequiredRule
+      and a RepetitionRule are parts of the PlanItemControl of one plan item
+      (5.4.11), and an ApplicabilityRule is part of a planning table
+      (5.4.9.3). Each is a condition over the case file that steers one run
+      of the case: text in the step, or in the utlöser (C-098) relation into
+      it. CMMN has no element for a rule and so no relation from a rule to
+      what it is to be applied to
   - id: C-223
     reason: >-
       skapar says which behaviour creates the instances of an object. The CMMN™
