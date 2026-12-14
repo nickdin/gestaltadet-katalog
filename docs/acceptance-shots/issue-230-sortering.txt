@@ -1,0 +1,325 @@
+Prov för ärende #230: begreppen som inte är typer sorteras i ämnesgrupper, och perspektiven står i den avgjorda ordningen
+Kört 14 december 2026 från lagrets rot med docs/acceptance-shots/issue-230-sortering.py, som tar katalogen, bygger sajten ur den med interlingua publish och läser den byggda sidan Register och den byggda startsidan.
+
+Provet läser aldrig sorteringsanteckningen. Sorteringen det väntar sig står i provet, avskriven ur kommentaren från 27 november 2026.
+
+If wrong (sorteringen): slutkod 1 och minst en rad FALLER. Det troligaste misstaget är att ta ett id ur kommentarens resonerande stycke, som skriver Linjechef (C-205), Organisationsenhet (C-072), Team (C-071) och Process (C-123). Då står Händelsedata (C-205), Plattform (C-072) och Applikation (C-071) under Mandat och ansvar, och provet skriver FALLER på raden Styrning / Mandat och ansvar med Linjechef (C-207) och Organisationsenhet (C-121) som saknade.
+If wrong (ordningen): slutkod 1 och FALLER på raden om de sex perspektiven, och raden Perspektivens ordning börjar med något annat än Strategiperspektiv (C-108), Verksamhetsperspektiv (C-109), Informationsperspektiv (C-066).
+
+Fyra körningar. Varje felaktig kopia är en hel kopia av grenen med ett enda fel.
+1 bas                 katalogen före ändringen, commit 253269c. Provet faller.
+2 gren                katalogen efter ändringen, commit d80125e. Provet håller.
+3 fel underrubrik     en kopia av grenen där Linjechef (C-207) står under Grunden i stället för under Mandat och ansvar i docs/sortering.md. Provet faller.
+4 fel ordning         en kopia av grenen där rubriken för Informationsperspektiv (C-066) står före rubriken för Verksamhetsperspektiv (C-109) i docs/sortering.md. Provet faller.
+
+Read back (bas 253269c): slutkod 1, 4 av 16 kontroller håller. Begrepp under Övriga begrepp: 115. Ingen ämnesgrupp finns på sidan, och perspektivens ordning börjar med Informationsperspektiv (C-066).
+Read back (gren d80125e): slutkod 0, 36 av 36 kontroller håller. Begrepp under Övriga begrepp: 13. Perspektivens ordning börjar med Strategiperspektiv (C-108), Verksamhetsperspektiv (C-109), Informationsperspektiv (C-066).
+Read back (fel underrubrik): slutkod 1, 34 av 36 kontroller håller. FALLER på Styrning / Grunden, där Linjechef (C-207) står utan att höra dit, och på Styrning / Mandat och ansvar, där Linjechef (C-207) saknas.
+Read back (fel ordning): slutkod 1, 35 av 36 kontroller håller. FALLER på raden om de sex perspektiven.
+
+Tre saker som provet inte visar:
+- Ärendet säger 110 av 209 begrepp under Övriga begrepp den 27 november. På basen står 115 där, eftersom begrepp har kommit till och två har blivit typer sedan dess.
+- Informationsområde (C-198) och Leverabel (C-171) står i kommentarens sortering men har blivit typer sedan dess. Provet väntar sig dem under sitt perspektiv och inte i en ämnesgrupp.
+- Provet läser sidan Register och startsidan. Grafens kryssrutor, bildens teckenförklaring och färgerna läser det inte.
+
+### 1 bas
+Grupperna på sidan Register, i sidans ordning:
+Informationsperspektiv (3), öppnar med Informationsperspektiv (C-066)
+Strategiperspektiv (4), öppnar med Strategiperspektiv (C-108)
+Verksamhetsperspektiv (21), öppnar med Verksamhetsperspektiv (C-109)
+Applikationsperspektiv (9), öppnar med Applikationsperspektiv (C-110)
+Teknikperspektiv (18), öppnar med Teknikperspektiv (C-111)
+Upplevelseperspektiv (3), öppnar med Upplevelseperspektiv (C-144)
+Förändringsperspektiv (3), öppnar med Förändringsperspektiv (C-235)
+Begreppsperspektiv (1), öppnar med Begreppsperspektiv (C-240)
+Relationstyper (26)
+Typer av styrande element (10)
+Aspekter (4)
+Datakategorier (4)
+Övriga begrepp (115)
+  Abstraktionsgrad (C-038), Aktivitet (C-126), Allmän handling (C-199), Ansvar (C-209), Applikationsbeteende (C-179), Arbetssätt (C-196), Arkitektur (C-031), Arkitekturansvar (C-117), Arkitekturbeskrivning (C-035), Arkitekturdisciplin (C-116), Arkitekturelement (C-034), Arkitekturnivå (C-033), Arkitekturobjekt (C-032), Arkitekturperspektiv (C-036), Arkitekturstyrning (C-049), Arkitekturvy (C-052), Aspekt (C-004), Aspektbaserad styrning (C-006), Avveckling (C-227), Avvikelse (C-213), Bedömningsunderlag (C-221), Bedömningsutrymme (C-028), Befattning (C-222), Behandling (C-168), Behandlingsändamål (C-163), Centralisering (C-220), Datakategori (C-201), Delegation (C-214), Diagram (C-106), Disciplin (C-124), Effekt (C-024), Effektmål (C-170), Ekonomistyrning (C-050), Extern produkt (C-119), Extern påverkan (C-029), Fas (C-229), Funktion (C-077), Fysisk abstraktionsgrad (C-238), Förhållningssätt (C-027), Gallring (C-200), Gapanalys (C-105), Granskning (C-218), Gränssnitt (C-076), Hinder (C-192), Hjälp (C-194), Hållning (C-025), Händelse (C-078), Informationstillgång (C-166), Initiativstyrning (C-045), Innovation (C-228), Interaktion (C-083), Intern produkt (C-118), Intern påverkan (C-030), Kartläggning (C-107), Kompetens (C-125), Komplexitet (C-219), Konceptuell abstraktionsgrad (C-236), Konsekvens (C-023), Koppling (C-211), Korrespondens (C-053), Ledningssystem (C-001), Leveransprodukt (C-174), Linjechef (C-207), Livskraft (C-216), Logisk abstraktionsgrad (C-237), Lösningsstyrning (C-047), Mandat (C-189), Metamodell (C-039), Målarkitektur (C-054), Mått (C-233), Mätbar egenskap (C-234), Notation (C-212), Nulägesarkitektur (C-057), Nyutveckling (C-226), Objektbaserad styrning (C-005), Organisationsenhet (C-121), Portföljstyrning (C-044), Process (C-070), Produktionsstyrning (C-215), Projekt (C-013), Projektstyrning (C-046), Ram (C-210), Referensarkitektur (C-041), Resurs (C-122), Risk (C-186), Rättslig grund (C-164), Sammanställning (C-162), Samordning (C-217), Samverkan (C-082), Strategi (C-188), Styrmedel (C-015), Styrning (C-002), Styrobjekt (C-003), Team (C-123), Teknikbeteende (C-180), Tidsperspektiv (C-037), Tjänst (C-075), Tjänstedesign (C-150), Transitionsarkitektur (C-056), Uppdrag (C-149), Uppgift (C-161), Utvecklingsstyrning (C-043), Vara (C-191), Verksamhetsbeteende (C-157), Verksamhetsförändring (C-172), Verksamhetsmål (C-169), Verksamhetsprodukt (C-173), Verksamhetsstyrning (C-042), Vidareutveckling (C-225), Vidmakthållande (C-224), Vinst (C-193), Vision (C-187), Värdemängd (C-197), Värdering (C-026), Ärendebeslut (C-181)
+
+Begrepp under Övriga begrepp: 115
+Perspektivens ordning: Informationsperspektiv (C-066), Strategiperspektiv (C-108), Verksamhetsperspektiv (C-109), Applikationsperspektiv (C-110), Teknikperspektiv (C-111), Upplevelseperspektiv (C-144), Förändringsperspektiv (C-235), Begreppsperspektiv (C-240)
+
+FALLER  gruppen Styrning finns på sidan
+FALLER  gruppen Arkitekturarbete finns på sidan
+FALLER  gruppen Gemensamma överbegrepp finns på sidan
+FALLER  gruppen Verksamhet finns på sidan
+FALLER  gruppen Informationshantering finns på sidan
+FALLER  gruppen Värde finns på sidan
+FALLER  gruppen Förändring finns på sidan
+FALLER  ämnesgrupperna står i kommentarens ordning: inga
+håller  inget begrepp står på två ställen
+FALLER  inget sorterat begrepp står kvar under Övriga begrepp (kvar: 100)
+håller  Informationsområde (C-198) står bara under Informationsperspektiv: ['Informationsperspektiv']
+håller  Leverabel (C-171) står bara under Förändringsperspektiv: ['Förändringsperspektiv']
+FALLER  de sex perspektiven står först i ordningen strategi, verksamhet, information, applikation, teknik, upplevelse
+FALLER  gruppen Aspekter öppnar med begreppet C-004
+FALLER  gruppen Datakategorier öppnar med begreppet C-201
+håller  startsidan räknar upp samma 13 grupper i samma ordning som sidan Register (startsidan har 13)
+
+4 av 16 kontroller håller
+slutkod 1
+
+### 2 gren
+Grupperna på sidan Register, i sidans ordning:
+Strategiperspektiv (4), öppnar med Strategiperspektiv (C-108)
+Verksamhetsperspektiv (21), öppnar med Verksamhetsperspektiv (C-109)
+Informationsperspektiv (3), öppnar med Informationsperspektiv (C-066)
+Applikationsperspektiv (9), öppnar med Applikationsperspektiv (C-110)
+Teknikperspektiv (18), öppnar med Teknikperspektiv (C-111)
+Upplevelseperspektiv (3), öppnar med Upplevelseperspektiv (C-144)
+Aspekter (4), öppnar med Aspekt (C-004)
+Datakategorier (4), öppnar med Datakategori (C-201)
+Styrning (44)
+  Grunden: Styrning (C-002), Ledningssystem (C-001), Styrobjekt (C-003), Styrmedel (C-015), Uppdrag (C-149), Strategi (C-188)
+  Styrformer: Objektbaserad styrning (C-005), Aspektbaserad styrning (C-006), Verksamhetsstyrning (C-042), Utvecklingsstyrning (C-043), Produktionsstyrning (C-215), Portföljstyrning (C-044), Initiativstyrning (C-045), Projektstyrning (C-046), Lösningsstyrning (C-047), Arkitekturstyrning (C-049), Ekonomistyrning (C-050)
+  Mandat och ansvar: Mandat (C-189), Ansvar (C-209), Arkitekturansvar (C-117), Delegation (C-214), Ram (C-210), Linjechef (C-207), Organisationsenhet (C-121), Team (C-123)
+  Mål och omvärld: Effektmål (C-170), Verksamhetsmål (C-169), Vision (C-187), Risk (C-186), Extern påverkan (C-029), Intern påverkan (C-030)
+  Val och följder: Hållning (C-025), Förhållningssätt (C-027), Värdering (C-026), Bedömningsutrymme (C-028), Avvikelse (C-213), Konsekvens (C-023), Effekt (C-024)
+  Livskraft: Livskraft (C-216), Samordning (C-217), Granskning (C-218), Komplexitet (C-219), Centralisering (C-220), Koppling (C-211)
+Arkitekturarbete (20)
+  Arkitekturen: Arkitektur (C-031), Arkitekturobjekt (C-032), Arkitekturelement (C-034), Arkitekturnivå (C-033)
+  Beskrivningen: Arkitekturbeskrivning (C-035), Nulägesarkitektur (C-057), Målarkitektur (C-054), Transitionsarkitektur (C-056), Referensarkitektur (C-041), Arkitekturvy (C-052), Arkitekturperspektiv (C-036), Tidsperspektiv (C-037), Abstraktionsgrad (C-038), Korrespondens (C-053), Diagram (C-106)
+  Språket: Metamodell (C-039), Notation (C-212)
+  Arbetet: Kartläggning (C-107), Gapanalys (C-105), Arkitekturdisciplin (C-116)
+Gemensamma överbegrepp (12)
+  Beteende: Verksamhetsbeteende (C-157), Applikationsbeteende (C-179), Teknikbeteende (C-180), Process (C-070), Funktion (C-077), Aktivitet (C-126), Händelse (C-078), Interaktion (C-083)
+  Det som utför och möter: Tjänst (C-075), Gränssnitt (C-076), Samverkan (C-082), Resurs (C-122)
+Verksamhet (10)
+  Produkter och resultat: Extern produkt (C-119), Intern produkt (C-118), Leveransprodukt (C-174), Verksamhetsprodukt (C-173), Vara (C-191), Ärendebeslut (C-181)
+  Arbetssätt och kunnande: Arbetssätt (C-196), Disciplin (C-124), Tjänstedesign (C-150), Kompetens (C-125)
+Informationshantering (9)
+  Informationens delar: Uppgift (C-161), Värdemängd (C-197), Sammanställning (C-162)
+  Behandling och dataskydd: Behandling (C-168), Behandlingsändamål (C-163), Rättslig grund (C-164)
+  Arkiv och offentlighet: Allmän handling (C-199), Gallring (C-200)
+  Skydd: Informationstillgång (C-166)
+Värde (3)
+  Hinder (C-192), Hjälp (C-194), Vinst (C-193)
+Förändring (2)
+  Projekt (C-013), Verksamhetsförändring (C-172)
+Förändringsperspektiv (3), öppnar med Förändringsperspektiv (C-235)
+Begreppsperspektiv (1), öppnar med Begreppsperspektiv (C-240)
+Relationstyper (26)
+Typer av styrande element (10)
+Övriga begrepp (13)
+  Avveckling (C-227), Bedömningsunderlag (C-221), Befattning (C-222), Fas (C-229), Fysisk abstraktionsgrad (C-238), Innovation (C-228), Konceptuell abstraktionsgrad (C-236), Logisk abstraktionsgrad (C-237), Mått (C-233), Mätbar egenskap (C-234), Nyutveckling (C-226), Vidareutveckling (C-225), Vidmakthållande (C-224)
+
+Begrepp under Övriga begrepp: 13
+Perspektivens ordning: Strategiperspektiv (C-108), Verksamhetsperspektiv (C-109), Informationsperspektiv (C-066), Applikationsperspektiv (C-110), Teknikperspektiv (C-111), Upplevelseperspektiv (C-144), Förändringsperspektiv (C-235), Begreppsperspektiv (C-240)
+
+håller  Styrning / Grunden har sina 6 begrepp i kommentarens ordning
+håller  Styrning / Styrformer har sina 11 begrepp i kommentarens ordning
+håller  Styrning / Mandat och ansvar har sina 8 begrepp i kommentarens ordning
+håller  Styrning / Mål och omvärld har sina 6 begrepp i kommentarens ordning
+håller  Styrning / Val och följder har sina 7 begrepp i kommentarens ordning
+håller  Styrning / Livskraft har sina 6 begrepp i kommentarens ordning
+håller  Styrning har inga andra underrubriker än kommentarens
+håller  Arkitekturarbete / Arkitekturen har sina 4 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Beskrivningen har sina 11 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Språket har sina 2 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Arbetet har sina 3 begrepp i kommentarens ordning
+håller  Arkitekturarbete har inga andra underrubriker än kommentarens
+håller  Gemensamma överbegrepp / Beteende har sina 8 begrepp i kommentarens ordning
+håller  Gemensamma överbegrepp / Det som utför och möter har sina 4 begrepp i kommentarens ordning
+håller  Gemensamma överbegrepp har inga andra underrubriker än kommentarens
+håller  Verksamhet / Produkter och resultat har sina 6 begrepp i kommentarens ordning
+håller  Verksamhet / Arbetssätt och kunnande har sina 4 begrepp i kommentarens ordning
+håller  Verksamhet har inga andra underrubriker än kommentarens
+håller  Informationshantering / Informationens delar har sina 3 begrepp i kommentarens ordning
+håller  Informationshantering / Behandling och dataskydd har sina 3 begrepp i kommentarens ordning
+håller  Informationshantering / Arkiv och offentlighet har sina 2 begrepp i kommentarens ordning
+håller  Informationshantering / Skydd har sina 1 begrepp i kommentarens ordning
+håller  Informationshantering har inga andra underrubriker än kommentarens
+håller  Värde har sina 3 begrepp i kommentarens ordning
+håller  Värde har inga andra underrubriker än kommentarens
+håller  Förändring har sina 2 begrepp i kommentarens ordning
+håller  Förändring har inga andra underrubriker än kommentarens
+håller  ämnesgrupperna står i kommentarens ordning: Styrning, Arkitekturarbete, Gemensamma överbegrepp, Verksamhet, Informationshantering, Värde, Förändring
+håller  inget begrepp står på två ställen
+håller  inget sorterat begrepp står kvar under Övriga begrepp (kvar: 0)
+håller  Informationsområde (C-198) står bara under Informationsperspektiv: ['Informationsperspektiv']
+håller  Leverabel (C-171) står bara under Förändringsperspektiv: ['Förändringsperspektiv']
+håller  de sex perspektiven står först i ordningen strategi, verksamhet, information, applikation, teknik, upplevelse
+håller  gruppen Aspekter öppnar med begreppet C-004
+håller  gruppen Datakategorier öppnar med begreppet C-201
+håller  startsidan räknar upp samma 20 grupper i samma ordning som sidan Register (startsidan har 20)
+
+36 av 36 kontroller håller
+slutkod 0
+
+### 3 fel underrubrik
+Grupperna på sidan Register, i sidans ordning:
+Strategiperspektiv (4), öppnar med Strategiperspektiv (C-108)
+Verksamhetsperspektiv (21), öppnar med Verksamhetsperspektiv (C-109)
+Informationsperspektiv (3), öppnar med Informationsperspektiv (C-066)
+Applikationsperspektiv (9), öppnar med Applikationsperspektiv (C-110)
+Teknikperspektiv (18), öppnar med Teknikperspektiv (C-111)
+Upplevelseperspektiv (3), öppnar med Upplevelseperspektiv (C-144)
+Aspekter (4), öppnar med Aspekt (C-004)
+Datakategorier (4), öppnar med Datakategori (C-201)
+Styrning (44)
+  Grunden: Styrning (C-002), Ledningssystem (C-001), Styrobjekt (C-003), Styrmedel (C-015), Uppdrag (C-149), Strategi (C-188), Linjechef (C-207)
+  Styrformer: Objektbaserad styrning (C-005), Aspektbaserad styrning (C-006), Verksamhetsstyrning (C-042), Utvecklingsstyrning (C-043), Produktionsstyrning (C-215), Portföljstyrning (C-044), Initiativstyrning (C-045), Projektstyrning (C-046), Lösningsstyrning (C-047), Arkitekturstyrning (C-049), Ekonomistyrning (C-050)
+  Mandat och ansvar: Mandat (C-189), Ansvar (C-209), Arkitekturansvar (C-117), Delegation (C-214), Ram (C-210), Organisationsenhet (C-121), Team (C-123)
+  Mål och omvärld: Effektmål (C-170), Verksamhetsmål (C-169), Vision (C-187), Risk (C-186), Extern påverkan (C-029), Intern påverkan (C-030)
+  Val och följder: Hållning (C-025), Förhållningssätt (C-027), Värdering (C-026), Bedömningsutrymme (C-028), Avvikelse (C-213), Konsekvens (C-023), Effekt (C-024)
+  Livskraft: Livskraft (C-216), Samordning (C-217), Granskning (C-218), Komplexitet (C-219), Centralisering (C-220), Koppling (C-211)
+Arkitekturarbete (20)
+  Arkitekturen: Arkitektur (C-031), Arkitekturobjekt (C-032), Arkitekturelement (C-034), Arkitekturnivå (C-033)
+  Beskrivningen: Arkitekturbeskrivning (C-035), Nulägesarkitektur (C-057), Målarkitektur (C-054), Transitionsarkitektur (C-056), Referensarkitektur (C-041), Arkitekturvy (C-052), Arkitekturperspektiv (C-036), Tidsperspektiv (C-037), Abstraktionsgrad (C-038), Korrespondens (C-053), Diagram (C-106)
+  Språket: Metamodell (C-039), Notation (C-212)
+  Arbetet: Kartläggning (C-107), Gapanalys (C-105), Arkitekturdisciplin (C-116)
+Gemensamma överbegrepp (12)
+  Beteende: Verksamhetsbeteende (C-157), Applikationsbeteende (C-179), Teknikbeteende (C-180), Process (C-070), Funktion (C-077), Aktivitet (C-126), Händelse (C-078), Interaktion (C-083)
+  Det som utför och möter: Tjänst (C-075), Gränssnitt (C-076), Samverkan (C-082), Resurs (C-122)
+Verksamhet (10)
+  Produkter och resultat: Extern produkt (C-119), Intern produkt (C-118), Leveransprodukt (C-174), Verksamhetsprodukt (C-173), Vara (C-191), Ärendebeslut (C-181)
+  Arbetssätt och kunnande: Arbetssätt (C-196), Disciplin (C-124), Tjänstedesign (C-150), Kompetens (C-125)
+Informationshantering (9)
+  Informationens delar: Uppgift (C-161), Värdemängd (C-197), Sammanställning (C-162)
+  Behandling och dataskydd: Behandling (C-168), Behandlingsändamål (C-163), Rättslig grund (C-164)
+  Arkiv och offentlighet: Allmän handling (C-199), Gallring (C-200)
+  Skydd: Informationstillgång (C-166)
+Värde (3)
+  Hinder (C-192), Hjälp (C-194), Vinst (C-193)
+Förändring (2)
+  Projekt (C-013), Verksamhetsförändring (C-172)
+Förändringsperspektiv (3), öppnar med Förändringsperspektiv (C-235)
+Begreppsperspektiv (1), öppnar med Begreppsperspektiv (C-240)
+Relationstyper (26)
+Typer av styrande element (10)
+Övriga begrepp (13)
+  Avveckling (C-227), Bedömningsunderlag (C-221), Befattning (C-222), Fas (C-229), Fysisk abstraktionsgrad (C-238), Innovation (C-228), Konceptuell abstraktionsgrad (C-236), Logisk abstraktionsgrad (C-237), Mått (C-233), Mätbar egenskap (C-234), Nyutveckling (C-226), Vidareutveckling (C-225), Vidmakthållande (C-224)
+
+Begrepp under Övriga begrepp: 13
+Perspektivens ordning: Strategiperspektiv (C-108), Verksamhetsperspektiv (C-109), Informationsperspektiv (C-066), Applikationsperspektiv (C-110), Teknikperspektiv (C-111), Upplevelseperspektiv (C-144), Förändringsperspektiv (C-235), Begreppsperspektiv (C-240)
+
+FALLER  Styrning / Grunden har sina 6 begrepp i kommentarens ordning: saknas [], står där utan att höra dit ['Linjechef (C-207)']
+håller  Styrning / Styrformer har sina 11 begrepp i kommentarens ordning
+FALLER  Styrning / Mandat och ansvar har sina 8 begrepp i kommentarens ordning: saknas ['Linjechef (C-207)'], står där utan att höra dit []
+håller  Styrning / Mål och omvärld har sina 6 begrepp i kommentarens ordning
+håller  Styrning / Val och följder har sina 7 begrepp i kommentarens ordning
+håller  Styrning / Livskraft har sina 6 begrepp i kommentarens ordning
+håller  Styrning har inga andra underrubriker än kommentarens
+håller  Arkitekturarbete / Arkitekturen har sina 4 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Beskrivningen har sina 11 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Språket har sina 2 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Arbetet har sina 3 begrepp i kommentarens ordning
+håller  Arkitekturarbete har inga andra underrubriker än kommentarens
+håller  Gemensamma överbegrepp / Beteende har sina 8 begrepp i kommentarens ordning
+håller  Gemensamma överbegrepp / Det som utför och möter har sina 4 begrepp i kommentarens ordning
+håller  Gemensamma överbegrepp har inga andra underrubriker än kommentarens
+håller  Verksamhet / Produkter och resultat har sina 6 begrepp i kommentarens ordning
+håller  Verksamhet / Arbetssätt och kunnande har sina 4 begrepp i kommentarens ordning
+håller  Verksamhet har inga andra underrubriker än kommentarens
+håller  Informationshantering / Informationens delar har sina 3 begrepp i kommentarens ordning
+håller  Informationshantering / Behandling och dataskydd har sina 3 begrepp i kommentarens ordning
+håller  Informationshantering / Arkiv och offentlighet har sina 2 begrepp i kommentarens ordning
+håller  Informationshantering / Skydd har sina 1 begrepp i kommentarens ordning
+håller  Informationshantering har inga andra underrubriker än kommentarens
+håller  Värde har sina 3 begrepp i kommentarens ordning
+håller  Värde har inga andra underrubriker än kommentarens
+håller  Förändring har sina 2 begrepp i kommentarens ordning
+håller  Förändring har inga andra underrubriker än kommentarens
+håller  ämnesgrupperna står i kommentarens ordning: Styrning, Arkitekturarbete, Gemensamma överbegrepp, Verksamhet, Informationshantering, Värde, Förändring
+håller  inget begrepp står på två ställen
+håller  inget sorterat begrepp står kvar under Övriga begrepp (kvar: 0)
+håller  Informationsområde (C-198) står bara under Informationsperspektiv: ['Informationsperspektiv']
+håller  Leverabel (C-171) står bara under Förändringsperspektiv: ['Förändringsperspektiv']
+håller  de sex perspektiven står först i ordningen strategi, verksamhet, information, applikation, teknik, upplevelse
+håller  gruppen Aspekter öppnar med begreppet C-004
+håller  gruppen Datakategorier öppnar med begreppet C-201
+håller  startsidan räknar upp samma 20 grupper i samma ordning som sidan Register (startsidan har 20)
+
+34 av 36 kontroller håller
+slutkod 1
+
+### 4 fel ordning
+Grupperna på sidan Register, i sidans ordning:
+Strategiperspektiv (4), öppnar med Strategiperspektiv (C-108)
+Informationsperspektiv (3), öppnar med Informationsperspektiv (C-066)
+Verksamhetsperspektiv (21), öppnar med Verksamhetsperspektiv (C-109)
+Applikationsperspektiv (9), öppnar med Applikationsperspektiv (C-110)
+Teknikperspektiv (18), öppnar med Teknikperspektiv (C-111)
+Upplevelseperspektiv (3), öppnar med Upplevelseperspektiv (C-144)
+Aspekter (4), öppnar med Aspekt (C-004)
+Datakategorier (4), öppnar med Datakategori (C-201)
+Styrning (44)
+  Grunden: Styrning (C-002), Ledningssystem (C-001), Styrobjekt (C-003), Styrmedel (C-015), Uppdrag (C-149), Strategi (C-188)
+  Styrformer: Objektbaserad styrning (C-005), Aspektbaserad styrning (C-006), Verksamhetsstyrning (C-042), Utvecklingsstyrning (C-043), Produktionsstyrning (C-215), Portföljstyrning (C-044), Initiativstyrning (C-045), Projektstyrning (C-046), Lösningsstyrning (C-047), Arkitekturstyrning (C-049), Ekonomistyrning (C-050)
+  Mandat och ansvar: Mandat (C-189), Ansvar (C-209), Arkitekturansvar (C-117), Delegation (C-214), Ram (C-210), Linjechef (C-207), Organisationsenhet (C-121), Team (C-123)
+  Mål och omvärld: Effektmål (C-170), Verksamhetsmål (C-169), Vision (C-187), Risk (C-186), Extern påverkan (C-029), Intern påverkan (C-030)
+  Val och följder: Hållning (C-025), Förhållningssätt (C-027), Värdering (C-026), Bedömningsutrymme (C-028), Avvikelse (C-213), Konsekvens (C-023), Effekt (C-024)
+  Livskraft: Livskraft (C-216), Samordning (C-217), Granskning (C-218), Komplexitet (C-219), Centralisering (C-220), Koppling (C-211)
+Arkitekturarbete (20)
+  Arkitekturen: Arkitektur (C-031), Arkitekturobjekt (C-032), Arkitekturelement (C-034), Arkitekturnivå (C-033)
+  Beskrivningen: Arkitekturbeskrivning (C-035), Nulägesarkitektur (C-057), Målarkitektur (C-054), Transitionsarkitektur (C-056), Referensarkitektur (C-041), Arkitekturvy (C-052), Arkitekturperspektiv (C-036), Tidsperspektiv (C-037), Abstraktionsgrad (C-038), Korrespondens (C-053), Diagram (C-106)
+  Språket: Metamodell (C-039), Notation (C-212)
+  Arbetet: Kartläggning (C-107), Gapanalys (C-105), Arkitekturdisciplin (C-116)
+Gemensamma överbegrepp (12)
+  Beteende: Verksamhetsbeteende (C-157), Applikationsbeteende (C-179), Teknikbeteende (C-180), Process (C-070), Funktion (C-077), Aktivitet (C-126), Händelse (C-078), Interaktion (C-083)
+  Det som utför och möter: Tjänst (C-075), Gränssnitt (C-076), Samverkan (C-082), Resurs (C-122)
+Verksamhet (10)
+  Produkter och resultat: Extern produkt (C-119), Intern produkt (C-118), Leveransprodukt (C-174), Verksamhetsprodukt (C-173), Vara (C-191), Ärendebeslut (C-181)
+  Arbetssätt och kunnande: Arbetssätt (C-196), Disciplin (C-124), Tjänstedesign (C-150), Kompetens (C-125)
+Informationshantering (9)
+  Informationens delar: Uppgift (C-161), Värdemängd (C-197), Sammanställning (C-162)
+  Behandling och dataskydd: Behandling (C-168), Behandlingsändamål (C-163), Rättslig grund (C-164)
+  Arkiv och offentlighet: Allmän handling (C-199), Gallring (C-200)
+  Skydd: Informationstillgång (C-166)
+Värde (3)
+  Hinder (C-192), Hjälp (C-194), Vinst (C-193)
+Förändring (2)
+  Projekt (C-013), Verksamhetsförändring (C-172)
+Förändringsperspektiv (3), öppnar med Förändringsperspektiv (C-235)
+Begreppsperspektiv (1), öppnar med Begreppsperspektiv (C-240)
+Relationstyper (26)
+Typer av styrande element (10)
+Övriga begrepp (13)
+  Avveckling (C-227), Bedömningsunderlag (C-221), Befattning (C-222), Fas (C-229), Fysisk abstraktionsgrad (C-238), Innovation (C-228), Konceptuell abstraktionsgrad (C-236), Logisk abstraktionsgrad (C-237), Mått (C-233), Mätbar egenskap (C-234), Nyutveckling (C-226), Vidareutveckling (C-225), Vidmakthållande (C-224)
+
+Begrepp under Övriga begrepp: 13
+Perspektivens ordning: Strategiperspektiv (C-108), Informationsperspektiv (C-066), Verksamhetsperspektiv (C-109), Applikationsperspektiv (C-110), Teknikperspektiv (C-111), Upplevelseperspektiv (C-144), Förändringsperspektiv (C-235), Begreppsperspektiv (C-240)
+
+håller  Styrning / Grunden har sina 6 begrepp i kommentarens ordning
+håller  Styrning / Styrformer har sina 11 begrepp i kommentarens ordning
+håller  Styrning / Mandat och ansvar har sina 8 begrepp i kommentarens ordning
+håller  Styrning / Mål och omvärld har sina 6 begrepp i kommentarens ordning
+håller  Styrning / Val och följder har sina 7 begrepp i kommentarens ordning
+håller  Styrning / Livskraft har sina 6 begrepp i kommentarens ordning
+håller  Styrning har inga andra underrubriker än kommentarens
+håller  Arkitekturarbete / Arkitekturen har sina 4 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Beskrivningen har sina 11 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Språket har sina 2 begrepp i kommentarens ordning
+håller  Arkitekturarbete / Arbetet har sina 3 begrepp i kommentarens ordning
+håller  Arkitekturarbete har inga andra underrubriker än kommentarens
+håller  Gemensamma överbegrepp / Beteende har sina 8 begrepp i kommentarens ordning
+håller  Gemensamma överbegrepp / Det som utför och möter har sina 4 begrepp i kommentarens ordning
+håller  Gemensamma överbegrepp har inga andra underrubriker än kommentarens
+håller  Verksamhet / Produkter och resultat har sina 6 begrepp i kommentarens ordning
+håller  Verksamhet / Arbetssätt och kunnande har sina 4 begrepp i kommentarens ordning
+håller  Verksamhet har inga andra underrubriker än kommentarens
+håller  Informationshantering / Informationens delar har sina 3 begrepp i kommentarens ordning
+håller  Informationshantering / Behandling och dataskydd har sina 3 begrepp i kommentarens ordning
+håller  Informationshantering / Arkiv och offentlighet har sina 2 begrepp i kommentarens ordning
+håller  Informationshantering / Skydd har sina 1 begrepp i kommentarens ordning
+håller  Informationshantering har inga andra underrubriker än kommentarens
+håller  Värde har sina 3 begrepp i kommentarens ordning
+håller  Värde har inga andra underrubriker än kommentarens
+håller  Förändring har sina 2 begrepp i kommentarens ordning
+håller  Förändring har inga andra underrubriker än kommentarens
+håller  ämnesgrupperna står i kommentarens ordning: Styrning, Arkitekturarbete, Gemensamma överbegrepp, Verksamhet, Informationshantering, Värde, Förändring
+håller  inget begrepp står på två ställen
+håller  inget sorterat begrepp står kvar under Övriga begrepp (kvar: 0)
+håller  Informationsområde (C-198) står bara under Informationsperspektiv: ['Informationsperspektiv']
+håller  Leverabel (C-171) står bara under Förändringsperspektiv: ['Förändringsperspektiv']
+FALLER  de sex perspektiven står först i ordningen strategi, verksamhet, information, applikation, teknik, upplevelse
+håller  gruppen Aspekter öppnar med begreppet C-004
+håller  gruppen Datakategorier öppnar med begreppet C-201
+håller  startsidan räknar upp samma 20 grupper i samma ordning som sidan Register (startsidan har 20)
+
+35 av 36 kontroller håller
+slutkod 1
+
