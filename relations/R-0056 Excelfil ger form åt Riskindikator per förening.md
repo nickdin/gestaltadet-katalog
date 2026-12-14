@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-form-excel
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-form-excel).
+description: Excelfilen är en form av Riskindikator per förening.
 ---
 # R-0056 Excelfil ger form åt Riskindikator per förening
