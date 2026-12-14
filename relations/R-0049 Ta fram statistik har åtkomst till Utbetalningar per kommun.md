@@ -7,7 +7,7 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-access-5
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-access-5).
+description: Ta fram statistik skriver rapporten Utbetalningar per kommun.
 access: write
 ---
 # R-0049 Ta fram statistik har åtkomst till Utbetalningar per kommun
