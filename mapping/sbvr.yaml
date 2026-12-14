@@ -21,12 +21,13 @@ elements:
   # The kind of concept that classifies things by what they have in common
   # (11.1.3), and the kind every begrepp (C-239) in a concept model is:
   # förening classifies organisations, and företrädare and firmatecknare
-  # classify persons by the part they play, which SBVR counts as a general
-  # concept too (role, 11.1.3). The other kinds of concept have their own
-  # rows: the individual noun concept below, and the verb concept under
-  # relationships, which is the words on the line between two begrepp. A
-  # concept of the catalogue itself, a file under `concepts/`, is drawn with
-  # the same box.
+  # classify persons by the part they play. SBVR calls such a concept a
+  # role, and a role can be a general concept or a verb concept role
+  # (11.1.3); the row role below is unmapped. The other kinds of concept
+  # have their own rows: the individual noun concept below, and the verb
+  # concept under relationships, which is the words on the line between two
+  # begrepp. A concept of the catalogue itself, a file under `concepts/`, is
+  # drawn with the same box.
   - name: general concept
     concepts: [C-239]
   # The named individual in the architecture's universe: there is one
