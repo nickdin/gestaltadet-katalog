@@ -1,0 +1,60 @@
+Ticket #384: ikonerna och ikonarket.
+Kommando, från lagrets rot: python3 docs/acceptance-shots/issue-384-ikoner.py
+
+If wrong (det troligaste misstaget): två typer i samma perspektiv har samma teckning, till exempel Kommunikationsnätverk (C-088) och Distributionsnätverk (C-092), och provet skriver FEL med båda namnen. Filnamnen ensamma visar det inte, så provet jämför teckningarna.
+
+== grenen
+perspektiv: 8, elementtyper: 62
+ikonfiler: 48
+delat ord process: 3 typer, en fil
+delat ord funktion: 3 typer, en fil
+delat ord aktivitet: 3 typer, en fil
+delat ord händelse: 3 typer, en fil
+delat ord tjänst: 3 typer, en fil
+delat ord gränssnitt: 3 typer, en fil
+delat ord samverkan: 3 typer, en fil
+rutor med elementnamn: 54, utan: 8
+utan elementnamn: Applikationssamverkan (C-142), Systemprogramvara (C-087), Sökväg (C-089), Tekniktjänst (C-129), Teknikaktivitet (C-177), Teknikhändelse (C-137), Teknikgränssnitt (C-140), Tekniksamverkan (C-143)
+ikoner utan någon ruta med elementnamn: systemprogramvara, sökväg
+GODKÄNT (0 fel)
+
+Read back (grenen): 62 elementtyper i 8 perspektiv, 48 ikonfiler, 0 fel. 54 rutor har ett elementnamn och 8 har inget. Ikonerna systemprogramvara och sökväg har ingen ruta med elementnamn.
+
+== basen 253269c, en klon
+(63 fel; här står de sista raderna)
+FEL: Informationsområde (C-198) har ingen ikonfil
+FEL: Processägare (C-206) har ingen ikonfil
+FEL: Begrepp (C-239) har ingen ikonfil
+delat ord process: 3 typer, en fil
+delat ord funktion: 3 typer, en fil
+delat ord aktivitet: 3 typer, en fil
+delat ord händelse: 3 typer, en fil
+delat ord tjänst: 3 typer, en fil
+delat ord gränssnitt: 3 typer, en fil
+delat ord samverkan: 3 typer, en fil
+FEL: docs/research/notation-provritningar/ikonarket.html finns inte
+UNDERKÄNT (63 fel)
+exit 1
+
+Read back (bas 253269c): provet faller med 63 fel. Mappen ikoner/ och arket finns inte.
+
+== brutet 1: ikoner/nod.svg kopierad över ikoner/enhet.svg
+FEL: Teknikperspektiv (C-111): Nod (C-079) och Enhet (C-080) har samma teckning
+FEL: samma teckning i flera filer: enhet, nod
+FEL: arket: rutan för Enhet (C-080) visar en annan teckning än ikoner/enhet.svg
+UNDERKÄNT (3 fel)
+
+Read back (brutet 1): provet faller och säger att Nod (C-079) och Enhet (C-080) i Teknikperspektiv (C-111) har samma teckning.
+
+== brutet 2: ikoner/sökväg.svg borttagen
+FEL: Sökväg (C-089) har ingen ikonfil
+FEL: arket: rutan för Sökväg (C-089) visar en annan teckning än ikoner/sökväg.svg
+UNDERKÄNT (2 fel)
+
+Read back (brutet 2): provet faller och säger att Sökväg (C-089) har ingen ikonfil.
+
+== brutet 3: arkets Ärendesystemet bytt mot Diariesystemet, ett namn som exemplen inte har
+FEL: arket: elementnamnet "Diariesystemet" (C-071) står inte i docs/exempel/
+UNDERKÄNT (1 fel)
+
+Read back (brutet 3): provet faller på namnet.
