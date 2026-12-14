@@ -144,7 +144,8 @@ unmapped-concepts:
     reason: >-
       SDMN tells a document from the information with an attribute, not a
       relation: itemKind says that a DataItem is a Document, a Physical thing
-      or Information (10.1.1, table 7). Its four connectors say that one
+      or Information, three of the thirteen values it can take (10.1.1,
+      table 7). Its four connectors say that one
       DataItem is part of another, lies in another, is mapped to another or
       refers to another for its structure (10.3.2 to 10.3.5). None says that a
       Document carries data out of an Information DataItem
