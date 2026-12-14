@@ -102,7 +102,7 @@ unmapped-concepts:
       what it is to be applied to
   - id: C-223
     reason: >-
-      skapar says which behaviour creates the instances of an object. The CMMN™
+      skapar says which behaviour creates the instances of an object. The CMMN
       create is an event on the case file item (5.4.6.2): an on-part runs from
       the item to the task its creation triggers, never from the task that
       created it. A task's output parameter has no symbol and does not say
