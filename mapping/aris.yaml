@@ -176,7 +176,10 @@ unmapped-concepts:
       no ARIS contract object type confirmed this session
   - id: C-085
     reason: >-
-      no ARIS representation object type confirmed this session
+      the ARIS Method Manual has an object type for the form information
+      takes, the information carrier, such as a document or a file (3.2.1.11).
+      It has not been read against Representation (C-085), so no row is
+      claimed for it until it has
   - id: C-087
     reason: >-
       no ARIS system-software object type confirmed this session
