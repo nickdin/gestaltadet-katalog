@@ -1,0 +1,138 @@
+Ärende #370: pilarna "ger form åt" i kartorna över Ta fram statistik får relationstypen ger form åt (C-232), prov kört 2026-12-14 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-370-pilar.py
+If wrong (en pil "ger form åt" har kvar märket "associeras med", teckenförklaringen i någon av kartorna säger kvar att ger form åt är associeras med (C-099), bilden säger annat än den inbäddade ritningen, en pil har bytt ord eller håll, eller pilen "tillhandahåller" har fått en annan typ än associeras med (C-099)): slutkod 1 och raden FALLER, med en rad per fel.
+
+Misstaget som ligger närmast till hands är att byta märkena i kartan utan fynd och glömma teckenförklaringen i kartan med fynd, som inte har några märken. Då skriver provet åtta rader som börjar "layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: pilen e-form-0 "ger form åt" är associeras med (C-099) enligt teckenförklaringen". Den felaktiga kopian fynd-gammal-rad nedan visar det.
+
+Read back (bas 253269c före ändringen): slutkod 1, 25 fel. Raderna som räknar:
+1. Bilden i layout/Exempel/Ta fram statistik karta.drawio.svg: filen är 1081385 tecken, exporten av den inbäddade ritningen 1081385, lika
+1. Bilden i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: filen är 1492915 tecken, exporten av den inbäddade ritningen 1492915, lika
+2. Pilar "ger form åt" i layout/Exempel/Ta fram statistik karta.drawio.svg: 8, varav 8 med annat märke än "ger form åt" och 8 som teckenförklaringen ger en annan typ än ger form åt (C-232)
+2. Pilar "ger form åt" i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 8, varav 0 med annat märke än "ger form åt" och 8 som teckenförklaringen ger en annan typ än ger form åt (C-232)
+3. Relationerna i lagret efter inläsningen: 21
+   1 C-095 använder
+   9 C-099 associeras med
+   2 C-100 aggregerar
+   6 C-101 har åtkomst till, read
+   2 C-101 har åtkomst till, write
+   1 C-223 skapar
+3. Relationerna med typen ger form åt (C-232): inga
+De 25 felen på basen är av tre slag. Åtta är som det första, ett per pil "ger form åt" i kartan utan fynd. Sexton är som det andra, ett per pil "ger form åt" i varje karta. Det sista gäller inläsningen.
+- layout/Exempel/Ta fram statistik karta.drawio.svg: pilen e-form-0 "ger form åt", Tabellerna i datalagret -> Ansökan, har märket type="associeras med", ska vara type="ger form åt"
+- layout/Exempel/Ta fram statistik karta.drawio.svg: pilen e-form-0 "ger form åt" är associeras med (C-099) enligt teckenförklaringen, ska vara ger form åt (C-232)
+- relationerna per typ efter inläsningen är {'C-095 använder': 1, 'C-099 associeras med': 9, 'C-100 aggregerar': 2, 'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 2, 'C-223 skapar': 1}, ska vara {'C-095 använder': 1, 'C-099 associeras med': 1, 'C-100 aggregerar': 2, 'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 2, 'C-223 skapar': 1, 'C-232 ger form åt': 8}
+
+Read back (gren issue-370-ger-form-at-pilar med kartorna från d123fdc): slutkod 0. Hela utskriften:
+1. Bilden i layout/Exempel/Ta fram statistik karta.drawio.svg: filen är 1091974 tecken, exporten av den inbäddade ritningen 1091974, lika
+1. Bilden i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: filen är 1503447 tecken, exporten av den inbäddade ritningen 1503447, lika
+
+2. Teckenförklaringen i layout/Exempel/Ta fram statistik karta.drawio.svg:
+   läser: läser, skriver - har åtkomst till (C-101)
+   skriver: läser, skriver - har åtkomst till (C-101)
+   aggregerar: aggregerar (C-100) - rymmer
+   använder: använder (C-095)
+   ger form åt: ger form åt (C-232)
+   skapar: skapar (C-223)
+   tillhandahåller: tillhandahåller - associeras med (C-099)
+2. Pilar i layout/Exempel/Ta fram statistik karta.drawio.svg: 21
+   Datalagret --[aggregerar: aggregerar (C-100), inget märke]--> Tabellerna i datalagret
+   Excelfil --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Riskindikator per förening
+   Grupprummet --[aggregerar: aggregerar (C-100), inget märke]--> Excelfil
+   Myndighetens analysplattform --[använder: använder (C-095), inget märke]--> Ärendesystemet
+   Myndighetens analysplattform --[tillhandahåller: associeras med (C-099), märke "associeras med"]--> Datalagret
+   Ta fram statistik --[läser: har åtkomst till (C-101), märke "har åtkomst till"]--> Ansökan
+   Ta fram statistik --[läser: har åtkomst till (C-101), märke "har åtkomst till"]--> Beslut
+   Ta fram statistik --[läser: har åtkomst till (C-101), märke "har åtkomst till"]--> Datalagret
+   Ta fram statistik --[läser: har åtkomst till (C-101), märke "har åtkomst till"]--> Förening
+   Ta fram statistik --[läser: har åtkomst till (C-101), märke "har åtkomst till"]--> Företrädare
+   Ta fram statistik --[läser: har åtkomst till (C-101), märke "har åtkomst till"]--> Utbetalning
+   Ta fram statistik --[skapar: skapar (C-223), märke "skapar"]--> Riskindikator per förening
+   Ta fram statistik --[skriver: har åtkomst till (C-101), märke "har åtkomst till"]--> Grupprummet
+   Ta fram statistik --[skriver: har åtkomst till (C-101), märke "har åtkomst till"]--> Utbetalningar per kommun
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Ansökan
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Beslut
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Förening
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Företrädare
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Utbetalning
+   Utbetalningar per kommun --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Förening
+   Utbetalningar per kommun --[ger form åt: ger form åt (C-232), märke "ger form åt"]--> Utbetalning
+2. Pilar "ger form åt" i layout/Exempel/Ta fram statistik karta.drawio.svg: 8, varav 0 med annat märke än "ger form åt" och 0 som teckenförklaringen ger en annan typ än ger form åt (C-232)
+
+2. Teckenförklaringen i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg:
+   läser: läser, skriver - har åtkomst till (C-101)
+   skriver: läser, skriver - har åtkomst till (C-101)
+   aggregerar: aggregerar (C-100) - rymmer
+   använder: använder (C-095)
+   ger form åt: ger form åt (C-232)
+   skapar: skapar (C-223)
+   tillhandahåller: tillhandahåller - associeras med (C-099)
+2. Pilar i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 21
+   Datalagret --[aggregerar: aggregerar (C-100), inget märke]--> Tabellerna i datalagret
+   Excelfil --[ger form åt: ger form åt (C-232), inget märke]--> Riskindikator per förening
+   Grupprummet --[aggregerar: aggregerar (C-100), inget märke]--> Excelfil
+   Myndighetens analysplattform --[använder: använder (C-095), inget märke]--> Ärendesystemet
+   Myndighetens analysplattform --[tillhandahåller: associeras med (C-099), inget märke]--> Datalagret
+   Ta fram statistik --[läser: har åtkomst till (C-101), inget märke]--> Ansökan
+   Ta fram statistik --[läser: har åtkomst till (C-101), inget märke]--> Beslut
+   Ta fram statistik --[läser: har åtkomst till (C-101), inget märke]--> Datalagret
+   Ta fram statistik --[läser: har åtkomst till (C-101), inget märke]--> Förening
+   Ta fram statistik --[läser: har åtkomst till (C-101), inget märke]--> Företrädare
+   Ta fram statistik --[läser: har åtkomst till (C-101), inget märke]--> Utbetalning
+   Ta fram statistik --[skapar: skapar (C-223), inget märke]--> Riskindikator per förening
+   Ta fram statistik --[skriver: har åtkomst till (C-101), inget märke]--> Grupprummet
+   Ta fram statistik --[skriver: har åtkomst till (C-101), inget märke]--> Utbetalningar per kommun
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), inget märke]--> Ansökan
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), inget märke]--> Beslut
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), inget märke]--> Förening
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), inget märke]--> Företrädare
+   Tabellerna i datalagret --[ger form åt: ger form åt (C-232), inget märke]--> Utbetalning
+   Utbetalningar per kommun --[ger form åt: ger form åt (C-232), inget märke]--> Förening
+   Utbetalningar per kommun --[ger form åt: ger form åt (C-232), inget märke]--> Utbetalning
+2. Pilar "ger form åt" i layout/Exempel/Ta fram statistik karta med fynd.drawio.svg: 8, varav 0 med annat märke än "ger form åt" och 0 som teckenförklaringen ger en annan typ än ger form åt (C-232)
+
+3. Inläsningen av layout/Exempel/Ta fram statistik karta.drawio.svg: exit 0, sista raden: import drawio: G-0002 created from layout/Exempel/Ta fram statistik karta.drawio.svg
+3. Relationerna i lagret efter inläsningen: 21
+   1 C-095 använder
+   1 C-099 associeras med
+   2 C-100 aggregerar
+   6 C-101 har åtkomst till, read
+   2 C-101 har åtkomst till, write
+   1 C-223 skapar
+   8 C-232 ger form åt
+3. Relationerna med typen ger form åt (C-232):
+   Excelfil ger form åt Riskindikator per förening
+   Tabellerna i datalagret ger form åt Ansökan
+   Tabellerna i datalagret ger form åt Beslut
+   Tabellerna i datalagret ger form åt Förening
+   Tabellerna i datalagret ger form åt Företrädare
+   Tabellerna i datalagret ger form åt Utbetalning
+   Utbetalningar per kommun ger form åt Förening
+   Utbetalningar per kommun ger form åt Utbetalning
+
+HÅLLER: varje pil "ger form åt" i de två kartorna har relationstypen ger form åt (C-232), i märket, i teckenförklaringen och i inläsningen, och pilen "tillhandahåller" är associeras med (C-099).
+
+De felaktiga kopiorna
+
+Kommando: python3 docs/acceptance-shots/issue-370-pilar.py --felkopior MAPP, där MAPP är en tom mapp utanför lagret. Provet skrev tre kopior av grenens kartor, var och en med ett fel, och kördes sedan på var och en. I raderna nedan står MAPP för mappens sökväg.
+
+Kommando: python3 docs/acceptance-shots/issue-370-pilar.py --karta MAPP/karta-en-pil-associeras.drawio.svg
+Kopian: pilen e-form-3, från Tabellerna i datalagret till Förening, har märket "associeras med". Bilden är densamma som grenens, eftersom märket inte ritas.
+Read back (kopian karta-en-pil-associeras): slutkod 1, 2 fel. Del 1 höll: filen är 1091977 tecken, exporten 1091977, lika.
+2. Pilar "ger form åt" i MAPP/karta-en-pil-associeras.drawio.svg: 8, varav 1 med annat märke än "ger form åt" och 0 som teckenförklaringen ger en annan typ än ger form åt (C-232)
+- MAPP/karta-en-pil-associeras.drawio.svg: pilen e-form-3 "ger form åt", Tabellerna i datalagret -> Förening, har märket type="associeras med", ska vara type="ger form åt"
+- relationerna per typ efter inläsningen är {'C-095 använder': 1, 'C-099 associeras med': 2, 'C-100 aggregerar': 2, 'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 2, 'C-223 skapar': 1, 'C-232 ger form åt': 7}, ska vara {'C-095 använder': 1, 'C-099 associeras med': 1, 'C-100 aggregerar': 2, 'C-101 har åtkomst till, read': 6, 'C-101 har åtkomst till, write': 2, 'C-223 skapar': 1, 'C-232 ger form åt': 8}
+
+Kommando: python3 docs/acceptance-shots/issue-370-pilar.py --karta MAPP/karta-pil-vand.drawio.svg
+Kopian: pilen e-form-excel är vänd och går från Riskindikator per förening till Excelfil.
+Read back (kopian karta-pil-vand): slutkod 1, 3 fel. Del 1 höll: filen är 1092163 tecken, exporten 1092163, lika.
+- MAPP/karta-pil-vand.drawio.svg: pilen e-form-excel "ger form åt" går från Informationsobjekt (C-060) till Representation (C-085), ska gå från Representation (C-085) till Informationsobjekt (C-060)
+- MAPP/karta-pil-vand.drawio.svg: pilen Excelfil --[ger form åt]--> Riskindikator per förening saknas
+- MAPP/karta-pil-vand.drawio.svg: pilen Riskindikator per förening --[ger form åt]--> Excelfil står inte i tabellen ARROWS
+Inläsningen föll inte på den här kopian. Den skrev 8 relationer ger form åt (C-232), en av dem åt fel håll. Det är del 2 som fångar en vänd pil.
+
+Kommando: python3 docs/acceptance-shots/issue-370-pilar.py --fynd MAPP/fynd-gammal-rad.drawio.svg
+Kopian: teckenförklaringen i kartan med fynd har raden "ger form åt - associeras med (C-099)" i stället för "ger form åt (C-232)", i ritningen och i bilden.
+Read back (kopian fynd-gammal-rad): slutkod 1, 8 fel, ett per pil "ger form åt". Del 1 höll: filen är 1509113 tecken, exporten 1509113, lika.
+2. Pilar "ger form åt" i MAPP/fynd-gammal-rad.drawio.svg: 8, varav 0 med annat märke än "ger form åt" och 8 som teckenförklaringen ger en annan typ än ger form åt (C-232)
+- MAPP/fynd-gammal-rad.drawio.svg: pilen e-form-0 "ger form åt" är associeras med (C-099) enligt teckenförklaringen, ska vara ger form åt (C-232)
