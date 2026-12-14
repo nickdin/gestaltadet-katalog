@@ -1,0 +1,84 @@
+Ärende #400: sajten förklarar inte ordet Beslut i texterna om Beslut (E-0180) med Styrbeslut (C-019), prov kört 2026-12-14 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-400-beslut.py
+If wrong (ordet Beslut står kvar som vanligt ord i en av de fyra texterna, namnet länkar till ett annat element än Beslut, eller en av de åtta relationerna ger form åt har en egen lydelse): slutkod 1 och raden FALLER med en rad per sida eller relation.
+Det troligaste misstaget är att skriva informationsobjektet Beslut och tro att ordet framför räcker. Sajten markerar varje form av en term, i vilken mening den än står. Provet skriver då raden "markerar 2 ord med rutan för Styrbeslut (C-019): Beslut" för sidan.
+
+På basen ff23f07, före ändringen, i en klon i en tillfällig mapp:
+1. Sidor lästa: 45 av 45. Markerade ord med rutan för Styrbeslut (C-019): 8.
+2. E-0180: Beslutet om bidrag: bifall, delvis bifall eller avslag.
+2. E-0186: Formen som Ansökan, Beslut, Företrädare, Förening och Utbetalning har i Datalagret. Länkar till Beslut (E-0180): 0.
+2. R-0045: Ta fram statistik läser Beslut. Länkar till Beslut (E-0180): 0.
+2. R-0052: I Datalagret har Beslut formen av en tabell. Länkar till Beslut (E-0180): 0.
+3. Relationer ger form åt (C-232) med lydelsen "bär uppgifter ur förekomsterna av": 0 av 8.
+FALLER:
+- sidan för E-0180 markerar 2 ord med rutan för Styrbeslut (C-019): Beslutet
+- sidan för E-0186 markerar 2 ord med rutan för Styrbeslut (C-019): Beslut
+- sidan för R-0045 markerar 2 ord med rutan för Styrbeslut (C-019): Beslut
+- sidan för R-0052 markerar 2 ord med rutan för Styrbeslut (C-019): Beslut
+- första meningen på sidan för E-0186 har 0 länkar till Beslut (E-0180), ska ha en
+- första meningen på sidan för R-0045 har 0 länkar till Beslut (E-0180), ska ha en
+- första meningen på sidan för R-0052 har 0 länkar till Beslut (E-0180), ska ha en
+- R-0051 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": I Datalagret har Ansökan formen av en tabell.
+- R-0052 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": I Datalagret har Beslut formen av en tabell.
+- R-0053 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": I Datalagret har Företrädare formen av en tabell.
+- R-0054 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": I Datalagret har Förening formen av en tabell.
+- R-0055 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": I Datalagret har Utbetalning formen av en tabell.
+- R-0056 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": Excelfilen är en form av Riskindikator per förening.
+- R-0057 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": Rapporten Utbetalningar per kommun visar uppgifter ur Utbetalning.
+- R-0058 har inte lydelsen "... bär uppgifter ur förekomsterna av [[...]].": Rapporten Utbetalningar per kommun visar uppgifter ur Förening.
+slutkod 1
+
+På grenen fix-400-on-225, commit 0cf94ef:
+1. Sidor lästa: 45 av 45. Markerade ord med rutan för Styrbeslut (C-019): 0.
+2. E-0180: Det myndigheten har beslutat om en ansökan om bidrag: bifall, delvis bifall eller avslag.
+2. E-0186: Formen som Ansökan E-0179, Beslut E-0180, Företrädare E-0181, Förening E-0182 och Utbetalning E-0183 har i Datalagret. Länkar till Beslut (E-0180): 1.
+2. R-0045: Ta fram statistik läser Beslut E-0180. Länkar till Beslut (E-0180): 1.
+2. R-0052: Tabellerna i datalagret bär uppgifter ur förekomsterna av Beslut E-0180. Länkar till Beslut (E-0180): 1.
+3. Relationer ger form åt (C-232) med lydelsen "bär uppgifter ur förekomsterna av": 8 av 8.
+HÅLLER: ingen av de 45 sidorna om beskrivningen D-0002 markerar ett ord med rutan för Styrbeslut (C-019), namnet Beslut länkar till E-0180 i tre texter, och de åtta relationerna ger form åt (C-232) har en lydelse.
+slutkod 0
+
+Read back (bas ff23f07): FALLER, femton rader. Sidorna för E-0180, E-0186, R-0045 och R-0052 markerar två ord var med rutan för Styrbeslut, ingen av de tre texterna länkar namnet till Beslut, och ingen av de åtta relationerna har lydelsen.
+Read back (gren 0cf94ef): HÅLLER: ingen av de 45 sidorna om beskrivningen D-0002 markerar ett ord med rutan för Styrbeslut (C-019), namnet Beslut länkar till E-0180 i tre texter, och de åtta relationerna ger form åt (C-232) har en lydelse.
+
+Två felaktiga kopior av grenen, klonade i en tillfällig mapp ur commit 7c9ad96. De texter provet läser är lika i 7c9ad96 och 0cf94ef. Provet föll på båda med slutkod 1.
+
+Kopia A, det troligaste misstaget: beskrivningen av Beslut (E-0180) lyder "Informationsobjektet Beslut om bidrag: bifall, delvis bifall eller avslag." och relationen R-0045 lyder "Ta fram statistik läser informationsobjektet Beslut.":
+1. Sidor lästa: 45 av 45. Markerade ord med rutan för Styrbeslut (C-019): 4.
+2. E-0180: Informationsobjektet Beslut om bidrag: bifall, delvis bifall eller avslag.
+2. E-0186: Formen som Ansökan E-0179, Beslut E-0180, Företrädare E-0181, Förening E-0182 och Utbetalning E-0183 har i Datalagret. Länkar till Beslut (E-0180): 1.
+2. R-0045: Ta fram statistik läser informationsobjektet Beslut. Länkar till Beslut (E-0180): 0.
+2. R-0052: Tabellerna i datalagret bär uppgifter ur förekomsterna av Beslut E-0180. Länkar till Beslut (E-0180): 1.
+3. Relationer ger form åt (C-232) med lydelsen "bär uppgifter ur förekomsterna av": 8 av 8.
+FALLER:
+- sidan för E-0180 markerar 2 ord med rutan för Styrbeslut (C-019): Beslut
+- sidan för R-0045 markerar 2 ord med rutan för Styrbeslut (C-019): Beslut
+- första meningen på sidan för R-0045 har 0 länkar till Beslut (E-0180), ska ha en
+slutkod 1
+
+Kopia B, meningen i relationen Tabellerna i datalagret ger form åt Beslut (R-0052) länkar till Ansökan (E-0179) i stället för Beslut (E-0180):
+1. Sidor lästa: 45 av 45. Markerade ord med rutan för Styrbeslut (C-019): 0.
+2. E-0180: Det myndigheten har beslutat om en ansökan om bidrag: bifall, delvis bifall eller avslag.
+2. E-0186: Formen som Ansökan E-0179, Beslut E-0180, Företrädare E-0181, Förening E-0182 och Utbetalning E-0183 har i Datalagret. Länkar till Beslut (E-0180): 1.
+2. R-0045: Ta fram statistik läser Beslut E-0180. Länkar till Beslut (E-0180): 1.
+2. R-0052: Tabellerna i datalagret bär uppgifter ur förekomsterna av Ansökan E-0179. Länkar till Beslut (E-0180): 0.
+3. Relationer ger form åt (C-232) med lydelsen "bär uppgifter ur förekomsterna av": 7 av 8.
+FALLER:
+- första meningen på sidan för R-0052 har 0 länkar till Beslut (E-0180), ska ha en
+- R-0052 länkar till E-0179 Ansökan i meningen, men relationen slutar i E-0180 Beslut
+slutkod 1
+
+Read back (kopia A): FALLER, tre rader. Sidorna för E-0180 och R-0045 markerar två ord var med rutan för Styrbeslut, och första meningen på sidan för R-0045 har ingen länk till Beslut.
+Read back (kopia B): FALLER, två rader. Första meningen på sidan för R-0052 har ingen länk till Beslut, och R-0052 länkar till E-0179 Ansökan i meningen fast relationen slutar i E-0180 Beslut.
+
+Den byggda sajten: interlingua publish . <tom mapp> på commit 0cf94ef, sedan de markerade orden på sidorna file/<id>/index.html.
+If wrong (ett ord i de ändrade texterna länkas till ett begrepp som meningen inte avser): ett annat begrepp än de uppräknade står på sidans rad.
+Read back (markerade begrepp på file/E-0180/index.html): inga
+Read back (markerade begrepp på file/E-0186/index.html): inga
+Read back (markerade begrepp på file/R-0045/index.html): inga
+Read back (markerade begrepp på file/R-0052/index.html): Uppgift
+Read back (markerade begrepp på file/R-0056/index.html): Uppgift
+Read back (markerade begrepp på file/R-0057/index.html): Uppgift
+Read back (markerade begrepp på file/V-0009/index.html): Funktion, Lösning
+Read back (markerade begrepp på file/G-0002/index.html): Applikation, Funktion, Informationsobjekt, Lagringsyta, Representation, skapar
