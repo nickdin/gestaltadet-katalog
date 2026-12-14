@@ -30,6 +30,7 @@ associative:
     label: använder
   - concept: '[[C-198 Informationsområde]]'
     label: aggregerar
+nesting_relation_type: aggregates
 ---
 # C-055 Lösning
 
