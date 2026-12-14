@@ -7,7 +7,7 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-access-4
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-access-4).
+description: Ta fram statistik läser Utbetalning.
 access: read
 ---
 # R-0048 Ta fram statistik har åtkomst till Utbetalning
