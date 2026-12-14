@@ -43,6 +43,4 @@ relations:
 ---
 # G-0002 Informationen i Ta fram statistik
 
-Importerad från "Informationen i Ta fram statistik.drawio.svg" via `interlingua import drawio`.
-
-Importerad automatiskt, ingen slutsats är dragen ännu. Granska de kandidatelement importen skapade och bekräfta deras typ. Berör [[E-0178 Ta fram statistik]].
+Ritningen är kartan över funktionens information hos Myndigheten för föreningsstöd, inläst som den är ur `layout/Exempel/Ta fram statistik karta.drawio.svg`. Den visar funktionen [[E-0178 Ta fram statistik]] och informationsobjekten som funktionen läser, skriver och skapar. Den visar också representationerna som ger informationsobjekten form, lagringsytorna där representationerna ligger och applikationerna.
