@@ -31,7 +31,7 @@ items:
     element: E-0183
 - queue_id: Q-0023
   kind: term
-  status: open
+  status: accepted
   concerns:
     element: E-0184
 - queue_id: Q-0024
