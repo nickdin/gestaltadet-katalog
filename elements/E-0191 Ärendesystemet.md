@@ -1,11 +1,11 @@
 ---
 id: E-0191
 type: '[[C-071 Applikation]]'
-level: conceptual
+level: physical
 sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: b-a-arende
-description: Kandidatelement från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (cell b-a-arende).
+description: Handläggarens arbetsyta och myndighetens diarium.
 ---
 # E-0191 Ärendesystemet
