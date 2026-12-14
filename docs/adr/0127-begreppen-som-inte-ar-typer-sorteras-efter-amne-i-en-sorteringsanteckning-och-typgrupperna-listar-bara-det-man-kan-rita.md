@@ -4,7 +4,7 @@ Beslutat av Nicklas 27 november 2026, i grillningen av #230, eftersom 110 av kat
 
 ## Sammanhang
 
-Första sidan och sidan Register delar katalogens begrepp i grupper. Under Övriga begrepp hamnade varje begrepp som inte är en typ man kan rita, en relationstyp, en typ av styrande element, en aspekt eller en datakategori. Dit hörde över hälften av begreppen, från Styrning (`C-002`) till Gallring (`C-200`), i bokstavsordning.
+Första sidan och sidan Register delar katalogens begrepp i grupper. Under Övriga begrepp hamnade varje begrepp som inte är något av detta: en typ man kan rita, en relationstyp, en typ av styrande element, en aspekt eller en datakategori. Dit hörde över hälften av begreppen, från Styrning (`C-002`) till Gallring (`C-200`), i bokstavsordning.
 
 Perspektiven stod i idnas ordning, med Informationsperspektiv (`C-066`) först.
 
