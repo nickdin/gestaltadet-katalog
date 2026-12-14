@@ -11,7 +11,7 @@ items:
     element: E-0179
 - queue_id: Q-0019
   kind: term
-  status: open
+  status: accepted
   concerns:
     element: E-0180
 - queue_id: Q-0020
