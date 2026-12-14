@@ -41,9 +41,20 @@ Du behöver inte kunna ikonerna utantill. Teckenförklaringen säger vad varje i
 
 ## Det som rymmer annat ritas som en ram
 
-Sex typer rymmer andra element: Verksamhet (C-007), Verksamhetsdomän (C-008), Lösning (C-055), Informationsområde (C-198), Portfölj (C-011) och Plattform (C-072). En sådan typ ritas som en ram runt det den rymmer. Ramen har tunn linje och vit botten, med namnet och typen uppe till vänster.
+Fem typer rymmer andra element: Verksamhet (C-007), Verksamhetsdomän (C-008), Lösning (C-055), Informationsområde (C-198) och Portfölj (C-011). En sådan typ ritas som en ram runt det den rymmer. Ramen har tunn linje och vit botten, med namnet och typen uppe till vänster.
+
+Ramen står för en relation från ramen till rutan inuti. Du ritar därför ingen linje för den relationen. Typen på ramen avgör vilken relation det är:
+
+- Ramen för Verksamhet (C-007), Verksamhetsdomän (C-008) och Informationsområde (C-198) står för består av (C-062).
+- Ramen för Lösning (C-055) och Portfölj (C-011) står för aggregerar (C-100).
 
 Exempel: informationsområdet Bidragsinformation är en ram runt informationsobjekten Ansökan och Beslut. Ingen pil behövs för att säga att de ligger i området.
+
+Exempel: domänen Bidragsgivning är en ram runt lösningarna Ansökningshandläggningen och Betalningshanteringen. Ramen säger att Bidragsgivning består av de två lösningarna.
+
+En plattform, Plattform (C-072), ritas som en vanlig ruta. En applikation använder (C-095) plattformen och är ingen del av den. Exempel: Ekonomisystemet står bredvid rutan för plattformen i datahallen, och på linjen mellan dem står använder.
+
+Ett informationsobjekt, Informationsobjekt (C-060), ritas också som en vanlig ruta.
 
 ## Områdena delar in ritningen efter en sak
 
