@@ -1,0 +1,14 @@
+Läst på gestaltadet.se efter push av 064cc34 (vågen 1, 2026-12-14), när arbetsflödet Publicera katalogen hade slutat med success.
+
+If wrong (#370): ritningssidan för båda kartorna över Ta fram statistik visar raden "ger form åt, tillhandahåller" och ingen rad "ger form åt (C-232)".
+Read back (#370, karta): ">ger form åt (C-232)<" 1 gång, "ger form åt, tillhandahåller" 0 gånger.
+Read back (#370, karta med fynd): ">ger form åt (C-232)<" 1 gång, "ger form åt, tillhandahåller" 0 gånger.
+
+If wrong (#367): sidan för UML-tabellen saknar constrainedElement, och sidan för gäller för (C-231) saknar meningen om associationsänden.
+Read back (#367): https://gestaltadet.se/katalog/mapping/uml/ innehåller constrainedElement; https://gestaltadet.se/katalog/file/C-231/ innehåller "Associationsänden constrainedElement".
+
+If wrong (#248): förstasidans rubriker saknar Begreppen mellan Börja här och Varför, eller har kvar Vägar in.
+Read back (#248): rubrikerna på https://gestaltadet.se/katalog/ i ordning: Börja här, Begreppen, Varför, interlingua, Om mig, Kontakt; "Vägar in" 0 gånger.
+
+If wrong (#230): registret har ingen grupp Styrning med underrubriken Mandat och ansvar.
+Read back (#230): https://gestaltadet.se/katalog/files/ innehåller Styrning 3 gånger och "Mandat och ansvar" 1 gång.
