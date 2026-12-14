@@ -3,7 +3,7 @@ Kört 14 december 2026 från lagrets rot med docs/acceptance-shots/issue-230-sor
 
 Provet läser aldrig sorteringsanteckningen. Sorteringen det väntar sig står i provet, avskriven ur kommentaren från 27 november 2026.
 
-If wrong (sorteringen): slutkod 1 och minst en rad FALLER. Det troligaste misstaget är att ta ett id ur kommentarens resonerande stycke, som skriver Linjechef (C-205), Organisationsenhet (C-072), Team (C-071) och Process (C-123). Då står Händelsedata (C-205), Plattform (C-072) och Applikation (C-071) under Mandat och ansvar, och provet skriver FALLER på raden Styrning / Mandat och ansvar med Linjechef (C-207) och Organisationsenhet (C-121) som saknade.
+If wrong (sorteringen): slutkod 1 och minst en rad FALLER. Det troligaste misstaget är att ta ett id ur kommentarens resonerande stycke, som skriver Linjechef (C-205), Organisationsenhet (C-072), Team (C-071) och Process (C-123). Då länkar anteckningen Händelsedata (C-205), Plattform (C-072) och Applikation (C-071) under Mandat och ansvar och Team (C-123) under Beteende, och provet skriver FALLER på raden Styrning / Mandat och ansvar med Linjechef (C-207), Organisationsenhet (C-121) och Team (C-123) som saknade.
 If wrong (ordningen): slutkod 1 och FALLER på raden om de sex perspektiven, och raden Perspektivens ordning börjar med något annat än Strategiperspektiv (C-108), Verksamhetsperspektiv (C-109), Informationsperspektiv (C-066).
 
 Fyra körningar. Varje felaktig kopia är en hel kopia av grenen med ett enda fel.
