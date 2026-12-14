@@ -35,7 +35,7 @@ En representation som ännu inte ger form åt något är inget fel i lagret. Ant
 
 ## Motsvarigheter
 
-Ingen av de standarder och metoder som katalogen har en mappningstabell för har en relation som motsvarar ger form åt.
+Ingen av källorna till katalogens mappningstabeller har en relation som motsvarar ger form åt.
 
 Manifestation i Unified Modeling Language (UML®) ligger närmast. Den går från en Artifact, en fil, till det modellelement som filen återger fysiskt. Manifestation säger att filen realiserar elementet självt, så som en kodfil realiserar en klass. Den säger inte att filen bär uppgifter ur förekomsterna. Katalogen läser den därför som realiseras av ([[C-094 realiseras av]]).
 
