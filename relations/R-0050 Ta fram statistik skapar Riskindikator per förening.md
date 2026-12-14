@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-create-risk
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-create-risk).
+description: Ta fram statistik skapar Riskindikator per förening genom att räkna fram den.
 ---
 # R-0050 Ta fram statistik skapar Riskindikator per förening
