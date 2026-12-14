@@ -1,0 +1,71 @@
+Ärende #388: Begrepp (C-239) är läst mot SBVR, UML och ARIS i mappningstabellerna, prov kört 2026-12-14 från lagrets rot.
+
+Kommando: python3 docs/acceptance-shots/issue-388-begrepp.py --kallor <mappen docs/kallor/ej-delbara i den arbetskopia där källorna ligger>
+
+Källorna får inte delas och ligger inte i lagret. Provet läser dem med pdftotext när det körs och jämför varje avsnitt som en rad eller ett skäl namnger med källans rubriker. Det sparar ingenting ur källorna. Källorna är SBVR-1.5.pdf, UML-2.5.1.pdf och ARIS-Method-Manual-10.0-SR27.pdf.
+
+Provet prövar inte att avsnittet säger det som raden påstår. Det avgör en läsare av källan.
+
+If wrong (en rad eller ett skäl är skrivet ur minnet och namnger ett avsnitt som källan inte har, eller Motsvarigheter i Begrepp säger Motsvarar om en rad som tabellen inte har): slutkod 1 och raden FALLER med tabellens eller begreppsfilens namn.
+
+På basen 81bd600, före ändringen:
+mapping/bacm.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/bmm.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/bpmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/cmmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/dmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/sdmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/smm.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/vdml.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+concepts/C-239 Begrepp.md: 1 meningar under Motsvarigheter, 1 nämner SBVR, UML eller ARIS och är jämförda med tabellerna
+FALLER:
+- mapping/aris.yaml: omappad, posten säger att typen inte är prövad mot källan
+- mapping/sbvr.yaml: rad concept, men inget avsnitt i källan är namngivet
+- mapping/uml.yaml: varken rad eller omappad post för C-239
+slutkod 1
+
+På grenen issue-388-begrepp-mappning, commit 0438a5f:
+mapping/aris.yaml: omappad, läst i 3.2.1.6; alla är rubriker i ARIS-Method-Manual-10.0-SR27.pdf
+mapping/bacm.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/bmm.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/bpmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/cmmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/dmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/sbvr.yaml: rad concept, läst i 8.3.1; alla är rubriker i SBVR-1.5.pdf
+mapping/sbvr.yaml: rad general concept, läst i 11.1.3; alla är rubriker i SBVR-1.5.pdf
+mapping/sdmn.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/smm.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+mapping/uml.yaml: omappad, läst i 9.2.1, 11.4.1, 7.2.3.2, 22.3; alla är rubriker i UML-2.5.1.pdf
+mapping/vdml.yaml: ingen rad och ingen post för C-239; tabellen hör inte till ärendet
+concepts/C-239 Begrepp.md: 2 meningar under Motsvarigheter, 2 nämner SBVR, UML eller ARIS och är jämförda med tabellerna
+HÅLLER: 3 tabeller prövade, 1 med rad (sbvr) och 2 med skäl, varje avsnitt finns i källan, och Motsvarigheter säger samma sak.
+slutkod 0
+
+Read back (bas 81bd600): FALLER, tre rader. aris.yaml säger att typen inte är prövad mot källan, raden concept i sbvr.yaml namnger inget avsnitt, och uml.yaml har varken rad eller post.
+Read back (gren 0438a5f): HÅLLER: 3 tabeller prövade, 1 med rad (sbvr) och 2 med skäl, varje avsnitt finns i källan, och Motsvarigheter säger samma sak.
+
+Fyra felaktiga kopior av grenen, klonade ur commit 0438a5f i en tillfällig mapp. Provet föll på alla fyra med slutkod 1. Raderna om tabellerna utanför ärendet är lika i alla körningar och står inte nedan.
+
+Kopia A, skälet i uml.yaml namnger avsnitt 11.99.1, som källan inte har, i stället för 11.4.1:
+FALLER:
+- mapping/uml.yaml: omappad, avsnitt 11.99.1 finns inte som rubrik i UML-2.5.1.pdf
+
+Kopia B, Motsvarigheter säger Motsvarar Class i UML i stället för meningen om general concept, och uml.yaml har kvar sitt skäl:
+FALLER:
+- concepts/C-239 Begrepp.md: Motsvarigheter säger Motsvarar Class i UML, men uml.yaml har ingen rad Class för C-239
+- concepts/C-239 Begrepp.md: sbvr.yaml har raden general concept för C-239, men Motsvarigheter har ingen mening om den
+
+Kopia C, raden general concept i sbvr.yaml är omappad igen, och Motsvarigheter har kvar meningen om general concept:
+FALLER:
+- concepts/C-239 Begrepp.md: Motsvarigheter säger Motsvarar general concept i SBVR, men sbvr.yaml har ingen rad general concept för C-239
+
+Kopia D, aris.yaml har fått en rad för C-239 med en typkod som inte står i handboken, och skälet står kvar:
+FALLER:
+- mapping/aris.yaml: både rad och omappad post för C-239
+- concepts/C-239 Begrepp.md: aris.yaml har raden OT_TECH_TRM för C-239, men Motsvarigheter har ingen mening om den
+
+Den byggda sajten, `interlingua publish` till en tillfällig mapp, läst 2026-12-14:
+- mapping/sbvr: raden general concept visar Begrepp C-239.
+- mapping/uml: under Begrepp utan mappning står skälet som börjar "UML has no element for a unit of knowledge that a definition delimits".
+- mapping/aris: skälet börjar "the ARIS Method Manual has an object type for the words a company uses".
+- file/C-239: under Motsvarigheter står "Motsvarar närmast general concept i SBVR, det slag av concept som sorterar saker efter vad de har gemensamt."
