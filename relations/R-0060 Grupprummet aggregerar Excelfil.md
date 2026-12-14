@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-agg-grupprum
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-agg-grupprum).
+description: Excelfilen ligger i Grupprummet.
 ---
 # R-0060 Grupprummet aggregerar Excelfil
