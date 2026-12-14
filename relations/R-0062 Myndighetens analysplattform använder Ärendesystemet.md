@@ -7,6 +7,6 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-use
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-use).
+description: Myndighetens analysplattform hämtar uppgifter ur Ärendesystemet.
 ---
 # R-0062 Myndighetens analysplattform använder Ärendesystemet
