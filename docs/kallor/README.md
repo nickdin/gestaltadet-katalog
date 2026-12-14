@@ -23,6 +23,7 @@ Innan en källa läggs in läser vi dess villkor. Säger villkoren inget om deln
 | Business Motivation Model (BMM), dokumentnummer formal/2015-05-19 | version 1.3, maj 2015 | Object Management Group | `ej-delbara/BMM-1.3.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 7 december 2026. |
 | Semantics of Business Vocabulary and Business Rules (SBVR), dokumentnummer formal/2019-10-02, huvuddokumentet utan bilagorna E–M | version 1.5, oktober 2019 | Object Management Group | `ej-delbara/SBVR-1.5.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 7 december 2026. |
 | Structured Metrics Metamodel (SMM), dokumentnummer formal/18-05-01 | version 1.2, juni 2018 | Object Management Group | `ej-delbara/SMM-1.2.pdf` | Villkoren säger att den inte får läggas ut på en dator i ett nätverk. Hämtad från omg.org den 9 december 2026. |
+| OMG Trademark Usage Guidelines, webbsidan https://www.omg.org/legal/tm_guidelines.htm | hämtad 14 december 2026 | Object Management Group | `ej-delbara/OMG-Trademark-Usage-Guidelines.htm` | Sidan säger inget om delning. |
 | ARIS Method Manual | version 10.0, Service Release 27 | Software GmbH | `ej-delbara/ARIS-Method-Manual-10.0-SR27.pdf` | Återgivning och publicering är förbjuden utan licensavtal. Hämtad från docs.aris.com den 7 december 2026. |
 
 ## Får delas
