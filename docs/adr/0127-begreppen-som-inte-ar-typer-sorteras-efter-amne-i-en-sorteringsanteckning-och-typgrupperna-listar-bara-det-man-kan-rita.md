@@ -14,7 +14,7 @@ Perspektiven stod i idnas ordning, med Informationsperspektiv (`C-066`) först.
 - **Sorteringen har två nivåer:** en ämnesgrupp, och under den namngivna underrubriker.
 - **Varje begrepp står på ett enda ställe.**
 - **Sorteringen står i sorteringsanteckningen `docs/sortering.md`.** Den är en vanlig Markdown-anteckning som `settings.yaml` pekar ut med `sorting_note`. En `##`-rubrik med vanliga ord är en ämnesgrupp och en `###`-rubrik under den en underrubrik. Under dem står en länk per begrepp, i den ordning begreppen visas.
-- **Samma anteckning säger perspektivens ordning:** Strategiperspektiv (`C-108`), Verksamhetsperspektiv (`C-109`), Informationsperspektiv (`C-066`), Applikationsperspektiv (`C-110`), Teknikperspektiv (`C-111`) och Upplevelseperspektiv (`C-144`). Ordningen gäller överallt där perspektiven räknas upp: begreppslistan, grafens kryssrutor, bildens teckenförklaring och färgerna.
+- **Samma anteckning säger perspektivens ordning:** Strategiperspektiv (`C-108`), Verksamhetsperspektiv (`C-109`), Informationsperspektiv (`C-066`), Applikationsperspektiv (`C-110`), Teknikperspektiv (`C-111`) och Upplevelseperspektiv (`C-144`). Ordningen gäller på fyra ställen: i begreppslistan, i grafens kryssrutor, i bildens teckenförklaring och för färgerna på sajten. Ritningarna har en egen ordning för perspektiven, och den säger notationen.
 - **Tre slags begrepp står överst i en grupp som redan fanns.** Aspekt (`C-004`) öppnar gruppen Aspekter och Datakategori (`C-201`) gruppen Datakategorier. Vart och ett av de sex perspektiven öppnar sin egen grupp med typer.
 
 ## Ämnesgrupperna
