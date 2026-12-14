@@ -246,6 +246,13 @@ unmapped-concepts:
       the document a styrmedel or an ändamål stands in; BMM has no carrier,
       and its Regulation row names the bärare only as the law of a higher
       level
+  - id: C-232
+    reason: >-
+      ger form åt goes from a representation (C-085) to an informationsobjekt
+      (C-060), and BMM has neither. Its elements are ends, means, influencers
+      and assessments, and the organization units, business processes and
+      business rules it refers to (7.3). None of them is information or a form
+      that information takes
   - id: C-223
     reason: >-
       skapar ends on a verksamhetsobjekt (C-159) or an informationsobjekt

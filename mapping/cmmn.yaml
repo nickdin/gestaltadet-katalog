@@ -100,6 +100,15 @@ unmapped-concepts:
       of the case: text in the step, or in the utlöser (C-098) relation into
       it. CMMN has no element for a rule and so no relation from a rule to
       what it is to be applied to
+  - id: C-232
+    reason: >-
+      CMMN has no relation from a document to the information it carries. A
+      CaseFileItem names with definitionRef the CaseFileItemDefinition that
+      gives its structure and says whether it is a document, a folder or an
+      XML structure (5.3.2, 5.1.4). Between two case file items CMMN has
+      containment, children and parent, and reference, targetRefs and
+      sourceRef (5.3.2, table 5.17). Neither says that one item carries data
+      out of the other
   - id: C-223
     reason: >-
       skapar says which behaviour creates the instances of an object. The CMMN

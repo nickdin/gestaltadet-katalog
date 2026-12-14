@@ -363,8 +363,15 @@ unmapped-concepts:
       against this table's source; no row is claimed for it until it has
   - id: C-232
     reason: >-
-      ger form åt joined the catalogue on 2026-12-09 and has not been read
-      against this table's source; no row is claimed for it until it has
+      the ARIS Method Manual has an object type for the form information
+      takes, the information carrier, such as a document or a file (3.2.1.11).
+      Its connections run between an information carrier and a function:
+      creates output to and provides input for (9.3.7). The manual names no
+      connection type from an information carrier to the cluster, the entity
+      type or any other information object whose data it holds. The knowledge
+      structure diagram shows which information carrier stores documented
+      knowledge (5.3.1), and the manual names no connection type for that
+      either
   - id: C-231
     reason: >-
       the ARIS Method Manual has no object type for a regel (C-020) or an

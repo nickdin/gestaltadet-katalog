@@ -240,6 +240,12 @@ unmapped-concepts:
       SBVR describes what is known, not what is done (24.2.1.2), so it has no
       behaviour, application or other arkitekturelement for the relation to
       end on
+  - id: C-232
+    reason: >-
+      the SBVR representation is language, not a document: an expression
+      represents a meaning, and a representation is the fact that it does
+      (8.1.3, 12.1.1). SBVR has no verb concept from a document or a table to
+      the information whose data it holds
   - id: C-223
     reason: >-
       skapar goes from a behaviour to the object it creates. SBVR describes

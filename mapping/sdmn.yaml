@@ -140,6 +140,14 @@ unmapped-concepts:
       DataItems, ItemDefinitions, the connectors between them and model
       artifacts (10.1 to 10.4), and none of them stands for something the
       data is to follow
+  - id: C-232
+    reason: >-
+      SDMN tells a document from the information with an attribute, not a
+      relation: itemKind says that a DataItem is a Document, a Physical thing
+      or Information (10.1.1, table 7). Its four connectors say that one
+      DataItem is part of another, lies in another, is mapped to another or
+      refers to another for its structure (10.3.2 to 10.3.5). None says that a
+      Document carries data out of an Information DataItem
   - id: C-223
     reason: >-
       skapar goes from a behaviour to the object it creates. SDMN has no

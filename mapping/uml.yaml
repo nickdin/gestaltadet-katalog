@@ -867,8 +867,15 @@ unmapped-concepts:
       interface består av (C-062) it
   - id: C-232
     reason: >-
-      ger form åt joined the catalogue on 2026-12-09 and has not been read
-      against this table's source; no row is claimed for it until it has
+      UML has no element for a representation (C-085), so the relation has
+      nowhere to start. The nearest is Manifestation, which runs from an
+      Artifact to the model element the artifact renders physically (19.3.3,
+      19.5.9). It says that the file embodies the element itself, as code
+      embodies a class, not that the file carries data out of the instances,
+      and it has the row realiseras av (C-094). The association end
+      represented of an InformationItem names the classifiers that give the
+      information its structure (20.2.2.4), and this table reads the
+      InformationItem as a verksamhetsobjekt (C-159)
   - id: C-198
     reason: >-
       an informationsområde is a grouping of informationsobjekt with no

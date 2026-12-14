@@ -122,3 +122,11 @@ unmapped-concepts:
       engine and takes the result back (10.3.3). With no rule in the model,
       nothing runs from a rule to the process or the task it is to be applied
       to
+  - id: C-232
+    reason: >-
+      BPMN has no element for a representation (C-085) apart from the data it
+      holds. A Data Object or a Data Store names with itemSubjectRef the
+      ItemDefinition of the items it stores or conveys (10.4.1, table 10.51),
+      and the ItemDefinition says whether the item is physical or information
+      and which data structure it has (8.4.10). That types one element. It
+      does not say that a document carries data out of an information object

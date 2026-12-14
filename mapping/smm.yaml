@@ -226,3 +226,9 @@ unmapped-concepts:
       none of them stands for something that is to be followed. The nearest,
       the scope of a measure, says which objects the measure measures (10.4)
       and is the row Measure scope Scope
+  - id: C-232
+    reason: >-
+      SMM has no element for a representation (C-085) and none for an
+      informationsobjekt (C-060). Its classes are measures, what they measure,
+      and the measurements and observations made with them (clauses 8 to 16),
+      and no relation runs from a document to the data it carries

@@ -487,6 +487,15 @@ unmapped-concepts:
       (7.3.2.8). The association that class adds, delivers, ends on a
       Capability and says that the behaviour produces what the capability
       produces, not that a rule is to be applied to it (7.3.2.8.1)
+  - id: C-232
+    reason: >-
+      BACM has no element for a representation (C-085): one InformationItem
+      stands for both a piece of knowledge and the document or dataset that
+      holds it (7.3.2.10). An association named realize runs from a
+      BusinessObject, a tangible thing, to an InformationItem (7.3.2.6.1). The
+      specification gives it no definition, so nothing says that the thing
+      carries data out of the information. The association isAbout runs the
+      other way and says that the information describes the thing
   - id: C-022
     reason: >-
       the end that comes with the uppdrag and outlives the management; the BACM

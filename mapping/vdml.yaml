@@ -451,6 +451,13 @@ unmapped-concepts:
       PracticeDefinition it implements (7.2.1.2.1, 7.2.2.4.1), a proven way
       of working and no rule, the row Activity or CapabilityMethod
       implements Practice
+  - id: C-232
+    reason: >-
+      VDML does not separate the information from the item that conveys it: a
+      BusinessItem is anything that conveys information, obligation or value
+      from a provider to a recipient (7.2.1.2.5). Its association definition
+      runs to a BusinessItemDefinition, a standard definition in a library
+      (7.2.5.1.2), not to information the item carries
   - id: C-012
     reason: VDML cannot model the transition, by its own words; a future state is a scenario
   - id: C-084

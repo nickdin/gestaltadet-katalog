@@ -67,6 +67,13 @@ unmapped-concepts:
       decision are listed on the Decision, not on the Knowledge Source
       (6.3.7), and nothing runs from a Knowledge Source to a process or to
       data
+  - id: C-232
+    reason: >-
+      DMN has no element for a representation (C-085). Input Data is the
+      information a decision needs, and its typeRef names the type of that
+      data, an ItemDefinition (6.3.11, 7.3.3). A document appears only as a
+      Knowledge Source, the authority behind the logic (5.2.1), and no
+      requirement runs from a document to the data it carries
   - id: C-223
     reason: >-
       skapar says that a behaviour creates the instances of an object. A DMN
