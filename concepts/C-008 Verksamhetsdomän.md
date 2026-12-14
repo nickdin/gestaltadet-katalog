@@ -14,6 +14,7 @@ associative:
     label: ingår i
   - concept: "[[C-008 Verksamhetsdomän]]"
     label: kan ingå i
+nesting_relation_type: composed_of
 ---
 # C-008 Verksamhetsdomän
 
