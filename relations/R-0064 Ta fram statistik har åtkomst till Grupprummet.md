@@ -7,7 +7,7 @@ sources:
   - tool: drawio
     file: layout/G-0002.drawio.svg
     tool_id: e-access-grupprum
-description: Kandidatrelation från drawio-importen av "Informationen i Ta fram statistik.drawio.svg" (kant e-access-grupprum).
+description: Ta fram statistik skriver i Grupprummet.
 access: write
 ---
 # R-0064 Ta fram statistik har åtkomst till Grupprummet
